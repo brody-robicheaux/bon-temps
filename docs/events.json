@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T01:19:03Z",
+"updated": "2026-11-29T02:58:43Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -277,7 +277,6 @@
 "url": "https://happeningnext.com/event/lululemon-x-hype-haus-pop-up-eid1ef0l9ip4aoa",
 "image": "https://cdn.happeningnext.com/events8/banners/533544c7dbc67df8c1f2ce552aaa25f290e79b9bab338af29ac63f1fe8b5c1f4-rimg-w1200-h841-dc080808-gmir.jpg?v=1795045627",
 "source": "Happening Next (fitness)",
-"hot": true,
 "id": "0300f2f260"
 },
 {
@@ -324,7 +323,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "1e4ed9a36e"
 },
 {
@@ -2182,6 +2180,7 @@
 "alsoOn": [
 "Happening Next (health wellness)"
 ],
+"hot": true,
 "id": "b451979f30"
 },
 {
@@ -2248,6 +2247,7 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/10/Teddy-Bear-Tea-2025-19.png",
 "source": "Moncus Park",
 "alsoOn": [],
+"hot": true,
 "id": "099ad75325"
 },
 {
@@ -3545,6 +3545,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "8cf29f0b06"
 },
 {

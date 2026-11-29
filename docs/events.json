@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T10:59:15Z",
+"updated": "2026-11-29T13:07:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -242,7 +242,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -287,7 +286,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -381,7 +379,6 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
 "id": "8d0efbb06f"
 },
 {
@@ -451,7 +448,6 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "d1bdf24e4b"
 },
 {
@@ -748,7 +744,6 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
 "id": "4cf8c03852"
 },
 {

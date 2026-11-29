@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c394ea736d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T110000
+DTEND;TZID=America/Chicago:20261220T190000
+SUMMARY:IMANI TEMPLE 1st CHRISTMAS MARKET
+LOCATION:Harambee Event Center\, 211 East Willow Street\, Lafayette
+DESCRIPTION:Hello friends & family!\nImani Temple #49 will have their 1st C
+ hristmas Market happening on Sunday Dec 20 from 11am to 6pm at Harambee Ev
+ ent Center.\nThere will be plenty of family fun!\nKids Christmas corner! M
+ usic!\nFood!\nAnd of course plenty of shopping!\nWe are currently acceptin
+ g vendors at this time.\nFood trucks are welcomed to sign up as well!\nIf 
+ you are interested in signing up\, please contact me.All info is in the fl
+ yer.\nThere is a QR code to fill out registration form.\nPlease do not mak
+ e any money transactions without contacting us first.\n\nhttps://happening
+ next.com/event/imani-temple-1st-christmas-market-eid3a0ed9q74f
+URL:https://happeningnext.com/event/imani-temple-1st-christmas-market-eid3a
+ 0ed9q74f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IMANI TEMPLE 1st CHRISTMAS MARKET
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

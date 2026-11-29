@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T02:58:43Z",
+"updated": "2026-11-29T05:14:18Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 60
+"count": 56
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 59
+"count": 55
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 36
+"count": 35
 },
 {
 "name": "Happening Next (music)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 18
+"count": 16
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (festivals)",
@@ -261,25 +261,6 @@
 "id": "ade59cdd89"
 },
 {
-"title": "lululemon X Hype Haus Pop-Up",
-"start": "2026-11-28T08:00",
-"end": "2026-11-28T08:45",
-"allDay": false,
-"ongoing": false,
-"venue": "lululemon",
-"address": "4419 Ambassador Caffery Parkway, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food"
-],
-"desc": "Hype Haus Pop-Up is an in-person hangout packed with fresh vibes, cool finds, and good times.\nAbout this Event\nCome hang out in-store at Hype Haus Pop-Up!\n\nJoin Lafayette native, lululemon ambassador, and founder of Hype Haus Fitness in New Orleans and Baton Rouge, Sara, for a high energy, music driven mat class at lululemon Lafayette November 28th at 8am.\n\nThis full body workout combines rhythmic movement, strength exercises, and resistance band work for a low impact experience that brings the burn and challenges you from head to toe.\n\nExpect great music, feel good movement, and the kind of workout that leaves you feeling stronger, empowered, and wanting more. All fitness levels welcome!",
-"url": "https://happeningnext.com/event/lululemon-x-hype-haus-pop-up-eid1ef0l9ip4aoa",
-"image": "https://cdn.happeningnext.com/events8/banners/533544c7dbc67df8c1f2ce552aaa25f290e79b9bab338af29ac63f1fe8b5c1f4-rimg-w1200-h841-dc080808-gmir.jpg?v=1795045627",
-"source": "Happening Next (fitness)",
-"id": "0300f2f260"
-},
-{
 "title": "Artists’ Alliance",
 "start": "2026-11-28T09:00",
 "end": "2027-01-09T17:00",
@@ -301,29 +282,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Christmas at Couret Holiday Market",
-"start": "2026-11-28T09:00",
-"end": "2026-11-28T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Couret Farms",
-"address": "300 Flores Ct, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"community"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/christmas-at-couret-holiday-market-eid3a0e4b6fnv",
-"image": "https://cdn.happeningnext.com/events4/banners/73ff61ee19436504c5bd04bec6a8ada0be0aed4ae0da3a868825b6059a7a1a06-rimg-w960-h720-dc080808-gmir?v=1790431908",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
-"id": "1e4ed9a36e"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -432,25 +390,6 @@
 "id": "b6d8e0a5b9"
 },
 {
-"title": "Live Music : Saylor Brasseaux",
-"start": "2026-11-28T18:00",
-"end": "2026-11-28T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "329 Dulles Dr, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Friday fun on the patio. Come dance, drink and sing.",
-"url": "https://happeningnext.com/event/live-music-saylor-brasseaux-eid3a0ebra8ia",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Live+Music+%3A+Saylor+Brasseaux&date=Sat%2C+28+Nov%2C+2026+at+06%3A00+pm&bg=3",
-"source": "Happening Next (Lafayette live music)",
-"id": "0b748baf83"
-},
-{
 "title": "Grand Nathainiel",
 "start": "2026-11-28T19:00",
 "end": null,
@@ -470,29 +409,6 @@
 "id": "fac73220ab"
 },
 {
-"title": "CRANIAL SLEDGE, MISLED, TRAINWRECK METHOD",
-"start": "2026-11-28T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Lafayette's own Cranial Sledge, along with Misled and Trainwreck Method LIVE at The Boom Boom Room!\n\nDoors 8pm\nCover $10\n18 TO ENTER, 21 TO DRINK",
-"url": "https://happeningnext.com/event/cranial-sledge-misled-trainwreck-method-eid3a0eae2jtx",
-"image": "https://cdn.happeningnext.com/events3/banners/9ce865248d7e4405ac5370d38250257d3721f94ded0782cfc21afde0c29ea602-rimg-w896-h1195-dc080808-gmir?v=1794309611",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (performances)"
-],
-"id": "b19ac60904"
-},
-{
 "title": "Giving thanks for heavy metal",
 "start": "2026-11-28T20:00",
 "end": "2026-11-29T02:00",
@@ -510,29 +426,6 @@
 "image": "https://cdn.happeningnext.com/events3/banners/d81fd7bb9074d5cf822e339a890d0806d29b31c764d6d2a9031ca918ca125186-rimg-w896-h1195-dc080808-gmir?v=1795601994",
 "source": "Happening Next (music)",
 "id": "5b7fc9b1ec"
-},
-{
-"title": "Marley's Ghost (West Coast/Cali/Washington)",
-"start": "2026-11-28T20:00",
-"end": "2026-11-28T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "As most people will tell you, there’s an undeniable connection between versatility and variation. Suffice it to say that each depends on the other. In the case of Seattle-based Marley’s Ghost, that eclectic energy has resulted in a broad repertoire that has defied any ability to tag them to any one particular genre. Their dozen albums to date— like the output of The Band— survey a broad scope of Americana and acoustic music in general, refusing to confine them to any singular niche.\n“It is, and always has been, about the music,” bassist, fiddler, guitarist, singer and chief songwriter Dan Wheetman insists. “That’s what’s kept this band going for so long. It’s always been about digging a little deeper, honing our skills and celebrating the entire playing process. That drives us forward.”\nWith their current album, the aptly named Travelin’ Shoes, Marley’s Ghost veers towards a path that doesn’t detract from that overarched umbrella, but instead helps define it further. Produced by acclaimed virtuoso Larry Campbell (Bob Dylan, Levon Helm), who was previously behind the boards for The Woodstock Sessions, their highly acclaimed 2016 album, Travelin’ Shoes is a joyous and surprisingly diverse set of songs, a celebratory salute to the finest traditions of American music.",
-"url": "https://happeningnext.com/event/marleys-ghost-west-coast-cali-washington-eid3a0ecbdvql",
-"image": "https://cdn.happeningnext.com/events1/banners/d3b00c4395ec316f7685b12740e6abd289d1f25ff7922f604e15e51a37fcc494-rimg-w960-h540-dc080808-gmir?v=1795427332",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (health wellness)",
-"Hideaway on Lee"
-],
-"id": "1a8f172a93"
 },
 {
 "title": "Brass Bed",
@@ -4782,6 +4675,25 @@
 "Happening Next (food & drinks)"
 ],
 "id": "f7df87cdee"
+},
+{
+"title": "IMANI TEMPLE 1st CHRISTMAS MARKET",
+"start": "2026-12-20T11:00",
+"end": "2026-12-20T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Harambee Event Center",
+"address": "211 East Willow Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Hello friends & family!\nImani Temple #49 will have their 1st Christmas Market happening on Sunday Dec 20 from 11am to 6pm at Harambee Event Center.\nThere will be plenty of family fun!\nKids Christmas corner! Music!\nFood!\nAnd of course plenty of shopping!\nWe are currently accepting vendors at this time.\nFood trucks are welcomed to sign up as well!\nIf you are interested in signing up, please contact me.All info is in the flyer.\nThere is a QR code to fill out registration form.\nPlease do not make any money transactions without contacting us first.",
+"url": "https://happeningnext.com/event/imani-temple-1st-christmas-market-eid3a0ed9q74f",
+"image": "https://cdn.happeningnext.com/events7/banners/fd4ae8832747d6d2c6852d07f6538e409a394fe7c19e2445c2e422dc74c007e6-rimg-w444-h960-dcf8f8f8-gmir?v=1795764419",
+"source": "Happening Next (food & drinks)",
+"id": "c394ea736d"
 },
 {
 "title": "A Drag Brunch Christmas Special",

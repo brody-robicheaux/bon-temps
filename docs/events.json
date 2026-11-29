@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T13:07:24Z",
+"updated": "2026-11-29T14:57:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 85
+"count": 84
 },
 {
 "name": "Happening Next (art)",
@@ -242,6 +242,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -286,6 +287,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -379,6 +381,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "8d0efbb06f"
 },
 {
@@ -448,6 +451,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "d1bdf24e4b"
 },
 {
@@ -744,6 +748,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "4cf8c03852"
 },
 {
@@ -3260,7 +3265,6 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "8cf29f0b06"
 },
 {
@@ -6095,7 +6099,6 @@
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (concerts)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "7e2a6c7da8"

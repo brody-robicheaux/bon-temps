@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T05:14:18Z",
+"updated": "2026-11-29T07:21:20Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -14,12 +14,12 @@
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 6
+"count": 5
 },
 {
 "name": "Lafayette Travel",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 55
+"count": 56
 },
 {
 "name": "Happening Next (comedy)",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Lafayette city government",
@@ -119,7 +119,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -150,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 28
+"count": 23
 },
 {
 "name": "Wonderland Performing Arts",
@@ -184,25 +184,6 @@
 "id": "2bc6311c38"
 },
 {
-"title": "Philip Gould: A Selection of Works",
-"start": "2026-11-14T09:00",
-"end": "2026-11-28T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/philip-gould-2026?occurrence=2026-11-14",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/GouldHeader.jpg",
-"source": "Acadiana Center for the Arts (all events)",
-"id": "c7f5af1cb0"
-},
-{
 "title": "Miracle on Jefferson St",
 "start": "2026-11-21T16:30",
 "end": "2026-12-31T23:00",
@@ -221,192 +202,6 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "59f28890ec"
-},
-{
-"title": "Lafayette Farmers & Artisans Market",
-"start": "2026-11-28T08:00",
-"end": "2026-11-28T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
-"url": "https://moncuspark.org/calendar-events/farmersmarket/",
-"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
-"source": "Moncus Park",
-"id": "ab18e77306"
-},
-{
-"title": "The Essentials of Tai Chi",
-"start": "2026-11-28T08:00",
-"end": "2026-11-28T09:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
-"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-11-28-08-00",
-"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "ade59cdd89"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-11-28T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-11-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-11-28T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-11-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-11-28T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-11-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Elise Riley Band",
-"start": "2026-11-28T15:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Elise Riley\n\nCarrying on a proud Louisiana musical legacy while bringing her own energy and personality to the stage, Elise Riley is part of a new generation keeping Cajun music alive and moving forward.\n\nBorn and raised in Lafayette, Louisiana, Elise grew up surrounded by the sounds and traditions of Cajun music. With legendary Louisiana musician Steve Riley as her father and musician Chris Stafford as her brother, music has always been a central part of her life.\n\nA talented drummer, vocalist, and multi-instrumentalist, Elise has developed her own voice in the South Louisiana music scene. She co-leads Chère Élise, a Lafayette-based Cajun band that brings together traditional Cajun sounds and fresh musical influences. She also performs with Prends Courage, continuing to explore and celebrate the region's rich musical heritage.\n\nWhether behind the drums or stepping forward as a vocalist, Elise brings infectious energy, musicianship, and a genuine appreciation for the music that shaped her.\n\nRooted in tradition but never afraid to make it her own, Elise Riley represents the next generation of Louisiana musicians carrying Cajun music into the future.",
-"url": "https://events.timely.fun/kw4jncf1/event/78504582/20261128150000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/elise%20timely_SuNq.png",
-"source": "Blue Moon Saloon",
-"id": "1ea0ddf1ff"
-},
-{
-"title": "Ragin' Cajuns Men's Basketball vs McNeese - Black Out | Kid's Day",
-"start": "2026-11-28T15:00",
-"end": "2026-11-28T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family",
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15532&sport_id=6",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "5cd63fbd7c"
-},
-{
-"title": "The Slackers",
-"start": "2026-11-28T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "THE SLACKERS \n\nA laid-back band known for playing your favorite covers from Cajun classics to Alt Rock Hits! Watch these young musicians bring the heat!",
-"url": "https://events.timely.fun/kw4jncf1/event/78485756/20261128170000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/slackers%20timely_sAQn.png",
-"source": "Blue Moon Saloon",
-"id": "b6d8e0a5b9"
-},
-{
-"title": "Grand Nathainiel",
-"start": "2026-11-28T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Grand Nathaniel\n\nHailing from Lafayette, Louisiana, Grand Nathaniel is the musical project of longtime Acadiana musician J. Burton, a fixture in the local music scene for more than three decades.\n\nBlending dreamy lo-fi pop, synth-driven melodies, alternative rock, and nostalgic electronic textures, Grand Nathaniel creates music that feels both familiar and otherworldly. Drawing inspiration from decades of pop, rock, and experimental music, Burton crafts richly layered songs filled with atmosphere, imagination, and a little mystery.\n\nA veteran of the Lafayette music scene, Burton has explored a wide range of sounds through projects including Dire Wood, FIGHTs, Talker, and Grand Nathaniel & the Ghosts. His solo work brings those musical experiences together in a distinctive style he describes as fantasy-pop.\n\nWith releases including At the Lagoon and Lonely Wanderer , Grand Nathaniel continues to build an imaginative musical world where nostalgic sounds meet fresh perspectives.\n\nFor fans of thoughtful songwriting, atmospheric pop, and adventurous indie music, Grand Nathaniel offers something a little different from the ordinary.\n\nCome experience the sound and imagination of one of Lafayette's longtime independent musical voices.",
-"url": "https://events.timely.fun/kw4jncf1/event/78485757/20261128190000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/grand%20nathaniel%20timely_7UC0.png",
-"source": "Blue Moon Saloon",
-"id": "fac73220ab"
 },
 {
 "title": "Giving thanks for heavy metal",
@@ -428,42 +223,27 @@
 "id": "5b7fc9b1ec"
 },
 {
-"title": "Brass Bed",
-"start": "2026-11-28T21:00",
-"end": null,
+"title": "Artists’ Alliance",
+"start": "2026-11-29T09:00",
+"end": "2027-01-09T17:00",
 "allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
 "cats": [
-"music"
+"arts"
 ],
-"desc": "Brass Bed\n\nEmerging from Lafayette, Louisiana, Brass Bed has spent years carving out a distinctive place in the independent music scene with a sound that blends psychedelic rock, power pop, indie rock, and adventurous songwriting.\n\nFormed in 2004, the band built a reputation for crafting catchy melodies wrapped in swirling guitars, analog synthesizers, fuzz, and expansive psychedelic textures. Drawing inspiration from artists like The Beatles, The Beach Boys, Big Star, and classic alternative rock, Brass Bed balances infectious pop sensibilities with an unpredictable, experimental edge.\n\nThe band earned critical acclaim with albums including Melt White (2010), The Secret Will Keep You (2013), and In the Yellow Leaf (2016). Their music has taken them beyond Louisiana, including a memorable appearance on NPR's Tiny Desk Concert series.\n\nFeaturing longtime members Jonny Campos, Peter DeHart, and Christiaan Mader, Brass Bed returned with new music in 2025, bringing fresh energy and sharper songwriting to their signature sound.\n\nWith deep roots in Acadiana and a sound that reaches far beyond regional boundaries, Brass Bed delivers a live experience full of shimmering melodies, gritty guitars, psychedelic exploration, and good old-fashioned rock and roll.",
-"url": "https://events.timely.fun/kw4jncf1/event/78485759/20261128210000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/brass%20bed%20timely_UFcQ.png",
-"source": "Blue Moon Saloon",
-"id": "60c4ca7711"
-},
-{
-"title": "Knives in the Champion",
-"start": "2026-11-28T23:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-11-29",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
 ],
-"desc": "South Louisiana marsh-psych misfits, Knives in the Champion formed in 2024 to melt their collectively favored genres into one roux. After 2 years of honing their creative efforts in the shadows, the 4-piece introduced themselves with the release of their debut, self-titled album (KITC) in August of 2026.  KITC’s sound reflects their inspiration from heavy-psych, desert rock and math rock, as well as traditional rock n’ roll from earlier decades.",
-"url": "https://events.timely.fun/kw4jncf1/event/78485760/20261128230000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/KITC%20timely_30hy.png",
-"source": "Blue Moon Saloon",
-"id": "ce270e28d8"
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -486,6 +266,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "7d1f4b9488"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-11-29T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-11-29",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-11-29T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-11-29",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Bal du Dimanche -- Kristi Guillory & Friends",
@@ -626,6 +451,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "d1bdf24e4b"
 },
 {
@@ -922,6 +748,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "4cf8c03852"
 },
 {
@@ -6440,6 +6267,25 @@
 "image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w1200-h675-dc080808-gmir?v=1788804678",
 "source": "Happening Next (comedy)",
 "id": "cb8f8181c6"
+},
+{
+"title": "January OQSG Evaluator Training",
+"start": "2027-01-27T08:00",
+"end": "2027-01-27T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Boulevard, Lafayette",
+"price": "$758",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/january-oqsg-evaluator-training-eid1ef0la0lon1r",
+"image": "https://cdn.happeningnext.com/events1/banners/e1fc0012e4449e7d169a6de133b5fc285bc574067cd5658c5a18f40b3be231aa-rimg-w800-h576-dcf8f8f8-gmir.jpg?v=1795819568",
+"source": "Happening Next (performances)",
+"id": "80fc22dbb3"
 }
 ]
 }

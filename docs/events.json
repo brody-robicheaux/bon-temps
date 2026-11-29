@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T22:53:49Z",
+"updated": "2026-11-29T01:19:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 41
+"count": 40
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -276,10 +276,7 @@
 "desc": "Hype Haus Pop-Up is an in-person hangout packed with fresh vibes, cool finds, and good times.\nAbout this Event\nCome hang out in-store at Hype Haus Pop-Up!\n\nJoin Lafayette native, lululemon ambassador, and founder of Hype Haus Fitness in New Orleans and Baton Rouge, Sara, for a high energy, music driven mat class at lululemon Lafayette November 28th at 8am.\n\nThis full body workout combines rhythmic movement, strength exercises, and resistance band work for a low impact experience that brings the burn and challenges you from head to toe.\n\nExpect great music, feel good movement, and the kind of workout that leaves you feeling stronger, empowered, and wanting more. All fitness levels welcome!",
 "url": "https://happeningnext.com/event/lululemon-x-hype-haus-pop-up-eid1ef0l9ip4aoa",
 "image": "https://cdn.happeningnext.com/events8/banners/533544c7dbc67df8c1f2ce552aaa25f290e79b9bab338af29ac63f1fe8b5c1f4-rimg-w1200-h841-dc080808-gmir.jpg?v=1795045627",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Happening Next (fitness)"
-],
+"source": "Happening Next (fitness)",
 "hot": true,
 "id": "0300f2f260"
 },
@@ -325,49 +322,10 @@
 "image": "https://cdn.happeningnext.com/events4/banners/73ff61ee19436504c5bd04bec6a8ada0be0aed4ae0da3a868825b6059a7a1a06-rimg-w960-h720-dc080808-gmir?v=1790431908",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (food & drinks)",
-"Happening Next (music)"
+"Happening Next (food & drinks)"
 ],
 "hot": true,
 "id": "1e4ed9a36e"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-11-28T09:00",
-"end": "2026-11-28T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-11-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "22021b1d5a"
-},
-{
-"title": "Philip Gould: A Selection of Works",
-"start": "2026-11-28T09:00",
-"end": "2026-11-28T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/philip-gould-2026?occurrence=2026-11-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/GouldHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "a528f5b6a9"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -532,7 +490,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "b19ac60904"
@@ -575,7 +532,6 @@
 "source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (health wellness)",
-"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "id": "1a8f172a93"
@@ -634,7 +590,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-11-29",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "7d1f4b9488"
 },
 {
@@ -1275,6 +1234,25 @@
 "image": "https://cdn.happeningnext.com/events2/banners/0adca7956a16db5266533745c7f27a22a4adb2db5048b7b6ac3dddc8b5370bc1-rimg-w1200-h600-dc082858-gmir.jpg?v=1793404933",
 "source": "Happening Next (theatre)",
 "id": "671eaabbe2"
+},
+{
+"title": "Live at Sala: Roddie Romero & Rodrigo Munhoz + DJ Digital",
+"start": "2026-12-03T19:00",
+"end": "2026-12-03T23:45",
+"allDay": false,
+"ongoing": false,
+"venue": "425 Jefferson Street, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Roddie Romero & Rodrigo Munhoz + DJ Digital live at Sala Good Vibes, night 1 of 9 of 12 Days of Good Vibes. Doors at 7:00 PM, music until midnight. Opening night. $10 Thanksgiving Special tickets through Sunday, Nov 29 · $15 online from Monday, Nov 30 (plus taxes & fees) · $20 at the door. Only 50 spots per show. Tickets: https://www.socialentertainment.net/events · Bora pra Sala!",
+"url": "https://happeningnext.com/event/live-at-sala-roddie-romero-andamp-rodrigo-munhoz-dj-digital-eid3a0edgxe44",
+"image": "https://cdn.happeningnext.com/events10/banners/cdbaafc094e219b3790d9dced6ff8bca62fdea5d5b1fc3103413085ae6b83446-rimg-w1200-h628-dc282828-gmir?v=1795844959",
+"source": "Happening Next (music)",
+"id": "b09169a65c"
 },
 {
 "title": "Nouveau String Band",
@@ -3730,6 +3708,27 @@
 "id": "9141c8ae71"
 },
 {
+"title": "A Christmas Cantata",
+"start": "2026-12-13T15:00",
+"end": "2026-12-13T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Trinity Christian Methodist Episcopal Church",
+"address": "604 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"family",
+"community"
+],
+"desc": "To celebrate the holidays the Acadiana Ecumenical choir of the Gospel Music Workshop of America will present music by the late great Glen Burleigh’s Christmas Cantata. Free to the public and family friendly event.",
+"url": "https://happeningnext.com/event/a-christmas-cantata-eid3a0e7lfwgf",
+"image": "https://cdn.happeningnext.com/events1/banners/57ca94334a7c8173143888f6fc35674ce0bd5939e93c403a35f78956b50106fa-rimg-w1103-h1470-dce8e8e8-gmir?v=1792789451",
+"source": "Happening Next (music)",
+"id": "7d98a7febf"
+},
+{
 "title": "Sounds of the Season",
 "start": "2026-12-13T15:30",
 "end": null,
@@ -5795,6 +5794,25 @@
 "image": "https://cdn.happeningnext.com/events3/banners/3b1476f6694a87d5f6db36e26810646e839dfd61ab0d217daf96a201ab2062f3-rimg-w1200-h1789-dc180808-gmir.jpg?v=1794439144",
 "source": "Happening Next (food & drinks)",
 "id": "ee6ab68ecb"
+},
+{
+"title": "Silvercapbaby, Shirley, Hack Sabbath",
+"start": "2027-01-09T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Silvercapbaby, Shirley, and Hack Sabbath LIVE at The Boom Boom Room!\n\nDoors 8pm\nCover $10\n18 TO ENTER, 21 TO DRINK",
+"url": "https://happeningnext.com/event/silvercapbaby-shirley-hack-sabbath-eid3a0edgxcfq",
+"image": "https://cdn.happeningnext.com/events6/banners/0cafebbe050384f856924c3fe24c85045ec99a9feecd281e870586e7208d9bac-rimg-w1000-h1500-dcf8f8f8-gmir?v=1795844944",
+"source": "Happening Next (music)",
+"id": "d6c19e9a12"
 },
 {
 "title": "The Wiz",

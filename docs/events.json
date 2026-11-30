@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T21:03:03Z",
+"updated": "2026-11-30T23:21:34Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -453,6 +453,25 @@
 "Happening Next (music)"
 ],
 "id": "345b9e370d"
+},
+{
+"title": "CJCC Quarterly",
+"start": "2026-12-02T12:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "",
+"url": "https://events.lafayettela.gov/default/detail/2026-12-02-1200-CJCC-Quarterly",
+"image": "",
+"source": "Lafayette city government",
+"id": "36b1635a4b"
 },
 {
 "title": "Acadiana Myco | Growing Gourmet Mushrooms Together 🍄",
@@ -2012,7 +2031,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-07T12:00",
+"start": "2026-12-07T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2023,7 +2042,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2070,7 +2089,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-08T12:00",
+"start": "2026-12-08T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2081,7 +2100,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2147,7 +2166,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-09T12:00",
+"start": "2026-12-09T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2158,7 +2177,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2334,7 +2353,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-10T12:00",
+"start": "2026-12-10T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2345,7 +2364,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2524,7 +2543,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-11T12:00",
+"start": "2026-12-11T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2535,7 +2554,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2919,7 +2938,7 @@
 },
 {
 "title": "USA Boxing National Championships",
-"start": "2026-12-12T12:00",
+"start": "2026-12-12T11:30",
 "end": null,
 "allDay": false,
 "ongoing": false,
@@ -2930,7 +2949,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 11 AM\nSession 1: 12 PM (Box Office Opens at 11 AM)\nSession 2: 6 PM\nFinals will take place on Saturday, December 12, 2026\nChildren 7 & Under Free Admission\nTicket Information\nDecember 7th - 12th: Daily General Admission tickets are $25 each and available for purchase at the CAJUNDOME Box Office only.",
+"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",

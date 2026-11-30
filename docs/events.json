@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T05:23:56Z",
+"updated": "2026-11-30T07:45:33Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -29,7 +29,7 @@
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Downtown Lafayette",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 56
+"count": 54
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 56
+"count": 54
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 35
+"count": 32
 },
 {
 "name": "Happening Next (music)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 24
+"count": 21
 },
 {
 "name": "Happening Next (health wellness)",
@@ -119,7 +119,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -150,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 23
+"count": 22
 },
 {
 "name": "Wonderland Performing Arts",
@@ -205,7 +205,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-11-29T09:00",
+"start": "2026-11-30T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -217,7 +217,7 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-11-29",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-11-30",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
@@ -225,188 +225,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-11-29T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-11-29",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-11-29T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-11-29",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Bal du Dimanche -- Kristi Guillory & Friends",
-"start": "2026-11-29T13:00",
-"end": "2026-11-29T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"arts"
-],
-"desc": "Bayou Vermilion District & Vermilionville host the Bal du Dimanche (Sunday Dance) EVERY WEEK (may be pre-empted by private events). This live music series is held in Vermilionville’s Performance Center and rustic dancehall from 1-4 p.m. Admission is $12 and includes a self-guided tour of the Vermilionville Living History Museum.\nCome early and grab lunch at Vermilionville’s restaurant, La Cuisine de Maman. The restaurant is open every Sunday from 11 a.m.-2 p.m. and features authentic Cajun and Creole cuisine. On Sundays, the restaurant features an all-you-can-eat Sunday buffet. Le Bal du Dimanche is broadcast live on KRVS Public Media 1-3 PM.\nSunday, November 29: Kristi Guillory & Friends\nAdmission to the Live Concert Series is included in your Bayou Vermilion District & Vermilionville membership. To purchase or renew your membership online, visit this link:\nhttps://bayouvermiliondistrict.org/membership\">https://bayouvermiliondistrict.org/membership\nAll proceeds from this event go towards helping the Bayou Vermilion District and Vermilionville fulfill their local, environmental and cultural missions.",
-"url": "https://happeningnext.com/event/bal-du-dimanche-kristi-guillory-andamp-friends-eid3a0e4bhnt1",
-"image": "https://cdn.happeningnext.com/events7/banners/49fc5ac6594121363449dc4ec074cfa9aefbf58276b6b9356fd30261950a3921-rimg-w1200-h1188-dcb8b868-gmir?v=1790435712",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (food & drinks)",
-"Happening Next (performances)"
-],
-"id": "a5093addd8"
-},
-{
-"title": "The Nutcracker Tea",
-"start": "2026-11-29T14:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "PC53 - Petroleum Club of Lafayette",
-"address": "111 Heymann Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Join us for The Nutcracker Tea—a magical, family-friendly afternoon designed to introduce young audiences to the wonder of the classical ballet The Nutcracker.\nPerfect for preschool and elementary-aged children, while welcoming guests of all ages, this festive experience brings the beloved story to life as it is read aloud and dancers from Lafayette Ballet Theatre perform select variations from the full-length ballet. Young guests will have the special opportunity to meet favorite Nutcracker characters—and even learn part of a variation themselves!\nThe afternoon includes a festive tea with savory bites and holiday sweets, hands-on crafts, engaging activities, and memorable photo opportunities with members of the cast.",
-"url": "https://happeningnext.com/event/the-nutcracker-tea-eid3a0e832ket",
-"image": "https://cdn.happeningnext.com/events5/banners/3636071205ae864d00a36ab92f91ac2075eb2e5caaefbb7380431803ca357c96-rimg-w1200-h527-dcf8f8e8-gmir?v=1792973229",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
-"id": "d26c9f1760"
-},
-{
-"title": "Ragin' Cajuns Women's Basketball vs Jackson State",
-"start": "2026-11-29T16:00",
-"end": "2026-11-29T18:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15517&sport_id=10",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "8d0efbb06f"
-},
-{
-"title": "SOSAWRLD 2",
-"start": "2026-11-29T16:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "SUNDAY FUNDAY, BUT MAKE IT AN EXPERIENCE.\n\nNOVEMBER 29TH, WE’RE CELEBRATING BIG! It’s SOSA's 25TH GLODAY SO WE GOING UP ! 25 ARTIST FROM ALL AROUND\n\nPART I: R&B\n\nPART II: RAGE & RAP\n\nTWO HEADLINERS . Two parts. Two different energies. ONE STAGE .\n\nBlue Moon Saloon\n\nSunday, November 29th\n\n4 PM – 12 AM\n\n$10 ENTRY — TICKETS AVAILABLE FOR PURCHASE AT THE DOOR!\n\nWhether you come for the R&B, stay for the rage, or experience the entire lineup, there’s something for EVERYBODY. Come futuristic. Come streetwear. Come punk. Come glam. Come vintage. Come avant-garde. Come overdressed. Come completely unexpected.\n\nThis is a A GRLSOSA EVENT.\n\nTHEME IS BLACK BUT ( COSMIC / INTERGALACTIC ) Let’s make my gloday one for the GALAXY",
-"url": "https://events.timely.fun/kw4jncf1/event/78518406/20261129160000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/sosawrld_ApcI.jpg",
-"source": "Blue Moon Saloon",
-"id": "b5935728ab"
-},
-{
-"title": "Louisiana Christmas Day 2026: Fifth Anniversary Gala",
-"start": "2026-11-29T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Heymann Performing Arts Center",
-"address": "1373 S College Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "Tickets: https://www.heymanncenter.com/events/2026/louisiana-christmas-day2\nJoin internationally acclaimed opera star André Courville and his Atchafalaya Orchestra for our Fifth Anniversary Gala concert of your favorite Christmas songs featuring special guest stars Grammy-nominated family trio Sweet Cecilia, Grammy-winning Cajun legend Wayne Toups, Grammy-winning Zydeco legend Chubby Carrier, Acadiana's star singer Jennifer Kaye, Cajun fiddler and singer-songwriter Jourdan Thibodeaux, and Cajun accordionist and vocalist Hunter Courville.\nAnd the celebration doesn't end with the final note! Following the concert, join us for a special Fifth Anniversary celebration featuring a champagne toast, photos with the stars, and more as we celebrate five years of Louisiana Christmas Day together.\nSUNDAY, NOVEMBER 29, 2026 at 6:00PM\nHEYMANN PERFORMING ARTS CENTER\nLAFAYETTE, LA",
-"url": "https://happeningnext.com/event/louisiana-christmas-day-2026-fifth-anniversary-gala-eid3a0e2w5jtb",
-"image": "https://cdn.happeningnext.com/events10/banners/7bc6caae7aeff0f1a1d93fe55cf417be70f665664c2344d619fc01859231f754-rimg-w1200-h675-dc080808-gmir?v=1788933657",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Heymann Performing Arts Center"
-],
-"id": "1f86d48481"
-},
-{
-"title": "Two Bands: Minos the Saint & Burris",
-"start": "2026-11-29T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Two Bands: Minos the Saint & Burris",
-"url": "https://happeningnext.com/event/two-bands-minos-the-saint-andamp-burris-eid3a0ec2fxeq",
-"image": "https://cdn.happeningnext.com/events4/banners/14a01158bc6a57163c45d64fba5d38ef80827717610421e68bcf70f2564a3cb2-rimg-w1200-h675-dc383838-gmir?v=1795287286",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)"
-],
-"hot": true,
-"id": "d1bdf24e4b"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -429,6 +247,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "4f88ce92b0"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-11-30T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-11-30",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-11-30T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-11-30",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Life Skills Cafe' - NOVEMBER",
@@ -972,6 +835,7 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "de12670ac4"
 },
 {
@@ -1292,6 +1156,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "3500db7739"
 },
 {
@@ -4249,6 +4114,25 @@
 "Happening Next (art)"
 ],
 "id": "6fa7ae7509"
+},
+{
+"title": "Celebrate The King Christmas Musical",
+"start": "2026-12-19T15:00",
+"end": "2026-12-19T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Progressive Baptist Church",
+"address": "2001 E Simcoe Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Community collaboration between 3 churches to uplift heads and encourage hearts during the holiday season🎄.",
+"url": "https://happeningnext.com/event/celebrate-the-king-christmas-musical-eid3a0edp03d4",
+"image": "https://cdn.happeningnext.com/events8/banners/35b43ff9b1d66a48abb4a0d5108dcd901ac077c025ad20318f45cfedf2bca816-rimg-w877-h960-dc081808-gmir?v=1795969442",
+"source": "Happening Next (performances)",
+"id": "86bec73b83"
 },
 {
 "title": "Ragin' Cajuns Men's Basketball vs Marshall - Christmas In The Dome | Kid's Day",

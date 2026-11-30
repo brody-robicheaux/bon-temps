@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:86bec73b83@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261219T150000
+DTEND;TZID=America/Chicago:20261219T170000
+SUMMARY:Celebrate The King Christmas Musical
+LOCATION:Progressive Baptist Church\, 2001 E Simcoe Street\, Lafayette
+DESCRIPTION:Community collaboration between 3 churches to uplift heads and 
+ encourage hearts during the holiday season🎄.\n\nhttps://happeningnext.c
+ om/event/celebrate-the-king-christmas-musical-eid3a0edp03d4
+URL:https://happeningnext.com/event/celebrate-the-king-christmas-musical-ei
+ d3a0edp03d4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Celebrate The King Christmas Musical
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

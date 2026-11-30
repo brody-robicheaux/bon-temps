@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T01:26:38Z",
+"updated": "2026-11-30T03:12:19Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 84
+"count": 82
 },
 {
 "name": "Happening Next (art)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 8,
-"note": "RuntimeError: no event links on the events page (47996 bytes) (showing last good results)"
+"ok": true,
+"count": 8
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -203,25 +202,6 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "59f28890ec"
-},
-{
-"title": "Giving thanks for heavy metal",
-"start": "2026-11-28T20:00",
-"end": "2026-11-29T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Freetown!\nIt’s been a while!\nCome party Thanksgiving weekend with us at the The Freetown Boom Boom Room!\nIt’s gonna get heavy!",
-"url": "https://happeningnext.com/event/giving-thanks-for-heavy-metal-eid3a0ecta3rk",
-"image": "https://cdn.happeningnext.com/events3/banners/d81fd7bb9074d5cf822e339a890d0806d29b31c764d6d2a9031ca918ca125186-rimg-w896-h1195-dc080808-gmir?v=1795601994",
-"source": "Happening Next (music)",
-"id": "5b7fc9b1ec"
 },
 {
 "title": "Artists’ Alliance",
@@ -312,9 +292,7 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (dance)",
 "Happening Next (food & drinks)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "a5093addd8"
@@ -405,7 +383,6 @@
 "Happening Next (concerts)",
 "Heymann Performing Arts Center"
 ],
-"hot": true,
 "id": "1f86d48481"
 },
 {
@@ -427,7 +404,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "hot": true,
@@ -815,8 +791,8 @@
 "end": "2026-12-02T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -1880,6 +1856,26 @@
 "id": "4cde17d265"
 },
 {
+"title": "LoRe Art Studio Christmas Market",
+"start": "2026-12-06T08:00",
+"end": "2026-12-06T15:00",
+"allDay": false,
+"ongoing": false,
+"venue": "109 Greenhaven Dr. Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"community"
+],
+"desc": "Come shop at our in-home art studio!\nJoin LoRe Studio and friends to get your Christmas shopping done!\n✅ original artwork\n✅ vintage finds\n✅ gourmet baked goods",
+"url": "https://happeningnext.com/event/lore-art-studio-christmas-market-eid3a0edp3g60",
+"image": "https://cdn.happeningnext.com/events7/banners/c2edc53527fd96749213b299eefad740eebc63d5e0cd504201fbfac4e81ff057-rimg-w940-h788-dcf8f8f8-gmir?v=1795971600",
+"source": "Happening Next (art)",
+"id": "b26ac1e832"
+},
+{
 "title": "Teddy Bear Tea 2026",
 "start": "2026-12-06T10:00",
 "end": "2026-12-06T16:00",
@@ -2065,8 +2061,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2124,8 +2119,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2202,8 +2196,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2337,8 +2330,8 @@
 "end": "2026-12-09T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -2390,8 +2383,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2581,8 +2573,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2996,8 +2987,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3828,8 +3818,8 @@
 "end": "2026-12-16T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -4464,8 +4454,7 @@
 "url": "https://www.cajundome.com/events/detail/all-red-affair-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4022e39939",
-"alsoOn": []
+"id": "4022e39939"
 },
 {
 "title": "Universal Cheer Association: Louisiana Regional",
@@ -4484,8 +4473,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4509,6 +4497,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "f7df87cdee"
 },
 {
@@ -4859,8 +4848,8 @@
 "end": "2026-12-23T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -5063,8 +5052,8 @@
 "end": "2026-12-30T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -5549,8 +5538,8 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
+"venue": "300 McKinley Street, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -6108,6 +6097,7 @@
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (concerts)",
+"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "7e2a6c7da8"

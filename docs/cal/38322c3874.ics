@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:38322c3874@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:The Real Story of Christmas // A Broadway Style Musical
+LOCATION:Crossroads Church\, 150 Verona Dr\, Lafayette
+DESCRIPTION:The Real Story of Christmas is a broadway-style musical that gi
+ ves life to some of the best-loved stories of Christmas in a way that is c
+ entered around the true story of Christmas. A lively and interactive event
+ \, the show has a powerful message for the whole family. Grace Doll is a m
+ isfit toy who feels broken and discarded. As Santa’s helpers try to chee
+ r her up\, Santa and Mrs. Claus tell their favorite Christmas stories to a
+  stage full of dancing and singing elves. From Frosty the Snowman and Rudo
+ lph the Red-nosed Reindeer to The “Cajun” Night Before Christmas\, the
+ se stories come alive in a way that has everyone laughing and singing alon
+ g! With brand new scenes and songs\, this year’s show will not disappoin
+ t! The climax of the show is when Santa and Mrs. Claus call for the REAL s
+ tory of Christmas to be shared and the beautiful characters of the Nativit
+ y\, including live camels and sheep\, appear on stage bringing their gifts
+  and adoration to the baby Jesus. After the show\, families are invited to
+  have their pictures taken with Santa\, Mrs. Claus\, and the nativity char
+ acters free of charge!\n\nhttps://www.lafayettetravel.com/event/the-real-s
+ tory-of-christmas-a-broadway-style-musical/49710/
+URL:https://www.lafayettetravel.com/event/the-real-story-of-christmas-a-bro
+ adway-style-musical/49710/
+END:VEVENT
+END:VCALENDAR

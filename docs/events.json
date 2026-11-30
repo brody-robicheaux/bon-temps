@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T19:17:09Z",
+"updated": "2026-11-30T21:03:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 19
+"count": 22
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 54
+"count": 55
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 32
+"count": 33
 },
 {
 "name": "Happening Next (music)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 21
+"count": 22
 },
 {
 "name": "Happening Next (health wellness)",
@@ -99,12 +99,12 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 15
+"count": 16
 },
 {
 "name": "Cité des Arts",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 0
+"count": 1
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -913,6 +913,9 @@
 "url": "https://happeningnext.com/event/the-real-story-of-christmas-eid3a0e9kbxkv",
 "image": "https://cdn.happeningnext.com/events2/banners/aaf4e7f54caa3309a35b9cbad98f6c7085b461d6726c5cb0177a4fedc64b79ff-rimg-w1200-h628-dca81818-gmir?v=1793936955",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Lafayette Travel"
+],
 "id": "9aa7d7d404"
 },
 {
@@ -958,6 +961,25 @@
 "image": "",
 "source": "Bon Temps",
 "id": "ef62d8da98"
+},
+{
+"title": "A Girard Park Christmas",
+"start": "2026-12-04T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "",
+"url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
+"image": "",
+"source": "Lafayette city government",
+"id": "fcf225c2e0"
 },
 {
 "title": "River Ranch HOA Christmas Cocktail Party",
@@ -1233,6 +1255,25 @@
 "id": "e92cab2168"
 },
 {
+"title": "The Real Story of Christmas // A Broadway Style Musical",
+"start": "2026-12-05T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Crossroads Church",
+"address": "150 Verona Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "The Real Story of Christmas is a broadway-style musical that gives life to some of the best-loved stories of Christmas in a way that is centered around the true story of Christmas. A lively and interactive event, the show has a powerful message for the whole family. Grace Doll is a misfit toy who feels broken and discarded. As Santa’s helpers try to cheer her up, Santa and Mrs. Claus tell their favorite Christmas stories to a stage full of dancing and singing elves. From Frosty the Snowman and Rudolph the Red-nosed Reindeer to The “Cajun” Night Before Christmas, these stories come alive in a way that has everyone laughing and singing along! With brand new scenes and songs, this year’s show will not disappoint! The climax of the show is when Santa and Mrs. Claus call for the REAL story of Christmas to be shared and the beautiful characters of the Nativity, including live camels and sheep, appear on stage bringing their gifts and adoration to the baby Jesus. After the show, families are invited to have their pictures taken with Santa, Mrs. Claus, and the nativity characters free of charge!",
+"url": "https://www.lafayettetravel.com/event/the-real-story-of-christmas-a-broadway-style-musical/49710/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/1920x1080-Promo_61536615-C60C-3A25-93BDB516994CB7C1_6167939b-ba1b-c4b9-1544b90df72e9a2c.png",
+"source": "Lafayette Travel",
+"id": "0418f69af5"
+},
+{
 "title": "Lafayette Farmers & Artisans Market",
 "start": "2026-12-05T08:00",
 "end": "2026-12-05T12:00",
@@ -1409,6 +1450,28 @@
 "id": "cdad265fc5"
 },
 {
+"title": "Bayou Harp Ensemble presents: Christmas Classics",
+"start": "2026-12-05T14:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Affiliated Blind of Louisiana",
+"address": "409 West Saint Mary Boulevard, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us Saturday, Dec 5th for Christmas Classics! A wonderful afternoon concert full of holiday favorites! This event is free to enter, but donations to Affiliated School for the Blind are more than welcome!",
+"url": "https://happeningnext.com/event/bayou-harp-ensemble-presents-christmas-classics-eid3a0edu940r",
+"image": "https://cdn.happeningnext.com/events1/banners/907de6f39f27958029314646e027736942a81a5ee7e6f99be247a841eb5907ea-rimg-w960-h465-dcc8e8f8-gmir?v=1796052834",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (concerts)"
+],
+"id": "7de6e9e4d0"
+},
+{
 "title": "Noel a Broussard",
 "start": "2026-12-05T15:00",
 "end": "2026-12-05T19:00",
@@ -1419,10 +1482,11 @@
 "price": "",
 "free": false,
 "cats": [
-"arts",
+"theater",
+"family",
 "community"
 ],
-"desc": "Join us downtown Broussard for Noel a Broussard! The parade will begin at 3:00 pm at the corner of Morgan Avenue and Albertson Parkway and will head up Morgan Street, take a right onto Main Street, and end at Arceneaux Park. After the parade, join us in front of Broussard City Hall for Reindeer Games, Face Painting and Balloon Artistry, Papa Noel's Market, and The Annual Lighting of the Community Christmas Tree at 6:30 pm.",
+"desc": "Join us in Downtown Broussard for Noel a Broussard on Saturday, December 5th. Festivities begin at 2pm near City Hall. Plan to spend the afternoon with us for the Christmas Parade, Lighting of the City Christmas Tree, and our first ever Christmas themed Drone Light Show! Enjoy shopping in our vendor market, kids' activities, Christmas Caroling, real snow and more! More information to come regarding registering! Get involved: Sponsor this Community event Register your float or walking group here Sign up for Papa Noel's Market To pay by check, please print the form and submit with payment Checks payable to: Broussard Chamber of Commerce 108 Broadview Dr. Broussard 70518 Event details: Vendor Market/Reindeer Games: 2:00pm Parade begins: 3pm Photos with Santa in City Hall: After parade until 5:30pm Caroling begins on stage: 4:30pm Drone Show: 5:45 Lighting of the tree begins: Immediately following Drone Show Road Closure Details: 🛣️Morgan Street will be closed 1:00pm-4pm from Albertson Parkway to Main Street. 🚧Main Street, from St. Cecilia School to Arceneaux Park will be closed from 1:00pm-4pm, and from S. Washington to Lafayette St. from 1:30pm-7pm. 🛤️Railroad Street will be closed at S. Washington & S. Morgan from 1:30pm-7pm; however, those needing access for business will be allowed entry. 🛑Polk Street from Main St. to E. Madison will be closed from 1:30pm-7pm.",
 "url": "https://www.lafayettetravel.com/event/noel-a-broussard/45835/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Noel-a-Broussard_2C8E24B2-AB80-4AFA-B0B22F95F9F4DBBB_779359b1-0f64-4ffe-ad0c70cddb2cdeb0.png",
 "source": "Lafayette Travel",
@@ -1736,6 +1800,25 @@
 "id": "4cde17d265"
 },
 {
+"title": "The Real Story of Christmas // A Broadway Style Musical",
+"start": "2026-12-06T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Crossroads Church",
+"address": "150 Verona Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "The Real Story of Christmas is a broadway-style musical that gives life to some of the best-loved stories of Christmas in a way that is centered around the true story of Christmas. A lively and interactive event, the show has a powerful message for the whole family. Grace Doll is a misfit toy who feels broken and discarded. As Santa’s helpers try to cheer her up, Santa and Mrs. Claus tell their favorite Christmas stories to a stage full of dancing and singing elves. From Frosty the Snowman and Rudolph the Red-nosed Reindeer to The “Cajun” Night Before Christmas, these stories come alive in a way that has everyone laughing and singing along! With brand new scenes and songs, this year’s show will not disappoint! The climax of the show is when Santa and Mrs. Claus call for the REAL story of Christmas to be shared and the beautiful characters of the Nativity, including live camels and sheep, appear on stage bringing their gifts and adoration to the baby Jesus. After the show, families are invited to have their pictures taken with Santa, Mrs. Claus, and the nativity characters free of charge!",
+"url": "https://www.lafayettetravel.com/event/the-real-story-of-christmas-a-broadway-style-musical/49710/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/1920x1080-Promo_61536615-C60C-3A25-93BDB516994CB7C1_6167939b-ba1b-c4b9-1544b90df72e9a2c.png",
+"source": "Lafayette Travel",
+"id": "38322c3874"
+},
+{
 "title": "LoRe Art Studio Christmas Market",
 "start": "2026-12-06T08:00",
 "end": "2026-12-06T15:00",
@@ -1753,6 +1836,9 @@
 "url": "https://happeningnext.com/event/lore-art-studio-christmas-market-eid3a0edp3g60",
 "image": "https://cdn.happeningnext.com/events7/banners/c2edc53527fd96749213b299eefad740eebc63d5e0cd504201fbfac4e81ff057-rimg-w940-h788-dcf8f8f8-gmir?v=1795971600",
 "source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (food & drinks)"
+],
 "id": "b26ac1e832"
 },
 {
@@ -2768,25 +2854,6 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "99c66dbde9"
-},
-{
-"title": "Vermilion River Run 10 Miler & 5 Mile",
-"start": "2026-12-12T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Picard Park",
-"address": "130 Park Ln, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Vermilion River Run 10 Miler\nSaturday, December 12, 2026 | 8:00 AM | Picard Park, Milton, Louisiana\nThe Vermilion River Run is the final race of the Triple Crown Challenge — and it’s strategically placed on the calendar before many spring marathons and half marathons. At 10 miles, it’s the perfect distance to fit right into your training build-up. The event is held at the scenic Picard Park in Milton, Louisiana.\nRace Options:\n10 Mile: Full course from start to finish\n5 Mile Option: Runners turn around at 2.5 miles and follow the same route back to the finish\nNote: There are no cash awards for the 5 Mile option. The top 5 male and top 5 female finishers will receive an award.\nTriple Crown Registration & Swag Eligibility:\nRegister for all three Triple Crown races together to qualify for exclusive Cajun Road Runners swag!\nIf you initially registered for races individually and would like to switch to the Triple Crown package, please notify us by October 24, 2026 to guarantee your swag. Triple Crown registrations made after October 24th may not include swag.\nPricing:\nThrough July 14: $55\nJuly 15 – October 14: $60\nOctober 15 – December 10: $65\nPacket Pick-Up & Race Day: $70\nOnline registration closes December 12, 2026 at 7:00 AM. Race day registration is available, but shirt sizes are limited and not guaranteed.\nRegister by November 12, 2026 to be guaranteed a shirt in your size. There will be no reorders or reprints.\nCRRC Club members save an additional $5. Not valid for the virtual option.\nPacket Pick-Up:\nFriday, December 11, 2026: Adopted Dog Brewing from 12:30 PM - 5:30 PM\nRace Morning: Picard Park, 6:30 AM – 7:30 AM\nWe strongly encourage you to pick up your packet on Friday so race morning runs smoothly for everyone. We do not mail swag you must pick it up in person.\nAwards 10 Miler:\nTop 3 Overall Male & Female: Cash prize\nTop 3 in Each Age Group: Award\nAge groups: 12 & Under, 13–19, 20–29, 30–39, 40–49, 50–59, 60+. Additional groups added in 10-year increments as needed.\n5 Mile Option: Top 5 Male & Top 5 Female: Award (no cash prizes)\nRace Day Parking:\nLimited parking is available at Picard Park, 130 Park Lane, Milton, LA. For runner safety, you will not be able to exit the parking lot until the road has reopened. Please plan accordingly.",
-"url": "https://happeningnext.com/event/vermilion-river-run-10-miler-andamp-5-mile-eid3a0dnwh39q",
-"image": "https://cdn.happeningnext.com/events4/banners/8fe281d381ec66e7dc68f9f93d5f098088e813ccacaca00fdb06906964013192-rimg-w600-h200-dcf8f8f8-gmir?v=1786966096",
-"source": "Happening Next (fitness)",
-"id": "5f219264ab"
 },
 {
 "title": "Create & Play Café",

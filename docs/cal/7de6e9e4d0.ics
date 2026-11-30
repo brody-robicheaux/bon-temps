@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7de6e9e4d0@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261205T140000
+DTEND;TZID=America/Chicago:20261205T160000
+SUMMARY:Bayou Harp Ensemble presents: Christmas Classics
+LOCATION:Affiliated Blind of Louisiana\, 409 West Saint Mary Boulevard\, La
+ fayette
+DESCRIPTION:Join us Saturday\, Dec 5th for Christmas Classics! A wonderful 
+ afternoon concert full of holiday favorites! This event is free to enter\,
+  but donations to Affiliated School for the Blind are more than welcome!\n
+ \nhttps://happeningnext.com/event/bayou-harp-ensemble-presents-christmas-c
+ lassics-eid3a0edu940r
+URL:https://happeningnext.com/event/bayou-harp-ensemble-presents-christmas-
+ classics-eid3a0edu940r
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bayou Harp Ensemble presents: Christmas Classics
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

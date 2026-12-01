@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b628ef7044@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261205T100000
+DTEND;TZID=America/Chicago:20261205T140000
+SUMMARY:Bubbles and Brims Vendor Market
+LOCATION:Lafayette\, Louisiana\, Lafayette
+DESCRIPTION:Lafayette Louisiana! Here I come! I will be in your city this S
+ aturday\, 12/5/2026\, from 10am-2pm with Scent-Sational travel size Fragra
+ nces! If you're looking for something special\, something new or a gift\, 
+ come by\, sip on some Mimosas and shop some wonderful Vendors. I hope you 
+ can make it. See the flyer for details! ❤️💪🏿\n\nhttps://happenin
+ gnext.com/event/bubbles-and-brims-vendor-market-eid3a0edwxd35
+URL:https://happeningnext.com/event/bubbles-and-brims-vendor-market-eid3a0e
+ dwxd35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bubbles and Brims Vendor Market
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

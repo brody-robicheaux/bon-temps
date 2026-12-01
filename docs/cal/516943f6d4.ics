@@ -24,16 +24,18 @@ BEGIN:VEVENT
 UID:516943f6d4@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20270108T180000
-DTEND;TZID=America/Chicago:20270108T200000
-SUMMARY:Candlelight: 90s Hip Hop on Strings
-LOCATION:Petroleum Club Of Lafayette\, 111 Heymann Blvd\, Lafayette
-DESCRIPTION:https://happeningnext.com/event/candlelight-90s-hip-hop-on-stri
- ngs-eid13twl17xnje
-URL:https://happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid1
- 3twl17xnje
+DTEND;TZID=America/Chicago:20270108T190000
+SUMMARY:Candlelight: 90s Hip-Hop on Strings
+LOCATION:Petroleum Club of Lafayette\, 111 Heymann Boulevard\, Lafayette\, 
+ 70503\, Lafayette\, US\, 111 Heymann Blvd\, Lafayette
+DESCRIPTION:Petroleum Club of Lafayette is hosting this Candlelight: 90s Hi
+ p-Hop on Strings in Lafayette! Get your concert tickets today!\n\nhttps://
+ happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid3a0ee1k1uq
+URL:https://happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid3
+ a0ee1k1uq
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Candlelight: 90s Hip Hop on Strings
+DESCRIPTION:Candlelight: 90s Hip-Hop on Strings
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

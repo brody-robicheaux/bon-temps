@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T22:01:56Z",
+"updated": "2026-12-01T23:53:04Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 12
+"count": 13
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 57
+"count": 58
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 33
+"count": 36
 },
 {
 "name": "Happening Next (music)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 3
+"count": 7
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 13
+"count": 20
 },
 {
 "name": "Happening Next (festivals)",
@@ -1311,6 +1311,25 @@
 "id": "c1e5c2ada1"
 },
 {
+"title": "Bubbles and Brims Vendor Market",
+"start": "2026-12-05T10:00",
+"end": "2026-12-05T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Lafayette, Louisiana",
+"address": "Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Lafayette Louisiana! Here I come! I will be in your city this Saturday, 12/5/2026, from 10am-2pm with Scent-Sational travel size Fragrances! If you're looking for something special, something new or a gift, come by, sip on some Mimosas and shop some wonderful Vendors. I hope you can make it. See the flyer for details! ❤️💪🏿",
+"url": "https://happeningnext.com/event/bubbles-and-brims-vendor-market-eid3a0edwxd35",
+"image": "https://cdn.happeningnext.com/events8/banners/9ea7d12b0bef860dd8386314ca97a0362fb72e07c7fd83cf4c84d4c465168843-rimg-w920-h2048-dc180808-gmir?v=1796088487",
+"source": "Happening Next (exhibitions)",
+"id": "b628ef7044"
+},
+{
 "title": "Holiday Card Art",
 "start": "2026-12-05T10:00",
 "end": "2026-12-05T12:00",
@@ -1408,6 +1427,9 @@
 "url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Happening Next (exhibitions)"
+],
 "id": "e187bd1c8a"
 },
 {
@@ -1517,6 +1539,25 @@
 "Happening Next (performances)"
 ],
 "id": "714c48f9cf"
+},
+{
+"title": "Speakeasy Gallery - Enter the Portal Experience",
+"start": "2026-12-05T17:00",
+"end": "2026-12-05T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "The SpeakEasy Gallery",
+"address": "409 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "🎄✨ EXPERIENCE THE PORTAL THIS CHRISTMAS! ✨\nThe SpeakEasy Gallery will be open Saturday, December 5th, from 5–8 PM for our Black Light Experience! 🖤\nWith over 50 local artists featured in the gallery, you’re sure to find something special for everyone on your Christmas list. Skip the ordinary gifts and shop local, support local artists, and give something truly unique this holiday season!\nCome explore, shop, and experience the magic of the portal! 🎨🎁\n📍 The SpeakEasy Gallery\n409 Lee Ave., Downtown Lafayette\n🕔 December 5th | 5–8 PM",
+"url": "https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-experience-eid3a0ee1k2hd",
+"image": "https://cdn.happeningnext.com/events5/banners/23dd0d4ef828928f0015ff0a62886f9200061f4c1e7066dd8adea8afac0ff2a1-rimg-w850-h315-dcf8f8f8-gmir?v=1796123131",
+"source": "Happening Next (exhibitions)",
+"id": "3969850972"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2546,6 +2587,25 @@
 "id": "42d950b013"
 },
 {
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2026-12-11T08:30",
+"end": "2026-12-11T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0d44s",
+"image": "https://cdn.happeningnext.com/events3/banners/959a8248978d8d15e68cb0b40d49dd74f6e394da44edc09022a378b074c8aea6-rimg-w960-h540-dcd8c8b8-gmir?v=1796107432",
+"source": "Happening Next (fitness)",
+"id": "1a077b4b77"
+},
+{
 "title": "USA Boxing National Championships",
 "start": "2026-12-11T11:30",
 "end": null,
@@ -3105,7 +3165,10 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Alliance-Tattooed-Walls-Website.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
-"Acadiana Center for the Arts (all events)"
+"Acadiana Center for the Arts (all events)",
+"Happening Next (exhibitions)",
+"Happening Next (performances)",
+"Happening Next (theatre)"
 ],
 "id": "0b3ce48c26"
 },
@@ -4061,6 +4124,25 @@
 "Happening Next (food & drinks)"
 ],
 "id": "3ae3966772"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2026-12-18T08:30",
+"end": "2026-12-18T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0atj6",
+"image": "https://cdn.happeningnext.com/events9/banners/ef1d17b06750e77215e40b9d4b096ecacf48b8b13e7c9309862a84b706ae7367-rimg-w960-h540-dcd8c8b8-gmir?v=1796107228",
+"source": "Happening Next (fitness)",
+"id": "d782343bdb"
 },
 {
 "title": "Noël Acadien au Village",
@@ -5322,6 +5404,25 @@
 "id": "3e20fb37d5"
 },
 {
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-01-01T08:30",
+"end": "2027-01-01T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0e1i6",
+"image": "https://cdn.happeningnext.com/events8/banners/cbf3def2dde7b70903c6c1fd057dbf70c6bbe3c77a1137caf883f54cb072ec2b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107482",
+"source": "Happening Next (fitness)",
+"id": "f8b9b659eb"
+},
+{
 "title": "Bag of Donuts | Rock'n'Bowl® de Lafayette",
 "start": "2027-01-01T21:00",
 "end": null,
@@ -5530,23 +5631,43 @@
 "id": "9982050bb4"
 },
 {
-"title": "Candlelight: 90s Hip Hop on Strings",
-"start": "2027-01-08T18:00",
-"end": "2027-01-08T20:00",
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-01-08T08:30",
+"end": "2027-01-08T09:30",
 "allDay": false,
 "ongoing": false,
-"venue": "Petroleum Club Of Lafayette",
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0ej83",
+"image": "https://cdn.happeningnext.com/events1/banners/85b2c6e2e35e87031476f1612b4b2446cd2e665309c663a583f7a049ff449871-rimg-w960-h540-dcd8c8b8-gmir?v=1796107507",
+"source": "Happening Next (fitness)",
+"id": "2134887148"
+},
+{
+"title": "Candlelight: 90s Hip-Hop on Strings",
+"start": "2027-01-08T18:00",
+"end": "2027-01-08T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Petroleum Club of Lafayette, 111 Heymann Boulevard, Lafayette, 70503, Lafayette, US",
 "address": "111 Heymann Blvd, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "music"
 ],
-"desc": "",
-"url": "https://happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid13twl17xnje",
-"image": "https://cdn.happeningnext.com/events2/banners/16c0fdd0-dfb4-11f1-9dae-65c60f75a158-rimg-w1200-h788-dc080808-gmir.jpg?v=1794610022",
-"source": "Happening Next (dance)",
+"desc": "Petroleum Club of Lafayette is hosting this Candlelight: 90s Hip-Hop on Strings in Lafayette! Get your concert tickets today!",
+"url": "https://happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid3a0ee1k1uq",
+"image": "https://cdn.happeningnext.com/events4/banners/7ba710b44dda4c46e5edfa33b0ac9c75e9b088e3a0b52cec0536f0aee162a027-rimg-w768-h768-dc080808-gmir?v=1796123129",
+"source": "Happening Next (concerts)",
 "alsoOn": [
+"Happening Next (dance)",
 "Happening Next (music)"
 ],
 "id": "516943f6d4"
@@ -5950,6 +6071,25 @@
 "id": "69eb2afaea"
 },
 {
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-01-15T08:30",
+"end": "2027-01-15T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0etr9",
+"image": "https://cdn.happeningnext.com/events4/banners/361ab0e30c1247db23fabf34d00d015adae08f15e1f6ef3beeb9ca0b9d1ab289-rimg-w960-h540-dcd8c8b8-gmir?v=1796107519",
+"source": "Happening Next (fitness)",
+"id": "8ef4f0ee3a"
+},
+{
 "title": "Miss Louisiana Ultimate USA Scholarship Pageant",
 "start": "2027-01-15T12:00",
 "end": "2027-01-17T12:00",
@@ -6255,6 +6395,25 @@
 "id": "e8af0eb07e"
 },
 {
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-01-22T08:30",
+"end": "2027-01-22T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0f2lt",
+"image": "https://cdn.happeningnext.com/events7/banners/472db6f51b789747f3a53cdbd45143b352845da88807199ee35c346e9ecb6d88-rimg-w960-h540-dcd8c8b8-gmir?v=1796107527",
+"source": "Happening Next (fitness)",
+"id": "4cf8cefbf2"
+},
+{
 "title": "Candlelight: Tribute to Adele",
 "start": "2027-01-22T18:00",
 "end": "2027-01-22T20:00",
@@ -6514,6 +6673,25 @@
 "image": "https://cdn.happeningnext.com/events1/banners/e1fc0012e4449e7d169a6de133b5fc285bc574067cd5658c5a18f40b3be231aa-rimg-w800-h576-dcf8f8f8-gmir.jpg?v=1795819568",
 "source": "Happening Next (performances)",
 "id": "80fc22dbb3"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-01-29T08:30",
+"end": "2027-01-29T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0f91o",
+"image": "https://cdn.happeningnext.com/events9/banners/b9ead0eabb6753bc12830bb91df297d9f7f5d283007ed299c7bfe04b77a12515-rimg-w960-h540-dcd8c8b8-gmir?v=1796107534",
+"source": "Happening Next (fitness)",
+"id": "55633193ad"
 },
 {
 "title": "Erik Griffin (Workaholics) @ Club 337",

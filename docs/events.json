@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T04:10:12Z",
+"updated": "2026-12-01T06:28:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 22
+"count": 23
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -34,7 +34,7 @@
 {
 "name": "Downtown Lafayette",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Hideaway on Lee",
@@ -44,12 +44,12 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 54
+"count": 55
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (performances)",
@@ -59,12 +59,12 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 16
+"count": 17
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 39
+"count": 41
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 16
+"count": 17
 },
 {
 "name": "Cité des Arts",
@@ -205,7 +205,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-11-30T09:00",
+"start": "2026-12-01T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -217,7 +217,7 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-11-30",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-01",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
@@ -225,51 +225,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-11-30T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-11-30",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-11-30T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-11-30",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -292,6 +247,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "0f7e50c973"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-01T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-01",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-01T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-01",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1846,6 +1846,7 @@
 "alsoOn": [
 "Happening Next (health wellness)"
 ],
+"hot": true,
 "id": "b451979f30"
 },
 {
@@ -1912,6 +1913,7 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/10/Teddy-Bear-Tea-2025-19.png",
 "source": "Moncus Park",
 "alsoOn": [],
+"hot": true,
 "id": "099ad75325"
 },
 {
@@ -3185,6 +3187,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "620ef67a0a"
 },
 {
@@ -3493,6 +3496,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "9b656d9383"
 },
 {
@@ -4536,7 +4540,7 @@
 "cats": [
 "music"
 ],
-"desc": "Jingle Jam, the All Red Affair, Hosted by The Distinguished Gentlemen featuring DJs DJ Troy-D, DJ Dolby-D, DJ Chill, and DJ Lex returns to the CAJUNDOME Convention Center on Saturday, December 19.\nMUST be 18yrs or older. EVERYONE NEEDS A TICKET!\nRed attire is not mandatory but suggested.\nTicket Information\n*Additional Fees will be applied when purchasing online through Ticketmaster.\nCalendar\nNov 2026\nCLOSE ×",
+"desc": "Jingle Jam, the All Red Affair, Hosted by The Distinguished Gentlemen featuring DJs DJ Troy-D, DJ Dolby-D, DJ Chill, and DJ Lex returns to the CAJUNDOME Convention Center on Saturday, December 19.\nMUST be 18yrs or older. EVERYONE NEEDS A TICKET!\nRed attire is not mandatory but suggested.\nTicket Information\n*Additional Fees will be applied when purchasing online through Ticketmaster.\nCalendar\nDec 2026\nCLOSE ×",
 "url": "https://www.cajundome.com/events/detail/all-red-affair-2026",
 "image": "",
 "source": "Cajundome",
@@ -4583,6 +4587,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "f7df87cdee"
 },
 {
@@ -6427,6 +6432,79 @@
 "image": "https://cdn.happeningnext.com/events1/banners/e1fc0012e4449e7d169a6de133b5fc285bc574067cd5658c5a18f40b3be231aa-rimg-w800-h576-dcf8f8f8-gmir.jpg?v=1795819568",
 "source": "Happening Next (performances)",
 "id": "80fc22dbb3"
+},
+{
+"title": "Erik Griffin (Workaholics) @ Club 337",
+"start": "2027-01-29T19:00",
+"end": "2027-01-29T20:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"theater"
+],
+"desc": "Erik Griffin (Workaholics)\nFriday January 29th, 2027 - 7:00PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents comedian ERIK GRIFFIN (as seen on Workaholics on Comedy Central) on Friday, Jan. 29th at Club 337.\nTickets are on sale for $35 VIP or $30 general admission (plus taxes/fees).\nDoors open at 6:30 PM. | Ages 18+\nERIK GRIFFIN is an American actor, comedian, writer, and director who can next be seen in Tony Gilroy’s BEHEMOTH! for Searchlight, opposite Pedro Pascal. He is best known for his work as the mustachioed “Montez Walker” on the hit Comedy Central series WORKAHOLICS, as well as for his series regular role in Showtime’s I’M DYING UP HERE, executive produced by Jim Carrey. Most recently, he was featured in TIFF 2025-premiering EASY’S WALTZ, opposite Vince Vaughn and Al Pacino. He also starred in THE EVERYTHING POT with Lisa Edelstein and James Wolk, which premiered at Tribeca in 2024. Griffin has additionally sharpened his skills behind the camera, having directed Matt Rife’s three wildly successful Netflix specials.\nPrior to that, Griffin filmed the ABC pilot BUCKTOWN opposite Nicole Richie and the feature film MR. RUSSO, written and directed by Ray Romano. He was featured in the global Netflix film MURDER MYSTERY alongside Adam Sandler, as well as THE SLEEPOVER for Netflix, Laurie Collyer’s FURLOUGH, and the indie features GUEST HOUSE and MAYFIELD'S GAME. Griffin can also be seen in the box office hit MIKE & DAVE NEED WEDDING DATES.\nA veteran stand-up headliner, Griffin performs in venues across the world, but most often can be seen at The Comedy Store in Los Angeles, CA. Griffin’s comedy is immortalized on his debut comedy album, TECHNICAL FOUL: VOLUME ONE, his Comedy Central special THE HALF HOUR, and his two hour-long comedy specials titled THE UGLY TRUTH and AMERIKAN WARRIOR, which are available to stream on Amazon and Showtime, respectively. You can also catch your weekly dose of Griffin on his hit podcast RIFFIN’ WITH GRIFFIN.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
+"url": "https://happeningnext.com/event/erik-griffin-workaholics-club-337-eid3a0e7lg0dc",
+"image": "https://cdn.happeningnext.com/events5/banners/f161b71762ae322f7005732bd6b52970de2d3f71792f622b04e36a0ac71deddb-rimg-w1200-h675-dc080808-gmir?v=1792789458",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (art)",
+"Happening Next (comedy)"
+],
+"id": "e8e2bbce90"
+},
+{
+"title": "Krewe de Canailles 2027: X",
+"start": "2027-01-29T19:00",
+"end": "2027-01-29T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette",
+"address": "200 Garfield Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"food",
+"arts",
+"wellness"
+],
+"desc": "Krewe de Canailles is Lafayette’s largest walking parade—silly, special & FUN! We kick off Mardi Gras 2 Fridays before Fat Tuesday.\nAbout this Event\nHey look Lafayette, we’re in double digits now! Feels like just yesterday we were a newborn baby parade with a few floats, eight cops, some glitter, and a dream – but we’re all grown up now and celebrating our 10th birthday! (And yes, we will accept cake, thanks for asking.)\nBut just because we’re grown doesn’t mean we’re going to start behaving… cross our heart with an X, we promise to always keep it real, keep it canailles, and keep it real canailles.\n(cue The X-Files theme song)\nWE’RE eXtra eXcited ABOUT THIS YEAR’S THEME… UH… IT’S X! (Get it? It's the Roman numeral for 10. Wow, we're like really smart now.)\nGrab your ex-girlfriend and head to Downtown Lafayette where X marks the spot on Fri, Jan 29th, 2027. We’re expecting an XL extravaganza – think high-octane X games, Gen X grunge, X-ray vision (heyooo!), and X-men superheroes! As the late great artist DMX famously said, “X GON’ GIVE IT TO YA!”\nThank you for helping us get here. Here’s to another decade of KDC and we’ll see you on the streets real soon!\n– the KDC team\nPRICING LEVELS:\nX (6/3 - 9/30): $60\n(10/1 - 1/15): $80\nMEMBERSHIP INCLUDES:\nA spot to walk in the KDC 2027 parade!\nFree entry and food at the after-party!\nYear-long access to events and activities throughout the year!\nMEMBERSHIP RULES:\nMust be 21+ to participate\nYou do not need a krewe to march — solo/independent marchers are always welcome!\nSub-krewes must be made up of a minimum of eight (8) costumed members.\nSub-krewes can have a maximum of 40 members. All registration fees are non-refundable and cannot be transferred to other members. If you are unable to attend the parade, your registration fee will be considered a donation to Krewe de Canailles.\nSUPPORT:\nIf you love Krewe de Canailles but don't think crafting and marching are for you, consider becoming a sustaining (non-marching) member by purchasing a Krewe de View ticket for $30. You'll be invited to KDC membership meetings and creative workshops...we will keep you in the loop on all things Canailles. Your support will go directly to the operating costs of the parade you look forward to each year.\nPARADE DAY:\n2 PM - 5 PM -Check In & Group Photos!\n6 PM - 7 PM - Line Up!\n7 PM - 9 PM - March!\n9 PM - 1 AM- After Party!",
+"url": "https://happeningnext.com/event/krewe-de-canailles-2027-x-eid1ef0l0k2212r",
+"image": "https://cdn.happeningnext.com/events1/banners/6242fdc7303414afdf52b4952dface81b9c2fd3365f36cbd52615cf3e018be56-rimg-w1200-h675-dc2f2e2e-gmir.jpg?v=1781063346",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Downtown Lafayette",
+"Happening Next (festivals)",
+"Lafayette Travel"
+],
+"hot": true,
+"id": "7a46104209"
+},
+{
+"title": "After Party at Rock N Bowl De Lafayette",
+"start": "2027-01-29T21:00",
+"end": "2027-01-29T23:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock 'n' Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🎉 Lafayette, get ready, because the party starts with AFTER PARTY! 🎉\nNew Orleans' high-energy party band is coming to Rock 'n' Bowl de Lafayette on Friday, January 29, 2027, and we're bringing the hits you can't help but dance to. Expect nonstop dance floor favorites, from Motown and funk to '80s anthems, '90s throwbacks and today's biggest party songs.\nGrab your crew, lace up your bowling shoes, and stay for a night of live music that keeps the dance floor packed until the last song.\n📅 Friday, January 29, 2027\n🕘 Music starts at 9:00 PM\n📍 Rock 'n' Bowl de Lafayette\n🎟️ Tickets on sale now at www.rocknbowl.com\nDon't wait until the night of. Get your tickets early and tag who you're bringing! 👇\n#AfterParty #RocknBowl #Lafayette #LiveMusic #DanceParty #NewOrleansMusic #WCAEntertainment",
+"url": "https://happeningnext.com/event/after-party-at-rock-n-bowl-de-lafayette-eid3a0ebw1w3t",
+"image": "https://cdn.happeningnext.com/events2/banners/e227e13f4971d06bc41142a2eacdd24d729740e66cdf7310fc07cced5e79e1e1-rimg-w960-h497-dc080808-gmir?v=1795177819",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (dance)"
+],
+"id": "92e8fce263"
 }
 ]
 }

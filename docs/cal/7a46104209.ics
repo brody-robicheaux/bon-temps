@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a46104209@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270129T190000
+DTEND;TZID=America/Chicago:20270129T210000
+SUMMARY:Krewe de Canailles 2027: X
+LOCATION:Downtown Lafayette\, 200 Garfield Street\, Lafayette
+DESCRIPTION:Krewe de Canailles is Lafayette’s largest walking parade—si
+ lly\, special & FUN! We kick off Mardi Gras 2 Fridays before Fat Tuesday.\
+ nAbout this Event\nHey look Lafayette\, we’re in double digits now! Feel
+ s like just yesterday we were a newborn baby parade with a few floats\, ei
+ ght cops\, some glitter\, and a dream – but we’re all grown up now and
+  celebrating our 10th birthday! (And yes\, we will accept cake\, thanks fo
+ r asking.)\nBut just because we’re grown doesn’t mean we’re going to
+  start behaving… cross our heart with an X\, we promise to always keep i
+ t real\, keep it canailles\, and keep it real canailles.\n(cue The X-Files
+  theme song)\nWE’RE eXtra eXcited ABOUT THIS YEAR’S THEME… UH… IT
+ ’S X! (Get it? It's the Roman numeral for 10. Wow\, we're like really sm
+ art now.)\nGrab your ex-girlfriend and head to Downtown Lafayette where X 
+ marks the spot on Fri\, Jan 29th\, 2027. We’re expecting an XL extravaga
+ nza – think high-octane X games\, Gen X grunge\, X-ray vision (heyooo!)\
+ , and X-men superheroes! As the late great artist DMX famously said\, “X
+  GON’ GIVE IT TO YA!”\nThank you for helping us get here. Here’s to 
+ another decade of KDC and we’ll see you on the streets real soon!\n– t
+ he KDC team\nPRICING LEVELS:\nX (6/3 - 9/30): $60\n(10/1 - 1/15): $80\nMEM
+ BERSHIP INCLUDES:\nA spot to walk in the KDC 2027 parade!\nFree entry and 
+ food at the after-party!\nYear-long access to events and activities throug
+ hout the year!\nMEMBERSHIP RULES:\nMust be 21+ to participate\nYou do not 
+ need a krewe to march — solo/independent marchers are always welcome!\nS
+ ub-krewes must be made up of a minimum of eight (8) costumed members.\nSub
+ -krewes can have a maximum of 40 members. All registration fees are non-re
+ fundable and cannot be transferred to other members. If you are unable to 
+ attend the parade\, your registration fee will be considered a donation to
+  Krewe de Canailles.\nSUPPORT:\nIf you love Krewe de Canailles but don't t
+ hink crafting and marching are for you\, consider becoming a sustaining (n
+ on-marching) member by purchasing a Krewe de View ticket for $30. You'll b
+ e invited to KDC membership meetings and creative workshops...we will keep
+  you in the loop on all things Canailles. Your support will go directly to
+  the operating costs of the parade you look forward to each year.\nPARADE 
+ DAY:\n2 PM - 5 PM -Check In & Group Photos!\n6 PM - 7 PM - Line Up!\n7 PM 
+ - 9 PM - March!\n9 PM - 1 AM- After Party!\n\nhttps://happeningnext.com/ev
+ ent/krewe-de-canailles-2027-x-eid1ef0l0k2212r
+URL:https://happeningnext.com/event/krewe-de-canailles-2027-x-eid1ef0l0k221
+ 2r
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Krewe de Canailles 2027: X
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

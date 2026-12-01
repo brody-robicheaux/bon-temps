@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:92e8fce263@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270129T210000
+DTEND;TZID=America/Chicago:20270129T230000
+SUMMARY:After Party at Rock N Bowl De Lafayette
+LOCATION:Rock 'n' Bowl de Lafayette\, 905 Jefferson St\, Lafayette
+DESCRIPTION:🎉 Lafayette\, get ready\, because the party starts with AFTE
+ R PARTY! 🎉\nNew Orleans' high-energy party band is coming to Rock 'n' B
+ owl de Lafayette on Friday\, January 29\, 2027\, and we're bringing the hi
+ ts you can't help but dance to. Expect nonstop dance floor favorites\, fro
+ m Motown and funk to '80s anthems\, '90s throwbacks and today's biggest pa
+ rty songs.\nGrab your crew\, lace up your bowling shoes\, and stay for a n
+ ight of live music that keeps the dance floor packed until the last song.\
+ n📅 Friday\, January 29\, 2027\n🕘 Music starts at 9:00 PM\n📍 Rock 
+ 'n' Bowl de Lafayette\n🎟️ Tickets on sale now at www.rocknbowl.com\nD
+ on't wait until the night of. Get your tickets early and tag who you're br
+ inging! 👇\n#AfterParty #RocknBowl #Lafayette #LiveMusic #DanceParty #Ne
+ wOrleansMusic #WCAEntertainment\n\nhttps://happeningnext.com/event/after-p
+ arty-at-rock-n-bowl-de-lafayette-eid3a0ebw1w3t
+URL:https://happeningnext.com/event/after-party-at-rock-n-bowl-de-lafayette
+ -eid3a0ebw1w3t
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Party at Rock N Bowl De Lafayette
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

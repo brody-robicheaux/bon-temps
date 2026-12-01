@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8e2bbce90@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270129T190000
+DTEND;TZID=America/Chicago:20270129T203000
+SUMMARY:Erik Griffin (Workaholics) @ Club 337
+LOCATION:Club 337\, 1521 W Pinhook Rd\, Lafayette
+DESCRIPTION:Erik Griffin (Workaholics)\nFriday January 29th\, 2027 - 7:00PM
+ \nClub 337 1521 W Pinhook Rd\, Lafayette\, LA\nLafayette Comedy presents c
+ omedian ERIK GRIFFIN (as seen on Workaholics on Comedy Central) on Friday\
+ , Jan. 29th at Club 337.\nTickets are on sale for $35 VIP or $30 general a
+ dmission (plus taxes/fees).\nDoors open at 6:30 PM. | Ages 18+\nERIK GRIFF
+ IN is an American actor\, comedian\, writer\, and director who can next be
+  seen in Tony Gilroy’s BEHEMOTH! for Searchlight\, opposite Pedro Pascal
+ . He is best known for his work as the mustachioed “Montez Walker” on 
+ the hit Comedy Central series WORKAHOLICS\, as well as for his series regu
+ lar role in Showtime’s I’M DYING UP HERE\, executive produced by Jim C
+ arrey. Most recently\, he was featured in TIFF 2025-premiering EASY’S WA
+ LTZ\, opposite Vince Vaughn and Al Pacino. He also starred in THE EVERYTHI
+ NG POT with Lisa Edelstein and James Wolk\, which premiered at Tribeca in 
+ 2024. Griffin has additionally sharpened his skills behind the camera\, ha
+ ving directed Matt Rife’s three wildly successful Netflix specials.\nPri
+ or to that\, Griffin filmed the ABC pilot BUCKTOWN opposite Nicole Richie 
+ and the feature film MR. RUSSO\, written and directed by Ray Romano. He wa
+ s featured in the global Netflix film MURDER MYSTERY alongside Adam Sandle
+ r\, as well as THE SLEEPOVER for Netflix\, Laurie Collyer’s FURLOUGH\, a
+ nd the indie features GUEST HOUSE and MAYFIELD'S GAME. Griffin can also be
+  seen in the box office hit MIKE & DAVE NEED WEDDING DATES.\nA veteran sta
+ nd-up headliner\, Griffin performs in venues across the world\, but most o
+ ften can be seen at The Comedy Store in Los Angeles\, CA. Griffin’s come
+ dy is immortalized on his debut comedy album\, TECHNICAL FOUL: VOLUME ONE\
+ , his Comedy Central special THE HALF HOUR\, and his two hour-long comedy 
+ specials titled THE UGLY TRUTH and AMERIKAN WARRIOR\, which are available 
+ to stream on Amazon and Showtime\, respectively. You can also catch your w
+ eekly dose of Griffin on his hit podcast RIFFIN’ WITH GRIFFIN.\nUnless o
+ therwise stated\, please consider all of our shows as “adult subject mat
+ ter.”\nNo refunds will be issued unless the show is canceled or reschedu
+ led.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pi
+ nhook Rd\, Lafayette\, LA. (Free Parking)\nClub 337 has theater-style seat
+ ing as a first-come basis | Drinks can be purchased at the bar | 2 full ba
+ rs with a restaurant on site.\n\nhttps://happeningnext.com/event/erik-grif
+ fin-workaholics-club-337-eid3a0e7lg0dc
+URL:https://happeningnext.com/event/erik-griffin-workaholics-club-337-eid3a
+ 0e7lg0dc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erik Griffin (Workaholics) @ Club 337
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

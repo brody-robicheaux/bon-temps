@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:015c41e6c1@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261213T090000
+DTEND;TZID=America/Chicago:20261213T130000
+SUMMARY:The Champions Course 5K
+LOCATION:Moncus Park\, 2913 Johnston Street\, Lafayette
+DESCRIPTION:🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The da
+ y after some of the country’s best young runners compete for national ti
+ tles at Moncus Park\, it’s YOUR turn to take on the course! Join us on S
+ unday\, December 13\, at 10 AM for the Champions Course 5K\, a one-of-a-ki
+ nd cross-country experience on the same course used for the 2026 USATF Nat
+ ional Junior Olympic Cross Country Championships on December 12. Whether y
+ ou’re chasing a personal best\, jogging with friends\, or taking a leisu
+ rely stroll beneath the oaks\, everyone is welcome. You’ll get to experi
+ ence the championship course for yourself and cross the same finish line a
+ s the champions! 🏅 EVENT DETAILS 📅 Sunday\, December 13\, 2026 ⏰ R
+ ace starts at 10 AM 📍 Moncus Park | 2913 Johnston Street\, Lafayette\, 
+ LA 💲 $40 registration includes race entry and an official event shirt 
+ 🔥 WARM UP WITH US! Presented by Southern Air and Shockwave Generators\,
+  our Warm-Up Zone will be the perfect place to shake off the December chil
+ l\, stretch out\, and cheer on fellow participants before and after the ra
+ ce. 👟 A FEW THINGS TO KNOW • This is a cross-country 5K on grass and 
+ trails\, so plan your footwear accordingly. • Dress in layers for a Dece
+ mber morning outdoors. • Packet pickup and race-day parking details will
+  be shared with registered participants closer to race day. • Walkers ar
+ e welcome! Go at whatever pace feels right for you. Best of all\, your reg
+ istration supports Moncus Park’s mission as a nonprofit conservancy\, he
+ lping care for the trails\, trees\, and open spaces that make our Park spe
+ cial. Ready to run where the champions ran? Register today!\n\nhttps://mon
+ cuspark.org/calendar-events/the-champions-course-5k/
+URL:https://moncuspark.org/calendar-events/the-champions-course-5k/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Champions Course 5K
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

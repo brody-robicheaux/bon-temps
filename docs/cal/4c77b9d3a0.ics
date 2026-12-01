@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c77b9d3a0@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:2026 USATF National Junior Olympic Cross Country Championships
+LOCATION:Moncus Park\, 2913 Johnston Street\, Lafayette
+DESCRIPTION:On Saturday\, December 12\, Moncus Park hosts the 2026 USATF Na
+ tional Junior Olympic Cross Country Championships. In fact\, it's the firs
+ t national championship held here since the park opened in 2022. Qualifyin
+ g athletes ages 7 to 18 will travel from across the country to race for na
+ tional titles. Race distances range from 3K to 5K. Also\, every runner on 
+ the start line earned a spot through association and regional meets. As a 
+ result\, you'll see some of the best young talent in American cross countr
+ y\, right here on our grounds. Lafayette Travel and the Lafayette Conventi
+ on and Visitors Commission are hosting the championships locally. Because 
+ of that partnership\, thousands of families will visit Acadiana for the we
+ ekend. That gives us a chance to show visitors what we already know. This 
+ park\, and this place\, are worth the trip. Plus\, the championships retur
+ n to Lafayette again in 2027! Event Details Date: Saturday\, December 12\,
+  2026 Location: Moncus Park\, 2913 Johnston St\, Lafayette Athlete registr
+ ation: Opens November 2 at 6:00 AM PT. Closes December 6 at 11:59 PM PT. Q
+ ualifying: Athletes qualify through association or regional meets. Watch l
+ ive: https://usatf.tv More info: usatf.org Parking & Shuttle Parking for s
+ pectators and athletes is $20. First\, head to Cajunfield Parking Lots 1\,
+  2\, and 3 at 2351 W Congress St. Then\, enter through the designated gate
+ s on Congress Street. Lots are open 8:00 AM to 6:00 PM\, Wednesday through
+  Saturday. From there\, university shuttles will take you to Moncus Park. 
+ Watch Live Can't make it out? Instead\, catch the races streaming live on 
+ USATF.tv. Know Before You Go Heads up for regular park visitors: course ar
+ eas will be closed on Friday\, December 11\, and Saturday\, December 12. T
+ he rest of the park stays open\, but expect a busy weekend. December in Ac
+ adiana can swing from warm to chilly in a day. Dress in layers\, and bring
+  a chair or blanket for cheering between races. For park rules and FAQs\, 
+ visit moncuspark.org/rules.\n\nhttps://moncuspark.org/calendar-events/usat
+ f/
+URL:https://moncuspark.org/calendar-events/usatf/
+END:VEVENT
+END:VCALENDAR

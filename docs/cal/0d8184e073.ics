@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0d8184e073@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261210T173000
+DTEND;TZID=America/Chicago:20261210T200000
+SUMMARY:Merry Movie Night – Members & Legacy Circle
+LOCATION:Moncus Park\, 2913 Johnston St\, Lafayette
+DESCRIPTION:Merry Movie Night Thursday\, Dec. 10 | 5:30 to 8 PM | Doerle Pa
+ vilion Our annual member appreciation night is getting festive! This year 
+ we’re celebrating our Friends of Moncus Park and Legacy Circle members w
+ ith a holiday screening of Elf in the Doerle Pavilion. 🎄 Grab a hot coc
+ oa\, enjoy family activities\, a special holiday train ride by All Aboard 
+ Party Headquarters\, and snap a photo with Santa before the movie starts. 
+ It’s our way of saying thank you for being part of your park all year lo
+ ng. Please RSVP and let us know how many are coming\, including kids\, so 
+ we can save room for everyone! RSVP Not a member yet? Join at moncuspark.o
+ rg/membership and come celebrate with us.\n\nhttps://moncuspark.org/calend
+ ar-events/merry-movie-night/
+URL:https://moncuspark.org/calendar-events/merry-movie-night/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merry Movie Night – Members & Legacy Circle
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

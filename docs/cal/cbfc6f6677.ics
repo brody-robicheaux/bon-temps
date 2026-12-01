@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cbfc6f6677@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T180000
+DTEND;TZID=America/Chicago:20261220T210000
+SUMMARY:Christmas in the Park Presented by First Horizon Bank
+LOCATION:Moncus Park\, 2913 Johnston St\, Lafayette
+DESCRIPTION:Christmas in the Park Presented by First Horizon Bank December 
+ 18–21\, 2026 | Moncus Park | Lafayette\, Louisiana Lafayette's favorite 
+ holiday tradition returns to Moncus Park this December. Christmas in the P
+ ark draws thousands of guests each year for four nights of free admission\
+ , holiday light displays\, live music\, kids activities\, a local artisans
+  market\, snow experiences\, food trucks\, festive treats\, and so much mo
+ re. Last year's event welcomed a record 23\,000+ guests. Full details and 
+ the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.
+ org/christmas\n\nhttps://moncuspark.org/calendar-events/christmas-in-the-p
+ ark-presented-by-first-horizon-bank/
+URL:https://moncuspark.org/calendar-events/christmas-in-the-park-presented-
+ by-first-horizon-bank/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas in the Park Presented by First Horizon Bank
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

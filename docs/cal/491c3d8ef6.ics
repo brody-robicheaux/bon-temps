@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:491c3d8ef6@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261214T180000
+DTEND;TZID=America/Chicago:20261214T190000
+SUMMARY:Pack Walks at Moncus Park
+LOCATION:Moncus Park\, 2913 Johnston St\, Lafayette
+DESCRIPTION:Pack Walks at Moncus Park Grab the leash and bring your best fr
+ iend out for Pack Walks\, a free themed evening walk series where dogs and
+  their humans get to connect\, move\, and be part of the pack. Every month
+  brings a new theme\, plus plenty of chances to meet fellow dog lovers and
+  enjoy fun surprises from Camp Bow Wow along the way! Please note that Aug
+ ust's event has been rescheduled to 8/17! Dates: August 17\, September 14\
+ , October 12\, November 9\, December 14 Time: 6:00–7:00 PM Location: Mee
+ t at the Large Dog Park Overlook Led by: Camp Bow Wow Sponsored by: Camp B
+ ow Wow This Season's Themes: August\, Pups & Passports: Join us for a a wa
+ lk around the world as you collect stamps for your pups very own Passport!
+  September\, Autumn Harvest: A cozy fall walk to kick things off right Oct
+ ober\, Halloween Costume Contest: Dress your pup up and strut those costum
+ es on the trail November\, Turkey Trot: A feel good walk before the holida
+ y hustle begins December\, Christmas Theme: Pups can hop into oversized pr
+ esent boxes for a festive holiday photo Good to Know: All pups are welcome
+  Dogs must stay leashed at all times Dogs must be up to date on vaccinatio
+ ns Let's keep it pup friendly with respectful pet etiquette so everyone en
+ joys the walk\n\nhttps://moncuspark.org/calendar-events/pack-walks-summer-
+ 2026/
+URL:https://moncuspark.org/calendar-events/pack-walks-summer-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pack Walks at Moncus Park
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

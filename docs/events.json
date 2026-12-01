@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T01:53:48Z",
+"updated": "2026-12-01T04:10:12Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,7 +19,7 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 5
+"count": 20
 },
 {
 "name": "Lafayette Travel",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 40
+"count": 39
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -270,26 +270,6 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "e607e2d6a3"
-},
-{
-"title": "Life Skills Cafe' - NOVEMBER",
-"start": "2026-11-30T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Children's Museum of Acadiana",
-"address": "201 E Congress St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"family"
-],
-"desc": "🔥🚒 LIFE SKILLS CAFÉ: PRACTICE SAFETY THROUGH FUN! 🎨🧯\nWho says learning about fire safety can't be CREATIVE, COLORFUL, and FUN?! Join us for November's Functional Life Skills Café as we turn important safety lessons into hands-on activities, art projects, and exciting adventures! ❤️\nThis month, we're becoming FIRE SAFETY DETECTIVES! 🔍🔥\nHere's what's in store:\n🔎 Fire Safety Scavenger Hunt: Search for and identify important fire safety items and features.\n🏡 Build Your Own Safe Space: Create an art project showing safe exits, smoke alarms, and designated family meeting spots.\n🎨 Flames of Safety: Get creative with colorful mixed-media artwork featuring important fire safety messages.\n🚒 What Would You Do? Practice real-life fire safety scenarios and learn how to make safe choices during an emergency.\n🦸 My Safety Superpower: Wrap up with a fun activity celebrating all the new safety skills we've learned!\nThis isn't just an art class—it's an opportunity to practice important life skills, build confidence, and learn how to stay safe in an emergency. And the best part? We get to CREATE while we LEARN!\n📅 Monday, November 30, 2026\n⏰ 6:00–7:30 PM\n📍 Children's Museum of Acadiana\n👥 Ages 8+ (including adults!)\n💙 Our Functional Life Skills Café is designed for individuals of all exceptionalities. We believe everyone deserves opportunities to learn practical skills, build independence, and gain confidence in a fun and supportive environment.\nCome ready to explore, create, discover, and become a Fire Safety Superhero! 🦸‍♀️🔥\nLearn • Practice • Create • Grow\nRegistration is required. We can't wait to see you there! ❤️",
-"url": "https://happeningnext.com/event/life-skills-cafe-november-eid3a0e9rc3pf",
-"image": "https://cdn.happeningnext.com/events7/banners/5d7aa033e2e077421e048530302cc4a8d4772d80551990bc9e334f146d7aa69b-rimg-w1200-h798-dcf8f8f8-gmir?v=1794007004",
-"source": "Happening Next (art)",
-"id": "1f8d089080"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -1866,7 +1846,6 @@
 "alsoOn": [
 "Happening Next (health wellness)"
 ],
-"hot": true,
 "id": "b451979f30"
 },
 {
@@ -1933,7 +1912,6 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/10/Teddy-Bear-Tea-2025-19.png",
 "source": "Moncus Park",
 "alsoOn": [],
-"hot": true,
 "id": "099ad75325"
 },
 {
@@ -2378,6 +2356,25 @@
 "id": "bcb604c719"
 },
 {
+"title": "Merry Movie Night – Members & Legacy Circle",
+"start": "2026-12-10T17:30",
+"end": "2026-12-10T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive! This year we’re celebrating our Friends of Moncus Park and Legacy Circle members with a holiday screening of Elf in the Doerle Pavilion. 🎄 Grab a hot cocoa, enjoy family activities, a special holiday train ride by All Aboard Party Headquarters, and snap a photo with Santa before the movie starts. It’s our way of saying thank you for being part of your park all year long. Please RSVP and let us know how many are coming, including kids, so we can save room for everyone! RSVP Not a member yet? Join at moncuspark.org/membership and come celebrate with us.",
+"url": "https://moncuspark.org/calendar-events/merry-movie-night/",
+"image": "https://moncuspark.org/wp-content/uploads/2026/11/Member-Events-1080-x-1080-px-Facebook-Post-1.png",
+"source": "Moncus Park",
+"id": "0d8184e073"
+},
+{
 "title": "Movies at Main",
 "start": "2026-12-10T17:30",
 "end": "2026-12-10T19:30",
@@ -2799,6 +2796,25 @@
 "id": "aa3d26ce8e"
 },
 {
+"title": "2026 USATF National Junior Olympic Cross Country Championships",
+"start": "2026-12-12T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"sports"
+],
+"desc": "On Saturday, December 12, Moncus Park hosts the 2026 USATF National Junior Olympic Cross Country Championships. In fact, it's the first national championship held here since the park opened in 2022. Qualifying athletes ages 7 to 18 will travel from across the country to race for national titles. Race distances range from 3K to 5K. Also, every runner on the start line earned a spot through association and regional meets. As a result, you'll see some of the best young talent in American cross country, right here on our grounds. Lafayette Travel and the Lafayette Convention and Visitors Commission are hosting the championships locally. Because of that partnership, thousands of families will visit Acadiana for the weekend. That gives us a chance to show visitors what we already know. This park, and this place, are worth the trip. Plus, the championships return to Lafayette again in 2027! Event Details Date: Saturday, December 12, 2026 Location: Moncus Park, 2913 Johnston St, Lafayette Athlete registration: Opens November 2 at 6:00 AM PT. Closes December 6 at 11:59 PM PT. Qualifying: Athletes qualify through association or regional meets. Watch live: https://usatf.tv More info: usatf.org Parking & Shuttle Parking for spectators and athletes is $20. First, head to Cajunfield Parking Lots 1, 2, and 3 at 2351 W Congress St. Then, enter through the designated gates on Congress Street. Lots are open 8:00 AM to 6:00 PM, Wednesday through Saturday. From there, university shuttles will take you to Moncus Park. Watch Live Can't make it out? Instead, catch the races streaming live on USATF.tv. Know Before You Go Heads up for regular park visitors: course areas will be closed on Friday, December 11, and Saturday, December 12. The rest of the park stays open, but expect a busy weekend. December in Acadiana can swing from warm to chilly in a day. Dress in layers, and bring a chair or blanket for cheering between races. For park rules and FAQs, visit moncuspark.org/rules.",
+"url": "https://moncuspark.org/calendar-events/usatf/",
+"image": "https://moncuspark.org/wp-content/uploads/2026/09/Logo-IconWordmark_Horizontal_Color-On-Light.jpg",
+"source": "Moncus Park",
+"id": "4c77b9d3a0"
+},
+{
 "title": "Christmas at The Bayou Christmas Concert",
 "start": "2026-12-12T00:00",
 "end": null,
@@ -2838,6 +2854,25 @@
 "Happening Next (art)"
 ],
 "id": "3362e41b0c"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2026-12-12T08:00",
+"end": "2026-12-12T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "7aad40f12e"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -3150,7 +3185,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "620ef67a0a"
 },
 {
@@ -3274,6 +3308,25 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
 "source": "Lafayette Travel",
 "id": "b2a5f02f83"
+},
+{
+"title": "The Champions Course 5K",
+"start": "2026-12-13T09:00",
+"end": "2026-12-13T13:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"wellness"
+],
+"desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course! Join us on Sunday, December 13, at 10 AM for the Champions Course 5K, a one-of-a-kind cross-country experience on the same course used for the 2026 USATF National Junior Olympic Cross Country Championships on December 12. Whether you’re chasing a personal best, jogging with friends, or taking a leisurely stroll beneath the oaks, everyone is welcome. You’ll get to experience the championship course for yourself and cross the same finish line as the champions! 🏅 EVENT DETAILS 📅 Sunday, December 13, 2026 ⏰ Race starts at 10 AM 📍 Moncus Park | 2913 Johnston Street, Lafayette, LA 💲 $40 registration includes race entry and an official event shirt 🔥 WARM UP WITH US! Presented by Southern Air and Shockwave Generators, our Warm-Up Zone will be the perfect place to shake off the December chill, stretch out, and cheer on fellow participants before and after the race. 👟 A FEW THINGS TO KNOW • This is a cross-country 5K on grass and trails, so plan your footwear accordingly. • Dress in layers for a December morning outdoors. • Packet pickup and race-day parking details will be shared with registered participants closer to race day. • Walkers are welcome! Go at whatever pace feels right for you. Best of all, your registration supports Moncus Park’s mission as a nonprofit conservancy, helping care for the trails, trees, and open spaces that make our Park special. Ready to run where the champions ran? Register today!",
+"url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
+"image": "https://moncuspark.org/wp-content/uploads/2026/09/Champions-Course-5K.jpg",
+"source": "Moncus Park",
+"id": "015c41e6c1"
 },
 {
 "title": "Champions Course 5K",
@@ -3440,7 +3493,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "9b656d9383"
 },
 {
@@ -3562,6 +3614,26 @@
 "image": "",
 "source": "Bon Temps",
 "id": "57b508369e"
+},
+{
+"title": "Pack Walks at Moncus Park",
+"start": "2026-12-14T18:00",
+"end": "2026-12-14T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"wellness",
+"family"
+],
+"desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack. Every month brings a new theme, plus plenty of chances to meet fellow dog lovers and enjoy fun surprises from Camp Bow Wow along the way! Please note that August's event has been rescheduled to 8/17! Dates: August 17, September 14, October 12, November 9, December 14 Time: 6:00–7:00 PM Location: Meet at the Large Dog Park Overlook Led by: Camp Bow Wow Sponsored by: Camp Bow Wow This Season's Themes: August, Pups & Passports: Join us for a a walk around the world as you collect stamps for your pups very own Passport! September, Autumn Harvest: A cozy fall walk to kick things off right October, Halloween Costume Contest: Dress your pup up and strut those costumes on the trail November, Turkey Trot: A feel good walk before the holiday hustle begins December, Christmas Theme: Pups can hop into oversized present boxes for a festive holiday photo Good to Know: All pups are welcome Dogs must stay leashed at all times Dogs must be up to date on vaccinations Let's keep it pup friendly with respectful pet etiquette so everyone enjoys the walk",
+"url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
+"image": "https://moncuspark.org/wp-content/uploads/2026/05/Pack-Walks-presented-by-Camp-Bow-Wow-at-Moncus-Park-2026.jpg",
+"source": "Moncus Park",
+"id": "491c3d8ef6"
 },
 {
 "title": "Elf Trivia",
@@ -3976,23 +4048,28 @@
 "id": "aaad90ae48"
 },
 {
-"title": "Christmas in the Park",
+"title": "Christmas in the Park Presented by First Horizon Bank",
 "start": "2026-12-18T18:00",
 "end": "2026-12-18T21:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Moncus Park",
 "address": "2913 Johnston St, Lafayette",
-"price": "",
-"free": false,
+"price": "Free",
+"free": true,
 "cats": [
-"music"
+"music",
+"food",
+"family"
 ],
-"desc": "🎄✨THREE NIGHTS. ONE PARK. SO MUCH HOLIDAY CHEER!✨🎄\n\nChristmas in the Park, presented by First Horizon Bank, is BACK December 18–20 from 6:00-9:00PM each night, and we’re turning Moncus Park into a holiday wonderland!\n\nGather your friends, bring the family, and get ready for a weekend filled with twinkling lights, live music, festive treats, and plenty of reasons to make a night of it. Best of all? Admission is FREE!\n\n🎅 HERE’S WHAT’S WAITING FOR YOU:\n\n✨ Twinkly lights throughout the Park\n🎶 Live music all weekend long\n🛍️ Merry Market, a Christmas market featuring local artisans\n❄️ Sneauxville, with FREE ice sledding down the hill\n🎁 Santa’s Workshop with crafts from the Children's Museum of Acadiana\n💌 Letters to Santa\n📸 Photos with Santa\n🧱 Building Block Zone for creative little builders\n🍫 S’mores, hot cocoa, mocktails, and holiday treats\n🍴 Food Truck Alley featuring more than a dozen food trucks\n🚂 Christmas Train rides\n🎪 FREE fun jumps\n🫧 Bubble Bus\n🎄 Dedicated Sensory Zone\n\n🎶 THE ENTERTAINMENT LINEUP\n\n~ Friday, December 18: The Skyliners Big Band brings the swing with an 18-piece band!\n~ Saturday, December 19: Corey Ledet & Black Magic take the stage with special guests Gracie Babineaux, Louie Michot, Mike Dopsie, and Nathan Williams.\n~ Sunday, December 20: Enjoy a Christmas movie on the big screen with the Lafayette Shrimpettes and New Natives Brass Band roaming the park!\n\n🚗 PARKING & SHUTTLE INFORMATION 🚎\nAdmission is free for everyone! On-site parking is $20, with proceeds supporting Moncus Park’s operations, maintenance, and gardens.\n\nPrefer to skip the parking fee? Free parking and shuttle service will be available at Blackham Coliseum, located at 2330 Johnston Street. Shuttles begin at 5 PM each evening and are ADA-friendly.\n\n📍 MONCUS PARK\n2913 Johnston Street, Lafayette, LA 70503\n📆 December 18, 19 & 20, 6:00-9:00PM each night\n\n🎁 A FEW THINGS TO KNOW\n• The event takes place rain or shine.\n• Wear comfortable shoes and dress in layers for an evening outdoors.\n• Leave pets at home so they can enjoy a quieter night while you enjoy the festivities.\n• Please leave your ice chests at home & support our local vendors & beer tents.\n• No tickets are required. Just bring your holiday spirit!\n\n✨ Mark your calendars, invite your crew, and get ready for three nights of holiday fun at Moncus Park!\n\n🎄 CHRISTMAS IN THE PARK IS MADE POSSIBLE BY OUR INCREDIBLE SPONSORS!🎄\n\nA huge thank-you to our Presenting Sponsor, First Horizon Bank, and all the generous sponsors who help bring this holiday tradition to life for our community.\n\nEvent & Attraction Sponsors: The Patrick Reische Gray Memorial Fund, Nube 9, Love Our Schools, William C. Schumacher Family Foundation, Doug Ashy, Whataburger, Rader Solutions, Southern Air, Shockwave Generators, FMOL Our Lady of Lourdes, Acadiana Fun Jumps, Mr. Bubbles Auto Spa, VieMed, Darnall Sikes & Frederick, Cetera, Party Central, LFT Fiber, and Cajun Carts.\n\nEntertainment Sponsor: Acadiana Bottling Company\n\nFree Shuttle Sponsor: Service Chevrolet Cadillac, with rides by Hotard Coaches\n\nMocktail Sponsor: Service Chevrolet Cadillac\n\nMedia Sponsors: Town Planner, The Current, The Acadiana Advocate, and Cumulus Media\n\nWe’re grateful to every sponsor who helps make Christmas in the Park a memorable celebration for Acadiana. Thank you for supporting Moncus Park and bringing holiday cheer to our community! ❤️",
-"url": "https://happeningnext.com/event/christmas-in-the-park-eid3a0e6dcc9w",
-"image": "https://cdn.happeningnext.com/events6/banners/198ace51b431bd996f16e5d9167f761ad617b0785ec7eb3cc412a36369aa6e45-rimg-w1200-h675-dc184888-gmir?v=1791996226",
-"source": "Happening Next (Lafayette live music)",
-"id": "9ff6b3ed61"
+"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
+"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
+"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
+"source": "Moncus Park",
+"alsoOn": [
+"Happening Next (Lafayette live music)"
+],
+"id": "d38d2bf4e6"
 },
 {
 "title": "Papa Noel's VIP Party 2026",
@@ -4139,6 +4216,25 @@
 "id": "a7e0f7d81e"
 },
 {
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2026-12-19T08:00",
+"end": "2026-12-19T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "e7adf71e82"
+},
+{
 "title": "The Essentials of Tai Chi",
 "start": "2026-12-19T08:00",
 "end": "2026-12-19T09:00",
@@ -4261,6 +4357,27 @@
 "image": "",
 "source": "Bon Temps",
 "id": "c4eae472eb"
+},
+{
+"title": "Christmas in the Park Presented by First Horizon Bank",
+"start": "2026-12-19T18:00",
+"end": "2026-12-19T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"music",
+"food",
+"family"
+],
+"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
+"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
+"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
+"source": "Moncus Park",
+"id": "c281a5f5bb"
 },
 {
 "title": "Crystal Christmas - Holiday Singing with Crystal Harp",
@@ -4466,7 +4583,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "f7df87cdee"
 },
 {
@@ -4618,6 +4734,27 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
 "source": "Blue Moon Saloon",
 "id": "8d3b342bc3"
+},
+{
+"title": "Christmas in the Park Presented by First Horizon Bank",
+"start": "2026-12-20T18:00",
+"end": "2026-12-20T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"music",
+"food",
+"family"
+],
+"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
+"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
+"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
+"source": "Moncus Park",
+"id": "cbfc6f6677"
 },
 {
 "title": "Filles et Pères (Daughters and Fathers)",
@@ -4872,6 +5009,25 @@
 "id": "31868a1c42"
 },
 {
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2026-12-26T08:00",
+"end": "2026-12-26T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "f4ebb824a6"
+},
+{
 "title": "The Essentials of Tai Chi",
 "start": "2026-12-26T08:00",
 "end": "2026-12-26T09:00",
@@ -5096,6 +5252,25 @@
 "image": "https://cdn.happeningnext.com/events9/banners/8ff7f46ab682639708aa626afcd1b5820c698a64133c233d4a73f76162dad2cf-rimg-w1200-h628-dc482858-gmir?v=1795016754",
 "source": "Happening Next (Lafayette live music)",
 "id": "d3a988c432"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2027-01-02T08:00",
+"end": "2027-01-02T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "640ad61fd0"
 },
 {
 "title": "The Essentials of Tai Chi",

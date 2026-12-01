@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:96d57f5069@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261219T000000
+DTEND;TZID=America/Chicago:20261219T020000
+SUMMARY:Lafayette Ballers VS Lone Star Crusaders
+LOCATION:Carencro High School\, 721 W Butcher Switch Rd\, Lafayette
+DESCRIPTION:🔥🏀 ACADIANA\, WE’RE BRINGING THE HEAT DECEMBER 19! 🏀
+ 🔥\nYOU DON’T WANT TO MISS THIS ONE! The Lafayette Ballers are back on
+  the court\, and we’re bringing a whole night of basketball\, music\, da
+ nce\, and entertainment! ❤️🖤\n🔥 LAFAYETTE BALLERS vs. LONE STAR 
+ CRUSADERS 🔥\n📅 SATURDAY\, DECEMBER 19\nWe’re turning game night in
+ to an EXPERIENCE! Come out and celebrate with us!\n👑 P.James Birthday B
+ ash 🎤 Halftime Performance by MAKE EM CRY 💃🏽 Featuring local danc
+ e teams: 🔥 Savage Momz Elite 💎 Unique Divas & Gents 👑 Evolution D
+ ance Academy\n📍 CARENCRO HIGH SCHOOL 721 W. Butcher Switch Rd.\, Lafaye
+ tte\, LA 70507\n🚪 Doors open at 6:00 PM 🏀 Tipoff at 6:30 PM\n🎟️
+  GET YOUR TICKETS AND COME SUPPORT YOUR LAFAYETTE BALLERS!\nBring your fam
+ ily! Bring your friends! Bring your coworkers! Let’s fill those seats an
+ d show our players what Acadiana support looks like! This is your local pr
+ ofessional basketball team\, and your support helps us continue to grow ba
+ sketball and opportunities right here in our community!\nWE NEED THE GYM P
+ ACKED! 🔥🔥🔥\n📢 SHARE THIS POST! TAG YOUR FRIENDS! MAKE PLANS NO
+ W!\n❤️🖤 LAFAYETTE BALLERS — MORE THAN BASKETBALL\, WE’RE BUILDI
+ NG A COMMUNITY! 🏀\n#LafayetteBallers #ABA #Acadiana #SupportLocalBasket
+ ball #December19 #PackTheGym #Carencro #BasketballAndEntertainment #Commun
+ itySupport\nIf you’d like\, I can also create a ticket-sales countdown c
+ ampaign for December 19 with daily Facebook posts to build excitement and 
+ drive attendance.\n\nhttps://happeningnext.com/event/lafayette-ballers-vs-
+ lone-star-crusaders-eid3a0edxxagf
+URL:https://happeningnext.com/event/lafayette-ballers-vs-lone-star-crusader
+ s-eid3a0edxxagf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lafayette Ballers VS Lone Star Crusaders
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

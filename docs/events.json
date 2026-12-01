@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T14:15:05Z",
+"updated": "2026-12-01T16:15:39Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 17
+"count": 18
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 82
+"count": 83
 },
 {
 "name": "Happening Next (art)",
@@ -243,9 +243,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-01",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "0f7e50c973"
 },
 {
@@ -417,6 +414,25 @@
 "Happening Next (music)"
 ],
 "id": "345b9e370d"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-02T09:00",
+"end": "2026-12-02T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "01dcbe1604"
 },
 {
 "title": "Acadiana Myco | Growing Gourmet Mushrooms Together 🍄",
@@ -774,25 +790,6 @@
 "id": "671eaabbe2"
 },
 {
-"title": "Live at Sala: Roddie Romero & Rodrigo Munhoz + DJ Digital",
-"start": "2026-12-03T19:00",
-"end": "2026-12-03T23:45",
-"allDay": false,
-"ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Roddie Romero & Rodrigo Munhoz + DJ Digital live at Sala Good Vibes, night 1 of 9 of 12 Days of Good Vibes. Doors at 7:00 PM, music until midnight. Opening night. $10 Thanksgiving Special tickets through Sunday, Nov 29 · $15 online from Monday, Nov 30 (plus taxes & fees) · $20 at the door. Only 50 spots per show. Tickets: https://www.socialentertainment.net/events · Bora pra Sala!",
-"url": "https://happeningnext.com/event/live-at-sala-roddie-romero-andamp-rodrigo-munhoz-dj-digital-eid3a0edgxe44",
-"image": "https://cdn.happeningnext.com/events10/banners/cdbaafc094e219b3790d9dced6ff8bca62fdea5d5b1fc3103413085ae6b83446-rimg-w1200-h628-dc282828-gmir?v=1795844959",
-"source": "Happening Next (music)",
-"id": "b09169a65c"
-},
-{
 "title": "Nouveau String Band",
 "start": "2026-12-03T19:00",
 "end": "2026-12-03T21:00",
@@ -943,6 +940,7 @@
 "url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
 "image": "",
 "source": "Lafayette city government",
+"hot": true,
 "id": "fcf225c2e0"
 },
 {
@@ -986,7 +984,6 @@
 "url": "https://www.downtownlafayette.org/event/twinkle-light-night",
 "image": "",
 "source": "Downtown Lafayette",
-"hot": true,
 "id": "ac89a3a911"
 },
 {
@@ -1611,6 +1608,7 @@
 "image": "https://cdn.happeningnext.com/events8/banners/5e81c5f072b4309564bcd1ee5cb111ebb25a899c1ef7ae7b78bae938b34e5897-rimg-w1200-h628-dc382828-gmir?v=1796088642",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "2337fb64d0"
@@ -3229,7 +3227,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "620ef67a0a"
 },
 {
@@ -4243,6 +4240,30 @@
 "id": "a7e0f7d81e"
 },
 {
+"title": "Lafayette Ballers VS Lone Star Crusaders",
+"start": "2026-12-19T00:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Carencro High School",
+"address": "721 W Butcher Switch Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"family",
+"sports"
+],
+"desc": "🔥🏀 ACADIANA, WE’RE BRINGING THE HEAT DECEMBER 19! 🏀🔥\nYOU DON’T WANT TO MISS THIS ONE! The Lafayette Ballers are back on the court, and we’re bringing a whole night of basketball, music, dance, and entertainment! ❤️🖤\n🔥 LAFAYETTE BALLERS vs. LONE STAR CRUSADERS 🔥\n📅 SATURDAY, DECEMBER 19\nWe’re turning game night into an EXPERIENCE! Come out and celebrate with us!\n👑 P.James Birthday Bash 🎤 Halftime Performance by MAKE EM CRY 💃🏽 Featuring local dance teams: 🔥 Savage Momz Elite 💎 Unique Divas & Gents 👑 Evolution Dance Academy\n📍 CARENCRO HIGH SCHOOL 721 W. Butcher Switch Rd., Lafayette, LA 70507\n🚪 Doors open at 6:00 PM 🏀 Tipoff at 6:30 PM\n🎟️ GET YOUR TICKETS AND COME SUPPORT YOUR LAFAYETTE BALLERS!\nBring your family! Bring your friends! Bring your coworkers! Let’s fill those seats and show our players what Acadiana support looks like! This is your local professional basketball team, and your support helps us continue to grow basketball and opportunities right here in our community!\nWE NEED THE GYM PACKED! 🔥🔥🔥\n📢 SHARE THIS POST! TAG YOUR FRIENDS! MAKE PLANS NOW!\n❤️🖤 LAFAYETTE BALLERS — MORE THAN BASKETBALL, WE’RE BUILDING A COMMUNITY! 🏀\n#LafayetteBallers #ABA #Acadiana #SupportLocalBasketball #December19 #PackTheGym #Carencro #BasketballAndEntertainment #CommunitySupport\nIf you’d like, I can also create a ticket-sales countdown campaign for December 19 with daily Facebook posts to build excitement and drive attendance.",
+"url": "https://happeningnext.com/event/lafayette-ballers-vs-lone-star-crusaders-eid3a0edxxagf",
+"image": "https://cdn.happeningnext.com/events7/banners/be2d41571084a39d03c8a6b5287c687cefa2d1a37cc4019a0475998a4ca9fec0-rimg-w640-h960-dc080808-gmir?v=1796102127",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "96d57f5069"
+},
+{
 "title": "Lafayette Farmers & Artisans Market",
 "start": "2026-12-19T08:00",
 "end": "2026-12-19T12:00",
@@ -4610,7 +4631,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "f7df87cdee"
 },
 {
@@ -4677,6 +4697,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "52eae78b15"
 },
 {

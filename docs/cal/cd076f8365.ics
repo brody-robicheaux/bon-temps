@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cd076f8365@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T090000
+DTEND;TZID=America/Chicago:20261212T160000
+SUMMARY:Old Time Holiday Traditions Family Day
+LOCATION:Vermilionville\, 300 Fisher Rd\, Lafayette
+DESCRIPTION:Bring the family and celebrate Old Time Holiday Traditions Fami
+ ly Day at Vermilionville December 12! Enjoy Christmas caroling\, a French 
+ Mass at 10 AM\, plus holiday stories\, music of the season\, cooking demon
+ stration\, a singing French Table\, holiday crafts for the whole family an
+ d more! Admission is $5 for ages 2 and up.\nFestival Schedule\n9 AM doors 
+ open\n9:30 AM Caroling\n10 AM French Mass in the Chapel\n10 AM - 2 PM Ms. 
+ Dee's Holiday Sweet Shop in the Cooking School\n12 Noon Cajun Nativity rea
+ ding with author Christopher Johnson in the Schoolhouse\n1 PM UL Quarter p
+ erformance in the Performance Center\n2:30 PM Ragin' Blues in the Performa
+ nce Center\n2:30 PM Beignet Demo in the Cooking School\nThroughout the vil
+ lage all day:\nPomanders\nPopcorn/Cranberry wreaths\nChristmas stories\nWi
+ sh Chains\nChristmas Caroling\nCandledipping\nPoinsettias\nSoapmaking\nCra
+ fts\n\nhttps://happeningnext.com/event/old-time-holiday-traditions-family-
+ day-eid3a0edwxp1u
+URL:https://happeningnext.com/event/old-time-holiday-traditions-family-day-
+ eid3a0edwxp1u
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Old Time Holiday Traditions Family Day
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

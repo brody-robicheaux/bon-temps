@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T06:28:03Z",
+"updated": "2026-12-01T10:45:33Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 55
+"count": 56
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 55
+"count": 57
 },
 {
 "name": "Happening Next (comedy)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 22
+"count": 21
 },
 {
 "name": "Happening Next (health wellness)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 11
+"count": 13
 },
 {
 "name": "Happening Next (festivals)",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -417,25 +417,6 @@
 "Happening Next (music)"
 ],
 "id": "345b9e370d"
-},
-{
-"title": "CJCC Quarterly",
-"start": "2026-12-02T12:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "",
-"url": "https://events.lafayettela.gov/default/detail/2026-12-02-1200-CJCC-Quarterly",
-"image": "",
-"source": "Lafayette city government",
-"id": "36b1635a4b"
 },
 {
 "title": "Acadiana Myco | Growing Gourmet Mushrooms Together 🍄",
@@ -1610,6 +1591,29 @@
 "Happening Next (performances)"
 ],
 "id": "700a2a6183"
+},
+{
+"title": "Live at Sala: The James Family Band + Aaron Johnston with Lyle Begnaud",
+"start": "2026-12-05T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "425 Jefferson Street, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"family"
+],
+"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nSaturday night belongs to family harmony and heartfelt songwriting: The James Family Band opens, and Aaron Johnston with Lyle Begnaud close the night.\nEvent details\n• When: Saturday, December 5, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nSábado Night Live, in two sets. The James Family Band kicks things off with Gulf Coast energy: New Orleans soul, Texas honky-tonk and three-part family harmonies. Then the room settles in for Aaron Johnston and Lyle Begnaud's intimate duo set, where two guitars and Aaron's songs take center stage. It's a night that moves from dancing feet to close listening.\nAbout the artists\nThe James Family Band\nThe James Family Band is a Houston based, family power trio that blends the soul of their home town, New Orleans, the heart of Texas honky-tonk, and the laid-back spirit of the Gulf Coast into a sound all their own. Their music is rooted in authentic American traditions while embracing a fresh, modern energy that connects with audiences of every age.\nThe James Family Band is made up of Joel James and his two sons, Jack and Charlie James. The trio delivers an engaging mix of original songs filled with rich harmonies, skilled musicianship, and an unmistakable family chemistry. Whether they're playing an intimate listening room or an outdoor festival, the James Family Band brings an infectious energy that gets feet moving and leaves audiences wanting more.\nThough Jack and Charlie are still young, they've spent years honing their craft and have developed musicianship well beyond their age. Their talent, confidence, and passion regularly impress even seasoned professional musicians, while Joel's steady musical foundation and years of performing experience tie the trio together into a dynamic live act.\nFrom heartfelt storytelling to upbeat songs that capture the spirit of the Gulf Coast, the James Family Band creates music that makes your soul yearn, your heart smile, and your feet move. Proudly representing Houston and the Gulf Coast, they're carrying on the tradition of family bands while creating a sound—and a story—that is uniquely their own.\nAaron Johnston with Lyle Begnaud\nOriginally from West Tennessee, Aaron Johnston grew up playing bluegrass with his father and singing harmonies with his brother. Those roots still run through his music, with beautiful songwriting, sincere vocals, and a little country twang.\nFor this intimate duo performance, Aaron is joined by longtime friend Lyle Begnaud on guitar. With Aaron's songs at the center, the interplay of guitars and vocals creates a sound that draws you in, giving the melodies and lyrics room to breathe and the emotion of the songs room to come through.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
+"url": "https://happeningnext.com/event/live-at-sala-the-james-family-band-aaron-johnston-with-lyle-begnaud-eid3a0edwxpvh",
+"image": "https://cdn.happeningnext.com/events8/banners/5e81c5f072b4309564bcd1ee5cb111ebb25a899c1ef7ae7b78bae938b34e5897-rimg-w1200-h628-dc382828-gmir?v=1796088642",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (performances)"
+],
+"id": "2337fb64d0"
 },
 {
 "title": "Ruben Moreno",
@@ -2896,6 +2900,44 @@
 "id": "99c66dbde9"
 },
 {
+"title": "Vermilion River Run 10 Miler & 5 Mile",
+"start": "2026-12-12T08:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Picard Park",
+"address": "130 Park Ln, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Vermilion River Run 10 Miler\nSaturday, December 12, 2026 | 8:00 AM | Picard Park, Milton, Louisiana\nThe Vermilion River Run is the final race of the Triple Crown Challenge — and it’s strategically placed on the calendar before many spring marathons and half marathons. At 10 miles, it’s the perfect distance to fit right into your training build-up. The event is held at the scenic Picard Park in Milton, Louisiana.\nRace Options:\n10 Mile: Full course from start to finish\n5 Mile Option: Runners turn around at 2.5 miles and follow the same route back to the finish\nNote: There are no cash awards for the 5 Mile option. The top 5 male and top 5 female finishers will receive an award.\nTriple Crown Registration & Swag Eligibility:\nRegister for all three Triple Crown races together to qualify for exclusive Cajun Road Runners swag!\nIf you initially registered for races individually and would like to switch to the Triple Crown package, please notify us by October 24, 2026 to guarantee your swag. Triple Crown registrations made after October 24th may not include swag.\nPricing:\nThrough July 14: $55\nJuly 15 – October 14: $60\nOctober 15 – December 10: $65\nPacket Pick-Up & Race Day: $70\nOnline registration closes December 12, 2026 at 7:00 AM. Race day registration is available, but shirt sizes are limited and not guaranteed.\nRegister by November 12, 2026 to be guaranteed a shirt in your size. There will be no reorders or reprints.\nCRRC Club members save an additional $5. Not valid for the virtual option.\nPacket Pick-Up:\nFriday, December 11, 2026: Adopted Dog Brewing from 12:30 PM - 5:30 PM\nRace Morning: Picard Park, 6:30 AM – 7:30 AM\nWe strongly encourage you to pick up your packet on Friday so race morning runs smoothly for everyone. We do not mail swag you must pick it up in person.\nAwards 10 Miler:\nTop 3 Overall Male & Female: Cash prize\nTop 3 in Each Age Group: Award\nAge groups: 12 & Under, 13–19, 20–29, 30–39, 40–49, 50–59, 60+. Additional groups added in 10-year increments as needed.\n5 Mile Option: Top 5 Male & Top 5 Female: Award (no cash prizes)\nRace Day Parking:\nLimited parking is available at Picard Park, 130 Park Lane, Milton, LA. For runner safety, you will not be able to exit the parking lot until the road has reopened. Please plan accordingly.",
+"url": "https://happeningnext.com/event/vermilion-river-run-10-miler-andamp-5-mile-eid3a0dnwh39q",
+"image": "https://cdn.happeningnext.com/events4/banners/8fe281d381ec66e7dc68f9f93d5f098088e813ccacaca00fdb06906964013192-rimg-w600-h200-dcf8f8f8-gmir?v=1786966096",
+"source": "Happening Next (fitness)",
+"id": "5f219264ab"
+},
+{
+"title": "Old Time Holiday Traditions Family Day",
+"start": "2026-12-12T09:00",
+"end": "2026-12-12T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Vermilionville",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family"
+],
+"desc": "Bring the family and celebrate Old Time Holiday Traditions Family Day at Vermilionville December 12! Enjoy Christmas caroling, a French Mass at 10 AM, plus holiday stories, music of the season, cooking demonstration, a singing French Table, holiday crafts for the whole family and more! Admission is $5 for ages 2 and up.\nFestival Schedule\n9 AM doors open\n9:30 AM Caroling\n10 AM French Mass in the Chapel\n10 AM - 2 PM Ms. Dee's Holiday Sweet Shop in the Cooking School\n12 Noon Cajun Nativity reading with author Christopher Johnson in the Schoolhouse\n1 PM UL Quarter performance in the Performance Center\n2:30 PM Ragin' Blues in the Performance Center\n2:30 PM Beignet Demo in the Cooking School\nThroughout the village all day:\nPomanders\nPopcorn/Cranberry wreaths\nChristmas stories\nWish Chains\nChristmas Caroling\nCandledipping\nPoinsettias\nSoapmaking\nCrafts",
+"url": "https://happeningnext.com/event/old-time-holiday-traditions-family-day-eid3a0edwxp1u",
+"image": "https://cdn.happeningnext.com/events4/banners/ee48980d1d8f3e1ea6f2cf7df5b9dc4afe12a6bd12d24112f8c831831518972a-rimg-w960-h663-dcf8f8f8-gmir?v=1796088636",
+"source": "Happening Next (performances)",
+"id": "cd076f8365"
+},
+{
 "title": "Create & Play Café",
 "start": "2026-12-12T10:00",
 "end": "2026-12-12T12:00",
@@ -3349,25 +3391,6 @@
 "image": "https://cdn.happeningnext.com/events3/banners/4aca6e3692d9802d22bd3a265bf2c779e36b69785414eb1e4d0ce4ef2cce2486-rimg-w1200-h675-dcc8f808-gmir?v=1791996231",
 "source": "Happening Next (fitness)",
 "id": "0a849420bd"
-},
-{
-"title": "River Ranch HOA Christmas Gumbo",
-"start": "2026-12-13T11:00",
-"end": "2026-12-13T13:00",
-"allDay": false,
-"ongoing": false,
-"venue": "POUR Restaurant & Bar",
-"address": "1 Degaulle Square, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food"
-],
-"desc": "Get ready to spice up your holiday with some tasty gumbo and good vibes at the River Ranch HOA bash!\nAbout this Event\n\nRiver Ranch HOA Christmas Gumbo Date & Time: December 13, 2026 at 11:00 AM (Central Standard Time)\nVenue: POUR Restaurant & Bar\nGet ready for a festive feast featuring Christmas Gumbo and delicious potato salad that will make your taste buds dance like holiday elves!\nBring your jumping shoes for some fun jumps —because nothing says Christmas like bouncing around with joy.\nDon’t forget to capture the magic with photos with Santa —perfect for your holiday cards or just to prove you were on the nice list.\nJoin us for food, fun, and festive memories at POUR Restaurant & Bar. Santa’s waiting!",
-"url": "https://happeningnext.com/event/river-ranch-hoa-christmas-gumbo-eid1ef0l8x2sdjr",
-"image": "https://cdn.happeningnext.com/events5/banners/ff963736e346468cf44e543fa04dee00ac1b76418a8dee6b7c75cd6005f21627-rimg-w1200-h800-dc080808-gmir.jpg?v=1794549678",
-"source": "Happening Next (food & drinks)",
-"id": "dc903f44a0"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 2",
@@ -4971,6 +4994,25 @@
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+23+Dec%2C+2026+at+08%3A00+pm&bg=2",
 "source": "Happening Next (music)",
 "id": "acba5bd2a0"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2026-12-25T08:30",
+"end": "2026-12-25T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0d3tx",
+"image": "https://cdn.happeningnext.com/events6/banners/4265d30fcd93b243d85b73e32f65779b507919f23b60c14591e8a0ef0ac6ab34-rimg-w1200-h675-dcd8c8b8-gmir?v=1796107431",
+"source": "Happening Next (fitness)",
+"id": "a5746cbea0"
 },
 {
 "title": "Z-ro live in concert Christmas Night at Grant Street",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T20:11:49Z",
+"updated": "2026-12-01T22:01:56Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 21
+"count": 22
 },
 {
 "name": "Happening Next (health wellness)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 8,
-"note": "RuntimeError: no event links on the events page (48186 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -2032,8 +2031,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2091,8 +2089,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2169,8 +2166,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2357,8 +2353,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2567,8 +2562,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -3039,8 +3033,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3414,6 +3407,25 @@
 "image": "https://cdn.happeningnext.com/events3/banners/4aca6e3692d9802d22bd3a265bf2c779e36b69785414eb1e4d0ce4ef2cce2486-rimg-w1200-h675-dcc8f808-gmir?v=1791996231",
 "source": "Happening Next (fitness)",
 "id": "0a849420bd"
+},
+{
+"title": "River Ranch HOA Christmas Gumbo",
+"start": "2026-12-13T11:00",
+"end": "2026-12-13T13:00",
+"allDay": false,
+"ongoing": false,
+"venue": "POUR Restaurant & Bar",
+"address": "1 Degaulle Square, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"food"
+],
+"desc": "Get ready to spice up your holiday with some tasty gumbo and good vibes at the River Ranch HOA bash!\nAbout this Event\n\nRiver Ranch HOA Christmas Gumbo Date & Time: December 13, 2026 at 11:00 AM (Central Standard Time)\nVenue: POUR Restaurant & Bar\nGet ready for a festive feast featuring Christmas Gumbo and delicious potato salad that will make your taste buds dance like holiday elves!\nBring your jumping shoes for some fun jumps —because nothing says Christmas like bouncing around with joy.\nDon’t forget to capture the magic with photos with Santa —perfect for your holiday cards or just to prove you were on the nice list.\nJoin us for food, fun, and festive memories at POUR Restaurant & Bar. Santa’s waiting!",
+"url": "https://happeningnext.com/event/river-ranch-hoa-christmas-gumbo-eid1ef0l8x2sdjr",
+"image": "https://cdn.happeningnext.com/events5/banners/ff963736e346468cf44e543fa04dee00ac1b76418a8dee6b7c75cd6005f21627-rimg-w1200-h800-dc080808-gmir.jpg?v=1794549678",
+"source": "Happening Next (food & drinks)",
+"id": "dc903f44a0"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 2",
@@ -4598,26 +4610,6 @@
 "id": "e6f299b9f3"
 },
 {
-"title": "Jingle Jam: The All Red Affair",
-"start": "2026-12-19T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Jingle Jam, the All Red Affair, Hosted by The Distinguished Gentlemen featuring DJs DJ Troy-D, DJ Dolby-D, DJ Chill, and DJ Lex returns to the CAJUNDOME Convention Center on Saturday, December 19.\nMUST be 18yrs or older. EVERYONE NEEDS A TICKET!\nRed attire is not mandatory but suggested.\nTicket Information\n*Additional Fees will be applied when purchasing online through Ticketmaster.\nCalendar\nDec 2026\nCLOSE ×",
-"url": "https://www.cajundome.com/events/detail/all-red-affair-2026",
-"image": "",
-"source": "Cajundome",
-"id": "4022e39939",
-"alsoOn": []
-},
-{
 "title": "Universal Cheer Association: Louisiana Regional",
 "start": "2026-12-20T08:00",
 "end": null,
@@ -4634,8 +4626,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",

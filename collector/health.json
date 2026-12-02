@@ -12,7 +12,7 @@
   "usual": 19
  },
  "Lafayette Travel": {
-  "usual": 23
+  "usual": 24
  },
  "Heymann Performing Arts Center": {
   "usual": 9
@@ -24,7 +24,7 @@
   "usual": 14
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 56
+  "usual": 54
  },
  "Happening Next (theatre)": {
   "usual": 13
@@ -36,10 +36,10 @@
   "usual": 10
  },
  "Happening Next (dance)": {
-  "usual": 18
+  "usual": 19
  },
  "Happening Next (concerts)": {
-  "usual": 36
+  "usual": 34
  },
  "Happening Next (music)": {
   "usual": 84
@@ -57,16 +57,16 @@
   "usual": 16
  },
  "Happening Next (fitness)": {
-  "usual": 20
+  "usual": 19
  },
  "Happening Next (festivals)": {
-  "usual": 17
+  "usual": 18
  },
  "Cité des Arts": {
-  "usual": 13
+  "usual": 14
  },
  "Lafayette city government": {
-  "usual": 2
+  "usual": 1
  },
  "Ragin' Cajuns home games": {
   "usual": 15
@@ -75,7 +75,9 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 7
+  "usual": 7,
+  "since": "2026-12-02T08:34:08+00:00",
+  "why": "RuntimeError: no event links on the events page (48028 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2
@@ -84,10 +86,10 @@
   "usual": 4
  },
  "Blue Moon Saloon": {
-  "usual": 22
+  "usual": 21
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 23
+  "usual": 22
  }
 }

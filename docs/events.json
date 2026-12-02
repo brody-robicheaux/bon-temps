@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T04:31:39Z",
+"updated": "2026-12-02T08:34:09Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 23
+"count": 24
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 56
+"count": 54
 },
 {
 "name": "Happening Next (theatre)",
@@ -64,12 +64,12 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 18
+"count": 19
 },
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 36
+"count": 34
 },
 {
 "name": "Happening Next (music)",
@@ -99,22 +99,22 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 17
+"count": 18
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -134,8 +134,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 7
+"ok": false,
+"count": 7,
+"note": "RuntimeError: no event links on the events page (48028 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -150,7 +151,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 22
+"count": 21
 },
 {
 "name": "Wonderland Performing Arts",
@@ -160,7 +161,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 23
+"count": 22
 }
 ],
 "events": [
@@ -204,27 +205,8 @@
 "id": "59f28890ec"
 },
 {
-"title": "BISSELL Free Pet Adoptions at LASCC",
-"start": "2026-12-01T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "",
-"url": "https://events.lafayettela.gov/default/detail/2026-12-01-0800-BISSELL-Free-Pet-Adoptions-at-LASCC",
-"image": "",
-"source": "Lafayette city government",
-"id": "bd9ca23526"
-},
-{
 "title": "Artists’ Alliance",
-"start": "2026-12-01T09:00",
+"start": "2026-12-02T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -236,7 +218,7 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-01",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-02",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
@@ -244,174 +226,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-01T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-01",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-01T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-01",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-01T17:30",
-"end": "2026-12-01T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "2a090d8d8a"
-},
-{
-"title": "Acadiana Talent presnts Storytellers Open Mic Night hosted by Jason Harrington",
-"start": "2026-12-01T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎤 STORYTELLER’S OPEN MIC NIGHT 🎶\n\nJoin us Tuesday, December 1st at Blue Moon Saloon for a night of original songs, great stories, and good vibes!\n\nPresented by Acadiana Talent , hosted by Jason Harrington , featuring special guest Heather Re! 🔥\n\nWhether you're ready to share your songs with the crowd or just want to kick back and enjoy some live music, there's a place for you here!\n\n🎸 SIGN-UP: 6:00 PM\n🎶 MUSIC STARTS: 6:30 PM\n🍻 BAR OPENS EARLY: 5:00 PM\n🥃 HAPPY HOUR: 5–8 PM\n🎟️ COVER: Just $5!\n\nBring your guitar, bring your friends, share your stories, and come be part of the music. Or grab a drink, find a seat, and vibe with us!",
-"url": "https://events.timely.fun/kw4jncf1/event/78486934/20261201180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/AT%2012-1%20Instagram%20Post%2045_xzut.png",
-"source": "Blue Moon Saloon",
-"id": "1139f5bade"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-01T18:00",
-"end": "2026-12-01T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Tuesday from 6:00–7:00 PM for Cardio Tennis, a complimentary group tennis clinic designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to spend your Tuesday evening.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club at River Ranch tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ecta3ui",
-"image": "https://cdn.happeningnext.com/events8/banners/690bc8786a42ad937ff50f4bc2a006c128c5f86741d183228863c5aee3b892fd-rimg-w960-h540-dcd8c8b8-gmir?v=1795601994",
-"source": "Happening Next (fitness)",
-"id": "b9d7aaa58a"
-},
-{
-"title": "Ragin' Roots Traditional Music Ensemble Showcase",
-"start": "2026-12-01T18:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Warehouse 535",
-"address": "535 Garfield St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Ragin Roots: Traditional Music Ensemble Showcase & Christmas Party\nJoin us for an evening of hot tunes, hot gumbo and a whole lotta dancing as we celebrate the end of the Fall semester. Featuring our Cajun, Zydeco, Honky Tonk and R&B ensembles\nCome and support our talented students and all their hard work and get a taste of what makes the traditional music program at the University of Louisiana at Lafayette so special.\nFree Entry!\nDec 1st\nDoors 6:30pm",
-"url": "https://happeningnext.com/event/ragin-roots-traditional-music-ensemble-showcase-eid3a0eae2i3l",
-"image": "https://cdn.happeningnext.com/events5/banners/d8f3a4e847015d653437f95d98b7f86c3b329d2c38b21e1af9d29201609cd2f4-rimg-w1200-h1500-dcf8f8f8-gmir?v=1794309599",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (performances)"
-],
-"hot": true,
-"id": "5200ed3a37"
-},
-{
-"title": "Chorale Acadienne Presents: Christmas by Candlelight",
-"start": "2026-12-01T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "St. Mary Mother of the Church",
-"address": "419 Doucet Road, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join Chorale Acadienne for Christmas by Candlelight, two beautiful evenings of music and merriment at St. Mary Catholic Church in Lafayette, Louisiana 419 Doucet Rd, Lafayette, LA 70503. The concerts will feature selections from Handel's Messiah, classic carols for all to sing, and other festive arrangements for choir and orchestra. And as always, Chorale Acadienne will conclude the night with a candlelit finale. Tickets are available in advance at choraleacadienne.com/tickets or by calling 337-349-5342. Tickets will also be available at the door. General Admission: $25 Seniors (65+): $20 Students: $10",
-"url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-11-17-at-09-28-01-Chorale-Acadienne---Lafayette-LA_B8428DFF-02A8-B3A3-8D8739C948086D7D_b842c878-f025-4066-10064fc6b4a06f02.png",
-"source": "Lafayette Travel",
-"id": "1c9cb6c3c5"
-},
-{
-"title": "Fall Concert: \"This Place\"",
-"start": "2026-12-01T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "ULL Angelle Hall Doucet-Gilfrey Auditorium",
-"address": "601 E Saint Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join our three choirs as we celebrate the ideas of home and belonging in our fall concert entitled \"This Place.\" This concert shares the title of the Imperial College Chamber Choir's latest album, released this summer. Looking forward to our collaboration with them in June 2027!",
-"url": "https://happeningnext.com/event/fall-concert-andquotthis-placeandquot-eid3a0eboneuv",
-"image": "https://cdn.happeningnext.com/events7/banners/ebf096adb507dd3f827e29adc7cb08c25bd8131d3f6b99bd51abd0dbaecf85bb-rimg-w1138-h1106-dc181808-gmir?v=1795072651",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)"
-],
-"id": "345b9e370d"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -434,6 +248,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "01dcbe1604"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-02T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-02T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Acadiana Myco | Growing Gourmet Mushrooms Together 🍄",
@@ -1157,6 +1016,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "3500db7739"
 },
 {
@@ -2060,7 +1920,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5"
+"id": "ac7306e0d5",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -2118,7 +1979,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074"
+"id": "925c27b074",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -2195,7 +2057,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324"
+"id": "4f89739324",
+"alsoOn": []
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2385,7 +2248,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2613,7 +2477,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -3087,7 +2952,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4682,7 +4548,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -6760,6 +6627,87 @@
 "Happening Next (dance)"
 ],
 "id": "92e8fce263"
+},
+{
+"title": "LA Moves Dance Festival 2027",
+"start": "2027-01-30T08:00",
+"end": "2027-01-30T18:00",
+"allDay": false,
+"ongoing": false,
+"venue": "McLaurin Hall",
+"address": "140 Boucher Drive, Lafayette",
+"price": "$16",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "A high-energy celebration bringing together Louisiana’s dancers and dance educators for an unforgettable weekend of movement and connection!\nAbout this Event\nA high-energy celebration bringing together Louisiana’s dancers and dance educators for an unforgettable day of movement and connection! Featuring masterclasses in Hip-Hop, Contemporary, and Ballet, students will train in age-based blocks — with senior dancers earning the chance for on-the-spot scholarships from top Summer programs and the UL Lafayette Dance Program.",
+"url": "https://happeningnext.com/event/la-moves-dance-festival-2027-eid1ef0l8lm14hr",
+"image": "https://cdn.happeningnext.com/events7/banners/f0605cf7863ce3d5a0dc1aeb5baa94abac63e40b8b69ccc7a649884676d61063-rimg-w900-h900-dc080818-gmir.jpg?v=1794549675",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (dance)",
+"Happening Next (festivals)"
+],
+"id": "2731bbc022"
+},
+{
+"title": "The Essentials of Tai Chi",
+"start": "2027-01-30T08:00",
+"end": "2027-01-30T09:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
+"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-01-30-08-00",
+"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
+"source": "Cité des Arts",
+"id": "7ea593f19e"
+},
+{
+"title": "Krewe of Carnivale en Rio Parade",
+"start": "2027-01-30T18:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 6:30 p.m. RioLafayette.com.",
+"url": "https://www.lafayettetravel.com/event/krewe-of-carnivale-en-rio-parade/46539/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-3_4679CAC6-9DEB-841C-DA9AF1B2F5E0394B_467a5128-f552-b4bb-b8e96a554c1a108d.png",
+"source": "Lafayette Travel",
+"id": "6217d8e03a"
+},
+{
+"title": "Courir de Mardi Gras - Old-Fashion Run",
+"start": "2027-01-31T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Vermilionville Living History Museum & Folklife Park",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"wellness"
+],
+"desc": "Come out to Vermilionville, the cultural arm of Bayou Vermilion District, to experience a traditional Mardi Gras run Sunday, February 23, 2025. The whole family can participate in this interactive event where the Basile Mardi Gras Association shares in the medieval tradition of the Courir de Mardi Gras. Disguised revelers, led by Le Capitaine and singing La Chanson de Mardi Gras will make their way through the historic village begging for the ingredients to make a gumbo. The event will begin at 10 a.m. with a screening of Pat Mire’s iconic Mardi Gras documentary, “Dance for a Chicken,” which reveals the secrets and history of the rural Mardi Gras run or Courir. At 11 AM, musician Kevin Rees will demonstrate the use of the “Chanson de Mardi Gras,” with the attendees. At 11:30 AM, the Basile Mardi Gras Association will begin the run through the historic village and will end with the famous chicken chase for children. After the run, grab a delicious lunch at Vermilionville’s restaurant, La Cuisine de Maman, then join us in the dancehall for live music from the Pine Leaf Boys, 1 PM – 4 PM. There will be king cake tasting and a Capuchon (traditional pointy hat) craft for the kids as well! This is one historic event you will not want to miss. Mark your calendars and come pass a good time with us at Vermilionville this Mardi Gras season",
+"url": "https://www.lafayettetravel.com/event/courir-de-mardi-gras-old-fashion-run/46545/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-6_46824A13-0151-AF6F-8E5002EE52635F3A_468283d3-fdc6-e34a-100481463231ac34.png",
+"source": "Lafayette Travel",
+"id": "c376edd153"
 }
 ]
 }

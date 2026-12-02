@@ -21,19 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd9ca23526@bontemps
+UID:7ea593f19e@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261201T080000
-DTEND;TZID=America/Chicago:20261201T100000
-SUMMARY:BISSELL Free Pet Adoptions at LASCC
-LOCATION:
-DESCRIPTION:https://events.lafayettela.gov/default/detail/2026-12-01-0800-B
- ISSELL-Free-Pet-Adoptions-at-LASCC
-URL:https://events.lafayettela.gov/default/detail/2026-12-01-0800-BISSELL-F
- ree-Pet-Adoptions-at-LASCC
+DTSTART;TZID=America/Chicago:20270130T080000
+DTEND;TZID=America/Chicago:20270130T090000
+SUMMARY:The Essentials of Tai Chi
+LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
+DESCRIPTION:Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.\
+ n\nhttps://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-01-30
+ -08-00
+URL:https://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-01-30
+ -08-00
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BISSELL Free Pet Adoptions at LASCC
+DESCRIPTION:The Essentials of Tai Chi
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

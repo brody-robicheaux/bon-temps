@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c376edd153@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Courir de Mardi Gras - Old-Fashion Run
+LOCATION:Vermilionville Living History Museum & Folklife Park\, 300 Fisher 
+ Rd\, Lafayette
+DESCRIPTION:Come out to Vermilionville\, the cultural arm of Bayou Vermilio
+ n District\, to experience a traditional Mardi Gras run Sunday\, February 
+ 23\, 2025. The whole family can participate in this interactive event wher
+ e the Basile Mardi Gras Association shares in the medieval tradition of th
+ e Courir de Mardi Gras. Disguised revelers\, led by Le Capitaine and singi
+ ng La Chanson de Mardi Gras will make their way through the historic villa
+ ge begging for the ingredients to make a gumbo. The event will begin at 10
+  a.m. with a screening of Pat Mire’s iconic Mardi Gras documentary\, “
+ Dance for a Chicken\,” which reveals the secrets and history of the rura
+ l Mardi Gras run or Courir. At 11 AM\, musician Kevin Rees will demonstrat
+ e the use of the “Chanson de Mardi Gras\,” with the attendees. At 11:3
+ 0 AM\, the Basile Mardi Gras Association will begin the run through the hi
+ storic village and will end with the famous chicken chase for children. Af
+ ter the run\, grab a delicious lunch at Vermilionville’s restaurant\, La
+  Cuisine de Maman\, then join us in the dancehall for live music from the 
+ Pine Leaf Boys\, 1 PM – 4 PM. There will be king cake tasting and a Capu
+ chon (traditional pointy hat) craft for the kids as well! This is one hist
+ oric event you will not want to miss. Mark your calendars and come pass a 
+ good time with us at Vermilionville this Mardi Gras season\n\nhttps://www.
+ lafayettetravel.com/event/courir-de-mardi-gras-old-fashion-run/46545/
+URL:https://www.lafayettetravel.com/event/courir-de-mardi-gras-old-fashion-
+ run/46545/
+END:VEVENT
+END:VCALENDAR

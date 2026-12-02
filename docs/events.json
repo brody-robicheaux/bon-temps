@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T08:34:09Z",
+"updated": "2026-12-02T12:19:00Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 54
+"count": 56
 },
 {
 "name": "Happening Next (theatre)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 18
+"count": 20
 },
 {
 "name": "Cité des Arts",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48028 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -155,8 +154,9 @@
 },
 {
 "name": "Wonderland Performing Arts",
-"ok": true,
-"count": 0
+"ok": false,
+"count": 0,
+"note": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
 },
 {
 "name": "Bon Temps",
@@ -1516,6 +1516,7 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (art)",
+"Happening Next (festivals)",
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
@@ -1920,8 +1921,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1979,8 +1979,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2057,8 +2056,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2248,8 +2246,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2477,8 +2474,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2869,6 +2865,7 @@
 "image": "https://cdn.happeningnext.com/events4/banners/ee48980d1d8f3e1ea6f2cf7df5b9dc4afe12a6bd12d24112f8c831831518972a-rimg-w960-h663-dcf8f8f8-gmir?v=1796088636",
 "source": "Happening Next (performances)",
 "alsoOn": [
+"Happening Next (festivals)",
 "Happening Next (music)"
 ],
 "id": "cd076f8365"
@@ -2952,8 +2949,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4548,8 +4544,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -5506,8 +5501,9 @@
 "desc": "Petroleum Club of Lafayette is hosting this Candlelight: 90s Hip-Hop on Strings in Lafayette! Get your concert tickets today!",
 "url": "https://happeningnext.com/event/candlelight-90s-hip-hop-on-strings-eid3a0ee1k1uq",
 "image": "https://cdn.happeningnext.com/events4/banners/7ba710b44dda4c46e5edfa33b0ac9c75e9b088e3a0b52cec0536f0aee162a027-rimg-w768-h768-dc080808-gmir?v=1796123129",
-"source": "Happening Next (concerts)",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (concerts)",
 "Happening Next (dance)",
 "Happening Next (music)"
 ],

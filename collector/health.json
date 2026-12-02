@@ -24,7 +24,7 @@
   "usual": 14
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 54
+  "usual": 56
  },
  "Happening Next (theatre)": {
   "usual": 13
@@ -60,7 +60,7 @@
   "usual": 19
  },
  "Happening Next (festivals)": {
-  "usual": 18
+  "usual": 20
  },
  "Cité des Arts": {
   "usual": 14
@@ -75,9 +75,7 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 7,
-  "since": "2026-12-02T08:34:08+00:00",
-  "why": "RuntimeError: no event links on the events page (48028 bytes) (showing last good results)"
+  "usual": 7
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2
@@ -88,7 +86,10 @@
  "Blue Moon Saloon": {
   "usual": 21
  },
- "Wonderland Performing Arts": {},
+ "Wonderland Performing Arts": {
+  "since": "2026-12-02T12:19:00+00:00",
+  "why": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
  "Bon Temps": {
   "usual": 22
  }

@@ -66,7 +66,7 @@
   "usual": 14
  },
  "Lafayette city government": {
-  "usual": 1
+  "usual": 2
  },
  "Ragin' Cajuns home games": {
   "usual": 15
@@ -86,10 +86,7 @@
  "Blue Moon Saloon": {
   "usual": 21
  },
- "Wonderland Performing Arts": {
-  "since": "2026-12-02T12:19:00+00:00",
-  "why": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
- },
+ "Wonderland Performing Arts": {},
  "Bon Temps": {
   "usual": 22
  }

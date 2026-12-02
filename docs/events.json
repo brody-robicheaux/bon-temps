@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T14:33:25Z",
+"updated": "2026-12-02T18:01:12Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 84
+"count": 85
 },
 {
 "name": "Happening Next (art)",
@@ -243,9 +243,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-02",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "01dcbe1604"
 },
 {
@@ -545,6 +542,25 @@
 "id": "c5c5dccc77"
 },
 {
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-03T09:00",
+"end": "2026-12-03T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "f15f202042"
+},
+{
 "title": "Christmas Market",
 "start": "2026-12-03T16:00",
 "end": "2026-12-03T20:00",
@@ -799,7 +815,6 @@
 "url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
 "image": "",
 "source": "Lafayette city government",
-"hot": true,
 "id": "fcf225c2e0"
 },
 {
@@ -1272,6 +1287,7 @@
 "Happening Next (art)",
 "Happening Next (exhibitions)"
 ],
+"hot": true,
 "id": "e187bd1c8a"
 },
 {
@@ -1676,9 +1692,9 @@
 {
 "title": "Domingão Braziliana ft. DJ RV",
 "start": "2026-12-06T00:00",
-"end": null,
+"end": "2026-12-13T00:00",
 "allDay": true,
-"ongoing": false,
+"ongoing": true,
 "venue": "425 Jefferson Street, Lafayette",
 "address": "",
 "price": "",
@@ -1690,7 +1706,7 @@
 "url": "https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-eid3a0ed4r94s",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80YmY3OGZiNTg1NDU5NTUwODFlMTU3MzE4NjI2ODY3YzkxOGU4ZTE1MTU4NDI3OGU3OTI2YWJlMTdlN2IyMzgyLXJpbWctdzEyMDAtaDYyOC1kYzM4MjgyOC1nbWlyP3Y9MTc5NTY5MTUyOA.avif",
 "source": "Happening Next (music)",
-"id": "4cde17d265"
+"id": "eb9b66f85b"
 },
 {
 "title": "The Real Story of Christmas // A Broadway Style Musical",
@@ -1916,7 +1932,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -1974,7 +1990,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2051,7 +2067,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2241,7 +2257,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2469,7 +2485,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -2944,7 +2960,7 @@
 "cats": [
 "sports"
 ],
-"desc": "2026 USA Boxing National Championships & Professional Pathway Tournament CAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nFinals will take place on Saturday, December 12, 2026",
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
@@ -6227,7 +6243,10 @@
 "desc": "Celebrate the enduring legacy of Jo-El Sonnier, one of Louisiana’s most beloved musical ambassadors. With his unmistakable accordion sound, soulful voice, and signature blend of Cajun tradition and country roots, Sonnier carried the spirit of Acadiana to audiences around the world. This special concert honors his extraordinary musical journey and celebrates the release of his posthumous album, When I Go Away. A fitting tribute to a Louisiana legend whose music transcends generations and whose legacy will forever be woven into the fabric of South Louisiana. Presented by",
 "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/2027-Performance-Website-Images_Jo-El.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "e8af0eb07e"
 },
 {

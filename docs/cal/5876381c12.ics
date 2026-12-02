@@ -27,12 +27,11 @@ DTSTART;TZID=America/Chicago:20261211T113000
 DTEND;TZID=America/Chicago:20261211T133000
 SUMMARY:USA Boxing National Championships
 LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
-DESCRIPTION:2026 USA Boxing National Championships & Professional Pathway T
- ournament CAJUNDOME\nPublic Admission Daily December 7-12\, 2026\, Startin
- g at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10
-  AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office O
- pens at 10 AM)\nFinals will take place on Saturday\, December 12\, 2026\n
- \nhttps://www.cajundome.com/events/detail/usa-boxing-2026
+DESCRIPTION:USA Boxing National Championships & Professional Pathway Tourna
+ ment\nCAJUNDOME\nPublic Admission Daily December 7-12\, 2026\, Starting at
+  10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)
+ \nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens
+  at 10 AM)\n\nhttps://www.cajundome.com/events/detail/usa-boxing-2026
 URL:https://www.cajundome.com/events/detail/usa-boxing-2026
 BEGIN:VALARM
 ACTION:DISPLAY

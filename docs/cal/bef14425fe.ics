@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bef14425fe@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270122T081500
+DTEND;TZID=America/Chicago:20270122T131500
+SUMMARY:Grow With Us: Region 4 Louisiana Association of Future Educators Co
+ nference
+LOCATION:UL Lafayette Student Union\, 620 McKinley Street\, Lafayette
+DESCRIPTION:Attend the 2027 Region 4 Future Educators conference at UL Lafa
+ yette for a fun day of learning\, networking\, and growing!\nAbout this Ev
+ ent\nGrow With Us\nCalling all future educators in Region 4! Join us at th
+ e UL Lafayette Student Union for a day made for middle school\, high schoo
+ l\, and college students who are exploring a career in education.\nUnder t
+ his year’s theme\, Grow With Us \, you will spend the day hearing powerf
+ ul stories from educators\, reflecting on your consideration of the profes
+ sion\, building connections with others in region 4\, and planting the see
+ ds for your future in education.\nWhether you are just beginning to wonder
+  if teaching is your calling\, or you are already firmly rooted in your de
+ cision to become an educator\, this event offers something for everyone. T
+ hroughout the day\, you will have the opportunity to explore your potentia
+ l through reflection\, discussion\, and a guided art experience. You can a
+ lso join a UL Lafayette campus tour\, learn about the 2027 Louisiana State
+  Conference and Educators Rising National Competitions\, and participate i
+ n interactive group activities designed to help you branch out and have fu
+ n!\nRegistration is $15 and it covers all conference materials\, conferenc
+ e event swag\, and lunch at the Cypress Lake Dining Room.\nhttps://www.joi
+ nlafe.org/\n\nhttps://happeningnext.com/event/grow-with-us-region-4-louisi
+ ana-association-of-future-educators-conference-eid1ef0l9602oor
+URL:https://happeningnext.com/event/grow-with-us-region-4-louisiana-associa
+ tion-of-future-educators-conference-eid1ef0l9602oor
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grow With Us: Region 4 Louisiana Association of Future Educator
+ s Conference
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

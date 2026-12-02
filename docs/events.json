@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T02:17:58Z",
+"updated": "2026-12-02T04:31:39Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,12 +74,12 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 83
+"count": 84
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 41
+"count": 47
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -367,7 +367,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "hot": true,
@@ -410,8 +409,7 @@
 "image": "https://cdn.happeningnext.com/events7/banners/ebf096adb507dd3f827e29adc7cb08c25bd8131d3f6b99bd51abd0dbaecf85bb-rimg-w1138-h1106-dc181808-gmir?v=1795072651",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
+"Happening Next (concerts)"
 ],
 "id": "345b9e370d"
 },
@@ -1412,6 +1410,7 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (exhibitions)"
 ],
 "id": "e187bd1c8a"
@@ -1453,7 +1452,8 @@
 "image": "https://cdn.happeningnext.com/events1/banners/907de6f39f27958029314646e027736942a81a5ee7e6f99be247a841eb5907ea-rimg-w960-h465-dcc8e8f8-gmir?v=1796052834",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (concerts)"
+"Happening Next (concerts)",
+"Happening Next (music)"
 ],
 "id": "7de6e9e4d0"
 },
@@ -1540,7 +1540,10 @@
 "desc": "🎄✨ EXPERIENCE THE PORTAL THIS CHRISTMAS! ✨\nThe SpeakEasy Gallery will be open Saturday, December 5th, from 5–8 PM for our Black Light Experience! 🖤\nWith over 50 local artists featured in the gallery, you’re sure to find something special for everyone on your Christmas list. Skip the ordinary gifts and shop local, support local artists, and give something truly unique this holiday season!\nCome explore, shop, and experience the magic of the portal! 🎨🎁\n📍 The SpeakEasy Gallery\n409 Lee Ave., Downtown Lafayette\n🕔 December 5th | 5–8 PM",
 "url": "https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-experience-eid3a0ee1k2hd",
 "image": "https://cdn.happeningnext.com/events5/banners/23dd0d4ef828928f0015ff0a62886f9200061f4c1e7066dd8adea8afac0ff2a1-rimg-w850-h315-dcf8f8f8-gmir?v=1796123131",
-"source": "Happening Next (exhibitions)",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (exhibitions)"
+],
 "id": "3969850972"
 },
 {
@@ -1652,6 +1655,7 @@
 "image": "https://cdn.happeningnext.com/events8/banners/5e81c5f072b4309564bcd1ee5cb111ebb25a899c1ef7ae7b78bae938b34e5897-rimg-w1200-h628-dc382828-gmir?v=1796088642",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
@@ -2255,6 +2259,9 @@
 "url": "https://acadianacenterforthearts.org/events/artist-round-up-dioramas/?occurrence=2026-12-09",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Happening Next (art)"
+],
 "id": "fd5875d152"
 },
 {
@@ -2996,6 +3003,9 @@
 "url": "https://happeningnext.com/event/old-time-holiday-traditions-family-day-eid3a0edwxp1u",
 "image": "https://cdn.happeningnext.com/events4/banners/ee48980d1d8f3e1ea6f2cf7df5b9dc4afe12a6bd12d24112f8c831831518972a-rimg-w960-h663-dcf8f8f8-gmir?v=1796088636",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "cd076f8365"
 },
 {
@@ -3150,6 +3160,7 @@
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
 "Acadiana Center for the Arts (all events)",
+"Happening Next (art)",
 "Happening Next (exhibitions)",
 "Happening Next (performances)",
 "Happening Next (theatre)"
@@ -3534,27 +3545,6 @@
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "9141c8ae71"
-},
-{
-"title": "A Christmas Cantata",
-"start": "2026-12-13T15:00",
-"end": "2026-12-13T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Trinity Christian Methodist Episcopal Church",
-"address": "604 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family",
-"community"
-],
-"desc": "To celebrate the holidays the Acadiana Ecumenical choir of the Gospel Music Workshop of America will present music by the late great Glen Burleigh’s Christmas Cantata. Free to the public and family friendly event.",
-"url": "https://happeningnext.com/event/a-christmas-cantata-eid3a0e7lfwgf",
-"image": "https://cdn.happeningnext.com/events1/banners/57ca94334a7c8173143888f6fc35674ce0bd5939e93c403a35f78956b50106fa-rimg-w1103-h1470-dce8e8e8-gmir?v=1792789451",
-"source": "Happening Next (music)",
-"id": "7d98a7febf"
 },
 {
 "title": "Sounds of the Season",
@@ -6377,6 +6367,27 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/2027-Performance-Website-Images_Jo-El.jpg",
 "source": "Acadiana Center for the Arts (all events)",
 "id": "e8af0eb07e"
+},
+{
+"title": "Grow With Us: Region 4 Louisiana Association of Future Educators Conference",
+"start": "2027-01-22T08:15",
+"end": "2027-01-22T13:15",
+"allDay": false,
+"ongoing": false,
+"venue": "UL Lafayette Student Union",
+"address": "620 McKinley Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"food",
+"arts",
+"community"
+],
+"desc": "Attend the 2027 Region 4 Future Educators conference at UL Lafayette for a fun day of learning, networking, and growing!\nAbout this Event\nGrow With Us\nCalling all future educators in Region 4! Join us at the UL Lafayette Student Union for a day made for middle school, high school, and college students who are exploring a career in education.\nUnder this year’s theme, Grow With Us , you will spend the day hearing powerful stories from educators, reflecting on your consideration of the profession, building connections with others in region 4, and planting the seeds for your future in education.\nWhether you are just beginning to wonder if teaching is your calling, or you are already firmly rooted in your decision to become an educator, this event offers something for everyone. Throughout the day, you will have the opportunity to explore your potential through reflection, discussion, and a guided art experience. You can also join a UL Lafayette campus tour, learn about the 2027 Louisiana State Conference and Educators Rising National Competitions, and participate in interactive group activities designed to help you branch out and have fun!\nRegistration is $15 and it covers all conference materials, conference event swag, and lunch at the Cypress Lake Dining Room.\nhttps://www.joinlafe.org/",
+"url": "https://happeningnext.com/event/grow-with-us-region-4-louisiana-association-of-future-educators-conference-eid1ef0l9602oor",
+"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Grow+With+Us%3A+Region+4+Louisiana+Association+of+Future+Educators+Conference&date=Fri%2C+22+Jan%2C+2027+at+08%3A15+am&bg=1",
+"source": "Happening Next (art)",
+"id": "bef14425fe"
 },
 {
 "title": "🎾 Cardio Tennis 🎾",

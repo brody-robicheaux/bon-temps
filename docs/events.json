@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T22:04:29Z",
+"updated": "2026-12-03T23:56:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -242,27 +242,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-03T09:00",
-"end": "2026-12-03T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "f15f202042"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -284,7 +264,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -437,7 +416,6 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "de12670ac4"
 },
 {
@@ -495,7 +473,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-04",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "b4f84cdace"
 },
 {
@@ -583,7 +564,6 @@
 "url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
 "image": "",
 "source": "Lafayette city government",
-"hot": true,
 "id": "fcf225c2e0"
 },
 {
@@ -823,7 +803,6 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "3500db7739"
 },
 {

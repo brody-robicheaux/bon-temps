@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T14:22:17Z",
+"updated": "2026-12-03T18:07:26Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -14,7 +14,7 @@
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "Moncus Park",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 60
+"count": 64
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 58
+"count": 63
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 34
+"count": 35
 },
 {
 "name": "Happening Next (music)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 7
+"count": 9
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 17
+"count": 18
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 19
+"count": 18
 },
 {
 "name": "Happening Next (festivals)",
@@ -134,8 +134,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 7
+"ok": false,
+"count": 7,
+"note": "RuntimeError: no event links on the events page (48036 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -262,9 +263,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "f15f202042"
 },
 {
@@ -483,6 +481,25 @@
 "id": "889ed41989"
 },
 {
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-04T09:00",
+"end": "2026-12-04T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-04",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "b4f84cdace"
+},
+{
 "title": "The Real Story of Christmas",
 "start": "2026-12-04T10:00",
 "end": "2026-12-06T10:00",
@@ -567,6 +584,7 @@
 "url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
 "image": "",
 "source": "Lafayette city government",
+"hot": true,
 "id": "fcf225c2e0"
 },
 {
@@ -1749,7 +1767,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5"
+"id": "ac7306e0d5",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -1807,7 +1826,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074"
+"id": "925c27b074",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -1884,7 +1904,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324"
+"id": "4f89739324",
+"alsoOn": []
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2074,7 +2095,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2302,7 +2324,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2528,9 +2551,10 @@
 "desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
 "url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
 "image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
-"source": "Happening Next (music)",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Blue Moon Saloon"
+"Blue Moon Saloon",
+"Happening Next (music)"
 ],
 "id": "385ed7fe1a"
 },
@@ -2781,7 +2805,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -2957,9 +2982,10 @@
 "desc": "🎄🌙 IT’S THE MOST WONDERFUL NIGHT OF THE YEAR! 🌙🎄\nANNUAL CHRISTMAS HOOT NIGHT AT THE BLUE MOON SALOON!\nGrab your Christmas spirit and join us for our annual Christmas Hoot Night! ❤️🎶\n🎅 Depart from the Moon at 6 PM and hit the streets for some Christmas caroling during Art Walk!\n🎤 Then, come back to the Blue Moon, pick your favorite Christmas carol, and take the stage with our very own Blue Moon Christmas Band featuring:\n✨ Dave Trainer\n✨ Lee Tedrow\n✨ Danny Devillier\n☕ Hot toddies, candy canes, Christmas cheer, and plenty of holiday singing!\nWhether you're ready to belt out your favorite carol or just soak up the holiday magic, there's a place for you at the Moon.",
 "url": "https://happeningnext.com/event/christmas-holiday-hoot-night-eid3a0eeciw04",
 "image": "https://cdn.happeningnext.com/events2/banners/cc2974d5902e9174d68a75bd5d531d2ef817d936f41816ef9830642e64e6e96a-rimg-w960-h960-dc083848-gmir?v=1796277072",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
-"Blue Moon Saloon"
+"Blue Moon Saloon",
+"Happening Next (music)"
 ],
 "id": "07dfc1b5cd"
 },
@@ -3450,6 +3476,25 @@
 "id": "ab69c62384"
 },
 {
+"title": "Iberia Jazz Band Noel Acadian",
+"start": "2026-12-14T18:30",
+"end": "2026-12-14T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadian Village",
+"address": "303 New Hope Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Iberia Jazz Band performs at Acadian Village Noel Acadian from 6:30pm to 8pm. Come out for the Christmas festivities and support LARC",
+"url": "https://happeningnext.com/event/iberia-jazz-band-noel-acadian-eid3a0eedetb4",
+"image": "https://cdn.happeningnext.com/events9/banners/456499e5acc48a9d827391a748159812889b897111babc3c3f1d32d81a225a5f-rimg-w1200-h564-dc080808-gmir?v=1796290838",
+"source": "Happening Next (performances)",
+"id": "747705d75b"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-15T17:30",
 "end": "2026-12-15T21:00",
@@ -3667,6 +3712,44 @@
 "id": "354f53a5cc"
 },
 {
+"title": "Book Launch, Sketches of Soul and Sanctuary with Jim Firmin",
+"start": "2026-12-17T16:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Roy House (UL Center for Louisiana Studies)",
+"address": "1204 Johnston St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Join the Center for Louisiana Studies and the University of Louisiana, Lafayette College of the Arts for a book launch celebrating the release of Jim Firmin's Sketches of Soul and Sanctuary: Fifty Years of Drawings and Reflections at Christmastime. The event begins at 4 p.m., during the Center for Louisiana Studies' Holiday Open House on December 17th at the Roy House.\nJim Firmin is an architect, storyteller, and lifelong resident of south Louisiana. His new book showcases the quiet beauty of family homes, historic churches, and faraway gateways through a cherished annual tradition: hand-drawn pen-and-ink Christmas cards.\nIn Sketches of Soul and Sanctuary, Firmin compiles this lifetime of art alongside deeply personal writings. Each story connects a sketched structure to a holiday memory, honoring the people who shape our lives, from the elderly family members and friends who gave us guidance to the shy, “Unasking Child” and disadvantaged youth who need our quiet advocacy.\nFounder and still working at Firmin Architects, a foster parent, father, grandfather, great-grandfather, and a champion for children’s education from Morgan City to rural China, Firmin infuses this collection with the same spirit of sanctuary that has defined his sixty-year career and large, five-generation family.",
+"url": "https://happeningnext.com/event/book-launch-sketches-of-soul-and-sanctuary-with-jim-firmin-eid3a0eedetpt",
+"image": "https://cdn.happeningnext.com/events4/banners/c9b830922f4a1861be0c5b98d4c023569daad0f01f0158029773ed42573af027-rimg-w1200-h1500-dcf8f8f8-gmir?v=1796290839",
+"source": "Happening Next (exhibitions)",
+"id": "67df6d1d1f"
+},
+{
+"title": "Star Trek 2-Headed Giant Commander",
+"start": "2026-12-17T17:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "120 Curran Ln, Ste I, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Free to enter. Hand out and play commander to earn a promo.",
+"url": "https://happeningnext.com/event/star-trek-2-headed-giant-commander-eid3a0eedeu0p",
+"image": "https://cdn.happeningnext.com/events5/banners/9f3c062b407410d3fc1dba4d36df810730da80d1e28acf049d9bf8ecd007ce81-rimg-w1200-h675-dc282828-gmir?v=1796290840",
+"source": "Happening Next (exhibitions)",
+"id": "af0acc8071"
+},
+{
 "title": "Movies at Main",
 "start": "2026-12-17T17:30",
 "end": "2026-12-17T19:30",
@@ -3814,25 +3897,6 @@
 "id": "3ae3966772"
 },
 {
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-18T08:30",
-"end": "2026-12-18T09:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0atj6",
-"image": "https://cdn.happeningnext.com/events9/banners/ef1d17b06750e77215e40b9d4b096ecacf48b8b13e7c9309862a84b706ae7367-rimg-w960-h540-dcd8c8b8-gmir?v=1796107228",
-"source": "Happening Next (fitness)",
-"id": "d782343bdb"
-},
-{
 "title": "Noël Acadien au Village",
 "start": "2026-12-18T17:30",
 "end": "2026-12-18T21:00",
@@ -3928,6 +3992,25 @@
 ],
 "hot": true,
 "id": "a9cba6446a"
+},
+{
+"title": "Ballet de Noël Acadien",
+"start": "2026-12-18T18:30",
+"end": "2026-12-19T20:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"theater"
+],
+"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "f72725da5f"
 },
 {
 "title": "Luke Null (Saturday Night Live!)",
@@ -4361,23 +4444,26 @@
 "id": "fb843dfd83"
 },
 {
-"title": "Michael Scott Bourdeaux's 5th annual Holiday Honky Tonk",
+"title": "Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special",
 "start": "2026-12-19T20:00",
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "music"
 ],
-"desc": "🎄🤠 THE 5TH ANNUAL HOLIDAY HONKY TONK! 🤠🎄\n\nIt's becoming a Blue Moon holiday tradition! Join us Saturday, December 19th for Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special featuring the Michael Scott Boudreaux Band (MSB) and a whole crew of special guests!\n\nWe're bringing the honky-tonk spirit, holiday cheer, and some serious musical talent together for one unforgettable night!\n\n🌟 FEATURING SPECIAL GUESTS:\n🎸 Joe Bryson\n🎸 Konner James\n🎸 Jared Crenshaw\n🎸 Gage Myers\n🎸 Gray Walker\n🎸 Jacky Lynx\n\n📅 Saturday, December 19th\n🎶 SHOWTIME: 8 PM\n🎟️ COVER: $15\n\nFive years strong and still making it a holiday tradition! Round up your friends, put on your dancing boots, and come celebrate the season the honky-tonk way!\n\nMerry Christmas, y'all! We'll see you under the moon! 🌙🎅",
-"url": "https://events.timely.fun/kw4jncf1/event/78485769/20261219200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/MSB%2012-18_0Dji.png",
-"source": "Blue Moon Saloon",
-"id": "e6f299b9f3"
+"desc": "🎄🤠 THE 5TH ANNUAL HOLIDAY HONKY TONK! 🤠🎄\nIt's becoming a Blue Moon holiday tradition! Join us Saturday, December 19th for Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special featuring the Michael Scott Boudreaux Band (MSB) and a whole crew of special guests!\nWe're bringing the honky-tonk spirit, holiday cheer, and some serious musical talent together for one unforgettable night!\n🌟 FEATURING SPECIAL GUESTS:\n🎸 Joe Bryson\n🎸 Konner James\n🎸 Jared Crenshaw\n🎸 Gage Myers\n🎸 Gray Walker\n🎸 Jacky Lynx\n📅 Saturday, December 19th\n🎶 SHOWTIME: 8 PM\n🎟️ COVER: $15\nFive years strong and still making it a holiday tradition! Round up your friends, put on your dancing boots, and come celebrate the season the honky-tonk way!\nMerry Christmas, y'all! We'll see you under the moon! 🌙🎅",
+"url": "https://happeningnext.com/event/michael-scott-boudreauxs-5th-annual-holiday-honky-tonk-special-eid3a0eederk2",
+"image": "https://cdn.happeningnext.com/events1/banners/9eb4ca2a16c84f6f1641d56afcf3577a232db0e689a94350fe05a61182ad4ab4-rimg-w768-h960-dc681818-gmir?v=1796290830",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Blue Moon Saloon"
+],
+"id": "c5fa56f007"
 },
 {
 "title": "Universal Cheer Association: Louisiana Regional",
@@ -4396,7 +4482,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -5342,6 +5429,25 @@
 "id": "a713981777"
 },
 {
+"title": "Acadian Special",
+"start": "2027-01-03T19:00",
+"end": "2027-01-03T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "The Acadian special. Featuring Burke Riley, Avelin thibodeaux, Madelyn meza, and Robert miller.",
+"url": "https://happeningnext.com/event/acadian-special-eid3a0eedeu3n",
+"image": "https://cdn.happeningnext.com/events7/banners/b4a1a157670e6f99eb0351a234503cd6f46d717a34e220883362b63f4952a49d-rimg-w1078-h641-dc080808-gmir?v=1796290841",
+"source": "Happening Next (performances)",
+"id": "1ff99a5210"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2027-01-05T18:00",
 "end": "2027-01-05T19:00",
@@ -5740,6 +5846,25 @@
 "id": "d6c19e9a12"
 },
 {
+"title": "Trouble Down Teche",
+"start": "2027-01-10T19:00",
+"end": "2027-01-10T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Trouble Down Teche is a straight up Blues and Boogie Dance Band out of Lafayette. The band is made up of four diverse musicians united by their love of The Blues; laying it down strong and bringing it from a deep place. A Trouble Down Teche gig is going to feature Blues from Chicago, The Delta, The West Coast, Kansas City, and The Bayou. Come join us and be ready to tear it up on the dance floor.\nWe are:\nTrey Boudreaux-bass\nDaniel Coolik-guitar\nGrant Dermody-harmonica and vocals\nDanny Devillier-drums",
+"url": "https://happeningnext.com/event/trouble-down-teche-eid3a0eedetvq",
+"image": "https://cdn.happeningnext.com/events6/banners/bec321092dc2f76b7363a7982e58716160f0ece65e16be4eae667bdcfb4bf8b0-rimg-w1200-h675-dcf8f8e8-gmir?v=1796290840",
+"source": "Happening Next (Lafayette live music)",
+"id": "31228cfa8b"
+},
+{
 "title": "The Wiz",
 "start": "2027-01-11T19:30",
 "end": "2027-01-11T21:30",
@@ -5904,6 +6029,25 @@
 "Happening Next (theatre)"
 ],
 "id": "69eb2afaea"
+},
+{
+"title": "the Has Beans",
+"start": "2027-01-14T19:00",
+"end": "2027-01-14T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "The Has Beans perform an eclectic mix of Cajun, Zydeco, Americana, Swamp Blues as well as an ever expanding repertoire of original songs. Unafraid to color outside of the lines, but always keeping that strong South Louisiana groove going. The Has Beans are a band that could only have come out of the fertile musical climate of Lafayette, Louisiana!\nMusicians Danny Kimball (drums), Ward Lormand (accordion), Blake Castille (guitar), Phil Kaelin (guitar), Tommy Bodin (bass), Henry Hample (fiddle) all spent years playing, absorbing and learning from the legends of Cajun, Creole and Zydeco music. Has Beans inspiration and namesake comes from Red Beans and Rice Revue (including original \"Bean\" Danny Kimball), who were one of the early influences of Cajun music to the youth of South Louisiana in the mid 1970’s.\nIn the early 70's dancehalls like Jay’s Lounge, Bon Ton Rouler’ and Hamilton Club became the foundation for a growing appreciation of local music. This is where groups like Red Beans and Rice Revue, Zachary Richard and Michael Doucet's pre - Beausoleil group \"Coteau\" were setting the old dancehalls on fire. The music pouring out of the dances was exciting, very danceable and yes, rebellious; Traditional Cajun tunes and instruments blended with the melodic, improvisational lead guitar influence of the Allman Brothers and GratefulDead. The music blasting out of these old dance halls turned a whole younger generation onto the indigenous music of South Louisiana.",
+"url": "https://happeningnext.com/event/the-has-beans-eid3a0eedetmv",
+"image": "https://cdn.happeningnext.com/events10/banners/f790a34feb1bb8ca9a3e3d15dab98fdb84367f351ae4384c63a3eefe7a20b592-rimg-w1200-h675-dc184878-gmir?v=1796290839",
+"source": "Happening Next (Lafayette live music)",
+"id": "97fd4ef47f"
 },
 {
 "title": "🎾 Cardio Tennis 🎾",
@@ -6602,6 +6746,25 @@
 ],
 "hot": true,
 "id": "7a46104209"
+},
+{
+"title": "Yvette Landry CD Release (Valcour Records)",
+"start": "2027-01-29T20:00",
+"end": "2027-01-29T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Join Yvette Landry at Hideaway on Lee to celebrate the release of Live at Dockside…One Time on Valcour Records.",
+"url": "https://happeningnext.com/event/yvette-landry-cd-release-valcour-records-eid3a0eedetjx",
+"image": "https://cdn.happeningnext.com/events2/banners/420c7504a7b6e4b2468567f8dcc0522e7fd2b7d35271b5e2f95912b265787854-rimg-w1200-h675-dc281808-gmir?v=1796290839",
+"source": "Happening Next (performances)",
+"id": "1ce7092ce8"
 },
 {
 "title": "After Party at Rock N Bowl De Lafayette",

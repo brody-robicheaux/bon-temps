@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:67df6d1d1f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261217T160000
+DTEND;TZID=America/Chicago:20261217T180000
+SUMMARY:Book Launch\, Sketches of Soul and Sanctuary with Jim Firmin
+LOCATION:Roy House (UL Center for Louisiana Studies)\, 1204 Johnston St\, L
+ afayette
+DESCRIPTION:Join the Center for Louisiana Studies and the University of Lou
+ isiana\, Lafayette College of the Arts for a book launch celebrating the r
+ elease of Jim Firmin's Sketches of Soul and Sanctuary: Fifty Years of Draw
+ ings and Reflections at Christmastime. The event begins at 4 p.m.\, during
+  the Center for Louisiana Studies' Holiday Open House on December 17th at 
+ the Roy House.\nJim Firmin is an architect\, storyteller\, and lifelong re
+ sident of south Louisiana. His new book showcases the quiet beauty of fami
+ ly homes\, historic churches\, and faraway gateways through a cherished an
+ nual tradition: hand-drawn pen-and-ink Christmas cards.\nIn Sketches of So
+ ul and Sanctuary\, Firmin compiles this lifetime of art alongside deeply p
+ ersonal writings. Each story connects a sketched structure to a holiday me
+ mory\, honoring the people who shape our lives\, from the elderly family m
+ embers and friends who gave us guidance to the shy\, “Unasking Child” 
+ and disadvantaged youth who need our quiet advocacy.\nFounder and still wo
+ rking at Firmin Architects\, a foster parent\, father\, grandfather\, grea
+ t-grandfather\, and a champion for children’s education from Morgan City
+  to rural China\, Firmin infuses this collection with the same spirit of s
+ anctuary that has defined his sixty-year career and large\, five-generatio
+ n family.\n\nhttps://happeningnext.com/event/book-launch-sketches-of-soul-
+ and-sanctuary-with-jim-firmin-eid3a0eedetpt
+URL:https://happeningnext.com/event/book-launch-sketches-of-soul-and-sanctu
+ ary-with-jim-firmin-eid3a0eedetpt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book Launch\, Sketches of Soul and Sanctuary with Jim Firmin
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

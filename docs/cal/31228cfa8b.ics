@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:31228cfa8b@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270110T190000
+DTEND;TZID=America/Chicago:20270110T210000
+SUMMARY:Trouble Down Teche
+LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
+DESCRIPTION:Trouble Down Teche is a straight up Blues and Boogie Dance Band
+  out of Lafayette. The band is made up of four diverse musicians united by
+  their love of The Blues\; laying it down strong and bringing it from a de
+ ep place. A Trouble Down Teche gig is going to feature Blues from Chicago\
+ , The Delta\, The West Coast\, Kansas City\, and The Bayou. Come join us a
+ nd be ready to tear it up on the dance floor.\nWe are:\nTrey Boudreaux-bas
+ s\nDaniel Coolik-guitar\nGrant Dermody-harmonica and vocals\nDanny Devilli
+ er-drums\n\nhttps://happeningnext.com/event/trouble-down-teche-eid3a0eedet
+ vq
+URL:https://happeningnext.com/event/trouble-down-teche-eid3a0eedetvq
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trouble Down Teche
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

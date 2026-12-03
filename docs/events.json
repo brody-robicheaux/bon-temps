@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T10:50:22Z",
+"updated": "2026-12-03T14:22:17Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 23
+"count": 24
 },
 {
 "name": "Happening Next (health wellness)",
@@ -5135,6 +5135,25 @@
 "Happening Next (music)"
 ],
 "id": "3f4ffb27d8"
+},
+{
+"title": "Topgolf Lafayette - New Year’s Eve 2027",
+"start": "2026-12-31T00:00",
+"end": "2027-01-01T00:00",
+"allDay": true,
+"ongoing": false,
+"venue": "Topgolf Lafayette",
+"address": "301 Meadow Farm Drive, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/topgolf-lafayette-new-year’s-eve-2027-eid1ef0l9vq41ua",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9kNThlMWNiYjljMDFkMDljMjgwNmM5MTkyMDdmYmExZjc1NjU1YTg1ZmVlODY0OGMwYTVmYzM3OGY0NTRlMGUwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTYyNjU5NjY.avif",
+"source": "Happening Next (food & drinks)",
+"id": "7e71608d60"
 },
 {
 "title": "New Year's Noon Carnival and Countdown",

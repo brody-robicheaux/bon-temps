@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T00:02:50Z",
+"updated": "2026-12-03T02:30:11Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,12 +44,12 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 56
+"count": 58
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (performances)",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (dance)",
@@ -89,12 +89,12 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 22
+"count": 23
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 16
+"count": 17
 },
 {
 "name": "Happening Next (fitness)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 20
+"count": 21
 },
 {
 "name": "Cité des Arts",
@@ -272,26 +272,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Acadiana Myco | Growing Gourmet Mushrooms Together 🍄",
-"start": "2026-12-02T16:30",
-"end": "2026-12-02T19:30",
-"allDay": false,
-"ongoing": false,
-"venue": "211-A Guilbeau Rd, Lafayette",
-"address": "211 Guilbeau Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food",
-"family"
-],
-"desc": "🍄 Growing Mushrooms. Growing Community.\nJoin Acadiana Myco for another evening of hands-on mushroom cultivation, education and community!\nAt our last gathering, we welcomed three new members who each inoculated and took home a bag of Oyster mushroom grain spawn.\nThey’ll be bringing their grain bags back, and we’ll demonstrate the next stage of cultivation by transferring fully colonized grain spawn into Master’s Mix, a hardwood and soybean hull substrate.\nWhether you’re an experienced grower, a complete beginner or just curious about the fascinating world of fungi, there’s something for everyone.\n🍄 Hands-on mushroom cultivation\n🍄 Learn about grain spawn and substrate\n🍄 Free beginner mushroom grow kits, one per new growing family\n🍄 Connect with fellow mushroom enthusiasts\nNo experience necessary. Growing is optional, and families are always welcome.\n😋 Coming hungry? There’s also a food truck at the location that a couple of our members have tried and recommend, if it’s open that evening.\n📅 Wednesday, December 2\n⏰ 4:30–7:30 PM\n📍 211-A Guilbeau Rd, Lafayette, LA 70506\nOur gatherings are always FREE and open to the public.\nCome grow with us!\n#AcadianaMyco #GrowingMushrooms #GrowingCommunity #GourmetMushrooms #Acadiana",
-"url": "https://happeningnext.com/event/acadiana-myco-growing-gourmet-mushrooms-together-eid3a0ecta5jx",
-"image": "https://cdn.happeningnext.com/events1/banners/82887a5f37f8dd6ed70df55923ca2601312cdd42721df11d9bd534e9f5610eff-rimg-w1200-h1335-dc080808-gmir?v=1795602007",
-"source": "Happening Next (food & drinks)",
-"id": "1aefd7d08e"
-},
-{
 "title": "Museum Makers: Exploring Cyanotype Through Nature",
 "start": "2026-12-02T17:00",
 "end": "2026-12-02T20:00",
@@ -349,11 +329,7 @@
 "desc": "Go from Sneaux Day to Candle Night…\nJoin the School of Music for CandleNight, a festive holiday concert filled with the familiar sounds of the season and a little extra sparkle. Bring the whole family for an evening of holiday favorites, blending beloved traditions with fresh musical moments, featuring the UL Lafayette Big Band, Trombone Choir, Flute Choir, Chamber Singers, Vermilion Voix, Chorale, Percussion Ensemble and much more.\nAll are welcome, whether you’re making the School of Music’s CandleNight a new holiday tradition or returning to celebrate with us year after year.\nWednesday, December 2 | 6:30 p.m. | Angelle Hall\nFree Admission",
 "url": "https://happeningnext.com/event/candle-night-holiday-concert-eid3a0eae2jwv",
 "image": "https://cdn.happeningnext.com/events2/banners/5993bc62143ca3fa4289e8c652ac390e3def326c5ad68763b78bcde0be4e3e72-rimg-w1200-h1679-dcc81818-gmir?v=1794309611",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "1e8a1ca490"
 },
 {
@@ -372,10 +348,7 @@
 "desc": "Paul Daigle & Cajun Gold Trio\nA celebrated name in traditional Cajun music, Paul Daigle is best known for his work with Paul Daigle, Robert Elkins & Cajun Gold, a band recognized for its authentic Cajun sound and dedication to preserving French music. With his distinctive accordion playing and vocals, Daigle has long been a respected figure in the Cajun music community.\nFor this special trio performance, Daigle joins talented Cajun musicians Mark Latiolais and Cameron Fontenot, bringing together three musicians who share a passion for Acadiana's rich musical heritage. The group will play the tunes Pierre Varmon Daigle created for Cajun Gold and recorded, as well as talk about the stories behind the music and the band.",
 "url": "https://happeningnext.com/event/sola-shop-concert-paul-daigle-andamp-cajun-gold-eid3a0ed9q77d",
 "image": "https://cdn.happeningnext.com/events8/banners/fc47719b2db5c2cc0b4c91fc51d9470de483c91e7009c95a2fb1aa3fac6aa35e-rimg-w1200-h778-dcf8f8f8-gmir?v=1795764419",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "c854d8bfe3"
 },
 {
@@ -394,11 +367,7 @@
 "desc": "Lafayette Comedy presents MARIA BAMFORD (Lady Dynamite, The Comedians of Comedy, Bob's Burgers) on Wednesday, Dec. 2 at 7:00 PM.\nDoors open at 6:30 PM\nTickets are on sale for $40 VIP (reserved seating in first 3 rows) or $30 General Admission (plus taxes/fees).\nMaria Bamford is revered for her deeply personal and experimental comedy about mental illness. She’s the author of the New York Times bestselling memoir Sure, I’ll Join Your Cult and is the star of four hour-long standup specials (Local Act, Weakness is the Brand, Old Baby and Maria Bamford: the special, special, special!) and the surreal, semi-autobiographical Netflix comedy series Lady Dynamite, about a comedian who suffers a nervous breakdown. Maria was the first female comic to have two half-hour Comedy Central Presents specials and starred alongside Patton Oswalt, Zach Galifianakis and Brian Posehn in The Comedians of Comedy. She also created and starred in the cult hit web series The Maria Bamford Show, in which she plays all the characters.\nMaria is often recognized for her prolific voiceover work, including characters on Big Mouth and its spinoff Human Resources, HouseBroken, Teenage Euthanasia,\nSanta, Inc., Bob’s Burgers, Bojack Horseman, Summer Camp Island, Adventure Time, Talking Tom and Friends, Legend of Korra, Puss in Boots, CatDog and PBS’s Emmy-winning series Word Girl. She played DeBrie Bardeaux on Netflix’s Arrested Development and recurred on the ABC hit series Fresh off the Boat. Other TV guest roles include Night Court, Life & Beth, Portlandia, Kenan, Mr. Mayor, and large recurring roles on Hulu’s Everything’s Gonna Be Okay, and Showtime’s Flatbush Misdeameanors. Maria was also Emmy-nominated for her guest appearance on the Netflix children’s series Ask the StoryBots.\nMaria’s late-night appearances include The Late Show with Stephen Colbert, Late Night with Seth Meyers, CONAN, The Late Late Show with James Corden and The Tonight Show. Her interview series What’s Your Ailment? deals with the various mental struggles of celebrities and is available on the Topic streaming service. Her Audible Original You Are (A Comedy) Special is a semi-mock instructional book for both standup and life.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
 "url": "https://happeningnext.com/event/maria-bamford-lady-dynamite-the-comedians-of-comedy-bobs-burgers-eid3a0dwnu024",
 "image": "https://cdn.happeningnext.com/events6/banners/8bea8c3543346103ed4a67e9e0682b60199d8c86120aa147ca5ff0ed06cf5998-rimg-w1200-h675-dc181818-gmir?v=1788184678",
-"source": "Happening Next (theatre)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (comedy)"
-],
+"source": "Happening Next (art)",
 "hot": true,
 "id": "9b39519cf5"
 },
@@ -480,28 +449,6 @@
 "image": "https://cdn.happeningnext.com/events10/banners/3222499439f62f5ab7cb93aa9ba8a394945c766c03a41a5d244ab0940e7d1e1d-rimg-w1200-h1500-dc183868-gmir?v=1795664862",
 "source": "Happening Next (music)",
 "id": "7bf36847b9"
-},
-{
-"title": "OPEN MIC STONER ROCK JAM",
-"start": "2026-12-02T20:00",
-"end": "2026-12-02T23:00",
-"allDay": false,
-"ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "JOIN US FOR OUR WEEKLY OPEN JAM!\nHouse drum kit and amps provided, so bring your guitars, cymbals, and pedals, and let's jam!\n\nNo Cover!",
-"url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci7p7v",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+02+Dec%2C+2026+at+08%3A00+pm&bg=5",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (performances)"
-],
-"id": "6939e367d9"
 },
 {
 "title": "Coffee with the Wedding Krewe | Lafayette, LA (December 2026)",
@@ -1075,6 +1022,25 @@
 "id": "e92cab2168"
 },
 {
+"title": "Photos with Papa Noël! ♥️",
+"start": "2026-12-05T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Lafayette International Center",
+"address": "735 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/photos-with-papa-noël-eid3a0ee7jsqu",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYWVhNjk4YjY2MjFiNjFiN2EwYTlhMjgxMzE3ZWZmNzkyYTQ2NDljZDQ4NmVmMzljNGJhZmY2MWVkNGM3MTc5LXJpbWctdzcyMC1oOTYwLWRjMDgwODA4LWdtaXI_dj0xNzk2MTk4Nzgy.avif",
+"source": "Happening Next (Lafayette live music)",
+"id": "a446ef159e"
+},
+{
 "title": "The Real Story of Christmas // A Broadway Style Musical",
 "start": "2026-12-05T00:00",
 "end": null,
@@ -1228,6 +1194,27 @@
 "image": "https://cdn.happeningnext.com/events7/banners/cb18baf1de5a89e0bc84ff2935b9107cd90b35e76a14d45bbae05f3b8abf8c87-rimg-w640-h481-dcd8d8d8-gmir?v=1794669158",
 "source": "Happening Next (art)",
 "id": "bc757569f1"
+},
+{
+"title": "Healing Traditions in Acadiana -- The History of Black Midwives in Louisiana",
+"start": "2026-12-05T11:00",
+"end": "2026-12-05T12:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Vermilionville",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"wellness",
+"family"
+],
+"desc": "Join us December 5 at 11 AM as we welcome Kiersten Gillette-Pierce, MSPH as she explores the history and enduring legacy of Black midwives in Louisiana, honoring their roles in childbirth, caregiving and community healing. This presentation will also consider herbs they may have used, placing these practices within the broader traditions of Black midwifery and plant-based healing in the American South.\nKiersten TâLéigh “Gillette” Gillette-Pierce, MSPH, is a reproductive justice mixed methods researcher, second-phase student midwife, public health practitioner, and community health educator. She is the Founder & Lead Consultant at ITOA Movement, a Black reproductive justice research and advocacy organization located in Baton Rouge, LA. Her work centers around Black birth justice, ancestral healing traditions, culturally grounded care, and community-based approaches to improving Black gestational, reproductive, and sexual health outcomes across the life course. Gillette spearheads ITOA Movement’s flagship Black Sage Femme Project, a multidisciplinary oral-history, archival, and digital humanities initiative preserving and mapping the stories, lineages, spiritual traditions, and clinical practices of Black midwives across Louisiana and the Gulf South. She also leads The Reclamation Project, where ITOA Movement is helping build toward Louisiana’s first Black-owned, gender-affirming birth center in Baton Rouge—a community-rooted space for birth, healing, reproductive sovereignty, and intergenerational care.\nGillette holds an MSPH from the Johns Hopkins Bloomberg School of Public Health, with concentrations in Sexual and Reproductive Health and Maternal, Perinatal, and Fetal Health, and is currently pursuing an MSBS at Rutgers University–Newark with dual concentrations in Stem Cell Biology and Neuroscience. Her thesis research focuses on epigenetic mechanisms of transgenerational trauma and inheritance. Gillette also studies midwifery under Midwife Shatamia Webb at Baby Catcher Birth Center.\nAs a published Black maternal and reproductive health author and documentary filmmaker, Gillette directs the award-winning Nô Médsinn, Go Back and Get It, which explores Black traditional midwifery and ancestral birth knowledge in Louisiana.",
+"url": "https://happeningnext.com/event/healing-traditions-in-acadiana-the-history-of-black-midwives-in-louisiana-eid3a0ee7jstu",
+"image": "https://cdn.happeningnext.com/events5/banners/18e55e2c417c365cecdb920cc1890c6f165c6d6a12b9cb88b6f6c0a0f09d101e-rimg-w1200-h900-dc080808-gmir?v=1796198783",
+"source": "Happening Next (health wellness)",
+"id": "8493ec1886"
 },
 {
 "title": "Winterfest 2026 feat. Acadiana Santa",
@@ -1756,8 +1743,26 @@
 "alsoOn": [
 "Happening Next (health wellness)"
 ],
-"hot": true,
 "id": "b451979f30"
+},
+{
+"title": "City Club Sunday Brunch",
+"start": "2026-12-06T11:00",
+"end": "2026-12-06T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Make Sunday brunch part of your weekend routine! Join us every Sunday from 11 AM – 2 PM for a buffet featuring soup, salad, entrées, breakfast favorites, and dessert.\n\n$24.95 per person | $12.95 for kids\n\nBring the family and enjoy brunch at City Club! Call (337) 216-6507 to make your reservation.",
+"url": "https://happeningnext.com/event/city-club-sunday-brunch-eid3a0ee5jfim",
+"image": "https://cdn.happeningnext.com/events1/banners/1f0d5cfb4e43123efa6f491366505c05f1ff850ce1e4ea8aca42b1cb8c1fb3ee-rimg-w1200-h818-dcf8f8f8-gmir?v=1796172402",
+"source": "Happening Next (food & drinks)",
+"id": "214da6f310"
 },
 {
 "title": "Bal du Dimanche -- Prends Courage",
@@ -1823,7 +1828,6 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/10/Teddy-Bear-Tea-2025-19.png",
 "source": "Moncus Park",
 "alsoOn": [],
-"hot": true,
 "id": "099ad75325"
 },
 {
@@ -2895,7 +2899,7 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Cake Society Studio • 1507 Kaliste Saloom Rd, Suite B, Lafay",
+"venue": "Cake Society, 1507 Kaliste Saloom Rd, Lafayette, LA",
 "address": "1507 Kaliste Saloom Rd, Lafayette",
 "price": "",
 "free": false,
@@ -3452,7 +3456,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "9b656d9383"
 },
 {
@@ -4633,7 +4636,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "52eae78b15"
 },
 {
@@ -4680,6 +4682,29 @@
 "Happening Next (performances)"
 ],
 "id": "796ae41d15"
+},
+{
+"title": "Greg Gordon & Dikki Carrier | 30th Anniversary Celebration at The Brass Room",
+"start": "2026-12-20T17:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Brass Room",
+"address": "1302 Surrey St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "🎶 30 YEARS OF MUSIC. ONE INCREDIBLE CELEBRATION.\nJoin us at The Brass Room as we celebrate Greg Gordon & Dikki Carrier and three decades of music, friendship, and Louisiana entertainment!\nFrom the infectious rhythms of Zydeco to the soulful sounds of R&B, we’re bringing together an incredible lineup of musicians for a Sunday evening filled with live music, dancing, food, and great company.\nFEATURING LIVE PERFORMANCES BY:\n🎵 Chubby Carrier\n🎵 Face to Face R&B Band\n🎵 Dikki Du Zydeco Krewe\n🎵 The Greg Gordon Project\n📅 SUNDAY, DECEMBER 20, 2026\n📍 The Brass Room | Lafayette, LA\n🚪 Doors Open: 5 PM\n🎶 Live Music: 6 PM – Until\n🍽️ Complimentary Food Will Be Served\n🎟️ Admission: TBA\nThirty years is a milestone worth celebrating. Bring your friends, put on your dancing shoes, and join us for an unforgettable evening celebrating the music and musicians that make South Louisiana so special.\nMark your calendars, invite your friends, and spread the word!\nLET’S CELEBRATE 30 YEARS!\n#30YearsOfMusic #TheBrassRoom #GregGordon #DikkiCarrier #LouisianaMusic",
+"url": "https://happeningnext.com/event/greg-gordon-andamp-dikki-carrier-30th-anniversary-celebration-at-the-brass-room-eid3a0ee7jtjh",
+"image": "https://cdn.happeningnext.com/events9/banners/38390e7b8d431b2a2f23f5e6c446aa2c3a77fc071be16959d2d8044598bea20d-rimg-w960-h502-dc080808-gmir?v=1796198787",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"id": "1cd3831d34"
 },
 {
 "title": "Noël Acadien au Village",
@@ -5153,6 +5178,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/BAG%20O%20BANDS%203000_7rCG.jpg",
 "source": "Blue Moon Saloon",
 "id": "8b9e9099ce"
+},
+{
+"title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
+"start": "2026-12-28T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Brass Room",
+"address": "1302 Surrey St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Christmas is in the rearview mirror, New Year’s Eve is around the corner, and there’s still plenty of music left to be played in 2026!\nJoin The Greg Gordon Project for an evening of soul, funk, R&B, and exceptional musicianship at The Brass Room in Lafayette, Louisiana.\nRooted in the rich musical traditions of South Louisiana, The Greg Gordon Project brings together talented musicians, infectious grooves, soulful vocals, and the spontaneity that makes live music such an incredible experience.\n📅 MONDAY, DECEMBER 28, 2026\n⏰ 7 PM – 10 PM\n📍 The Brass Room\n1301 Surrey Street\nLafayette, LA 70501\nGather your friends, extend your holiday celebrations, and close out December with some of Lafayette’s finest musicians.\nWe’ll see you at The Brass Room!\n#TheGregGordonProject #TheBrassRoom #LiveMusic #LafayetteLA #LouisianaMusic",
+"url": "https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ee7jvjd",
+"image": "https://cdn.happeningnext.com/events6/banners/fae2789725200fd2aafedcfafa15319578b82eae87be8ad9b7ab50d3188eafbc-rimg-w1200-h628-dcf8e8d8-gmir?v=1796198795",
+"source": "Happening Next (Lafayette live music)",
+"id": "4a9b74d45a"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Dillard",

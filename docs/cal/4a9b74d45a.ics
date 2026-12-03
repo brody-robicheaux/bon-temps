@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4a9b74d45a@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261228T190000
+DTEND;TZID=America/Chicago:20261228T210000
+SUMMARY:🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT
+LOCATION:The Brass Room\, 1302 Surrey St\, Lafayette
+DESCRIPTION:Christmas is in the rearview mirror\, New Year’s Eve is aroun
+ d the corner\, and there’s still plenty of music left to be played in 20
+ 26!\nJoin The Greg Gordon Project for an evening of soul\, funk\, R&B\, an
+ d exceptional musicianship at The Brass Room in Lafayette\, Louisiana.\nRo
+ oted in the rich musical traditions of South Louisiana\, The Greg Gordon P
+ roject brings together talented musicians\, infectious grooves\, soulful v
+ ocals\, and the spontaneity that makes live music such an incredible exper
+ ience.\n📅 MONDAY\, DECEMBER 28\, 2026\n⏰ 7 PM – 10 PM\n📍 The Bra
+ ss Room\n1301 Surrey Street\nLafayette\, LA 70501\nGather your friends\, e
+ xtend your holiday celebrations\, and close out December with some of Lafa
+ yette’s finest musicians.\nWe’ll see you at The Brass Room!\n#TheGregG
+ ordonProject #TheBrassRoom #LiveMusic #LafayetteLA #LouisianaMusic\n\nhttp
+ s://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-projec
+ t-eid3a0ee7jvjd
+URL:https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon
+ -project-eid3a0ee7jvjd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

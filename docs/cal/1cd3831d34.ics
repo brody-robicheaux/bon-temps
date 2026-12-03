@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1cd3831d34@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T170000
+DTEND;TZID=America/Chicago:20261220T190000
+SUMMARY:Greg Gordon & Dikki Carrier | 30th Anniversary Celebration at The B
+ rass Room
+LOCATION:The Brass Room\, 1302 Surrey St\, Lafayette
+DESCRIPTION:🎶 30 YEARS OF MUSIC. ONE INCREDIBLE CELEBRATION.\nJoin us at
+  The Brass Room as we celebrate Greg Gordon & Dikki Carrier and three deca
+ des of music\, friendship\, and Louisiana entertainment!\nFrom the infecti
+ ous rhythms of Zydeco to the soulful sounds of R&B\, we’re bringing toge
+ ther an incredible lineup of musicians for a Sunday evening filled with li
+ ve music\, dancing\, food\, and great company.\nFEATURING LIVE PERFORMANCE
+ S BY:\n🎵 Chubby Carrier\n🎵 Face to Face R&B Band\n🎵 Dikki Du Zyde
+ co Krewe\n🎵 The Greg Gordon Project\n📅 SUNDAY\, DECEMBER 20\, 2026\n
+ 📍 The Brass Room | Lafayette\, LA\n🚪 Doors Open: 5 PM\n🎶 Live Mus
+ ic: 6 PM – Until\n🍽️ Complimentary Food Will Be Served\n🎟️ Adm
+ ission: TBA\nThirty years is a milestone worth celebrating. Bring your fri
+ ends\, put on your dancing shoes\, and join us for an unforgettable evenin
+ g celebrating the music and musicians that make South Louisiana so special
+ .\nMark your calendars\, invite your friends\, and spread the word!\nLET
+ ’S CELEBRATE 30 YEARS!\n#30YearsOfMusic #TheBrassRoom #GregGordon #Dikki
+ Carrier #LouisianaMusic\n\nhttps://happeningnext.com/event/greg-gordon-and
+ amp-dikki-carrier-30th-anniversary-celebration-at-the-brass-room-eid3a0ee7
+ jtjh
+URL:https://happeningnext.com/event/greg-gordon-andamp-dikki-carrier-30th-a
+ nniversary-celebration-at-the-brass-room-eid3a0ee7jtjh
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Greg Gordon & Dikki Carrier | 30th Anniversary Celebration at T
+ he Brass Room
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8493ec1886@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261205T110000
+DTEND;TZID=America/Chicago:20261205T123000
+SUMMARY:Healing Traditions in Acadiana -- The History of Black Midwives in 
+ Louisiana
+LOCATION:Vermilionville\, 300 Fisher Rd\, Lafayette
+DESCRIPTION:Join us December 5 at 11 AM as we welcome Kiersten Gillette-Pie
+ rce\, MSPH as she explores the history and enduring legacy of Black midwiv
+ es in Louisiana\, honoring their roles in childbirth\, caregiving and comm
+ unity healing. This presentation will also consider herbs they may have us
+ ed\, placing these practices within the broader traditions of Black midwif
+ ery and plant-based healing in the American South.\nKiersten TâLéigh “
+ Gillette” Gillette-Pierce\, MSPH\, is a reproductive justice mixed metho
+ ds researcher\, second-phase student midwife\, public health practitioner\
+ , and community health educator. She is the Founder & Lead Consultant at I
+ TOA Movement\, a Black reproductive justice research and advocacy organiza
+ tion located in Baton Rouge\, LA. Her work centers around Black birth just
+ ice\, ancestral healing traditions\, culturally grounded care\, and commun
+ ity-based approaches to improving Black gestational\, reproductive\, and s
+ exual health outcomes across the life course. Gillette spearheads ITOA Mov
+ ement’s flagship Black Sage Femme Project\, a multidisciplinary oral-his
+ tory\, archival\, and digital humanities initiative preserving and mapping
+  the stories\, lineages\, spiritual traditions\, and clinical practices of
+  Black midwives across Louisiana and the Gulf South. She also leads The Re
+ clamation Project\, where ITOA Movement is helping build toward Louisiana
+ ’s first Black-owned\, gender-affirming birth center in Baton Rouge—a 
+ community-rooted space for birth\, healing\, reproductive sovereignty\, an
+ d intergenerational care.\nGillette holds an MSPH from the Johns Hopkins B
+ loomberg School of Public Health\, with concentrations in Sexual and Repro
+ ductive Health and Maternal\, Perinatal\, and Fetal Health\, and is curren
+ tly pursuing an MSBS at Rutgers University–Newark with dual concentratio
+ ns in Stem Cell Biology and Neuroscience. Her thesis research focuses on e
+ pigenetic mechanisms of transgenerational trauma and inheritance. Gillette
+  also studies midwifery under Midwife Shatamia Webb at Baby Catcher Birth 
+ Center.\nAs a published Black maternal and reproductive health author and 
+ documentary filmmaker\, Gillette directs the award-winning Nô Médsinn\, 
+ Go Back and Get It\, which explores Black traditional midwifery and ancest
+ ral birth knowledge in Louisiana.\n\nhttps://happeningnext.com/event/heali
+ ng-traditions-in-acadiana-the-history-of-black-midwives-in-louisiana-eid3a
+ 0ee7jstu
+URL:https://happeningnext.com/event/healing-traditions-in-acadiana-the-hist
+ ory-of-black-midwives-in-louisiana-eid3a0ee7jstu
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Healing Traditions in Acadiana -- The History of Black Midwives
+  in Louisiana
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

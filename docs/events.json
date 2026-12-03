@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T22:07:52Z",
+"updated": "2026-12-03T00:02:50Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48028 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -151,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 21
+"count": 24
 },
 {
 "name": "Wonderland Performing Arts",
@@ -226,25 +225,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-02T09:00",
-"end": "2026-12-02T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-02",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "01dcbe1604"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -558,7 +538,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "f15f202042"
 },
 {
@@ -1937,8 +1920,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1996,8 +1978,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2074,8 +2055,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2265,8 +2245,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2494,8 +2473,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2970,8 +2948,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4545,7 +4522,7 @@
 ],
 "desc": "🎄🤠 THE 5TH ANNUAL HOLIDAY HONKY TONK! 🤠🎄\n\nIt's becoming a Blue Moon holiday tradition! Join us Saturday, December 19th for Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special featuring the Michael Scott Boudreaux Band (MSB) and a whole crew of special guests!\n\nWe're bringing the honky-tonk spirit, holiday cheer, and some serious musical talent together for one unforgettable night!\n\n🌟 FEATURING SPECIAL GUESTS:\n🎸 Joe Bryson\n🎸 Konner James\n🎸 Jared Crenshaw\n🎸 Gage Myers\n🎸 Gray Walker\n🎸 Jacky Lynx\n\n📅 Saturday, December 19th\n🎶 SHOWTIME: 8 PM\n🎟️ COVER: $15\n\nFive years strong and still making it a holiday tradition! Round up your friends, put on your dancing boots, and come celebrate the season the honky-tonk way!\n\nMerry Christmas, y'all! We'll see you under the moon! 🌙🎅",
 "url": "https://events.timely.fun/kw4jncf1/event/78485769/20261219200000",
-"image": "",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/MSB%2012-18_0Dji.png",
 "source": "Blue Moon Saloon",
 "id": "e6f299b9f3"
 },
@@ -4566,8 +4543,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4726,25 +4702,6 @@
 "id": "51e55e521f"
 },
 {
-"title": "Amis Du Teche",
-"start": "2026-12-20T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Amis du Teche\n\nRooted in the rich musical traditions of South Louisiana, Amis du Teche celebrates the sounds, culture, and heritage of Acadiana through the timeless spirit of Cajun music. Drawing inspiration from the communities along the Teche, the band embraces the melodies, rhythms, and storytelling that have made Louisiana music such a treasured part of the region's identity.\n\nWith a love for traditional sounds and the lively spirit of a good Louisiana dancehall, Amis du Teche brings music made for two-stepping, waltzing, and gathering with friends. Their music honors the generations of musicians who came before them while keeping the Cajun tradition alive for new audiences.\n\nWhether you're a lifelong Cajun music fan or simply looking for an authentic taste of South Louisiana, Amis du Teche brings the kind of music that makes you want to stay for one more dance.\n\nCome celebrate the music, culture, and spirit of Acadiana with Amis du Teche!",
-"url": "https://events.timely.fun/kw4jncf1/event/78517097/20261220180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
-"source": "Blue Moon Saloon",
-"id": "8d3b342bc3"
-},
-{
 "title": "Christmas in the Park Presented by First Horizon Bank",
 "start": "2026-12-20T18:00",
 "end": "2026-12-20T21:00",
@@ -4764,6 +4721,25 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
 "source": "Moncus Park",
 "id": "cbfc6f6677"
+},
+{
+"title": "Fried Honey & friends Chili Dog Christmas",
+"start": "2026-12-20T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Fried Honey\n\nFried Honey is the musical project of Louisiana-based artist Emily Nuestrom. Blending personal expression with a distinct creative voice, Fried Honey is a project rooted in Nuestrom’s artistry, songwriting, and love for making music. Bringing her own perspective to the Louisiana music scene, Fried Honey offers audiences an intimate glimpse into Emily’s world through song.",
+"url": "https://events.timely.fun/kw4jncf1/event/78530334/20261220180000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/CHili%20dog%20Christmas_fChM.png",
+"source": "Blue Moon Saloon",
+"id": "15e74f3e60"
 },
 {
 "title": "Filles et Pères (Daughters and Fathers)",
@@ -4787,6 +4763,25 @@
 "Happening Next (music)"
 ],
 "id": "a3d7d11d8b"
+},
+{
+"title": "Amis Du Teche",
+"start": "2026-12-20T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Amis du Teche\n\nRooted in the rich musical traditions of South Louisiana, Amis du Teche celebrates the sounds, culture, and heritage of Acadiana through the timeless spirit of Cajun music. Drawing inspiration from the communities along the Teche, the band embraces the melodies, rhythms, and storytelling that have made Louisiana music such a treasured part of the region's identity.\n\nWith a love for traditional sounds and the lively spirit of a good Louisiana dancehall, Amis du Teche brings music made for two-stepping, waltzing, and gathering with friends. Their music honors the generations of musicians who came before them while keeping the Cajun tradition alive for new audiences.\n\nWhether you're a lifelong Cajun music fan or simply looking for an authentic taste of South Louisiana, Amis du Teche brings the kind of music that makes you want to stay for one more dance.\n\nCome celebrate the music, culture, and spirit of Acadiana with Amis du Teche!",
+"url": "https://events.timely.fun/kw4jncf1/event/78517097/20261220200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
+"source": "Blue Moon Saloon",
+"id": "8d3b342bc3"
 },
 {
 "title": "Noël Acadien au Village",
@@ -5073,6 +5068,25 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "24cfdaf9df"
+},
+{
+"title": "The Slackers",
+"start": "2026-12-26T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🎸 THE SLACKERS ARE BACK AT THE BLUE MOON! 🎸\n\nOur favorite Lafayette cover band, The Slackers , are making their return to the Blue Moon Saloon on Saturday, December 26th!\n\nCome spend the night singing along, dancing, and enjoying some great live music with us. Bring your friends, grab a drink, and let's keep the holiday party going! 🍻\n\n📅 Saturday, December 26th\n📍 Blue Moon Saloon\n\nSee y'all on the dance floor! 🤘",
+"url": "https://events.timely.fun/kw4jncf1/event/78530341/20261226190000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/slackers%20pic_BeOn.png",
+"source": "Blue Moon Saloon",
+"id": "0de648970c"
 },
 {
 "title": "Clay Cormier & the Highway Boys plus Mike Broussard | Rock'n'Bowl® de Lafayette",
@@ -5743,6 +5757,25 @@
 "image": "https://cdn.happeningnext.com/events3/banners/3b1476f6694a87d5f6db36e26810646e839dfd61ab0d217daf96a201ab2062f3-rimg-w1200-h1789-dc180808-gmir.jpg?v=1794439144",
 "source": "Happening Next (food & drinks)",
 "id": "ee6ab68ecb"
+},
+{
+"title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
+"start": "2027-01-09T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🤠 ATX BACK IN THE BOOT PARTY! 🎸\n\nWe're bringing a little Austin, Texas energy to the Blue Moon Saloon on January 9th for a special release party featuring an incredible lineup!\n\n🔥 Steven Boulet\n🔥 Bercy\n🔥 AL The Wizard\n🔥 Sky Ellis\n\nFour artists, one night, and plenty of reason to get out of the house. Come celebrate, catch some live music, and be part of something special!\n\n📅 Friday, January 9th\n⏰ 8:00 PM\n📍 Blue Moon Saloon — 215 E. Convent St., Lafayette, LA\n🎟️ $15 Cover\n\nGrab your people and we'll see you at the moon! 🌙",
+"url": "https://events.timely.fun/kw4jncf1/event/78530392/20270109200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/al%20the%20wizard%20post%201-9_xmIe.png",
+"source": "Blue Moon Saloon",
+"id": "320c62a501"
 },
 {
 "title": "Silvercapbaby, Shirley, Hack Sabbath",

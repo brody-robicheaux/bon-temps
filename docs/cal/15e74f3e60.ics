@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15e74f3e60@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T180000
+DTEND;TZID=America/Chicago:20261220T200000
+SUMMARY:Fried Honey & friends Chili Dog Christmas
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:Fried Honey\n\nFried Honey is the musical project of Louisiana-
+ based artist Emily Nuestrom. Blending personal expression with a distinct 
+ creative voice\, Fried Honey is a project rooted in Nuestrom’s artistry\
+ , songwriting\, and love for making music. Bringing her own perspective to
+  the Louisiana music scene\, Fried Honey offers audiences an intimate glim
+ pse into Emily’s world through song.\n\nhttps://events.timely.fun/kw4jnc
+ f1/event/78530334/20261220180000
+URL:https://events.timely.fun/kw4jncf1/event/78530334/20261220180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fried Honey & friends Chili Dog Christmas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

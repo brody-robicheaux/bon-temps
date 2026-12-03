@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:8d3b342bc3@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261220T180000
-DTEND;TZID=America/Chicago:20261220T200000
+DTSTART;TZID=America/Chicago:20261220T200000
+DTEND;TZID=America/Chicago:20261220T220000
 SUMMARY:Amis Du Teche
 LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
  ette
@@ -42,8 +42,8 @@ DESCRIPTION:Amis du Teche\n\nRooted in the rich musical traditions of South
  na\, Amis du Teche brings the kind of music that makes you want to stay fo
  r one more dance.\n\nCome celebrate the music\, culture\, and spirit of Ac
  adiana with Amis du Teche!\n\nhttps://events.timely.fun/kw4jncf1/event/785
- 17097/20261220180000
-URL:https://events.timely.fun/kw4jncf1/event/78517097/20261220180000
+ 17097/20261220200000
+URL:https://events.timely.fun/kw4jncf1/event/78517097/20261220200000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Amis Du Teche

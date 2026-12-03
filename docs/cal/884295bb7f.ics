@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:884295bb7f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T191500
+SUMMARY:Evening of Sound ~Alison
+LOCATION:Paths to Restoration\, 107 Montrose Ave\, Lafayette
+DESCRIPTION:Come and enjoy a journey of acoustic vibrations including singi
+ ng bowls\, gongs\, drums\, and chimes. Let your mind and body receive what
+  is needed during this sound experience and release what is not yours to h
+ old. We will conclude with time for reflection and community.\n\nhttps://h
+ appeningnext.com/event/evening-of-sound-~alison-eid3a0ee7jvaj
+URL:https://happeningnext.com/event/evening-of-sound-~alison-eid3a0ee7jvaj
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Evening of Sound ~Alison
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

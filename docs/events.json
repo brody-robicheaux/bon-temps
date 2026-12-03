@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-03T02:30:11Z",
+"updated": "2026-12-03T06:30:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
 "ok": true,
-"count": 5
+"count": 4
 },
 {
 "name": "Acadiana Center for the Arts",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 58
+"count": 60
 },
 {
 "name": "Happening Next (theatre)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 19
+"count": 22
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,12 +74,12 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 85
+"count": 90
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 47
+"count": 45
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -119,7 +119,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -150,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "name": "Wonderland Performing Arts",
@@ -160,7 +160,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 22
+"count": 21
 }
 ],
 "events": [
@@ -204,253 +204,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-02T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-02",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-02T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-02",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-02T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-02",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Museum Makers: Exploring Cyanotype Through Nature",
-"start": "2026-12-02T17:00",
-"end": "2026-12-02T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hilliard Art Museum",
-"address": "710 E St Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry . Using leaves, flowers, and found objects, participants will experiment with composition, texture, and silhouette to create blue-and-white prints through exposure to UV light. Finished prints will become handmade greeting cards or bookmarks to keep or give.\n\nNo previous art experience is necessary. All supplies are included.\n\nMember Rate: $75 per person\n\nNon-Member Rate: $85 per person\n\nAdvance registration is required, as space is limited.",
-"url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/11/Hero-Image.-July-23-2026-Workshop-2026-94.webp",
-"source": "Hilliard Art Museum",
-"alsoOn": [
-"Happening Next (art)"
-],
-"id": "829ab1a623"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-02T17:30",
-"end": "2026-12-02T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "b36d75da76"
-},
-{
-"title": "Candle Night Holiday Concert",
-"start": "2026-12-02T18:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "University of Louisiana at Lafayette; School of Music; 601 East St Mary, Lafayette, LA, United States, Louisiana 70501",
-"address": "601 E St Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Go from Sneaux Day to Candle Night…\nJoin the School of Music for CandleNight, a festive holiday concert filled with the familiar sounds of the season and a little extra sparkle. Bring the whole family for an evening of holiday favorites, blending beloved traditions with fresh musical moments, featuring the UL Lafayette Big Band, Trombone Choir, Flute Choir, Chamber Singers, Vermilion Voix, Chorale, Percussion Ensemble and much more.\nAll are welcome, whether you’re making the School of Music’s CandleNight a new holiday tradition or returning to celebrate with us year after year.\nWednesday, December 2 | 6:30 p.m. | Angelle Hall\nFree Admission",
-"url": "https://happeningnext.com/event/candle-night-holiday-concert-eid3a0eae2jwv",
-"image": "https://cdn.happeningnext.com/events2/banners/5993bc62143ca3fa4289e8c652ac390e3def326c5ad68763b78bcde0be4e3e72-rimg-w1200-h1679-dcc81818-gmir?v=1794309611",
-"source": "Happening Next (music)",
-"id": "1e8a1ca490"
-},
-{
-"title": "🎶 SOLA SHOP CONCERT: Paul Daigle & Cajun Gold! 🎻🔥",
-"start": "2026-12-02T18:30",
-"end": "2026-12-02T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "100 E Vermilion St, Ste 102, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Paul Daigle & Cajun Gold Trio\nA celebrated name in traditional Cajun music, Paul Daigle is best known for his work with Paul Daigle, Robert Elkins & Cajun Gold, a band recognized for its authentic Cajun sound and dedication to preserving French music. With his distinctive accordion playing and vocals, Daigle has long been a respected figure in the Cajun music community.\nFor this special trio performance, Daigle joins talented Cajun musicians Mark Latiolais and Cameron Fontenot, bringing together three musicians who share a passion for Acadiana's rich musical heritage. The group will play the tunes Pierre Varmon Daigle created for Cajun Gold and recorded, as well as talk about the stories behind the music and the band.",
-"url": "https://happeningnext.com/event/sola-shop-concert-paul-daigle-andamp-cajun-gold-eid3a0ed9q77d",
-"image": "https://cdn.happeningnext.com/events8/banners/fc47719b2db5c2cc0b4c91fc51d9470de483c91e7009c95a2fb1aa3fac6aa35e-rimg-w1200-h778-dcf8f8f8-gmir?v=1795764419",
-"source": "Happening Next (music)",
-"id": "c854d8bfe3"
-},
-{
-"title": "Maria Bamford (Lady Dynamite, The Comedians of Comedy, Bob's Burgers)",
-"start": "2026-12-02T19:00",
-"end": "2026-12-02T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Club 337",
-"address": "1521 W Pinhook Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Lafayette Comedy presents MARIA BAMFORD (Lady Dynamite, The Comedians of Comedy, Bob's Burgers) on Wednesday, Dec. 2 at 7:00 PM.\nDoors open at 6:30 PM\nTickets are on sale for $40 VIP (reserved seating in first 3 rows) or $30 General Admission (plus taxes/fees).\nMaria Bamford is revered for her deeply personal and experimental comedy about mental illness. She’s the author of the New York Times bestselling memoir Sure, I’ll Join Your Cult and is the star of four hour-long standup specials (Local Act, Weakness is the Brand, Old Baby and Maria Bamford: the special, special, special!) and the surreal, semi-autobiographical Netflix comedy series Lady Dynamite, about a comedian who suffers a nervous breakdown. Maria was the first female comic to have two half-hour Comedy Central Presents specials and starred alongside Patton Oswalt, Zach Galifianakis and Brian Posehn in The Comedians of Comedy. She also created and starred in the cult hit web series The Maria Bamford Show, in which she plays all the characters.\nMaria is often recognized for her prolific voiceover work, including characters on Big Mouth and its spinoff Human Resources, HouseBroken, Teenage Euthanasia,\nSanta, Inc., Bob’s Burgers, Bojack Horseman, Summer Camp Island, Adventure Time, Talking Tom and Friends, Legend of Korra, Puss in Boots, CatDog and PBS’s Emmy-winning series Word Girl. She played DeBrie Bardeaux on Netflix’s Arrested Development and recurred on the ABC hit series Fresh off the Boat. Other TV guest roles include Night Court, Life & Beth, Portlandia, Kenan, Mr. Mayor, and large recurring roles on Hulu’s Everything’s Gonna Be Okay, and Showtime’s Flatbush Misdeameanors. Maria was also Emmy-nominated for her guest appearance on the Netflix children’s series Ask the StoryBots.\nMaria’s late-night appearances include The Late Show with Stephen Colbert, Late Night with Seth Meyers, CONAN, The Late Late Show with James Corden and The Tonight Show. Her interview series What’s Your Ailment? deals with the various mental struggles of celebrities and is available on the Topic streaming service. Her Audible Original You Are (A Comedy) Special is a semi-mock instructional book for both standup and life.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
-"url": "https://happeningnext.com/event/maria-bamford-lady-dynamite-the-comedians-of-comedy-bobs-burgers-eid3a0dwnu024",
-"image": "https://cdn.happeningnext.com/events6/banners/8bea8c3543346103ed4a67e9e0682b60199d8c86120aa147ca5ff0ed06cf5998-rimg-w1200-h675-dc181818-gmir?v=1788184678",
-"source": "Happening Next (art)",
-"hot": true,
-"id": "9b39519cf5"
-},
-{
-"title": "Ragin' Cajuns Men's Basketball vs Houston Christian",
-"start": "2026-12-02T19:00",
-"end": "2026-12-02T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15533&sport_id=6",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "4cf8c03852"
-},
-{
-"title": "Trivia Night with Jay Steiner",
-"start": "2026-12-02T19:00",
-"end": "2026-12-02T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
-"source": "Hideaway on Lee",
-"id": "d5460cede3"
-},
-{
-"title": "Cajun Jam Hosted by Drew Simon",
-"start": "2026-12-02T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Cajun Jam Hosted by Drew Simon\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
-"url": "https://events.timely.fun/kw4jncf1/event/78437888/20261202200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20drew%20simon%20%2012-2_Tqey.png",
-"source": "Blue Moon Saloon",
-"id": "bc3ee80ca6"
-},
-{
-"title": "Gloria's Thanksgiving Eve Open Jam",
-"start": "2026-12-02T20:00",
-"end": "2026-12-02T23:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Gloria's Bar & Grill",
-"address": "106 Merchants Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Kick off the holiday with us - great company, good music, and a great time!\nCome and join us Thanksgiving Eve at Gloria's for our monthly open jam! We'll have all the instruments you need, but you can of course bring your own! Not a musician? Just come for the good time and great music.\nYes, it's the night before Thanksgiving, but everyone is off work the next morning so why not come out and have a good time with us?\nAll skill levels are welcome! 21+",
-"url": "https://happeningnext.com/event/glorias-thanksgiving-eve-open-jam-eid3a0ed3leh0",
-"image": "https://cdn.happeningnext.com/events10/banners/3222499439f62f5ab7cb93aa9ba8a394945c766c03a41a5d244ab0940e7d1e1d-rimg-w1200-h1500-dc183868-gmir?v=1795664862",
-"source": "Happening Next (music)",
-"id": "7bf36847b9"
-},
-{
 "title": "Coffee with the Wedding Krewe | Lafayette, LA (December 2026)",
 "start": "2026-12-03T00:00",
 "end": "2026-12-03T11:30",
@@ -468,6 +221,29 @@
 "image": "https://cdn.happeningnext.com/events5/banners/173f09c865c484989c532b8ffc3759796b4de896dfe2636122613e542cc36749-rimg-w1200-h600-dc080808-gmir?v=1795101012",
 "source": "Happening Next (art)",
 "id": "c5c5dccc77"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-03T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-03",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -490,6 +266,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "f15f202042"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-03T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-03",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-03T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-03",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Christmas Market",
@@ -898,25 +719,6 @@
 "id": "edaa35c146"
 },
 {
-"title": "Dom Francis",
-"start": "2026-12-04T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Some bands chase nostalgia. Dom Francis chases the feeling that made rock & roll matter in the first place.\n\nBased in Austin, Texas, the band writes guitar-driven songs that blur the lines between rock, country, blues, soul, and Americana without ever sounding like a throwback act. Their music carries the grit of late-night bars, open highways, and dance halls—equal parts swagger and sincerity.\n\nOnstage, Dom Francis favors momentum over spectacle. Their shows are loud, loose, and built to keep people moving, whether they're playing a neighborhood honky-tonk or a packed club. It's a live band in the truest sense: no gimmicks, no backing tracks, just musicians feeding off the room and each other.\n\nAs their audience continues to grow across Texas, Dom Francis is proving there's still a place for honest rock & roll—music that feels lived-in, timeless, and impossible to fake. After releasing his debut album “The Wanderer” in 2025, Francis presents us with his sophomore rock-leaning “The State of Things”",
-"url": "https://events.timely.fun/kw4jncf1/event/78507327/20261204200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/dom%20francis%20pic_UW1F.jpg",
-"source": "Blue Moon Saloon",
-"id": "5851a331a4"
-},
-{
 "title": "Live at Sala: Dwight James & the Royals + The Debtors",
 "start": "2026-12-04T20:00",
 "end": "2026-12-04T23:45",
@@ -938,6 +740,30 @@
 "Happening Next (performances)"
 ],
 "id": "b4f2142d70"
+},
+{
+"title": "Lost Bayou Ramblers | Dom Francis",
+"start": "2026-12-04T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food",
+"arts"
+],
+"desc": "🎄🤠 LOST BAYOU RAMBLERS LIVE AT BLUE MOON SALOON! 🤠🎄\nKick off the Christmas season the honky-tonk way! We're bringing some serious Louisiana flavor to the Blue Moon Saloon stage on Friday, December 4th, with the incredible Lost Bayou Ramblers, joined by special guest Dom Francis all the way from Austin, TX!\nTwo amazing artists, one unforgettable night, and plenty of honky-tonk spirit to get you in the holiday mood! 🎶🔥\n🍻 HAPPY HOUR: 5–8 PM\n🚪 DOORS OPEN: 8 PM\n🔞 18+\n🏨 DON'T WANT TO DRIVE HOME? WE'VE GOT YOU COVERED!\nMake a whole night of it and book a room in our guest house! Enjoy the full Blue Moon experience with FREE entry to the saloon + a FREE drink when you book your stay!\nVisit www.BlueMoonPresents.com to learn more and reserve your room!\nRound up your crew, grab your boots, and come kick off the Christmas season with us!\nA LITTLE HOLIDAY SPIRIT, A LOT OF HONKY-TONK! 🌙🤠",
+"url": "https://happeningnext.com/event/lost-bayou-ramblers-dom-francis-eid3a0eeciwnr",
+"image": "https://cdn.happeningnext.com/events3/banners/b6d86ab708cd9194301a3a4ffe5ab867b9ba2cb03d238d96f4d5544e349b3f14-rimg-w1080-h1350-dc083858-gmir?v=1796277077",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Blue Moon Saloon"
+],
+"id": "0a684b45fd"
 },
 {
 "title": "Nik Parr & The Selfless Lovers",
@@ -1477,7 +1303,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "700a2a6183"
@@ -2515,7 +2340,6 @@
 "url": "https://happeningnext.com/event/2026-diocesan-celebration-of-our-lady-of-guadalupe-eid3a0eali0vf",
 "image": "https://cdn.happeningnext.com/events5/banners/b6ced64ec51bf2dd103b2d70ba270d24f339a466a2f6a6a46fd97213e913d314-rimg-w1200-h1600-dc080808-gmir?v=1794451813",
 "source": "Happening Next (festivals)",
-"hot": true,
 "id": "b9a57018c7"
 },
 {
@@ -2628,6 +2452,7 @@
 "Happening Next (performances)",
 "Happening Next (theatre)"
 ],
+"hot": true,
 "id": "b497d1b76a"
 },
 {
@@ -2692,17 +2517,21 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
-"music"
+"music",
+"arts"
 ],
-"desc": "The Louisiana Surf Department is a swampadelic-country-rock band founded January 1, 2024 in Austin, Texas. On lead vocals and electric guitar, John Core of Crowley, Louisiana is truly the core of this music. He has carried most all of these songs for a long time on his journey to now – and has courageously brought this band together to help bring his songs to the world. Brian Bounds, hailing from north Texas, sits behind the drum kit and supports with backup vocals. Brian met John in Sedona, AZ in 2020.  After a chance reunion in Louisiana months later, their friendship was concretized in their first jam session. New-found little brother Markus “Shudawgy” Williams, originally from Tennessee, would not yet join the band, but first, invite a perfect stranger he saw on instagram into the fold. Enter James T. Carter, also from North Texas, on the bass guitar and backing vocals. James showed up to the house to jam, and the rest is history. James’ addition would solidify the trio, and January 1st, 2024 would mark their first organized rehearsal. After a year of digging into the project, Markus would reappear on the scene, this time with the intention of moving to Austin. “Young Man” as he is sometimes called, showed up, and kept showing up, and became a clear fourth member of the team. Not just for his world class guitar and musicality, but also for his world renowned hang. \n\nMark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\n\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\n\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
-"url": "https://events.timely.fun/kw4jncf1/event/78496111/20261211200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/lsd%20pic_628t.jpg",
-"source": "Blue Moon Saloon",
+"desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
+"url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
+"image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Blue Moon Saloon"
+],
 "id": "385ed7fe1a"
 },
 {
@@ -3116,17 +2945,22 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
-"music"
+"music",
+"arts",
+"wellness"
 ],
-"desc": "🎄🌙 IT’S THE MOST WONDERFUL NIGHT OF THE YEAR! 🌙🎄\n\nANNUAL CHRISTMAS HOOT NIGHT AT THE BLUE MOON SALOON!\n\nGrab your Christmas spirit and join us for our annual Christmas Hoot Night! ❤️🎶\n\n🎅 Depart from the Moon at 6 PM and hit the streets for some Christmas caroling during Art Walk!\n\n🎤 Then, come back to the Blue Moon, pick your favorite Christmas carol, and take the stage with our very own Blue Moon Christmas Band featuring:\n\n✨ Dave Trainer\n✨ Lee Tedrow\n✨ Danny Devillier\n\n☕ Hot toddies, candy canes, Christmas cheer, and plenty of holiday singing!\n\nWhether you're ready to belt out your favorite carol or just soak up the holiday magic, there's a place for you at the Moon.",
-"url": "https://events.timely.fun/kw4jncf1/event/78485771/20261212180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Hoot%20night%202026_f1mp.png",
-"source": "Blue Moon Saloon",
+"desc": "🎄🌙 IT’S THE MOST WONDERFUL NIGHT OF THE YEAR! 🌙🎄\nANNUAL CHRISTMAS HOOT NIGHT AT THE BLUE MOON SALOON!\nGrab your Christmas spirit and join us for our annual Christmas Hoot Night! ❤️🎶\n🎅 Depart from the Moon at 6 PM and hit the streets for some Christmas caroling during Art Walk!\n🎤 Then, come back to the Blue Moon, pick your favorite Christmas carol, and take the stage with our very own Blue Moon Christmas Band featuring:\n✨ Dave Trainer\n✨ Lee Tedrow\n✨ Danny Devillier\n☕ Hot toddies, candy canes, Christmas cheer, and plenty of holiday singing!\nWhether you're ready to belt out your favorite carol or just soak up the holiday magic, there's a place for you at the Moon.",
+"url": "https://happeningnext.com/event/christmas-holiday-hoot-night-eid3a0eeciw04",
+"image": "https://cdn.happeningnext.com/events2/banners/cc2974d5902e9174d68a75bd5d531d2ef817d936f41816ef9830642e64e6e96a-rimg-w960-h960-dc083848-gmir?v=1796277072",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Blue Moon Saloon"
+],
 "id": "07dfc1b5cd"
 },
 {
@@ -3207,6 +3041,7 @@
 "url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-12-19-00",
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
+"hot": true,
 "id": "c5990c9724"
 },
 {
@@ -3452,10 +3287,7 @@
 "desc": "This year, our 'Magical Christmas Party' brings the the spirit of the holidays to life, filling your holiday with wonder and timeless magic. Enjoy a delightful buffet as little ones capture picture-perfect moments with Santa, thanks to our professional photographer! Join Mrs. Claus for enchanting tales and carols, create masterpieces in the craft room, and warm up at our festive hot cocoa bar. The event takes place from 5:30 to 7:30 pm.\nPricing:\n✨ Kids 11 & under: $28\n✨ Adults: $38\n✨ Children 3 & under: Free\nReserve your table at 337-216-6507. Celebrate Christmas in true Nutcracker style at City Club!",
 "url": "https://happeningnext.com/event/magical-christmas-party-eid3a0ebh1wqi",
 "image": "https://cdn.happeningnext.com/events5/banners/d30a6f0d0edb7bb9a2abcaddb62bb4b57bb6810eed69b6ce9871277b6d44f6ef-rimg-w754-h960-dcf8d8c8-gmir?v=1794949369",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
+"source": "Happening Next (food & drinks)",
 "id": "9b656d9383"
 },
 {
@@ -3694,8 +3526,7 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (food & drinks)",
-"Happening Next (music)"
+"Happening Next (food & drinks)"
 ],
 "id": "4302497616"
 },
@@ -3898,6 +3729,25 @@
 "Hideaway on Lee"
 ],
 "id": "db0703545b"
+},
+{
+"title": "Evening of Sound ~Alison",
+"start": "2026-12-17T18:00",
+"end": "2026-12-17T19:15",
+"allDay": false,
+"ongoing": false,
+"venue": "Paths to Restoration",
+"address": "107 Montrose Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Come and enjoy a journey of acoustic vibrations including singing bowls, gongs, drums, and chimes. Let your mind and body receive what is needed during this sound experience and release what is not yours to hold. We will conclude with time for reflection and community.",
+"url": "https://happeningnext.com/event/evening-of-sound-~alison-eid3a0ee7jvaj",
+"image": "https://cdn.happeningnext.com/events9/banners/76840ea66e08efde08ad93605b0bbae6dacac74299472b40aff79236f37a08da-rimg-w960-h540-dc383838-gmir?v=1796198794",
+"source": "Happening Next (music)",
+"id": "884295bb7f"
 },
 {
 "title": "Live at Sala: Kelli Jones + Gee Scott & Pocket",
@@ -4702,8 +4552,11 @@
 "image": "https://cdn.happeningnext.com/events9/banners/38390e7b8d431b2a2f23f5e6c446aa2c3a77fc071be16959d2d8044598bea20d-rimg-w960-h502-dc080808-gmir?v=1796198787",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (festivals)"
+"Happening Next (dance)",
+"Happening Next (festivals)",
+"Happening Next (music)"
 ],
+"hot": true,
 "id": "1cd3831d34"
 },
 {
@@ -5190,12 +5043,16 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"music",
+"theater"
 ],
 "desc": "Christmas is in the rearview mirror, New Year’s Eve is around the corner, and there’s still plenty of music left to be played in 2026!\nJoin The Greg Gordon Project for an evening of soul, funk, R&B, and exceptional musicianship at The Brass Room in Lafayette, Louisiana.\nRooted in the rich musical traditions of South Louisiana, The Greg Gordon Project brings together talented musicians, infectious grooves, soulful vocals, and the spontaneity that makes live music such an incredible experience.\n📅 MONDAY, DECEMBER 28, 2026\n⏰ 7 PM – 10 PM\n📍 The Brass Room\n1301 Surrey Street\nLafayette, LA 70501\nGather your friends, extend your holiday celebrations, and close out December with some of Lafayette’s finest musicians.\nWe’ll see you at The Brass Room!\n#TheGregGordonProject #TheBrassRoom #LiveMusic #LafayetteLA #LouisianaMusic",
 "url": "https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ee7jvjd",
 "image": "https://cdn.happeningnext.com/events6/banners/fae2789725200fd2aafedcfafa15319578b82eae87be8ad9b7ab50d3188eafbc-rimg-w1200-h628-dcf8e8d8-gmir?v=1796198795",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "4a9b74d45a"
 },
 {
@@ -5416,6 +5273,29 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "2c6853d3ec"
+},
+{
+"title": "SING, SIP, DANCE & SOCIALIZE! 🎤🥂",
+"start": "2027-01-02T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Brass Room",
+"address": "1302 Surrey St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "🎤🥂 NEW YEAR. NEW VIBES. ONE GREAT EXPERIENCE! 🔥\nWe're kicking off 2027 with a night of KARAOKE, MUSIC, DANCING, DRINKS, FOOD, and GOOD VIBES!\nB&D PRESENTS: SING • SIP • DANCE & SOCIALIZE!\nWhether you're grabbing the mic, hitting the dance floor, or just kicking back with good company, there's something for EVERYBODY!\nMATURE MINDS. GOOD ENERGY. GREAT VIBES! 🥂\n🎤 Hosted by LaDane The Host\n🎵🎵 By Thee DJ Eagle Eye\n📅 Saturday, January 2, 2027\n⏰ Starts at 9 PM\n📍 The Brassroom | 1301 Surrey St., Lafayette, LA\n🎟️ $10 Cover\n👑 SECTIONS AVAILABLE! TEXT 337-852-5236.\nCome ready to SING, SIP, DANCE & SOCIALIZE! 🎶🔥",
+"url": "https://happeningnext.com/event/sing-sip-dance-andamp-socialize-eid3a0ee9j0kf",
+"image": "https://cdn.happeningnext.com/events10/banners/6a799447236d90514f76f674b0c4c778057889b23df7925ede90d3480a1ffa39-rimg-w1200-h1200-dc080808-gmir?v=1796228407",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "955efdb168"
 },
 {
 "title": "Wayne Toups | Rock'n'Bowl® de Lafayette",
@@ -5920,7 +5800,6 @@
 "image": "https://cdn.happeningnext.com/events2/banners/5738f47592ed07b321290ce2ebb65951a37ada4ad6199e0f464f310d48c0a0aa-rimg-w820-h360-dc080808-gmir?v=1791353580",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"
@@ -6807,6 +6686,54 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-6_46824A13-0151-AF6F-8E5002EE52635F3A_468283d3-fdc6-e34a-100481463231ac34.png",
 "source": "Lafayette Travel",
 "id": "c376edd153"
+},
+{
+"title": "FH VOLUNTEER - TobyMac HITS DEEP Tour 2027 / Lafayette, LA",
+"start": "2027-01-31T17:30",
+"end": "2027-01-31T22:30",
+"allDay": false,
+"ongoing": false,
+"venue": "CAJUNDOME & Convention Center",
+"address": "444 Cajundome Boulevard, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"music",
+"community"
+],
+"desc": "Come help Food for the Hungry in their efforts to end human poverty and hear some live music from TobyMac, Jeremy Camp and more!\nAbout this Event\nCome help support Food for the Hungry in our efforts to end human poverty. You're a vital part to ensure we reach as many individuals as possible. We can't do this without you!\nCHECK-IN TIME: 5:30pm for Volunteer Training (required), SHOW begins at 7pm\n-----------------------------------------------------------------------\nPLEASE READ: ONE MORE STEP! Once you register please TEXT Lafayette HD 27 to 480-530-5570, and follow link to enter your info, this is very important to receive details about the show prior to arrival. This will also be used during the show, by one of FH tour reps, for all on-site info through end of the night.\n-----------------------------------------------------------------------\nAGE REQUIREMENT: 16+ (Anyone younger needs a chaperone present)\nTIMES ARE SUBJECT TO CHANGE.\nOTHER VOLUNTEER REQUIREMENTS:\n-Fluent in speaking English\n-Wear comfortable clothes, no uniform requirement\n-Able to move quickly (Comfortable shoes - You will be walking a lot!)\n-Comfortable with crowds and questions\n\nPLEASE NOTE:\nIf you have purchased a ticket to the show already, you will not be able to watch the entirety of the show if you decide to volunteer. There will be no refund for your show ticket. If you would like to watch the entire show, we would ask that you do not sign up to volunteer.\nVolunteers, unfortunately, will not get a meet and greet with any of the artists.\nFood for the Hungry is unable to reimburse for any volunteer expense such as travel, parking, etc.\nBy signing up for this volunteer opportunity, you acknowledge that participation is voluntary and agree to assume any risks associated with the activity. Food for the Hungry is not responsible for any injuries, accidents, or loss that may occur during participation.",
+"url": "https://happeningnext.com/event/fh-volunteer-tobymac-hits-deep-tour-2027-lafayette-la-eid1ef0l84lc2xa",
+"image": "https://cdn.happeningnext.com/events2/banners/0c1321f3f6d8da86abcc367ca0297efe2a029d7c3562a0b640b6f856388daf76-rimg-w1200-h586-dce8e8e8-gmir.jpg?v=1794549683",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (art)",
+"Happening Next (music)"
+],
+"id": "f4aa8ef988"
+},
+{
+"title": "TobyMac Tickets",
+"start": "2027-01-31T18:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"theater"
+],
+"desc": "TobyMac brings explosive Christian hip-hop energy, uplifting lyrics, and an electrifying fusion of rap, pop, and rock! 🎤🔥\nGet ready for infectious beats, inspiring messages, and high-energy anthems that celebrate faith, hope, and positivity! 🙌🎶\nExperience an unforgettable musical celebration packed with powerful rhythms, incredible vibes, and nonstop energy! ✨💥\n#TobyMac #ChristianMusic #ChristianHipHop #FaithMusic #LiveMusic",
+"url": "https://happeningnext.com/event/tobymac-tickets-eid3a0eco33iq",
+"image": "https://cdn.happeningnext.com/events8/banners/b32595cd47c84f2d6e5a85d0e4c83a6e9eff1797a15e963e67fa98895343973a-rimg-w474-h315-dc280808-gmir?v=1795584467",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (dance)",
+"Happening Next (music)"
+],
+"id": "1e93fb7fe8"
 }
 ]
 }

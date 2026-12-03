@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f4aa8ef988@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270131T173000
+DTEND;TZID=America/Chicago:20270131T223000
+SUMMARY:FH VOLUNTEER - TobyMac HITS DEEP Tour 2027 / Lafayette\, LA
+LOCATION:CAJUNDOME & Convention Center\, 444 Cajundome Boulevard\, Lafayett
+ e
+DESCRIPTION:Come help Food for the Hungry in their efforts to end human pov
+ erty and hear some live music from TobyMac\, Jeremy Camp and more!\nAbout 
+ this Event\nCome help support Food for the Hungry in our efforts to end hu
+ man poverty. You're a vital part to ensure we reach as many individuals as
+  possible. We can't do this without you!\nCHECK-IN TIME: 5:30pm for Volunt
+ eer Training (required)\, SHOW begins at 7pm\n----------------------------
+ -------------------------------------------\nPLEASE READ: ONE MORE STEP! O
+ nce you register please TEXT Lafayette HD 27 to 480-530-5570\, and follow 
+ link to enter your info\, this is very important to receive details about 
+ the show prior to arrival. This will also be used during the show\, by one
+  of FH tour reps\, for all on-site info through end of the night.\n-------
+ ----------------------------------------------------------------\nAGE REQU
+ IREMENT: 16+ (Anyone younger needs a chaperone present)\nTIMES ARE SUBJECT
+  TO CHANGE.\nOTHER VOLUNTEER REQUIREMENTS:\n-Fluent in speaking English\n-
+ Wear comfortable clothes\, no uniform requirement\n-Able to move quickly (
+ Comfortable shoes - You will be walking a lot!)\n-Comfortable with crowds 
+ and questions\n\nPLEASE NOTE:\nIf you have purchased a ticket to the show 
+ already\, you will not be able to watch the entirety of the show if you de
+ cide to volunteer. There will be no refund for your show ticket. If you wo
+ uld like to watch the entire show\, we would ask that you do not sign up t
+ o volunteer.\nVolunteers\, unfortunately\, will not get a meet and greet w
+ ith any of the artists.\nFood for the Hungry is unable to reimburse for an
+ y volunteer expense such as travel\, parking\, etc.\nBy signing up for thi
+ s volunteer opportunity\, you acknowledge that participation is voluntary 
+ and agree to assume any risks associated with the activity. Food for the H
+ ungry is not responsible for any injuries\, accidents\, or loss that may o
+ ccur during participation.\n\nhttps://happeningnext.com/event/fh-volunteer
+ -tobymac-hits-deep-tour-2027-lafayette-la-eid1ef0l84lc2xa
+URL:https://happeningnext.com/event/fh-volunteer-tobymac-hits-deep-tour-202
+ 7-lafayette-la-eid1ef0l84lc2xa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FH VOLUNTEER - TobyMac HITS DEEP Tour 2027 / Lafayette\, LA
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

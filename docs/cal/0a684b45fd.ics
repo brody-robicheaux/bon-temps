@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0a684b45fd@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261204T200000
+DTEND;TZID=America/Chicago:20261204T220000
+SUMMARY:Lost Bayou Ramblers | Dom Francis
+LOCATION:Blue Moon Saloon\, 215 E Convent St\, Lafayette
+DESCRIPTION:🎄🤠 LOST BAYOU RAMBLERS LIVE AT BLUE MOON SALOON! 🤠🎄
+ \nKick off the Christmas season the honky-tonk way! We're bringing some se
+ rious Louisiana flavor to the Blue Moon Saloon stage on Friday\, December 
+ 4th\, with the incredible Lost Bayou Ramblers\, joined by special guest Do
+ m Francis all the way from Austin\, TX!\nTwo amazing artists\, one unforge
+ ttable night\, and plenty of honky-tonk spirit to get you in the holiday m
+ ood! 🎶🔥\n🍻 HAPPY HOUR: 5–8 PM\n🚪 DOORS OPEN: 8 PM\n🔞 18+\
+ n🏨 DON'T WANT TO DRIVE HOME? WE'VE GOT YOU COVERED!\nMake a whole night
+  of it and book a room in our guest house! Enjoy the full Blue Moon experi
+ ence with FREE entry to the saloon + a FREE drink when you book your stay!
+ \nVisit www.BlueMoonPresents.com to learn more and reserve your room!\nRou
+ nd up your crew\, grab your boots\, and come kick off the Christmas season
+  with us!\nA LITTLE HOLIDAY SPIRIT\, A LOT OF HONKY-TONK! 🌙🤠\n\nhttp
+ s://happeningnext.com/event/lost-bayou-ramblers-dom-francis-eid3a0eeciwnr
+URL:https://happeningnext.com/event/lost-bayou-ramblers-dom-francis-eid3a0e
+ eciwnr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lost Bayou Ramblers | Dom Francis
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,6 @@
 {
  "Hilliard Art Museum": {
-  "usual": 5
+  "usual": 4
  },
  "Acadiana Center for the Arts": {
   "usual": 10
@@ -21,10 +21,10 @@
   "usual": 7
  },
  "Hideaway on Lee": {
-  "usual": 14
+  "usual": 13
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 58
+  "usual": 60
  },
  "Happening Next (theatre)": {
   "usual": 12
@@ -36,16 +36,16 @@
   "usual": 9
  },
  "Happening Next (dance)": {
-  "usual": 19
+  "usual": 22
  },
  "Happening Next (concerts)": {
   "usual": 34
  },
  "Happening Next (music)": {
-  "usual": 85
+  "usual": 90
  },
  "Happening Next (art)": {
-  "usual": 47
+  "usual": 45
  },
  "Happening Next (exhibitions)": {
   "usual": 7
@@ -69,7 +69,7 @@
   "usual": 2
  },
  "Ragin' Cajuns home games": {
-  "usual": 15
+  "usual": 14
  },
  "Submitted": {
   "usual": 1
@@ -84,10 +84,10 @@
   "usual": 4
  },
  "Blue Moon Saloon": {
-  "usual": 24
+  "usual": 23
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 22
+  "usual": 21
  }
 }

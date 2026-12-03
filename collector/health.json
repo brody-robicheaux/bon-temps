@@ -3,7 +3,7 @@
   "usual": 4
  },
  "Acadiana Center for the Arts": {
-  "usual": 10
+  "usual": 14
  },
  "Acadiana Center for the Arts (all events)": {
   "usual": 9
@@ -36,16 +36,16 @@
   "usual": 9
  },
  "Happening Next (dance)": {
-  "usual": 22
+  "usual": 24
  },
  "Happening Next (concerts)": {
   "usual": 35
  },
  "Happening Next (music)": {
-  "usual": 90
+  "usual": 93
  },
  "Happening Next (art)": {
-  "usual": 45
+  "usual": 48
  },
  "Happening Next (exhibitions)": {
   "usual": 9
@@ -75,9 +75,7 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 7,
-  "since": "2026-12-03T18:07:24+00:00",
-  "why": "RuntimeError: no event links on the events page (48036 bytes) (showing last good results)"
+  "usual": 7
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

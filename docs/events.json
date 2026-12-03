@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T18:07:26Z",
+"updated": "2026-12-03T20:03:19Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 10
+"count": 14
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 22
+"count": 24
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,12 +74,12 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 90
+"count": 93
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 45
+"count": 48
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48036 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -629,6 +628,25 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "ac89a3a911"
+},
+{
+"title": "Hugh & The Wrecking Crew",
+"start": "2026-12-04T18:30",
+"end": "2026-12-04T21:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Agave Mexican Grill & Cantina",
+"address": "200 E Vermilion St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Party Band with a South Louisiana flavor playing Swamp Pop, Dance Standards, Zydeco, Country, R&B, Soul, and Blues.",
+"url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar6udc3a3",
+"image": "https://cdn2.happeningnext.com/thumbs/thumb6b11c5bdbc94c.jpg",
+"source": "Happening Next (dance)",
+"id": "374b111c1e"
 },
 {
 "title": "Bluegrass for Charity Concert",
@@ -1506,9 +1524,9 @@
 {
 "title": "Domingão Braziliana ft. DJ RV",
 "start": "2026-12-06T00:00",
-"end": "2026-12-13T00:00",
+"end": null,
 "allDay": true,
-"ongoing": true,
+"ongoing": false,
 "venue": "425 Jefferson Street, Lafayette",
 "address": "",
 "price": "",
@@ -1520,7 +1538,7 @@
 "url": "https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-eid3a0ed4r94s",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80YmY3OGZiNTg1NDU5NTUwODFlMTU3MzE4NjI2ODY3YzkxOGU4ZTE1MTU4NDI3OGU3OTI2YWJlMTdlN2IyMzgyLXJpbWctdzEyMDAtaDYyOC1kYzM4MjgyOC1nbWlyP3Y9MTc5NTY5MTUyOA.avif",
 "source": "Happening Next (music)",
-"id": "eb9b66f85b"
+"id": "4cde17d265"
 },
 {
 "title": "The Real Story of Christmas // A Broadway Style Musical",
@@ -1767,8 +1785,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1826,8 +1843,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1904,8 +1920,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2095,8 +2110,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2324,8 +2338,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2805,8 +2818,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3313,7 +3325,10 @@
 "desc": "This year, our 'Magical Christmas Party' brings the the spirit of the holidays to life, filling your holiday with wonder and timeless magic. Enjoy a delightful buffet as little ones capture picture-perfect moments with Santa, thanks to our professional photographer! Join Mrs. Claus for enchanting tales and carols, create masterpieces in the craft room, and warm up at our festive hot cocoa bar. The event takes place from 5:30 to 7:30 pm.\nPricing:\n✨ Kids 11 & under: $28\n✨ Adults: $38\n✨ Children 3 & under: Free\nReserve your table at 337-216-6507. Celebrate Christmas in true Nutcracker style at City Club!",
 "url": "https://happeningnext.com/event/magical-christmas-party-eid3a0ebh1wqi",
 "image": "https://cdn.happeningnext.com/events5/banners/d30a6f0d0edb7bb9a2abcaddb62bb4b57bb6810eed69b6ce9871277b6d44f6ef-rimg-w754-h960-dcf8d8c8-gmir?v=1794949369",
-"source": "Happening Next (food & drinks)",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (food & drinks)"
+],
 "id": "9b656d9383"
 },
 {
@@ -4009,7 +4024,10 @@
 "desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
 "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "f72725da5f"
 },
 {
@@ -4230,10 +4248,7 @@
 "desc": "🌟 S.T.A.R.S. – Siblings Talk About Real Stuff 🌟\n💛Join us for our monthly S.T.A.R.S. meeting as we dive into FUN Through music, games, art, and conversation, siblings will explore the power of gratitude in a fun and supportive space designed just for them. 💬🎨🎶\n\n📅 Date: November 21st\n🕑 Time: 2:00 – 3:00 PM\n📍 TheraCare Music Therapy Center\nThis free event is open to siblings ages 5–17 of individuals with disabilities. Don’t miss out — come share, connect, and celebrate gratitude together! 💖",
 "url": "https://happeningnext.com/event/stars-siblings-talk-about-real-stuff-eid3a0ecbdvtj",
 "image": "https://cdn.happeningnext.com/events4/banners/2f71c34c2f3f976504a726fe9f103b390d863709dcd24634e9ad50eade296e32-rimg-w742-h960-dce88858-gmir?v=1795427333",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Happening Next (art)"
-],
+"source": "Happening Next (art)",
 "id": "6fa7ae7509"
 },
 {
@@ -4341,6 +4356,25 @@
 "Happening Next (performances)"
 ],
 "id": "7e81f90333"
+},
+{
+"title": "Ballet de Noël Acadien",
+"start": "2026-12-19T18:30",
+"end": "2026-12-19T20:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"theater"
+],
+"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "21fa9074a3"
 },
 {
 "title": "The Creole Nutcracker",
@@ -4454,14 +4488,16 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"music",
+"theater"
 ],
 "desc": "🎄🤠 THE 5TH ANNUAL HOLIDAY HONKY TONK! 🤠🎄\nIt's becoming a Blue Moon holiday tradition! Join us Saturday, December 19th for Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special featuring the Michael Scott Boudreaux Band (MSB) and a whole crew of special guests!\nWe're bringing the honky-tonk spirit, holiday cheer, and some serious musical talent together for one unforgettable night!\n🌟 FEATURING SPECIAL GUESTS:\n🎸 Joe Bryson\n🎸 Konner James\n🎸 Jared Crenshaw\n🎸 Gage Myers\n🎸 Gray Walker\n🎸 Jacky Lynx\n📅 Saturday, December 19th\n🎶 SHOWTIME: 8 PM\n🎟️ COVER: $15\nFive years strong and still making it a holiday tradition! Round up your friends, put on your dancing boots, and come celebrate the season the honky-tonk way!\nMerry Christmas, y'all! We'll see you under the moon! 🌙🎅",
 "url": "https://happeningnext.com/event/michael-scott-boudreauxs-5th-annual-holiday-honky-tonk-special-eid3a0eederk2",
 "image": "https://cdn.happeningnext.com/events1/banners/9eb4ca2a16c84f6f1641d56afcf3577a232db0e689a94350fe05a61182ad4ab4-rimg-w768-h960-dc681818-gmir?v=1796290830",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Blue Moon Saloon"
+"Blue Moon Saloon",
+"Happening Next (music)"
 ],
 "id": "c5fa56f007"
 },
@@ -4482,8 +4518,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4667,6 +4702,28 @@
 "id": "51e55e521f"
 },
 {
+"title": "Chili Dog Christmas with Fried Honey & friends and Amis Du Teche",
+"start": "2026-12-20T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🌭🎄 CHRISTMAS IS GETTING A LITTLE COUNTRY AT THE BLUE MOON! 🎄🌭\nJoin us December 20th for Chili Dog Xmas — a night of fried honey, good friends, and country Christmas tunes!\n🎶 6PM — Fried Honey & Friends\n🎶 8PM — Amis du Teche\nGrab your friends, bring your Christmas spirit, and come celebrate with us. It's gonna be a holly jolly honky-tonk kind of night! 🤠🎅\n📍 Blue Moon Saloon\n📅 December 20\n⏰ Music starts at 6PM",
+"url": "https://happeningnext.com/event/chili-dog-christmas-with-fried-honey-andamp-friends-and-amis-du-teche-eid3a0eedesx9",
+"image": "https://cdn.happeningnext.com/events1/banners/e8cff1daa4cfd09883ed03beab03b65b43e7599d0ea60d7f175874d4ec4ee796-rimg-w1200-h1552-dcf8f8e8-gmir?v=1796290835",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Blue Moon Saloon"
+],
+"id": "cbe09e9a8d"
+},
+{
 "title": "Christmas in the Park Presented by First Horizon Bank",
 "start": "2026-12-20T18:00",
 "end": "2026-12-20T21:00",
@@ -4688,23 +4745,23 @@
 "id": "cbfc6f6677"
 },
 {
-"title": "Fried Honey & friends Chili Dog Christmas",
-"start": "2026-12-20T18:00",
-"end": null,
+"title": "Ballet de Noël Acadien",
+"start": "2026-12-20T18:30",
+"end": "2026-12-21T20:30",
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
 "cats": [
-"music"
+"theater"
 ],
-"desc": "Fried Honey\n\nFried Honey is the musical project of Louisiana-based artist Emily Nuestrom. Blending personal expression with a distinct creative voice, Fried Honey is a project rooted in Nuestrom’s artistry, songwriting, and love for making music. Bringing her own perspective to the Louisiana music scene, Fried Honey offers audiences an intimate glimpse into Emily’s world through song.",
-"url": "https://events.timely.fun/kw4jncf1/event/78530334/20261220180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/CHili%20dog%20Christmas_fChM.png",
-"source": "Blue Moon Saloon",
-"id": "15e74f3e60"
+"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "59e2310c6f"
 },
 {
 "title": "Filles et Pères (Daughters and Fathers)",
@@ -4767,6 +4824,25 @@
 "image": "",
 "source": "Bon Temps",
 "id": "79ed8db446"
+},
+{
+"title": "Ballet de Noël Acadien",
+"start": "2026-12-21T18:30",
+"end": "2026-12-21T20:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"theater"
+],
+"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "f24f44f8a9"
 },
 {
 "title": "Noël Acadien au Village",
@@ -5282,6 +5358,26 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "3e20fb37d5"
+},
+{
+"title": "New Year's Eve Party with Geno Delafose & French Rockin' Boogie",
+"start": "2026-12-31T20:00",
+"end": "2027-01-01T00:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Vermilionville",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Geno's back again for 2027! Ring in the New Year with Geno Delafose and the French Rockin’ Boogie. Don’t miss the biggest party of the year at Vermilionville with delicious food, drinks, and dancing with Geno Delafose, New Year’s Eve at Vermilionville.\nLobby opens at 8 p.m. Doors open at 8:30 p.m. with music from 9:30 PM – 12:30 AM. Food and beverage are available for purchase. Tickets are $45 each, available here:\nhttps://square.link/u/qgHeW2VD\nAll funds from this annual event will go towards programs that promote and preserve local cultures in Acadiana.\nNOTE: No outside food or beverages are allowed in the Performance Center. This includes water bottles, so be aware. Also, no large bags or backpacks, unless subjected to search by security. No smoking within 25 feet of the Performance Center. Smoking is allowed in designated areas, with clearly marked receptacles for cigarette butts.",
+"url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
+"image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
+"source": "Happening Next (music)",
+"id": "43a1592abb"
 },
 {
 "title": "🎾 Cardio Tennis 🎾",
@@ -5862,6 +5958,10 @@
 "url": "https://happeningnext.com/event/trouble-down-teche-eid3a0eedetvq",
 "image": "https://cdn.happeningnext.com/events6/banners/bec321092dc2f76b7363a7982e58716160f0ece65e16be4eae667bdcfb4bf8b0-rimg-w1200-h675-dcf8f8e8-gmir?v=1796290840",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (dance)",
+"Happening Next (music)"
+],
 "id": "31228cfa8b"
 },
 {
@@ -6041,12 +6141,16 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"music",
+"theater"
 ],
 "desc": "The Has Beans perform an eclectic mix of Cajun, Zydeco, Americana, Swamp Blues as well as an ever expanding repertoire of original songs. Unafraid to color outside of the lines, but always keeping that strong South Louisiana groove going. The Has Beans are a band that could only have come out of the fertile musical climate of Lafayette, Louisiana!\nMusicians Danny Kimball (drums), Ward Lormand (accordion), Blake Castille (guitar), Phil Kaelin (guitar), Tommy Bodin (bass), Henry Hample (fiddle) all spent years playing, absorbing and learning from the legends of Cajun, Creole and Zydeco music. Has Beans inspiration and namesake comes from Red Beans and Rice Revue (including original \"Bean\" Danny Kimball), who were one of the early influences of Cajun music to the youth of South Louisiana in the mid 1970’s.\nIn the early 70's dancehalls like Jay’s Lounge, Bon Ton Rouler’ and Hamilton Club became the foundation for a growing appreciation of local music. This is where groups like Red Beans and Rice Revue, Zachary Richard and Michael Doucet's pre - Beausoleil group \"Coteau\" were setting the old dancehalls on fire. The music pouring out of the dances was exciting, very danceable and yes, rebellious; Traditional Cajun tunes and instruments blended with the melodic, improvisational lead guitar influence of the Allman Brothers and GratefulDead. The music blasting out of these old dance halls turned a whole younger generation onto the indigenous music of South Louisiana.",
 "url": "https://happeningnext.com/event/the-has-beans-eid3a0eedetmv",
 "image": "https://cdn.happeningnext.com/events10/banners/f790a34feb1bb8ca9a3e3d15dab98fdb84367f351ae4384c63a3eefe7a20b592-rimg-w1200-h675-dc184878-gmir?v=1796290839",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "97fd4ef47f"
 },
 {
@@ -6248,7 +6352,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (festivals)",
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "a5ed1948da"
@@ -6764,6 +6867,9 @@
 "url": "https://happeningnext.com/event/yvette-landry-cd-release-valcour-records-eid3a0eedetjx",
 "image": "https://cdn.happeningnext.com/events2/banners/420c7504a7b6e4b2468567f8dcc0522e7fd2b7d35271b5e2f95912b265787854-rimg-w1200-h675-dc281808-gmir?v=1796290839",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "1ce7092ce8"
 },
 {

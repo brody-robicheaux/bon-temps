@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:43a1592abb@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20270101T003000
+SUMMARY:New Year's Eve Party with Geno Delafose & French Rockin' Boogie
+LOCATION:Vermilionville\, 300 Fisher Rd\, Lafayette
+DESCRIPTION:Geno's back again for 2027! Ring in the New Year with Geno Dela
+ fose and the French Rockin’ Boogie. Don’t miss the biggest party of th
+ e year at Vermilionville with delicious food\, drinks\, and dancing with G
+ eno Delafose\, New Year’s Eve at Vermilionville.\nLobby opens at 8 p.m. 
+ Doors open at 8:30 p.m. with music from 9:30 PM – 12:30 AM. Food and bev
+ erage are available for purchase. Tickets are $45 each\, available here:\n
+ https://square.link/u/qgHeW2VD\nAll funds from this annual event will go t
+ owards programs that promote and preserve local cultures in Acadiana.\nNOT
+ E: No outside food or beverages are allowed in the Performance Center. Thi
+ s includes water bottles\, so be aware. Also\, no large bags or backpacks\
+ , unless subjected to search by security. No smoking within 25 feet of the
+  Performance Center. Smoking is allowed in designated areas\, with clearly
+  marked receptacles for cigarette butts.\n\nhttps://happeningnext.com/even
+ t/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a
+ 0eedet28
+URL:https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-
+ andamp-french-rockin-boogie-eid3a0eedet28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Year's Eve Party with Geno Delafose & French Rockin' Boogie
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

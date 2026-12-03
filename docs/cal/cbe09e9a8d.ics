@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cbe09e9a8d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T180000
+DTEND;TZID=America/Chicago:20261220T200000
+SUMMARY:Chili Dog Christmas with Fried Honey & friends and Amis Du Teche
+LOCATION:Blue Moon Saloon\, 215 E Convent St\, Lafayette
+DESCRIPTION:🌭🎄 CHRISTMAS IS GETTING A LITTLE COUNTRY AT THE BLUE MOON
+ ! 🎄🌭\nJoin us December 20th for Chili Dog Xmas — a night of fried 
+ honey\, good friends\, and country Christmas tunes!\n🎶 6PM — Fried Ho
+ ney & Friends\n🎶 8PM — Amis du Teche\nGrab your friends\, bring your 
+ Christmas spirit\, and come celebrate with us. It's gonna be a holly jolly
+  honky-tonk kind of night! 🤠🎅\n📍 Blue Moon Saloon\n📅 December 
+ 20\n⏰ Music starts at 6PM\n\nhttps://happeningnext.com/event/chili-dog-c
+ hristmas-with-fried-honey-andamp-friends-and-amis-du-teche-eid3a0eedesx9
+URL:https://happeningnext.com/event/chili-dog-christmas-with-fried-honey-an
+ damp-friends-and-amis-du-teche-eid3a0eedesx9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chili Dog Christmas with Fried Honey & friends and Amis Du Tech
+ e
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

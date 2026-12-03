@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f24f44f8a9@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261221T183000
+DTEND;TZID=America/Chicago:20261221T203000
+SUMMARY:Ballet de Noël Acadien
+LOCATION:Acadiana Center for the Arts\, 101 W Vermilion St\, Lafayette
+DESCRIPTION:Ballet de Noël Acadien\, Bluebirds Ballet Company's Cajun-insp
+ ired Christmas ballet\, is sure to warm your heart and leave you ready to 
+ celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Loui
+ siana White Christmas come true! Community Event Disclosure: As part of ou
+ r commitment to serving the full community\, the AcA rents its spaces to a
+  variety of individuals and organizations. While we strive to accommodate 
+ a broad range of uses\, the views expressed during privately hosted events
+  do not reflect those of the AcA\, nor does facility use imply endorsement
+  or partnership.\n\nhttps://acadianacenterforthearts.org/events/ballet-de-
+ noel-acadien/?occurrence=2026-12-21
+URL:https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occ
+ urrence=2026-12-21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ballet de Noël Acadien
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

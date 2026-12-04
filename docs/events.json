@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T07:32:42Z",
+"updated": "2026-12-04T09:21:10Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 45
+"count": 47
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -481,6 +481,9 @@
 "url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar6udc3a3",
 "image": "https://cdn2.happeningnext.com/thumbs/thumb6b11c5bdbc94c.jpg",
 "source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "374b111c1e"
 },
 {
@@ -632,7 +635,8 @@
 "image": "https://cdn.happeningnext.com/events3/banners/b6d86ab708cd9194301a3a4ffe5ab867b9ba2cb03d238d96f4d5544e349b3f14-rimg-w1080-h1350-dc083858-gmir?v=1796277077",
 "source": "Happening Next (music)",
 "alsoOn": [
-"Blue Moon Saloon"
+"Blue Moon Saloon",
+"Happening Next (art)"
 ],
 "id": "0a684b45fd"
 },
@@ -2829,6 +2833,7 @@
 "source": "Happening Next (performances)",
 "alsoOn": [
 "Blue Moon Saloon",
+"Happening Next (art)",
 "Happening Next (music)"
 ],
 "id": "07dfc1b5cd"
@@ -4899,9 +4904,7 @@
 "url": "https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-street-eid1ef0l8c197er",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Z-ro+live+in+concert+Christmas+Night+at+Grant+Street&date=Fri%2C+25+Dec%2C+2026+at+09%3A00+pm&bg=1",
 "source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"alsoOn": [],
 "id": "ec09dbf18a"
 },
 {
@@ -5584,8 +5587,7 @@
 "image": "https://cdn.happeningnext.com/events10/banners/59a28efcb134248253a57d23c6629508168d4e7dca0617407353ef8a6e04197c-rimg-w1080-h1671-dc582868-gmir?v=1795101013",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
+"Happening Next (concerts)"
 ],
 "id": "4227fcd49f"
 },

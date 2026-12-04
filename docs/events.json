@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T19:17:48Z",
+"updated": "2026-12-04T21:04:08Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 62
+"count": 65
 },
 {
 "name": "Happening Next (comedy)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 18
+"count": 20
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 19
+"count": 20
 },
 {
 "name": "Happening Next (festivals)",
@@ -1950,6 +1950,28 @@
 "image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/Hilliard_MemberHolidayParty_December2025_089-e1786999973206.webp",
 "source": "Hilliard Art Museum",
 "id": "5793a9b13e"
+},
+{
+"title": "Creative Fitness For Seniors",
+"start": "2026-12-10T10:00",
+"end": "2026-12-10T10:45",
+"allDay": false,
+"ongoing": false,
+"venue": "Basin Arts",
+"address": "126 S Buchanan St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Join Aly Schexnayder for a welcoming, adaptable movement class designed to support mobility, balance, coordination, and overall well-being. Creative Fitness for Seniors offers a relaxed way to stay active, connect with others, and move at your own pace.\nNo dance or fitness experience necessary. Just wear something\ncomfortable and come ready to move!\n📅 Thursdays | September 17 to December 17, 2026 | No class November 26\n🕙 10:00 to 10:45 AM\n📍 Basin Arts | 126 S. Buchanan St.\n✨ FREE | Open to adults 60+\nREGISTER HERE: https://basinarts.as.me/schedule/45d24a52/?appointmentTypeIds[]=97749393",
+"url": "https://happeningnext.com/event/creative-fitness-for-seniors-eid3a0eekk65v",
+"image": "https://cdn.happeningnext.com/events3/banners/0720d2f6643f9d151c2ef2316d28d0f61bd7eabffc23afcd14f827814dfc46c0-rimg-w1200-h676-dce8f8f8-gmir?v=1796397168",
+"source": "Happening Next (health wellness)",
+"alsoOn": [
+"Happening Next (fitness)"
+],
+"id": "aeb50c4902"
 },
 {
 "title": "USA Boxing National Championships",
@@ -3904,7 +3926,8 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
-"Acadiana Center for the Arts (all events)"
+"Acadiana Center for the Arts (all events)",
+"Happening Next (performances)"
 ],
 "id": "f72725da5f"
 },
@@ -5106,6 +5129,9 @@
 "url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
 "image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (performances)"
+],
 "id": "f48b9dac2c"
 },
 {
@@ -5251,6 +5277,7 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
 "alsoOn": [
+"Happening Next (health wellness)",
 "Happening Next (performances)"
 ],
 "hot": true,
@@ -5353,6 +5380,9 @@
 "url": "https://happeningnext.com/event/chère-elise-eid3a0eekk96a",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNWQ5ZTBmZWM3NzdlMTBlOTIwODdlNWRiMDkzMjk2YmJjN2I5OWRlZGY0N2M0YTE5NjUwNmJhN2E2M2RiZmY2OC1yaW1nLXcxMjAwLWg2MzAtZGMxODI4NTgtZ21pcj92PTE3OTYzOTcyMTA.avif",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (performances)"
+],
 "id": "e347bef12e"
 },
 {

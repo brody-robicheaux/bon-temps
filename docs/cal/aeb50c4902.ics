@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aeb50c4902@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261210T100000
+DTEND;TZID=America/Chicago:20261210T104500
+SUMMARY:Creative Fitness For Seniors
+LOCATION:Basin Arts\, 126 S Buchanan St\, Lafayette
+DESCRIPTION:Join Aly Schexnayder for a welcoming\, adaptable movement class
+  designed to support mobility\, balance\, coordination\, and overall well-
+ being. Creative Fitness for Seniors offers a relaxed way to stay active\, 
+ connect with others\, and move at your own pace.\nNo dance or fitness expe
+ rience necessary. Just wear something\ncomfortable and come ready to move!
+ \n📅 Thursdays | September 17 to December 17\, 2026 | No class November 
+ 26\n🕙 10:00 to 10:45 AM\n📍 Basin Arts | 126 S. Buchanan St.\n✨ FRE
+ E | Open to adults 60+\nREGISTER HERE: https://basinarts.as.me/schedule/45
+ d24a52/?appointmentTypeIds[]=97749393\n\nhttps://happeningnext.com/event/c
+ reative-fitness-for-seniors-eid3a0eekk65v
+URL:https://happeningnext.com/event/creative-fitness-for-seniors-eid3a0eekk
+ 65v
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Creative Fitness For Seniors
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

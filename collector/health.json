@@ -51,7 +51,7 @@
   "usual": 9
  },
  "Happening Next (food & drinks)": {
-  "usual": 24
+  "usual": 21
  },
  "Happening Next (health wellness)": {
   "usual": 18
@@ -75,7 +75,9 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 7
+  "usual": 7,
+  "since": "2026-12-04T02:26:32+00:00",
+  "why": "RuntimeError: no event links on the events page (48063 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

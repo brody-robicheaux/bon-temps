@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T23:56:36Z",
+"updated": "2026-12-04T02:26:33Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 24
+"count": 21
 },
 {
 "name": "Happening Next (health wellness)",
@@ -134,8 +134,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 7
+"ok": false,
+"count": 7,
+"note": "RuntimeError: no event links on the events page (48063 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -242,6 +243,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -264,6 +266,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -416,6 +419,7 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "de12670ac4"
 },
 {
@@ -564,6 +568,7 @@
 "url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
 "image": "",
 "source": "Lafayette city government",
+"hot": true,
 "id": "fcf225c2e0"
 },
 {
@@ -803,6 +808,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "3500db7739"
 },
 {
@@ -1579,10 +1585,7 @@
 "desc": "Celebrate the season with a family-friendly holiday event full of sweet treats, festive fun, and unforgettable memories!\nAbout this Event\nTeddy Bear Tea: December 6, 2026\nPresented by Roots Pediatric Dentistry\nStep into a holiday full of sparkle and surprise at Moncus Park. Bring the whole family for festive fun, good food, and a keepsake to treasure all season long.\nTwo Seatings Available\nMorning: 10:00 AM to 12:00 PM\nAfternoon: 2:00 PM to 4:00 PM\nWhat's Included\nTeddy Bear Building (child tickets): Each child builds and takes home a brand-new cuddly friend. Every teddy bear gets a checkup from our Elf of Good Health, presented by Ochsner Lafayette General.\nMimosa Bar (adult tickets): Sip, savor, and toast the season. Presented by Southern OBGYN.\nGingerbread Men Decorating: Hands-on holiday fun for all ages. Presented by The Little Needlepoint Shop.\nReindeer Food Making: Presented by Camellia Orthodontics.\nKids Crafts\nPhotos with Santa\nBrunch Buffet: Seasonal bites from Zea's to enjoy together.\nTickets are sold per person and are required for both adults and children.\n📍 Moncus Park, 2913 Johnston Street, Lafayette\n📅 Sunday, December 6, 2026\n🚗 Parking is reserved for ticket holders at the Doerle Pavilion. Take the second right at the roundabout when you enter the park.\nSpace is limited and this event sells out quickly. Reserve your seats today.\nThank You to Our Sponsors\n✨ Roots Pediatric Dentistry, Presenting Sponsor\n✨ Ochsner Lafayette General, Elf of Good Health\n✨ Southern OBGYN, Mimosa Bar\n✨ Camellia Orthodontics, Reindeer Food\n✨ The Little Needlepoint Shop, Gingerbread Men\n✨ Acadiana Profile Magazine",
 "url": "https://happeningnext.com/event/teddy-bear-tea-2026-eid1ef0l8b6g65a",
 "image": "https://cdn.happeningnext.com/events8/banners/7462653bc935c6c073cc1b81e1cb5dfffcf119333eb85317c30c2998583fde91-rimg-w1200-h600-dcf8e8e8-gmir.jpg?v=1791213425",
-"source": "Happening Next (food & drinks)",
-"alsoOn": [
-"Happening Next (health wellness)"
-],
+"source": "Happening Next (health wellness)",
 "id": "b451979f30"
 },
 {
@@ -1764,7 +1767,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5"
+"id": "ac7306e0d5",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -1822,7 +1826,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074"
+"id": "925c27b074",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -1899,7 +1904,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324"
+"id": "4f89739324",
+"alsoOn": []
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2089,7 +2095,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2317,7 +2324,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2492,7 +2500,6 @@
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (comedy)",
-"Happening Next (food & drinks)",
 "Happening Next (performances)"
 ],
 "hot": true,
@@ -2797,7 +2804,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4497,7 +4505,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -5150,10 +5159,28 @@
 "image": "https://cdn.happeningnext.com/events4/banners/09a0cdca2200ff12c3760f7f688858e271b7c1efaca52cff14a4dd5c2719445c-rimg-w1200-h628-dc3878b8-gmir?v=1795357636",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (music)",
-"Rock'n'Bowl de Lafayette"
+"Happening Next (music)"
 ],
 "id": "ca5d635c8b"
+},
+{
+"title": "Chubby Carrier plus Creole Connection",
+"start": "2026-12-27T17:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday! Two Shows for 1 Ticket",
+"url": "https://www.rocknbowl.com/events/chubby-carrier-plus-creole-connection-12-27-26",
+"image": "https://static.wixstatic.com/media/79b74f_41720cd3d1a5421ab053e77e95bb55d9~mv2.jpg/v1/fill/w_1000,h_638,al_c,q_85/79b74f_41720cd3d1a5421ab053e77e95bb55d9~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "c396dffaa7"
 },
 {
 "title": "BAG O' BANDS 3000",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T21:04:08Z",
+"updated": "2026-12-04T23:04:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 47
+"count": 48
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -154,8 +154,9 @@
 },
 {
 "name": "Wonderland Performing Arts",
-"ok": true,
-"count": 0
+"ok": false,
+"count": 0,
+"note": "URLError: <urlopen error timed out>"
 },
 {
 "name": "Bon Temps",
@@ -5277,6 +5278,7 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (health wellness)",
 "Happening Next (performances)"
 ],

@@ -45,7 +45,7 @@
   "usual": 92
  },
  "Happening Next (art)": {
-  "usual": 47
+  "usual": 48
  },
  "Happening Next (exhibitions)": {
   "usual": 9
@@ -86,7 +86,10 @@
  "Blue Moon Saloon": {
   "usual": 22
  },
- "Wonderland Performing Arts": {},
+ "Wonderland Performing Arts": {
+  "since": "2026-12-04T23:04:02+00:00",
+  "why": "URLError: <urlopen error timed out>"
+ },
  "Bon Temps": {
   "usual": 20
  }

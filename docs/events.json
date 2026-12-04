@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T11:08:40Z",
+"updated": "2026-12-04T13:32:12Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -154,8 +154,9 @@
 },
 {
 "name": "Wonderland Performing Arts",
-"ok": true,
-"count": 0
+"ok": false,
+"count": 0,
+"note": "URLError: <urlopen error timed out>"
 },
 {
 "name": "Bon Temps",

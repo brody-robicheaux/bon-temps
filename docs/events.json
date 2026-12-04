@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T02:26:33Z",
+"updated": "2026-12-04T05:24:22Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 64
+"count": 62
 },
 {
 "name": "Happening Next (theatre)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48063 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -302,16 +301,12 @@
 "price": "Free",
 "free": true,
 "cats": [
-"music",
 "community"
 ],
 "desc": "CANCELED DUE TO INCLEMENT WEATHER Christmas Market 🎄 Thursday, Dec. 3 | 4 to 8 PM | Moncus Park Deck the halls (and your shopping bags)! The Lafayette Farmers & Artisans Market’s annual Christmas Market is back, and it’s the merriest night of the market year. Wander beneath the Market Oaks and through the new Paul A. Doerle Sr. Farmers Market Pavilion while The Magnolia Sisters fill the night with live music. 🎶✨Dozens of local Market vendors will be on hand with handmade, homegrown, made-in-Acadiana gifts for everyone on your list (and maybe a little something for yourself too 😉). Then strike your best holiday pose for a pic with Santa and Mrs. Claus! 🎅 Grab your crew, bring your list, and come get your jingle on! Learn more and see the vendor list at www.moncuspark.org/christmasmarket.",
 "url": "https://moncuspark.org/calendar-events/christmas-market-2026/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/10/Farmers-Market-Weekly-Template.png",
 "source": "Moncus Park",
-"alsoOn": [
-"Happening Next (Lafayette live music)"
-],
 "id": "09ee279fba"
 },
 {
@@ -398,7 +393,7 @@
 {
 "title": "Nouveau String Band",
 "start": "2026-12-03T19:00",
-"end": "2026-12-03T21:00",
+"end": null,
 "allDay": false,
 "ongoing": false,
 "venue": "Hideaway on Lee",
@@ -411,13 +406,11 @@
 "desc": "John Buckelew- fiddle and vocals is a Louisiana native and songwriter that learned to play fiddle from James Marvin Choate, whose band The Melody Aces backed rising country stars such as George Jones and Jimmy C. Newman at The Louisiana Hayride in Shreveport, LA. He is from Jonesboro, Louisiana and moved to South Louisiana in the late 70’s where he mentored under Cajun Swing fiddler, Hadley J. Castille and often performed with Hadley and his band The Sharecroppers. He is an original member of NSB and also an original member of the all star Lafayette musicians Western Swing ensemble Stop the Clock Cowboy Jazz.\nDrummer, vocalist Danny Kimball began his performing and recording journey in the mid 60’s with the rock n’ roll of The Bad Roads. For the next five decades his musical road took him through rhythm n’ blues, cajun, zydeco, country blues, Americana roots rock, honky tonk country, and on to the country jazz swing of the Nouveau String Band’s Great American Road Trip. Along the way he has performed with legendary artists Bobby Charles, Jimmy C. Newman, Rufus Thibodeaux, Lightning Hopkins, and Paul Simon among others. His long history with Jazz Fest includes performances with The Red Beans and Rice Revue, Coteau, Sonny Landreth, Marcia Ball, File’, Little Queenie and Backtalk, The Traituers, Hadley Castille and the Sharecroppers, and Paula and the Pontiacs. With the Nouveau String Band Danny provides the backbeat and swing of the groove; “cause it ain’t no thing, if it don’t got that swing!”\nLee Tedrow- guitar and vocals began playing when he was five years old. Lee has been hailed as a “wizard of six string technique” and …. The best slide guitarists in Minnesota with the notable exception of Leo Kottke. He had opened or played with such greats as Willie Dixon, Albert King, Sonny Landreth, The Hawaiian Slack Key Masters and Geno Delafose and French Rocking Boogie.\nDave Trainer- mandolin, fiddle and vocals, began his musical career playing in West Coast Bluegrass bands opening for such notable legends as Ralph Stanley and Bill Monroe. Proficient on fiddle, mandolin, guitar and piano, Dave lives and teaches music in Lafayette, Louisiana and is in demand as a versatile and talented multi instrumentalist.\nJimmie Duhon- upright bass and vocals grew up in a musical family and has been playing since he was eight years old. A music graduate of UL Lafayette, Jimmie has played in many bands throughout his career and plays guitar, bass and French horn. He is known as an experienced and knowledgeable sound engineer and has provided sound for many years at Festival Acadiens et Creole. Jimmie lives in Lafayette and is a proud family man and grandfather.",
 "url": "https://happeningnext.com/event/nouveau-string-band-eid3a0ec643m9",
 "image": "https://cdn.happeningnext.com/events4/banners/5160398dc447cabac5519847683eb9d4449245d366201cccbaa214fe44a77291-rimg-w1200-h628-dc080808-gmir?v=1795356920",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (festivals)",
-"Happening Next (music)",
-"Happening Next (performances)",
-"Hideaway on Lee"
+"Happening Next (music)"
 ],
 "hot": true,
 "id": "de12670ac4"
@@ -1767,8 +1760,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1826,8 +1818,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1904,8 +1895,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -2095,8 +2085,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2324,8 +2313,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2804,8 +2792,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4505,8 +4492,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -5342,6 +5328,7 @@
 "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "4cbe456574"
 },
 {
@@ -5383,6 +5370,7 @@
 "url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
 "image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
 "source": "Happening Next (music)",
+"hot": true,
 "id": "43a1592abb"
 },
 {

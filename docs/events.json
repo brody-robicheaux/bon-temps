@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T17:14:20Z",
+"updated": "2026-12-04T19:17:48Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 62
+"count": 65
 },
 {
 "name": "Happening Next (theatre)",
@@ -701,6 +701,27 @@
 "id": "9442c5320d"
 },
 {
+"title": "Cocktail de Noël",
+"start": "2026-12-05T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Lafayette International Center",
+"address": "735 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/cocktail-de-noël-eid3a0eekk54c",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8zNWIxY2EyNjlhMDhhNGVjYmQ4ZTM2NTZjMGRmZTg1OGE2M2UwNDA1NDA0YzE2Mjg2NmFiZDNiYzI4Yjg5M2RkLXJpbWctdzEyMDAtaDE1NTMtZGNlOGU4ZDgtZ21pcj92PTE3OTYzOTcxNTk.avif",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [],
+"id": "b0d2a1e1ed"
+},
+{
 "title": "Compartir Navideño de Belleza Real",
 "start": "2026-12-05T00:00",
 "end": null,
@@ -718,25 +739,6 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81OWRhOTVjZWM5ZDgzMjZhMGMyZWU1OWIxNDRjMTYwZTM3NzE4Yjk5MTE1NTg2ZDM5ZTEwOGRhOTE3YWY5ZmIzLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyLmpwZz92PTE3OTM3ODI1Mjk.avif",
 "source": "Happening Next (food & drinks)",
 "id": "e92cab2168"
-},
-{
-"title": "Photos with Papa Noël! ♥️",
-"start": "2026-12-05T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Lafayette International Center",
-"address": "735 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/photos-with-papa-noël-eid3a0ee7jsqu",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYWVhNjk4YjY2MjFiNjFiN2EwYTlhMjgxMzE3ZWZmNzkyYTQ2NDljZDQ4NmVmMzljNGJhZmY2MWVkNGM3MTc5LXJpbWctdzcyMC1oOTYwLWRjMDgwODA4LWdtaXI_dj0xNzk2MTk4Nzgy.avif",
-"source": "Happening Next (Lafayette live music)",
-"id": "a446ef159e"
 },
 {
 "title": "The Real Story of Christmas // A Broadway Style Musical",
@@ -3246,7 +3248,7 @@
 ],
 "desc": "Mayrunner, Drive, Doctor! Drive!, and Elle H live at the Loose Caboose for Mayrunner’s curtain call!",
 "url": "https://www.instagram.com/p/DdVA0UoteHz/?cnvx=MWIzNHp5M2IyZzlyZw==",
-"image": "",
+"image": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
 "source": "Submitted",
 "id": "213b36c084"
 },
@@ -5088,6 +5090,25 @@
 "id": "8b9e9099ce"
 },
 {
+"title": "Forest Huval",
+"start": "2026-12-27T19:00",
+"end": "2026-12-27T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Live Cajun music with Forest Huval at Hideaway on Lee.",
+"url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
+"image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
+"source": "Happening Next (Lafayette live music)",
+"id": "f48b9dac2c"
+},
+{
 "title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
 "start": "2026-12-28T19:00",
 "end": null,
@@ -5314,6 +5335,25 @@
 "image": "https://cdn.happeningnext.com/events9/banners/8ff7f46ab682639708aa626afcd1b5820c698a64133c233d4a73f76162dad2cf-rimg-w1200-h628-dc482858-gmir?v=1795016754",
 "source": "Happening Next (Lafayette live music)",
 "id": "d3a988c432"
+},
+{
+"title": "Chère Elise",
+"start": "2027-01-02T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/chère-elise-eid3a0eekk96a",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNWQ5ZTBmZWM3NzdlMTBlOTIwODdlNWRiMDkzMjk2YmJjN2I5OWRlZGY0N2M0YTE5NjUwNmJhN2E2M2RiZmY2OC1yaW1nLXcxMjAwLWg2MzAtZGMxODI4NTgtZ21pcj92PTE3OTYzOTcyMTA.avif",
+"source": "Happening Next (Lafayette live music)",
+"id": "e347bef12e"
 },
 {
 "title": "Lafayette Farmers & Artisans Market",

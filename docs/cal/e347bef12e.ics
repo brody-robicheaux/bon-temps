@@ -21,14 +21,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a446ef159e@bontemps
+UID:e347bef12e@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Photos with Papa Noël! ♥️
-LOCATION:Lafayette International Center\, 735 Jefferson St\, Lafayette
-DESCRIPTION:https://happeningnext.com/event/photos-with-papa-noël-eid3a0ee
- 7jsqu
-URL:https://happeningnext.com/event/photos-with-papa-noël-eid3a0ee7jsqu
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Chère Elise
+LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
+DESCRIPTION:https://happeningnext.com/event/chère-elise-eid3a0eekk96a
+URL:https://happeningnext.com/event/chère-elise-eid3a0eekk96a
 END:VEVENT
 END:VCALENDAR

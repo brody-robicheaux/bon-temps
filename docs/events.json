@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T09:01:24Z",
+"updated": "2026-12-05T11:02:09Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 33
+"count": 32
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 83
+"count": 88
 },
 {
 "name": "Happening Next (art)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Cité des Arts",
@@ -2581,6 +2581,25 @@
 "id": "b11aa84dce"
 },
 {
+"title": "2026 SOLA TubaChristmas and Yuleslide",
+"start": "2026-12-12T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Acadian Village",
+"address": "200 Greenleaf Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "We’re almost a week away from our annual TubaChristmas and Yuleslide event! Please share this flyer with all your low brass friends! We look forward to seeing many familiar and new faces on 12/12! Please register beforehand if possible, but we’ll gladly welcome anyone who shows up, even if they don't.\nRegister here:\nhttps://forms.gle/rHbggREjGqLZRi19A",
+"url": "https://happeningnext.com/event/2026-sola-tubachristmas-and-yuleslide-eid3a0eekk37b",
+"image": "https://cdn.happeningnext.com/events6/banners/5626b88e302cbc9e5768d1bb9ec804a9a5b3a6fa88b6fd6aab0df7a031d530e6-rimg-w1200-h1553-dcf8f8f8-gmir?v=1796397148",
+"source": "Happening Next (music)",
+"id": "05eb090cec"
+},
+{
 "title": "The Christmas Party Premiere: Characters Night Out",
 "start": "2026-12-12T19:00",
 "end": "2026-12-12T22:00",
@@ -3581,7 +3600,6 @@
 "image": "https://cdn.happeningnext.com/events10/banners/6fa50457df413913ed04ad6d60638eb8cfa34d768c1ed8cd3467a64da51ca276-rimg-w1200-h675-dcf8f8f8-gmir.jpg?v=1794549667",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (festivals)",
 "Happening Next (music)"
 ],
 "id": "a9cba6446a"
@@ -3827,7 +3845,10 @@
 "desc": "🌟 S.T.A.R.S. – Siblings Talk About Real Stuff 🌟\n💛Join us for our monthly S.T.A.R.S. meeting as we dive into FUN Through music, games, art, and conversation, siblings will explore the power of gratitude in a fun and supportive space designed just for them. 💬🎨🎶\n\n📅 Date: November 21st\n🕑 Time: 2:00 – 3:00 PM\n📍 TheraCare Music Therapy Center\nThis free event is open to siblings ages 5–17 of individuals with disabilities. Don’t miss out — come share, connect, and celebrate gratitude together! 💖",
 "url": "https://happeningnext.com/event/stars-siblings-talk-about-real-stuff-eid3a0ecbdvtj",
 "image": "https://cdn.happeningnext.com/events4/banners/2f71c34c2f3f976504a726fe9f103b390d863709dcd24634e9ad50eade296e32-rimg-w742-h960-dce88858-gmir?v=1795427333",
-"source": "Happening Next (art)",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Happening Next (art)"
+],
 "id": "6fa7ae7509"
 },
 {
@@ -4626,7 +4647,9 @@
 "url": "https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-street-eid1ef0l8c197er",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Z-ro+live+in+concert+Christmas+Night+at+Grant+Street&date=Fri%2C+25+Dec%2C+2026+at+09%3A00+pm&bg=1",
 "source": "Happening Next (concerts)",
-"alsoOn": [],
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "ec09dbf18a"
 },
 {
@@ -4807,6 +4830,7 @@
 "image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "f48b9dac2c"
@@ -5356,7 +5380,8 @@
 "image": "https://cdn.happeningnext.com/events10/banners/59a28efcb134248253a57d23c6629508168d4e7dca0617407353ef8a6e04197c-rimg-w1080-h1671-dc582868-gmir?v=1795101013",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)"
+"Happening Next (concerts)",
+"Happening Next (music)"
 ],
 "id": "4227fcd49f"
 },
@@ -5998,6 +6023,7 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (festivals)",
+"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "a5ed1948da"

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:05eb090cec@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T190000
+DTEND;TZID=America/Chicago:20261212T210000
+SUMMARY:2026 SOLA TubaChristmas and Yuleslide
+LOCATION:Acadian Village\, 200 Greenleaf Dr\, Lafayette
+DESCRIPTION:We’re almost a week away from our annual TubaChristmas and Yu
+ leslide event! Please share this flyer with all your low brass friends! We
+  look forward to seeing many familiar and new faces on 12/12! Please regis
+ ter beforehand if possible\, but we’ll gladly welcome anyone who shows u
+ p\, even if they don't.\nRegister here:\nhttps://forms.gle/rHbggREjGqLZRi1
+ 9A\n\nhttps://happeningnext.com/event/2026-sola-tubachristmas-and-yuleslid
+ e-eid3a0eekk37b
+URL:https://happeningnext.com/event/2026-sola-tubachristmas-and-yuleslide-e
+ id3a0eekk37b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026 SOLA TubaChristmas and Yuleslide
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

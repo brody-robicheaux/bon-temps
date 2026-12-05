@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T21:00:36Z",
+"updated": "2026-12-05T22:55:09Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -404,7 +404,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -446,7 +445,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -696,7 +694,6 @@
 "url": "https://www.lafayettetravel.com/event/noel-a-broussard/45835/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Noel-a-Broussard_2C8E24B2-AB80-4AFA-B0B22F95F9F4DBBB_779359b1-0f64-4ffe-ad0c70cddb2cdeb0.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "c23b462224"
 },
 {
@@ -5875,27 +5872,28 @@
 "id": "b826009fcf"
 },
 {
-"title": "We Will Rock You",
+"title": "We Will Rock You (Streva Productions)",
 "start": "2027-01-14T19:00",
-"end": "2027-01-14T21:30",
+"end": "2027-01-16T21:45",
 "allDay": false,
 "ongoing": false,
 "venue": "Acadiana Center for the Arts",
 "address": "101 W Vermilion St, Lafayette",
-"price": "",
-"free": false,
+"price": "Free",
+"free": true,
 "cats": [
 "music"
 ],
-"desc": "🎸 WE WILL ROCK YOU! 👑\nTHE MUSIC OF QUEEN COMES ALIVE IN LAFAYETTE!\nGet ready, Acadiana — WE WILL ROCK YOU! 🤘🔥\nStreva Productions proudly presents WE WILL ROCK YOU, the electrifying rock musical featuring the legendary music of QUEEN!\nDirected by Jenny Ballard, this high-energy theatrical experience brings Queen's unforgettable anthems to life with powerhouse vocals, explosive performances, and all the rock 'n' roll energy you can handle!\n🎶 Featuring legendary hits including:\n🎤 Bohemian Rhapsody\n⚡ We Are the Champions\n❤️ Somebody to Love\n🔥 Another One Bites the Dust\n🤘 We Will Rock You\nSet in a futuristic world where individuality and rock music are forbidden, a group of young rebels dares to challenge the system and bring back the power of ROCK!\nIt's a celebration of freedom, individuality, and the music that defined generations.\n🎭 Produced by Streva Productions\n🎬 Directed by Jenny Ballard\nWhether you're a lifelong Queen fan or discovering these iconic songs for the first time, this is one theatrical experience you won't want to miss!\n👑 THE LEGENDS. THE MUSIC. THE REVOLUTION.\nInvite your friends, spread the word, and get ready to ROCK Lafayette!\n#WeWillRockYou #Queen #StrevaProductions #JennyBallard #LafayetteLA #AcadianaArts #LiveTheatre #RockMusical",
-"url": "https://happeningnext.com/event/we-will-rock-you-eid3a0e9kc225",
-"image": "https://cdn.happeningnext.com/events7/banners/82de412070c77cb61506f485f837ed89a16c191809fd4b79302de9d89d21ef37-rimg-w1200-h800-dc080808-gmir?v=1793936984",
-"source": "Happening Next (Lafayette live music)",
+"desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances! This multi- million dollar show dazzles all the senses in breathtaking style. Guaranteed to blow your mind, this global theatrical masterpiece is not to be missed! We Will Rock You is a high-energy jukebox musical featuring the iconic songs of Queen, set in a dystopian future where a powerful corporation has outlawed individuality and live music. When a group of rebellious outsiders known as the Bohemians rise up against the conformist regime of the Killer Queen, two young misfits—Galileo and Scaramouche—embark on a quest to rediscover real rock music and the freedom it represents. Packed with humor, heart, and legendary anthems like “Bohemian Rhapsody,” “We Will Rock You,” “Under Pressure,” “Another One Bites the Dust,” “We Are the Champions,” and many other Queen classics, the show celebrates self-expression, community, and the enduring power of rock ’n’ roll. Dates & Times: Thursday, 1/14/2027 7:00–9:45pm Friday, 1/15/2027 7:00–9:45pm Saturday, 1/16/2027 1:00–3:45pm 7:00–9:45pm",
+"url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-14",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/04/WWRY-with-Words-1-1.jpg",
+"source": "Acadiana Center for the Arts",
 "alsoOn": [
+"Happening Next (Lafayette live music)",
 "Happening Next (music)",
 "Happening Next (theatre)"
 ],
-"id": "69eb2afaea"
+"id": "4e17ff0663"
 },
 {
 "title": "the Has Beans",

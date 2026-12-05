@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T11:02:09Z",
+"updated": "2026-12-05T13:12:00Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -911,6 +911,7 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "a09a14f006"
 },
 {
@@ -2908,6 +2909,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "9b656d9383"
 },
 {
@@ -3602,6 +3604,7 @@
 "alsoOn": [
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "a9cba6446a"
 },
 {
@@ -4278,6 +4281,7 @@
 "Happening Next (festivals)",
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "1cd3831d34"
 },
 {
@@ -4956,6 +4960,7 @@
 "url": "https://happeningnext.com/event/topgolf-lafayette-new-year’s-eve-2027-eid1ef0l9vq41ua",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9kNThlMWNiYjljMDFkMDljMjgwNmM5MTkyMDdmYmExZjc1NjU1YTg1ZmVlODY0OGMwYTVmYzM3OGY0NTRlMGUwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTYyNjU5NjY.avif",
 "source": "Happening Next (food & drinks)",
+"hot": true,
 "id": "7e71608d60"
 },
 {

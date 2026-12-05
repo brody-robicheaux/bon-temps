@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T05:13:22Z",
+"updated": "2026-12-05T07:22:08Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,12 +9,12 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Moncus Park",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 24
+"count": 22
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -34,17 +34,17 @@
 {
 "name": "Downtown Lafayette",
 "ok": true,
-"count": 7
+"count": 6
 },
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 65
+"count": 60
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 65
+"count": 64
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,22 +64,22 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 24
+"count": 22
 },
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 35
+"count": 33
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 92
+"count": 83
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 48
+"count": 47
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Happening Next (fitness)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48129 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -151,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 22
+"count": 20
 },
 {
 "name": "Wonderland Performing Arts",
@@ -161,7 +160,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 20
+"count": 19
 }
 ],
 "events": [
@@ -225,94 +224,6 @@
 "id": "671eaabbe2"
 },
 {
-"title": "Good Vibes Happy Hour ft. DJ Snuz Butt’n · Reba Water Tasting",
-"start": "2026-12-04T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/good-vibes-happy-hour-ft-dj-snuz-butt’n-·-reba-water-tasting-eid3a0ed4r9ml",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8wZmJmYTVmOGVmNTBlZDIxNmU0M2I2MjZlNjY5Y2VkZWFkMzE5YTkwYjkyZmVkNjc3MDdkNGNmN2I3NGY4Mjk2LXJpbWctdzk2MC1oNTAzLWRjMjgyODI4LWdtaXI_dj0xNzk1NjkxNTMz.avif",
-"source": "Happening Next (music)",
-"id": "889ed41989"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-04T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-04",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-04T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-04",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-04T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-04",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
 "title": "The Real Story of Christmas",
 "start": "2026-12-04T10:00",
 "end": "2026-12-06T10:00",
@@ -331,9 +242,6 @@
 "url": "https://happeningnext.com/event/the-real-story-of-christmas-eid3a0e9kbxkv",
 "image": "https://cdn.happeningnext.com/events2/banners/aaf4e7f54caa3309a35b9cbad98f6c7085b461d6726c5cb0177a4fedc64b79ff-rimg-w1200-h628-dca81818-gmir?v=1793936955",
 "source": "Happening Next (performances)",
-"alsoOn": [
-"Lafayette Travel"
-],
 "id": "9aa7d7d404"
 },
 {
@@ -361,156 +269,6 @@
 "id": "216fa05720"
 },
 {
-"title": "Noël Acadien au Village",
-"start": "2026-12-04T17:30",
-"end": "2026-12-04T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "ef62d8da98"
-},
-{
-"title": "River Ranch HOA Christmas Cocktail Party",
-"start": "2026-12-04T18:00",
-"end": "2026-12-04T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "POUR Restaurant & Bar",
-"address": "1 Degaulle Square, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"music",
-"food"
-],
-"desc": "Dress like Christmas for a casual, fun River Ranch HOA gathering with cocktails, light snacks, and live Christmas tunes for friends and fami\nAbout this Event\n\nRiver Ranch HOA Christmas Cocktail Party Date & Time: December 4, 2026 at 6:00 PM (Central Time)\nVenue: POUR Restaurant & Bar\nGet ready to deck the halls and your outfit! We invite you to jingle all the way to a festive evening filled with cocktails, delicious food, and live music . It’s the perfect recipe to sleigh your holiday spirit and have a merry good time with your neighbors. Don your most dazzling Christmas attire and join us for a night that’s sure to be tree-mendously fun!",
-"url": "https://happeningnext.com/event/river-ranch-hoa-christmas-cocktail-party-eid1ef0l8wvvlha",
-"image": "https://cdn.happeningnext.com/events10/banners/6a3ae83bbbfa967194d5aa85b84a07bf410a8dff3388ea29d98e1e3594c0355e-rimg-w1200-h801-dc080808-gmir.jpg?v=1794612726",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "fe05ada4a4"
-},
-{
-"title": "Twinkle Light Night",
-"start": "2026-12-04T18:00",
-"end": "2026-12-04T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Children's Museum of Acadiana",
-"address": "201 East Congress",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"family"
-],
-"desc": "Regular Admission: $14 per person, CMA Members: Half-off with code, Children under 12 months: FREE, Taxes and fees apply.\nHoliday magic is back at the Children’s Museum of Acadiana!\nJoin us for Twinkle Light Night on Friday, December 4th from 6 PM to 8 PM. Presented by Carson Animal Hospital.\nBring the whole family for an evening filled with festive fun and Christmas magic! Meet Santa, say hello to the Grinch, and enjoy appearances from Olaf and Elsa. Kids will also experience snow in our courtyard, decorate cookies, and create their very own holiday keepsakes!",
-"url": "https://www.downtownlafayette.org/event/twinkle-light-night",
-"image": "",
-"source": "Downtown Lafayette",
-"id": "ac89a3a911"
-},
-{
-"title": "Hugh & The Wrecking Crew",
-"start": "2026-12-04T18:30",
-"end": "2026-12-04T21:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Agave Mexican Grill & Cantina",
-"address": "200 E Vermilion St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Party Band with a South Louisiana flavor playing Swamp Pop, Dance Standards, Zydeco, Country, R&B, Soul, and Blues.",
-"url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar6udc3a3",
-"image": "https://cdn2.happeningnext.com/thumbs/thumb6b11c5bdbc94c.jpg",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "374b111c1e"
-},
-{
-"title": "Bluegrass for Charity Concert",
-"start": "2026-12-04T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Parish Church",
-"address": "1400 W University Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"community"
-],
-"desc": "🎵 BLUEGRASS FOR CHARITY on 12/4 🎵\nJoin us for a bluegrass concert to benefit The Sparrow Foundation, helping victims of human trafficking.\nSwampland String Band formed out of a bluegrass jam in 2021, bringing together some of the top pickers from across Louisiana. The band performs a variety of bluegrass standards, swing, and more on festival stages, back porches, and anywhere in between.\nShowtime is 7:00pm, doors open at 6:00. Tickets are $12 at the door, kids 16 and under get in free. All proceeds go to The Sparrow Foundation.\nMore details about The Sparrow Foundation at http://thesparrow.foundation",
-"url": "https://happeningnext.com/event/bluegrass-for-charity-concert-eid3a0ed4r97t",
-"image": "https://cdn.happeningnext.com/events8/banners/27e2c82dc82d9c0f57b4c9d943a15b3f425d4711b52535d8976bbb0600bc949b-rimg-w1200-h1553-dce8e8d8-gmir?v=1795691531",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
-"id": "29208558b5"
-},
-{
-"title": "Chorale Acadienne Presents: Christmas by Candlelight",
-"start": "2026-12-04T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "St. Mary Mother of the Church",
-"address": "419 Doucet Road, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join Chorale Acadienne for Christmas by Candlelight, two beautiful evenings of music and merriment at St. Mary Catholic Church in Lafayette, Louisiana 419 Doucet Rd, Lafayette, LA 70503. The concerts will feature selections from Handel's Messiah, classic carols for all to sing, and other festive arrangements for choir and orchestra. And as always, Chorale Acadienne will conclude the night with a candlelit finale. Tickets are available in advance at choraleacadienne.com/tickets or by calling 337-349-5342. Tickets will also be available at the door. General Admission: $25 Seniors (65+): $20 Students: $10",
-"url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-11-17-at-09-28-01-Chorale-Acadienne---Lafayette-LA_B8428DFF-02A8-B3A3-8D8739C948086D7D_b842c878-f025-4066-10064fc6b4a06f02.png",
-"source": "Lafayette Travel",
-"id": "4b8338f4fb"
-},
-{
-"title": "Christmas by Candlelight: Glorious Season | Grantee Event",
-"start": "2026-12-04T19:00",
-"end": "2026-12-04T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"family"
-],
-"desc": "Chorale Acadienne presents Christmas by Candlelight: Glorious Season, a joyous holiday celebration featuring an original holiday composition by director Rusty Roden as well as selections from Handel’s Messiah. Come and sing along with beloved carols, and bring the whole family!",
-"url": "https://choraleacadienne.com/season?occurrence=2026-12-04",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/c7623809-b5ae-428e-9055-02416883c82f.webp",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "93736beee3"
-},
-{
 "title": "FIRST FRIDAY LIVE HOLIDAY BASH!! #Sagittarius Edition",
 "start": "2026-12-04T19:00",
 "end": "2026-12-05T02:00",
@@ -528,139 +286,6 @@
 "image": "https://cdn.happeningnext.com/events8/banners/2756cbb3c9c9a9addf051cc3f3394ee61cc473c2db94075b91abae255357a888-rimg-w960-h960-dcf8f8f8-gmir?v=1795177814",
 "source": "Happening Next (Lafayette live music)",
 "id": "3a7adcc29c"
-},
-{
-"title": "Skyliners BIg Band Dance",
-"start": "2026-12-04T19:00",
-"end": "2026-12-04T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "PC53 - Petroleum Club of Lafayette",
-"address": "111 Heymann Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "The Skyliners Big Band Dance\nJoin us for our last dance of the season in our 76th year, on Friday, December 4, 2026, from 7:00 to 10 PM at The Petroleum Club.\nGet ready to dance and listen to our fabulous 18-piece big band, featuring vocalists Billie Castle and Bill Roza, in an elegant ballroom!\nYou do not need to be a member of The Petroleum Club of Lafayette or our dance club to attend.\nIf you have not purchased membership to our dance club, admission is $20 at the door, $10 for students.\nFood and drinks are available for sale at our dance events.\nThis is elegant ballroom dancing at its finest! Please honor our dress code, which is cocktail attire to formal. (No jeans, please.)\nGrab your dancing shoes, friends! We can't wait to see you there!\nYour membership and attendance help to keep this treasured big band going!",
-"url": "https://happeningnext.com/event/skyliners-big-band-dance-eid3a0eae2iao",
-"image": "https://cdn.happeningnext.com/events4/banners/34106bf23c06782c27d0147ece320d5fe774c3cb50d814c0bb52c69ae9bd2b71-rimg-w1200-h565-dc080808-gmir?v=1794309600",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "edaa35c146"
-},
-{
-"title": "Live at Sala: Dwight James & the Royals + The Debtors",
-"start": "2026-12-04T20:00",
-"end": "2026-12-04T23:45",
-"allDay": false,
-"ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Dwight James & the Royals + The Debtors live at Sala Good Vibes, night 2 of 9 of 12 Days of Good Vibes. Doors at 8:00 PM, music until midnight. $10 Thanksgiving Special tickets through Sunday, Nov 29 · $15 online from Monday, Nov 30 (plus taxes & fees) · $20 at the door. Only 50 spots per show. Tickets: https://www.socialentertainment.net/events · Bora pra Sala!",
-"url": "https://happeningnext.com/event/live-at-sala-dwight-james-andamp-the-royals-the-debtors-eid3a0ed4r8o4",
-"image": "https://cdn.happeningnext.com/events3/banners/daeda84fbecf07d7a08d11d3d44d0749b4c556a6b3a4d559f5021c68fd364b25-rimg-w1200-h628-dc282828-gmir?v=1795691527",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)"
-],
-"id": "b4f2142d70"
-},
-{
-"title": "Lost Bayou Ramblers | Dom Francis",
-"start": "2026-12-04T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"arts"
-],
-"desc": "🎄🤠 LOST BAYOU RAMBLERS LIVE AT BLUE MOON SALOON! 🤠🎄\nKick off the Christmas season the honky-tonk way! We're bringing some serious Louisiana flavor to the Blue Moon Saloon stage on Friday, December 4th, with the incredible Lost Bayou Ramblers, joined by special guest Dom Francis all the way from Austin, TX!\nTwo amazing artists, one unforgettable night, and plenty of honky-tonk spirit to get you in the holiday mood! 🎶🔥\n🍻 HAPPY HOUR: 5–8 PM\n🚪 DOORS OPEN: 8 PM\n🔞 18+\n🏨 DON'T WANT TO DRIVE HOME? WE'VE GOT YOU COVERED!\nMake a whole night of it and book a room in our guest house! Enjoy the full Blue Moon experience with FREE entry to the saloon + a FREE drink when you book your stay!\nVisit www.BlueMoonPresents.com to learn more and reserve your room!\nRound up your crew, grab your boots, and come kick off the Christmas season with us!\nA LITTLE HOLIDAY SPIRIT, A LOT OF HONKY-TONK! 🌙🤠",
-"url": "https://happeningnext.com/event/lost-bayou-ramblers-dom-francis-eid3a0eeciwnr",
-"image": "https://cdn.happeningnext.com/events3/banners/b6d86ab708cd9194301a3a4ffe5ab867b9ba2cb03d238d96f4d5544e349b3f14-rimg-w1080-h1350-dc083858-gmir?v=1796277077",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Blue Moon Saloon",
-"Happening Next (art)"
-],
-"id": "0a684b45fd"
-},
-{
-"title": "Nik Parr & The Selfless Lovers",
-"start": "2026-12-04T20:00",
-"end": "2026-12-04T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Nik Parr & The Selfless Lovers",
-"url": "https://happeningnext.com/event/nik-parr-andamp-the-selfless-lovers-eid3a0eci7ghp",
-"image": "https://cdn.happeningnext.com/events7/banners/f1905e700175da0997ac7f91bbde18f74252d416e5bf1f24eab733076cfdc605-rimg-w1200-h675-dc181818-gmir?v=1795494519",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)",
-"Hideaway on Lee"
-],
-"hot": true,
-"id": "3500db7739"
-},
-{
-"title": "The Vermillionaires | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-04T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Kick off December with a party, Lafayette! The Vermillionaires, the party band, take over Rock'n'Bowl® de Lafayette on Friday, December 4. Grab your crew and come dance the night away!",
-"url": "https://happeningnext.com/event/the-vermillionaires-rocknbowl-de-lafayette-eid3a0e832jv4",
-"image": "https://cdn.happeningnext.com/events3/banners/2114edc56285b3d6fb46556746a6fbcc7528f90f005b02ec01be830e54f1740d-rimg-w1200-h628-dc080808-gmir?v=1792973225",
-"source": "Happening Next (music)",
-"id": "c7682b4926"
-},
-{
-"title": "Lost Bayou Ramblers",
-"start": "2026-12-04T22:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "The Grammy award winning Lost Bayou Ramblers’ evolution as a perversely progressive band rooted in Cajun traditions continues to excite, challenge, and redefine both genre expectations as well as cultural preconceptions. Founded in 1999 by brothers Andre and Louis Michot, the last 5 years have brought LBR a feature on Jack White’s American Epic, score contributions to the Oscar nominated film Beasts of the Southern Wild, a Grammy award for their latest album 'Kalenda' and tours with both Arcade Fire and the Violent Femmes. Lost Bayou Ramblers stands at the crosscurrents of Louisiana culture by inhabiting the gray area between Cajun and Creole, convention and innovation, mystery and a revelation, experimenting and growing the show to what it's become today: an eclectic mix of modern sounds and rhythms with ancient Cajun melodies and lyrics.  World Café says “The Grammy-winning group plays a revved-up version of Cajun music, shot through with punk energy and psychedelic fuzz.”",
-"url": "https://events.timely.fun/kw4jncf1/event/78485762/20261204220000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/lost%20bayou%20ramblers_SqNX.jpg",
-"source": "Blue Moon Saloon",
-"id": "9442c5320d"
 },
 {
 "title": "Cocktail de Noël",
@@ -760,6 +385,29 @@
 "id": "0ea1a1e4ba"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-05T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-05",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-05T09:00",
 "end": "2026-12-05T17:00",
@@ -780,6 +428,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "83976566f0"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-05T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-05",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-05T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-05",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Bubble and Brims: Holiday Sip and Shop",
@@ -1607,8 +1300,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1666,8 +1358,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1764,8 +1455,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -1977,8 +1667,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -2206,9 +1895,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": [],
-"hot": true
+"hot": true,
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2688,9 +2376,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": [],
-"hot": true
+"hot": true,
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -4410,8 +4097,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",

@@ -3,49 +3,49 @@
   "usual": 4
  },
  "Acadiana Center for the Arts": {
-  "usual": 14
+  "usual": 13
  },
  "Acadiana Center for the Arts (all events)": {
-  "usual": 9
+  "usual": 8
  },
  "Moncus Park": {
   "usual": 18
  },
  "Lafayette Travel": {
-  "usual": 24
+  "usual": 22
  },
  "Heymann Performing Arts Center": {
   "usual": 8
  },
  "Downtown Lafayette": {
-  "usual": 7
+  "usual": 6
  },
  "Hideaway on Lee": {
-  "usual": 12
+  "usual": 11
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 65
+  "usual": 60
  },
  "Happening Next (theatre)": {
   "usual": 12
  },
  "Happening Next (performances)": {
-  "usual": 65
+  "usual": 64
  },
  "Happening Next (comedy)": {
   "usual": 9
  },
  "Happening Next (dance)": {
-  "usual": 24
+  "usual": 22
  },
  "Happening Next (concerts)": {
-  "usual": 35
+  "usual": 33
  },
  "Happening Next (music)": {
-  "usual": 92
+  "usual": 83
  },
  "Happening Next (art)": {
-  "usual": 48
+  "usual": 47
  },
  "Happening Next (exhibitions)": {
   "usual": 9
@@ -54,7 +54,7 @@
   "usual": 25
  },
  "Happening Next (health wellness)": {
-  "usual": 20
+  "usual": 19
  },
  "Happening Next (fitness)": {
   "usual": 20
@@ -75,9 +75,7 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 7,
-  "since": "2026-12-05T03:09:11+00:00",
-  "why": "RuntimeError: no event links on the events page (48129 bytes) (showing last good results)"
+  "usual": 7
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2
@@ -86,10 +84,10 @@
   "usual": 4
  },
  "Blue Moon Saloon": {
-  "usual": 22
+  "usual": 20
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 20
+  "usual": 19
  }
 }

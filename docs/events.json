@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T03:09:12Z",
+"updated": "2026-12-05T05:13:22Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 23
+"count": 25
 },
 {
 "name": "Happening Next (health wellness)",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -379,26 +379,6 @@
 "image": "",
 "source": "Bon Temps",
 "id": "ef62d8da98"
-},
-{
-"title": "A Girard Park Christmas",
-"start": "2026-12-04T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "",
-"url": "https://events.lafayettela.gov/default/detail/2026-12-04-1800-A-Girard-Park-Christmas",
-"image": "",
-"source": "Lafayette city government",
-"hot": true,
-"id": "fcf225c2e0"
 },
 {
 "title": "River Ranch HOA Christmas Cocktail Party",
@@ -1710,6 +1690,26 @@
 "id": "892c9b87b9"
 },
 {
+"title": "AIA / CSI joint Holiday Social",
+"start": "2026-12-08T18:00",
+"end": "2026-12-08T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Oakbourne Country Club",
+"address": "3700 E Simcoe St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"arts"
+],
+"desc": "RSVP:\nhttps://docs.google.com/forms/d/e/1FAIpQLSfzGFY8cCp-Ye6VKFRNJXKC6u0FAUiNfMDRh699zy0ZeQMnHQ/viewform\nYou and your guest will enjoy two complementary drinks of either beer or wine along with cash bar.\nDinner entree choice is chicken or seafood.\nPlease bring a new or used book for the gift exchange. This is optional.\nWe will celebrate AIA and CSI award winning chapter members. We have a presentation and two HSW CEUs.\nPlease register ASAP, the venue capacity is limited.\nNon member (non guest) cost is $30.00 per person. A link to direct you to payment will appear upon completion of form.",
+"url": "https://happeningnext.com/event/aia-csi-joint-holiday-social-eid3a0eekk1j5",
+"image": "https://cdn.happeningnext.com/events5/banners/6a9ca7005f4c2f1c1441a6a500a91a47f3462623cd8872a904582c7a8231094b-rimg-w960-h398-dce8e8e8-gmir?v=1796397139",
+"source": "Happening Next (food & drinks)",
+"id": "ba2f7b0aec"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2026-12-08T18:00",
 "end": "2026-12-08T19:00",
@@ -2207,7 +2207,8 @@
 "image": "",
 "source": "Cajundome",
 "id": "5876381c12",
-"alsoOn": []
+"alsoOn": [],
+"hot": true
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -2688,7 +2689,8 @@
 "image": "",
 "source": "Cajundome",
 "id": "c0d1dca356",
-"alsoOn": []
+"alsoOn": [],
+"hot": true
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -5267,6 +5269,7 @@
 "source": "Lafayette Travel",
 "alsoOn": [
 "Happening Next (art)",
+"Happening Next (food & drinks)",
 "Happening Next (health wellness)",
 "Happening Next (performances)"
 ],

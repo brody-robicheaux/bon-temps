@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ba2f7b0aec@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261208T180000
+DTEND;TZID=America/Chicago:20261208T200000
+SUMMARY:AIA / CSI joint Holiday Social
+LOCATION:Oakbourne Country Club\, 3700 E Simcoe St\, Lafayette
+DESCRIPTION:RSVP:\nhttps://docs.google.com/forms/d/e/1FAIpQLSfzGFY8cCp-Ye6V
+ KFRNJXKC6u0FAUiNfMDRh699zy0ZeQMnHQ/viewform\nYou and your guest will enjoy
+  two complementary drinks of either beer or wine along with cash bar.\nDin
+ ner entree choice is chicken or seafood.\nPlease bring a new or used book 
+ for the gift exchange. This is optional.\nWe will celebrate AIA and CSI aw
+ ard winning chapter members. We have a presentation and two HSW CEUs.\nPle
+ ase register ASAP\, the venue capacity is limited.\nNon member (non guest)
+  cost is $30.00 per person. A link to direct you to payment will appear up
+ on completion of form.\n\nhttps://happeningnext.com/event/aia-csi-joint-ho
+ liday-social-eid3a0eekk1j5
+URL:https://happeningnext.com/event/aia-csi-joint-holiday-social-eid3a0eekk
+ 1j5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIA / CSI joint Holiday Social
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T19:00:57Z",
+"updated": "2026-12-05T21:00:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 11
+"count": 16
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -3687,6 +3687,25 @@
 "id": "704d90ad28"
 },
 {
+"title": "Bonsoir Catin",
+"start": "2026-12-18T20:00",
+"end": "2026-12-18T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/bonsoir-catin-5",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1796498149972-3Z1QN4RGGNO5B9B38EIO/931802356_1184896664029289_7571624114108352734_n.jpg",
+"source": "Hideaway on Lee",
+"id": "635947c5d3"
+},
+{
 "title": "Live at Sala: SEAUXLEAUX ft. Louis Michot + Tasche de la Rocha",
 "start": "2026-12-18T20:00",
 "end": "2026-12-18T23:45",
@@ -4567,6 +4586,25 @@
 "id": "f572729198"
 },
 {
+"title": "Trivia Night with Jay Steiner",
+"start": "2026-12-23T19:00",
+"end": "2026-12-23T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk-l9k36",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
+"source": "Hideaway on Lee",
+"id": "d9c55ad1ec"
+},
+{
 "title": "Mannheim Steamroller Christmas at Heymann Performing Arts Center",
 "start": "2026-12-23T19:30",
 "end": "2026-12-23T21:30",
@@ -4849,7 +4887,8 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (performances)",
+"Hideaway on Lee"
 ],
 "id": "f48b9dac2c"
 },
@@ -4915,6 +4954,25 @@
 "image": "https://cdn.happeningnext.com/events1/banners/2aa93609920b1517039fbed6a96562176a242da6a2170f41fda712832fe43abe-rimg-w1200-h675-dcd8c8b8-gmir?v=1795602021",
 "source": "Happening Next (fitness)",
 "id": "f5e6410fe0"
+},
+{
+"title": "Trivia Night with Jay Steiner",
+"start": "2026-12-30T19:00",
+"end": "2026-12-30T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk-l9k36-f83ex",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
+"source": "Hideaway on Lee",
+"id": "b244040364"
 },
 {
 "title": "Cajun Jam",
@@ -5065,6 +5123,25 @@
 "image": "https://cdn.happeningnext.com/events8/banners/cbf3def2dde7b70903c6c1fd057dbf70c6bbe3c77a1137caf883f54cb072ec2b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107482",
 "source": "Happening Next (fitness)",
 "id": "f8b9b659eb"
+},
+{
+"title": "Cedric Watson & Bijou Creole",
+"start": "2027-01-01T20:00",
+"end": "2027-01-01T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/cedric-watson-bijou-creole-3-ldmxc-gxmpg-mxawe-j9fj5-9efgd-ppgpx-rc4zx-a28w9-gwdaz-zekst-e22h9-lrsd5-y3k8t-9zjc4-aghgc-h2j3s-7re5s-zkw84-ndbr4",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1724638537801-HBKJEJ3LVV8R1G081USN/454723353_1028599772598568_7483294449994770911_n.jpg",
+"source": "Hideaway on Lee",
+"id": "21fdb3f71e"
 },
 {
 "title": "Bag of Donuts | Rock'n'Bowl® de Lafayette",

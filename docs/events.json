@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T02:59:30Z",
+"updated": "2026-12-06T05:13:42Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -512,7 +512,6 @@
 "url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
-"hot": true,
 "id": "e187bd1c8a"
 },
 {
@@ -661,7 +660,6 @@
 "Happening Next (concerts)",
 "Happening Next (music)"
 ],
-"hot": true,
 "id": "74041e49a6"
 },
 {
@@ -713,7 +711,7 @@
 {
 "title": "Ruben Moreno",
 "start": "2026-12-05T20:00",
-"end": "2026-12-05T22:00",
+"end": null,
 "allDay": false,
 "ongoing": false,
 "venue": "Hideaway on Lee",
@@ -731,10 +729,8 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (festivals)",
-"Happening Next (music)",
-"Hideaway on Lee"
+"Happening Next (music)"
 ],
-"hot": true,
 "id": "a09a14f006"
 },
 {
@@ -1029,7 +1025,6 @@
 "url": "https://www.lafayettetravel.com/event/sonic-christmas-parade/27992/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/sonic-parade_0908b060-5056-b3a8-49558ed42cd675f4.jpg",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "be35969641"
 },
 {
@@ -1780,6 +1775,7 @@
 "url": "https://happeningnext.com/event/2026-diocesan-celebration-of-our-lady-of-guadalupe-eid3a0eali0vf",
 "image": "https://cdn.happeningnext.com/events5/banners/b6ced64ec51bf2dd103b2d70ba270d24f339a466a2f6a6a46fd97213e913d314-rimg-w1200-h1600-dc080808-gmir?v=1794451813",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "b9a57018c7"
 },
 {
@@ -2527,6 +2523,7 @@
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "8cf29f0b06"
 },
 {
@@ -3443,7 +3440,6 @@
 "url": "https://happeningnext.com/event/papa-noels-vip-party-2026-eid1ef0l8b68lba",
 "image": "https://cdn.happeningnext.com/events10/banners/6fa50457df413913ed04ad6d60638eb8cfa34d768c1ed8cd3467a64da51ca276-rimg-w1200-h675-dcf8f8f8-gmir.jpg?v=1794549667",
 "source": "Happening Next (Lafayette live music)",
-"hot": true,
 "id": "a9cba6446a"
 },
 {
@@ -3911,6 +3907,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "a65b31e064"
 },
 {

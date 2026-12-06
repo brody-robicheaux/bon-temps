@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T19:00:44Z",
+"updated": "2026-12-06T21:01:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 49
+"count": 51
 },
 {
 "name": "Happening Next (theatre)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "name": "Happening Next (health wellness)",
@@ -1197,7 +1197,10 @@
 "desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nA jazz night that crosses the equator: Brazilian jazz from the Dr. Geovane Santos Brazilian Jazz Trio, with special guests the Steve Adams Trio.\nEvent details\n• When: Thursday, December 10, 2026 · 7 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nA jazz night at Sala. The Dr. Geovane Santos Brazilian Jazz Trio brings samba-swung grooves and lyrical Brazilian guitar, and the Steve Adams Trio adds Louisiana R&B, soul and swamp pop. It's a listening-room night with plenty of rhythm, in a space small enough to catch every note.\nAbout the artists\nDr. Geovane Santos Brazilian Jazz Trio\nGuitarist Dr. Geovane Santos (@gpstheguitarist) plays Brazilian jazz and jazz guitar. His new album, Ciranda, has been called \"a tour-de-force for a young artist fully inhabiting his new home, his instrument, and his ability as a composer.\" He also leads The GRIOT Series, a multimedia project celebrating the musical legacy of older Black New Orleans jazz musicians.\nSteve Adams Trio\nA powerful trio: an educator, a Grammy winner and a Louisiana Music Hall of Famer, delivering the best of R&B, funk, blues and soul.\nSteve Adams (Steve P. Adams) is a Lafayette-based rhythm-and-blues, soul and swamp-pop drummer and vocalist, inducted into the Louisiana Music Hall of Fame. Raised in Gretna in the New Orleans suburbs, he moved to Lafayette in 1994 after commuting to perform with T.K. Hulin. A self-taught drummer who started in garage bands, he became known as a singing drummer before stepping out front with his own band.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
 "url": "https://happeningnext.com/event/live-at-sala-dr-geovane-santos-brazilian-jazz-trio-steve-adams-trio-eid3a0eexhbig",
 "image": "https://cdn.happeningnext.com/events3/banners/15a2818cb335dc73fff68f1a2ec848c5f5c93836977bb742b95378ccc203dd5a-rimg-w1200-h628-dc382828-gmir?v=1796553311",
-"source": "Happening Next (music)",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "3190d39700"
 },
 {
@@ -1508,13 +1511,13 @@
 "id": "14f2e62a25"
 },
 {
-"title": "Louisiana Surf Department",
+"title": "Louisiana Surf Department @ Blue Moon Saloon",
 "start": "2026-12-11T20:00",
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
+"venue": "Blue Moon Guesthouse",
+"address": "215 East Convent Street, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -1522,15 +1525,15 @@
 "arts",
 "theater"
 ],
-"desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
-"url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
-"image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
+"desc": "The Louisiana Surf Department is a swampadelic-country-rock band founded January 1, 2024 in Austin, Texas. They take over the legendary Blue Moon Saloon stage in Lafayette Louisiana on Friday December 11.",
+"url": "https://happeningnext.com/event/louisiana-surf-department-blue-moon-saloon-eid3a0eexhb9j",
+"image": "https://cdn.happeningnext.com/events7/banners/6972e9943a23f653b73fe1b56785bf6dd2ea2c1bba9bc540c07ff96ecaad981c-rimg-w610-h811-dc282828-gmir?v=1796553309",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Blue Moon Saloon",
 "Happening Next (music)"
 ],
-"id": "385ed7fe1a"
+"id": "314f035ece"
 },
 {
 "title": "Candlelight: Tribute to Fleetwood Mac",
@@ -5134,26 +5137,6 @@
 "image": "https://cdn.happeningnext.com/events7/banners/8ca6adc41bf692aae4f2b0119231944b3c12df187c2cb75d1e525f0e2088734f-rimg-w1200-h675-dcc8d8c8-gmir?v=1794227345",
 "source": "Happening Next (food & drinks)",
 "id": "92f54edc7d"
-},
-{
-"title": "Lafayette | Million Meals for MLK Packing Party",
-"start": "2027-01-12T09:00",
-"end": "2027-01-12T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Martin Luther King Recreation Center",
-"address": "309 Cora Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food",
-"community"
-],
-"desc": "Join volunteers across Louisiana for a Million Meals for MLK Packing Party and help support our food banks and families across our state.\nAbout this Event\nMillion Meals for MLK is a statewide initiative bringing people and organizations together to help replenish Louisiana’s food banks following the holiday season and strengthen access to food for families in need.\nAt each packing party, volunteers will work side by side to prepare and pack food for distribution through Louisiana’s food bank network. Every hour of service helps make a difference, bringing us closer to our shared goal of providing one million meals across the state.\n\nWHAT TO EXPECT\nDuring your volunteer shift, you will:\n* Help pack and organize food for distribution to communities across Louisiana.\n* Work alongside fellow volunteers, community organizations, and local partners.\n* Contribute to a statewide effort to support Louisiana’s food banks and the families they serve.\n\nWHAT TO WEAR & BRING\nPlease wear comfortable clothing and closed-toe shoes suitable for a volunteer packing environment. All necessary packing supplies will be provided.\nPlease note: Specific instructions, age requirements, and additional event details may vary by location. Be sure to review your event information before arriving.\n\nYOUR IMPACT\nOne hour of service helps provide 10 meals.\nBy giving just a little of your time, you're helping make a meaningful difference for families across Louisiana. Every box packed and every volunteer hour contributed helps strengthen our local food banks and brings us one step closer to our goal of one million meals.\n\nWe can't wait to see you!",
-"url": "https://happeningnext.com/event/lafayette-million-meals-for-mlk-packing-party-eid1ef0l91dwvbr",
-"image": "https://cdn.happeningnext.com/events1/banners/8d0536b28619e447ddd25004babb9776d6fd3acb9355c25015d844623c519b37-rimg-w1200-h600-dc080808-gmir.jpg?v=1794549675",
-"source": "Happening Next (food & drinks)",
-"id": "127a475402"
 },
 {
 "title": "Dog Man: The Musical",

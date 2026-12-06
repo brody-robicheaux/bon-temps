@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T22:55:09Z",
+"updated": "2026-12-06T01:21:45Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 64
+"count": 57
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 22
+"count": 20
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,12 +79,12 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 47
+"count": 41
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 9
+"count": 6
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 19
+"count": 16
 },
 {
 "name": "Happening Next (fitness)",
@@ -305,7 +305,9 @@
 "url": "https://happeningnext.com/event/cocktail-de-noël-eid3a0eekk54c",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8zNWIxY2EyNjlhMDhhNGVjYmQ4ZTM2NTZjMGRmZTg1OGE2M2UwNDA1NDA0YzE2Mjg2NmFiZDNiYzI4Yjg5M2RkLXJpbWctdzEyMDAtaDE1NTMtZGNlOGU4ZDgtZ21pcj92PTE3OTYzOTcxNTk.avif",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [],
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "b0d2a1e1ed"
 },
 {
@@ -404,26 +406,8 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-05T09:00",
-"end": "2026-12-05T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-05",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "83976566f0"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -445,6 +429,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -470,63 +455,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Bubble and Brims: Holiday Sip and Shop",
-"start": "2026-12-05T10:00",
-"end": "2026-12-05T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Envious Events, LLC-Lafayette",
-"address": "4304 Moss Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "🥂✨ Bubbles & Brims: A Holiday Sip & Shop 🎄\nCelebrate the season with Créole Brims Custom Hat Company at an elegant holiday shopping experience filled with Southern charm, festive sips, and beautiful finds!\nGather your friends and enjoy a thoughtfully curated selection of unique vendors, the signature Créole Brims Custom Hat Bar, complimentary Mimosa Hour, and light refreshments while you shop.\nWhether you’re searching for the perfect holiday gift or treating yourself to something special, come sip, shop, and celebrate the season with us!\n📅 Saturday, December 5, 2026\n⏰ 10 AM – 2 PM\n📍 Envious Events, LLC\n4304 Moss Street, Lafayette, LA 70507\n🥂 Complimentary Mimosa Hour: 10–11:30 AM\nLight refreshments while supplies last\nDoor prize drawings\nFree admission | Open to the public\nBring your friends, enjoy a little holiday cheer, and make Bubbles & Brims part of your holiday traditions!\nShop. Sip. Connect. Celebrate.",
-"url": "https://happeningnext.com/event/bubble-and-brims-holiday-sip-and-shop-eid3a0e6u1qnc",
-"image": "https://cdn.happeningnext.com/events6/banners/dba76fbf643825e1e312a7ca2bfd54a2e4e47946e96d2a7c4577ed7f050a1756-rimg-w1200-h1769-dc080808-gmir?v=1792448875",
-"source": "Happening Next (art)",
-"id": "c1e5c2ada1"
-},
-{
-"title": "Bubbles and Brims Vendor Market",
-"start": "2026-12-05T10:00",
-"end": "2026-12-05T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Lafayette, Louisiana",
-"address": "Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "Lafayette Louisiana! Here I come! I will be in your city this Saturday, 12/5/2026, from 10am-2pm with Scent-Sational travel size Fragrances! If you're looking for something special, something new or a gift, come by, sip on some Mimosas and shop some wonderful Vendors. I hope you can make it. See the flyer for details! ❤️💪🏿",
-"url": "https://happeningnext.com/event/bubbles-and-brims-vendor-market-eid3a0edwxd35",
-"image": "https://cdn.happeningnext.com/events8/banners/9ea7d12b0bef860dd8386314ca97a0362fb72e07c7fd83cf4c84d4c465168843-rimg-w920-h2048-dc180808-gmir?v=1796088487",
-"source": "Happening Next (exhibitions)",
-"id": "b628ef7044"
-},
-{
-"title": "Holiday Card Art",
-"start": "2026-12-05T10:00",
-"end": "2026-12-05T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Johnston St, Lafayette, LA, United States",
-"address": "100 Broadmoor Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Get creative and make your own holiday cards. We will cover simple layouts, lettering and decoration using card stock and acrylic markers. Suitable for beginners. Participants bring their own card stock and acrylic markers. Please note: the host is not trained to provide specialised support for students with additional needs.",
-"url": "https://happeningnext.com/event/holiday-card-art-eid3a0ecnpq2n",
-"image": "https://cdn.happeningnext.com/events1/banners/9e1f3c2fc0dea3c8c8df1c0c4fa01d05d2bae8233e64f347f3d57e3493807bf2-rimg-w900-h599-dcf8f8f8-gmir?v=1795583019",
-"source": "Happening Next (art)",
-"id": "27d68be7e7"
-},
-{
 "title": "Immersive Sound Bath w/ Violin & Handpan- Sara & Ryan",
 "start": "2026-12-05T10:00",
 "end": "2026-12-05T11:00",
@@ -545,48 +473,6 @@
 "image": "https://cdn.happeningnext.com/events4/banners/c4fe7914c779c64df0d5461216a0627ed207c8883ab8b818cbe6f440d12abbfc-rimg-w960-h540-dc383838-gmir?v=1795427335",
 "source": "Happening Next (music)",
 "id": "85264e4759"
-},
-{
-"title": "Les Mains Guidees - Santons de Provence",
-"start": "2026-12-05T10:30",
-"end": "2026-12-05T13:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"family",
-"community"
-],
-"desc": "In the Provence region of France, families celebrated the Yule season by displaying the nativity scene — and they got the idea of including their townsfolk in the figures present at the adoration of the infant Jesus — thus were created the “little Saints” of Provence — Les Santons de Provence. This workshop with artist Kate Ferry will let you create your own little saints out of Sculpy, fired and painted to include in your family’s creche, or display as part of your holiday decor! $10 per participant, Register and get tickets below.\nhttps://square.link/u/Ff2jmloB\nThis Workshop is supported by a grant from the Louisiana Division of the Arts, Office of Cultural Development, Department of Culture, Recreation and Tourism, in cooperation with the Louisiana State Arts Council, as administered by the Acadiana Center for the Arts. Funding has also been provided bythe National Endowment for the Arts.",
-"url": "https://happeningnext.com/event/les-mains-guidees-santons-de-provence-eid3a0eb21vn6",
-"image": "https://cdn.happeningnext.com/events7/banners/cb18baf1de5a89e0bc84ff2935b9107cd90b35e76a14d45bbae05f3b8abf8c87-rimg-w640-h481-dcd8d8d8-gmir?v=1794669158",
-"source": "Happening Next (art)",
-"id": "bc757569f1"
-},
-{
-"title": "Healing Traditions in Acadiana -- The History of Black Midwives in Louisiana",
-"start": "2026-12-05T11:00",
-"end": "2026-12-05T12:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"wellness",
-"family"
-],
-"desc": "Join us December 5 at 11 AM as we welcome Kiersten Gillette-Pierce, MSPH as she explores the history and enduring legacy of Black midwives in Louisiana, honoring their roles in childbirth, caregiving and community healing. This presentation will also consider herbs they may have used, placing these practices within the broader traditions of Black midwifery and plant-based healing in the American South.\nKiersten TâLéigh “Gillette” Gillette-Pierce, MSPH, is a reproductive justice mixed methods researcher, second-phase student midwife, public health practitioner, and community health educator. She is the Founder & Lead Consultant at ITOA Movement, a Black reproductive justice research and advocacy organization located in Baton Rouge, LA. Her work centers around Black birth justice, ancestral healing traditions, culturally grounded care, and community-based approaches to improving Black gestational, reproductive, and sexual health outcomes across the life course. Gillette spearheads ITOA Movement’s flagship Black Sage Femme Project, a multidisciplinary oral-history, archival, and digital humanities initiative preserving and mapping the stories, lineages, spiritual traditions, and clinical practices of Black midwives across Louisiana and the Gulf South. She also leads The Reclamation Project, where ITOA Movement is helping build toward Louisiana’s first Black-owned, gender-affirming birth center in Baton Rouge—a community-rooted space for birth, healing, reproductive sovereignty, and intergenerational care.\nGillette holds an MSPH from the Johns Hopkins Bloomberg School of Public Health, with concentrations in Sexual and Reproductive Health and Maternal, Perinatal, and Fetal Health, and is currently pursuing an MSBS at Rutgers University–Newark with dual concentrations in Stem Cell Biology and Neuroscience. Her thesis research focuses on epigenetic mechanisms of transgenerational trauma and inheritance. Gillette also studies midwifery under Midwife Shatamia Webb at Baby Catcher Birth Center.\nAs a published Black maternal and reproductive health author and documentary filmmaker, Gillette directs the award-winning Nô Médsinn, Go Back and Get It, which explores Black traditional midwifery and ancestral birth knowledge in Louisiana.",
-"url": "https://happeningnext.com/event/healing-traditions-in-acadiana-the-history-of-black-midwives-in-louisiana-eid3a0ee7jstu",
-"image": "https://cdn.happeningnext.com/events5/banners/18e55e2c417c365cecdb920cc1890c6f165c6d6a12b9cb88b6f6c0a0f09d101e-rimg-w1200-h900-dc080808-gmir?v=1796198783",
-"source": "Happening Next (health wellness)",
-"id": "8493ec1886"
 },
 {
 "title": "Winterfest 2026 feat. Acadiana Santa",
@@ -626,10 +512,6 @@
 "url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (exhibitions)"
-],
 "hot": true,
 "id": "e187bd1c8a"
 },
@@ -668,9 +550,8 @@
 "desc": "Join us Saturday, Dec 5th for Christmas Classics! A wonderful afternoon concert full of holiday favorites! This event is free to enter, but donations to Affiliated School for the Blind are more than welcome!",
 "url": "https://happeningnext.com/event/bayou-harp-ensemble-presents-christmas-classics-eid3a0edu940r",
 "image": "https://cdn.happeningnext.com/events1/banners/907de6f39f27958029314646e027736942a81a5ee7e6f99be247a841eb5907ea-rimg-w960-h465-dcc8e8f8-gmir?v=1796052834",
-"source": "Happening Next (performances)",
+"source": "Happening Next (concerts)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "7de6e9e4d0"
@@ -694,28 +575,8 @@
 "url": "https://www.lafayettetravel.com/event/noel-a-broussard/45835/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Noel-a-Broussard_2C8E24B2-AB80-4AFA-B0B22F95F9F4DBBB_779359b1-0f64-4ffe-ad0c70cddb2cdeb0.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "c23b462224"
-},
-{
-"title": "Saturday Matinee: Poetry & Good Vibes ft. DJ Hit-N-Run",
-"start": "2026-12-05T16:00",
-"end": "2026-12-05T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"wellness"
-],
-"desc": "An afternoon of spoken word powered by Lyrically Inclined, with DJ Hit-N-Run. Free · RSVP at https://www.socialentertainment.net/events (only 50 spots). Part of 12 Days of Good Vibes at Sala Good Vibes. Bora pra Sala!",
-"url": "https://happeningnext.com/event/saturday-matinee-poetry-andamp-good-vibes-ft-dj-hit-n-run-eid3a0ed4rafc",
-"image": "https://cdn.happeningnext.com/events3/banners/f17a0f1e404a49e1f4a66fd7b85ab25c139117ed3a45357cb1382433cabaeecc-rimg-w1200-h628-dc282828-gmir?v=1795691542",
-"source": "Happening Next (performances)",
-"id": "ef94210fcd"
 },
 {
 "title": "Fightingville Holiday Stroll",
@@ -728,41 +589,15 @@
 "price": "Free",
 "free": true,
 "cats": [
-"music",
 "food",
-"arts"
+"arts",
+"community"
 ],
 "desc": "The Fightingville Holiday Stroll is BACK! Join us for a festive evening of holiday lights, live performances, local art, food, and neighborhood fun throughout historic Fightingville!\n​\n🎄 SATURDAY, DECEMBER 5 | 5–8 PM\n📍 STARTS AT BLACK CAFÉ | 518 S. Pierce St.\n🎟️ FREE & OPEN TO ALL!\n​\n☕ 5 PM: Check in at Black Café for complimentary hot chocolate and live chalk art with Stop & Chalk!\n​\n✨ 5:30 PM: Stroll through the neighborhood with festive stops, performances, and creative surprises along the way!\n​\n🍽️ FINAL STOP: Basin Arts for gumbo and merriment!\n​\n❤️ COMMUNITY PARTNERS: La Place Coterie, Fightingville Fresh Market, TownFolk's Victory Garden, Frenchy's House of Vintage, Black Café, Downtown Convention Center, and Revived Designs.\n​\nMade possible with support from the Louisiana Division of the Arts' Louisiana Project Grant, facilitated by the Acadiana Center for the Arts.",
 "url": "https://www.downtownlafayette.org/event/fightingville-holiday-stroll",
-"image": "https://cdn.happeningnext.com/events4/banners/cf9e03d802617e663d36ac6fead66dc4243d8ae8aa06164a9aa5f7f2e511a22b-rimg-w1200-h675-dc080808-gmir?v=1794860673",
+"image": "",
 "source": "Downtown Lafayette",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (performances)"
-],
 "id": "714c48f9cf"
-},
-{
-"title": "Speakeasy Gallery - Enter the Portal Experience",
-"start": "2026-12-05T17:00",
-"end": "2026-12-05T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The SpeakEasy Gallery",
-"address": "409 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "🎄✨ EXPERIENCE THE PORTAL THIS CHRISTMAS! ✨\nThe SpeakEasy Gallery will be open Saturday, December 5th, from 5–8 PM for our Black Light Experience! 🖤\nWith over 50 local artists featured in the gallery, you’re sure to find something special for everyone on your Christmas list. Skip the ordinary gifts and shop local, support local artists, and give something truly unique this holiday season!\nCome explore, shop, and experience the magic of the portal! 🎨🎁\n📍 The SpeakEasy Gallery\n409 Lee Ave., Downtown Lafayette\n🕔 December 5th | 5–8 PM",
-"url": "https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-experience-eid3a0ee1k2hd",
-"image": "https://cdn.happeningnext.com/events5/banners/23dd0d4ef828928f0015ff0a62886f9200061f4c1e7066dd8adea8afac0ff2a1-rimg-w850-h315-dcf8f8f8-gmir?v=1796123131",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (exhibitions)"
-],
-"id": "3969850972"
 },
 {
 "title": "Noël Acadien au Village",
@@ -824,8 +659,7 @@
 "alsoOn": [
 "Happening Next (Lafayette live music)",
 "Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "hot": true,
 "id": "74041e49a6"
@@ -848,8 +682,7 @@
 "image": "https://cdn.happeningnext.com/events2/banners/49e2d1800aec63a834bd3339ce1e68d5b314d05998b6865a8e8640a8cf582aa5-rimg-w960-h960-dcf8f8f8-gmir?v=1788224971",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (performances)"
+"Happening Next (concerts)"
 ],
 "id": "700a2a6183"
 },
@@ -872,10 +705,8 @@
 "image": "https://cdn.happeningnext.com/events8/banners/5e81c5f072b4309564bcd1ee5cb111ebb25a899c1ef7ae7b78bae938b34e5897-rimg-w1200-h628-dc382828-gmir?v=1796088642",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (art)",
 "Happening Next (festivals)",
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "id": "2337fb64d0"
 },
@@ -899,10 +730,8 @@
 "image": "https://cdn.happeningnext.com/events3/banners/a7e0b3d9f86ce003791da66f5da8b01086250b8fe785b74246678d614322fcf6-rimg-w1200-h630-dc080808-gmir?v=1795356913",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (dance)",
 "Happening Next (festivals)",
 "Happening Next (music)",
-"Happening Next (performances)",
 "Hideaway on Lee"
 ],
 "hot": true,
@@ -1108,7 +937,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-06",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "19169ee122"
 },
 {
@@ -1658,9 +1490,10 @@
 "desc": "Join Aly Schexnayder for a welcoming, adaptable movement class designed to support mobility, balance, coordination, and overall well-being. Creative Fitness for Seniors offers a relaxed way to stay active, connect with others, and move at your own pace.\nNo dance or fitness experience necessary. Just wear something\ncomfortable and come ready to move!\n📅 Thursdays | September 17 to December 17, 2026 | No class November 26\n🕙 10:00 to 10:45 AM\n📍 Basin Arts | 126 S. Buchanan St.\n✨ FREE | Open to adults 60+\nREGISTER HERE: https://basinarts.as.me/schedule/45d24a52/?appointmentTypeIds[]=97749393",
 "url": "https://happeningnext.com/event/creative-fitness-for-seniors-eid3a0eekk65v",
 "image": "https://cdn.happeningnext.com/events3/banners/0720d2f6643f9d151c2ef2316d28d0f61bd7eabffc23afcd14f827814dfc46c0-rimg-w1200-h676-dce8f8f8-gmir?v=1796397168",
-"source": "Happening Next (health wellness)",
+"source": "Happening Next (art)",
 "alsoOn": [
-"Happening Next (fitness)"
+"Happening Next (fitness)",
+"Happening Next (health wellness)"
 ],
 "id": "aeb50c4902"
 },
@@ -3604,17 +3437,12 @@
 "price": "Free",
 "free": true,
 "cats": [
-"music",
-"family",
-"community"
+"music"
 ],
 "desc": "Join us for a night of Christmas Magic!\nAbout this Event\nPapa Noel's VIP Party\nJoin us for a special evening at Christmas in the Park presented by First Horizon Bank! We've created an exclusive holiday VIP experience, made magical by Darnall, Sikes, & Frederick CPA & Cetera on the first night of this festival holiday celebration, Friday, December 18th.\nYour VIP access includes:\nComplimentary drinks\nPremium viewing area for live music by The Skyliners Big Band Jazz\nThis festive experience is perfect for all ages, but space is limited.\nPlease reserve a ticket for each member of your party (i.e. the Boudreaux family, 2 adults + 2 kids = 4 tickets reserved . )\nCloser to the event date, a Moncus Park Team Member will be hand delivering your exact wristband count to the company office you specified in your registration. This wristband will serve as your 'ticket' into the December 18th, Papa Noel VIP Event.\nCome celebrate the season in style at Moncus Park!",
 "url": "https://happeningnext.com/event/papa-noels-vip-party-2026-eid1ef0l8b68lba",
 "image": "https://cdn.happeningnext.com/events10/banners/6fa50457df413913ed04ad6d60638eb8cfa34d768c1ed8cd3467a64da51ca276-rimg-w1200-h675-dcf8f8f8-gmir.jpg?v=1794549667",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
 "hot": true,
 "id": "a9cba6446a"
 },
@@ -4012,23 +3840,21 @@
 {
 "title": "The Creole Nutcracker",
 "start": "2026-12-19T19:00",
-"end": null,
+"end": "2026-12-19T21:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Heymann Performing Arts Center",
-"address": "1373 S College Rd, Lafayette",
+"address": "1373 S. College Rd, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "theater"
 ],
-"desc": "Experience the magic of the holidays, Louisiana style! Join us for The Creole Nutcracker on Saturday, December 19, 2026, at the Heymann Performing Arts Center in Lafayette, Louisiana. This reimagining of the beloved holiday classic celebrates the rich culture, vibrant traditions, and joyful spirit of Louisiana through dance, music, and storytelling. Gather your family and friends for a journey filled with familiar Louisiana flavor, festive surprises, and holiday wonder. Make The Creole Nutcracker part of your holiday tradition! Visit thecreolenutcracker.com for tickets and more information.",
-"url": "https://happeningnext.com/event/the-creole-nutcracker-eid3a0e832i7q",
-"image": "https://cdn.happeningnext.com/events2/banners/7ebd83de6ee5125bf20ed3f8a2bed88bdeb8173962431d23c75408ded1a9cd02-rimg-w1200-h1200-dc082808-gmir?v=1792973216",
+"desc": "AGES 2 AND UP NEED A TICKET\nThe Creole Nutcracker puts a Louisiana twist on the 19th Century fairytale and immerses the audience in the captivating world that is unique to Louisiana.",
+"url": "https://happeningnext.com/event/the-creole-nutcracker-eid13twls3kr2n",
+"image": "https://cdn.happeningnext.com/events8/banners/008d1050-f0ce-11f1-ba2e-f77acfc16dcc-rimg-w1200-h400-dc181818-gmir.jpg?v=1796490298",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (dance)",
-"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "0b7914fcdd"
@@ -5808,6 +5634,7 @@
 "image": "https://cdn.happeningnext.com/events2/banners/5738f47592ed07b321290ce2ebb65951a37ada4ad6199e0f464f310d48c0a0aa-rimg-w820-h360-dc080808-gmir?v=1791353580",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"

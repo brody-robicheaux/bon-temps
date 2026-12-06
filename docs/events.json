@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T05:13:42Z",
+"updated": "2026-12-06T07:20:51Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 22
+"count": 20
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -34,7 +34,7 @@
 {
 "name": "Downtown Lafayette",
 "ok": true,
-"count": 6
+"count": 4
 },
 {
 "name": "Hideaway on Lee",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 60
+"count": 50
 },
 {
 "name": "Happening Next (theatre)",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 32
+"count": 29
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 88
+"count": 82
 },
 {
 "name": "Happening Next (art)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 25
+"count": 24
 },
 {
 "name": "Happening Next (health wellness)",
@@ -104,12 +104,12 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 19
+"count": 17
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Lafayette city government",
@@ -119,7 +119,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -145,12 +145,12 @@
 {
 "name": "Lafayette Public Library",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 20
+"count": 17
 },
 {
 "name": "Wonderland Performing Arts",
@@ -160,7 +160,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 19
+"count": 18
 }
 ],
 "events": [
@@ -269,471 +269,6 @@
 "id": "216fa05720"
 },
 {
-"title": "FIRST FRIDAY LIVE HOLIDAY BASH!! #Sagittarius Edition",
-"start": "2026-12-04T19:00",
-"end": "2026-12-05T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Brass Room",
-"address": "1302 Surrey St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "We’re Celebrating Sagittarius Season & Ending the year with a bang for the Holiday edition of First Friday LIVE at THE BRASS ROOM!!\nROI “CHIP” will be live in the building with a few soulful special guests so don’t miss it!!\n#DjBigSam/ #DjMixology /#DjSpider/ #DjBabyBoy in the building !!\nSpecial guests #DemLigonBoiz #TheLejitBrothers & more!!\nGet ya party tables/sections at (337)251-5686",
-"url": "https://happeningnext.com/event/first-friday-live-holiday-bash-sagittarius-edition-eid3a0ebw1uom",
-"image": "https://cdn.happeningnext.com/events8/banners/2756cbb3c9c9a9addf051cc3f3394ee61cc473c2db94075b91abae255357a888-rimg-w960-h960-dcf8f8f8-gmir?v=1795177814",
-"source": "Happening Next (Lafayette live music)",
-"id": "3a7adcc29c"
-},
-{
-"title": "Cocktail de Noël",
-"start": "2026-12-05T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Lafayette International Center",
-"address": "735 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/cocktail-de-noël-eid3a0eekk54c",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8zNWIxY2EyNjlhMDhhNGVjYmQ4ZTM2NTZjMGRmZTg1OGE2M2UwNDA1NDA0YzE2Mjg2NmFiZDNiYzI4Yjg5M2RkLXJpbWctdzEyMDAtaDE1NTMtZGNlOGU4ZDgtZ21pcj92PTE3OTYzOTcxNTk.avif",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "b0d2a1e1ed"
-},
-{
-"title": "Compartir Navideño de Belleza Real",
-"start": "2026-12-05T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Ministerio Internacional Linaje Real Central",
-"address": "605 South College Road, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/compartir-navideño-de-belleza-real-eid1ef0l97g1ita",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81OWRhOTVjZWM5ZDgzMjZhMGMyZWU1OWIxNDRjMTYwZTM3NzE4Yjk5MTE1NTg2ZDM5ZTEwOGRhOTE3YWY5ZmIzLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyLmpwZz92PTE3OTM3ODI1Mjk.avif",
-"source": "Happening Next (food & drinks)",
-"id": "e92cab2168"
-},
-{
-"title": "The Real Story of Christmas // A Broadway Style Musical",
-"start": "2026-12-05T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Crossroads Church",
-"address": "150 Verona Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "The Real Story of Christmas is a broadway-style musical that gives life to some of the best-loved stories of Christmas in a way that is centered around the true story of Christmas. A lively and interactive event, the show has a powerful message for the whole family. Grace Doll is a misfit toy who feels broken and discarded. As Santa’s helpers try to cheer her up, Santa and Mrs. Claus tell their favorite Christmas stories to a stage full of dancing and singing elves. From Frosty the Snowman and Rudolph the Red-nosed Reindeer to The “Cajun” Night Before Christmas, these stories come alive in a way that has everyone laughing and singing along! With brand new scenes and songs, this year’s show will not disappoint! The climax of the show is when Santa and Mrs. Claus call for the REAL story of Christmas to be shared and the beautiful characters of the Nativity, including live camels and sheep, appear on stage bringing their gifts and adoration to the baby Jesus. After the show, families are invited to have their pictures taken with Santa, Mrs. Claus, and the nativity characters free of charge!",
-"url": "https://www.lafayettetravel.com/event/the-real-story-of-christmas-a-broadway-style-musical/49710/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/1920x1080-Promo_61536615-C60C-3A25-93BDB516994CB7C1_6167939b-ba1b-c4b9-1544b90df72e9a2c.png",
-"source": "Lafayette Travel",
-"id": "0418f69af5"
-},
-{
-"title": "Lafayette Farmers & Artisans Market",
-"start": "2026-12-05T08:00",
-"end": "2026-12-05T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
-"url": "https://moncuspark.org/calendar-events/farmersmarket/",
-"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
-"source": "Moncus Park",
-"id": "4714a9988e"
-},
-{
-"title": "The Essentials of Tai Chi",
-"start": "2026-12-05T08:00",
-"end": "2026-12-05T09:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
-"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-05-08-00",
-"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "0ea1a1e4ba"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-05T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-05",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-05T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-05",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-05T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-05",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Immersive Sound Bath w/ Violin & Handpan- Sara & Ryan",
-"start": "2026-12-05T10:00",
-"end": "2026-12-05T11:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Paths to Restoration",
-"address": "107 Montrose Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"wellness"
-],
-"desc": "Step away from the noise of everyday life and enter a space designed for deep rest, reflection, and relaxation.\nOur Immersive Sound Bath invites you to settle into stillness as the resonant tones of crystal singing bowls, metal instruments, hand pan and violin, and other therapeutic sound tools create a calming soundscape around you. As you rest comfortably, the vibrations and layered sounds encourage mindfulness, relaxation, and a deeper connection with yourself.\nHeld within our peaceful forest room, this experience surrounds you with the calming presence of nature while providing a comfortable environment to fully unwind. Bolsters, blankets, and mats are available to support your body so you can simply arrive, get comfortable, and let yourself rest.\nA sound bath can be a deeply personal experience. Some participants find moments of quiet reflection, others experience a sense of emotional release, and many leave feeling grounded, refreshed, and restored.\nNo experience is necessary. Come as you are. Allow yourself the space to pause, breathe, and reconnect.",
-"url": "https://happeningnext.com/event/immersive-sound-bath-w-violin-andamp-handpan-sara-andamp-ryan-eid3a0ecbdwp3",
-"image": "https://cdn.happeningnext.com/events4/banners/c4fe7914c779c64df0d5461216a0627ed207c8883ab8b818cbe6f440d12abbfc-rimg-w960-h540-dc383838-gmir?v=1795427335",
-"source": "Happening Next (music)",
-"id": "85264e4759"
-},
-{
-"title": "Winterfest 2026 feat. Acadiana Santa",
-"start": "2026-12-05T11:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "329 Dulles Dr, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family"
-],
-"desc": "All day, family friendly event, with beer releases, live music, Acadiana Santa and more!",
-"url": "https://happeningnext.com/event/winterfest-2026-feat-acadiana-santa-eid3a0ebra2xh",
-"image": "https://cdn.happeningnext.com/events2/banners/61b146c413c8ff4ba66944db5d947ad9f9fa44d0cf3bd0dec90a015f757d537d-rimg-w1080-h1080-dcf8f8f8-gmir?v=1795101003",
-"source": "Happening Next (Lafayette live music)",
-"id": "ec098d0c6b"
-},
-{
-"title": "Artist Talk: Kate Gordon",
-"start": "2026-12-05T13:00",
-"end": "2026-12-05T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts",
-"community"
-],
-"desc": "Join AcA Visual Arts Director Jaik Faulk in conversation with exhibiting artist Kate Gordon. Kate Gordon’s studio practice focuses on painting in the expanded field, sourcing inspiration from pop-up books, dioramas, and collage. The dream imagery that Gordon mines aims to capture the strangeness of the waking world, which is often not as logical as it might at first appear. Gordon has shown her paintings, collages, and video works nationally; exhibitions include a site-specific installation “Alligator Naps” at the Hilliard Art Museum, curation into the Weatherspoon Art Museum’s “Art on Paper” exhibition, and an invitation to create a public video installation at Block 2, a visual platform for new media artists in Raleigh, NC. Most recent professional accomplishments include participation in Kolaj Institute’s Artist Residency in Scotland, curation into “Is This Too Much?”, a maximalist exhibition at Le Mieux Galleries, and inclusion in the “Louisiana Contemporary” exhibition at the Ogden Museum of Southern Art. Gordon currently holds the position of Associate Professor of Figure Drawing & Foundations at the University of Louisiana at Lafayette. She earned an M.F.A. from the University of North Carolina at Greensboro and a B.F.A. from Pratt Institute.",
-"url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e187bd1c8a"
-},
-{
-"title": "Live at the Public Library -- Holiday Music Concert",
-"start": "2026-12-05T13:00",
-"end": "2026-12-05T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "South Regional Library",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "SATURDAY - DECEMBER 5TH\n\n1:00PM - 2:00PM\n\nTake a moment away from the busy hustle & bustle of Christmas shopping to come enjoy live holiday music. There will be piano, keyboard, guitar, banjo, bass, drums and (of course) singing as we play traditional and popular tunes. \"The best way to spread Christmas cheer is singing loud for all to hear.\" -Buddy the Elf.\n\nNOTE: All ages welcome. We ask that parents with young children respect the musicians & other patrons' experience by stepping out if children become disruptive at the program. Thank you for your understanding & consideration!",
-"url": "https://lafayettela.libcal.com/event/17662759",
-"image": "",
-"source": "Lafayette Public Library",
-"id": "cdad265fc5"
-},
-{
-"title": "Bayou Harp Ensemble presents: Christmas Classics",
-"start": "2026-12-05T14:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Affiliated Blind of Louisiana",
-"address": "409 West Saint Mary Boulevard, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join us Saturday, Dec 5th for Christmas Classics! A wonderful afternoon concert full of holiday favorites! This event is free to enter, but donations to Affiliated School for the Blind are more than welcome!",
-"url": "https://happeningnext.com/event/bayou-harp-ensemble-presents-christmas-classics-eid3a0edu940r",
-"image": "https://cdn.happeningnext.com/events1/banners/907de6f39f27958029314646e027736942a81a5ee7e6f99be247a841eb5907ea-rimg-w960-h465-dcc8e8f8-gmir?v=1796052834",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "7de6e9e4d0"
-},
-{
-"title": "Noel a Broussard",
-"start": "2026-12-05T15:00",
-"end": "2026-12-05T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Broussard Chamber of Commerce",
-"address": "310 E Main St, Broussard",
-"price": "",
-"free": false,
-"cats": [
-"theater",
-"family",
-"community"
-],
-"desc": "Join us in Downtown Broussard for Noel a Broussard on Saturday, December 5th. Festivities begin at 2pm near City Hall. Plan to spend the afternoon with us for the Christmas Parade, Lighting of the City Christmas Tree, and our first ever Christmas themed Drone Light Show! Enjoy shopping in our vendor market, kids' activities, Christmas Caroling, real snow and more! More information to come regarding registering! Get involved: Sponsor this Community event Register your float or walking group here Sign up for Papa Noel's Market To pay by check, please print the form and submit with payment Checks payable to: Broussard Chamber of Commerce 108 Broadview Dr. Broussard 70518 Event details: Vendor Market/Reindeer Games: 2:00pm Parade begins: 3pm Photos with Santa in City Hall: After parade until 5:30pm Caroling begins on stage: 4:30pm Drone Show: 5:45 Lighting of the tree begins: Immediately following Drone Show Road Closure Details: 🛣️Morgan Street will be closed 1:00pm-4pm from Albertson Parkway to Main Street. 🚧Main Street, from St. Cecilia School to Arceneaux Park will be closed from 1:00pm-4pm, and from S. Washington to Lafayette St. from 1:30pm-7pm. 🛤️Railroad Street will be closed at S. Washington & S. Morgan from 1:30pm-7pm; however, those needing access for business will be allowed entry. 🛑Polk Street from Main St. to E. Madison will be closed from 1:30pm-7pm.",
-"url": "https://www.lafayettetravel.com/event/noel-a-broussard/45835/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Noel-a-Broussard_2C8E24B2-AB80-4AFA-B0B22F95F9F4DBBB_779359b1-0f64-4ffe-ad0c70cddb2cdeb0.png",
-"source": "Lafayette Travel",
-"hot": true,
-"id": "c23b462224"
-},
-{
-"title": "Fightingville Holiday Stroll",
-"start": "2026-12-05T17:00",
-"end": "2026-12-05T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Starts at Black Cafe",
-"address": "518 S Pierce St #100, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food",
-"arts",
-"community"
-],
-"desc": "The Fightingville Holiday Stroll is BACK! Join us for a festive evening of holiday lights, live performances, local art, food, and neighborhood fun throughout historic Fightingville!\n​\n🎄 SATURDAY, DECEMBER 5 | 5–8 PM\n📍 STARTS AT BLACK CAFÉ | 518 S. Pierce St.\n🎟️ FREE & OPEN TO ALL!\n​\n☕ 5 PM: Check in at Black Café for complimentary hot chocolate and live chalk art with Stop & Chalk!\n​\n✨ 5:30 PM: Stroll through the neighborhood with festive stops, performances, and creative surprises along the way!\n​\n🍽️ FINAL STOP: Basin Arts for gumbo and merriment!\n​\n❤️ COMMUNITY PARTNERS: La Place Coterie, Fightingville Fresh Market, TownFolk's Victory Garden, Frenchy's House of Vintage, Black Café, Downtown Convention Center, and Revived Designs.\n​\nMade possible with support from the Louisiana Division of the Arts' Louisiana Project Grant, facilitated by the Acadiana Center for the Arts.",
-"url": "https://www.downtownlafayette.org/event/fightingville-holiday-stroll",
-"image": "",
-"source": "Downtown Lafayette",
-"id": "714c48f9cf"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-05T17:30",
-"end": "2026-12-05T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "1e6a04ce23"
-},
-{
-"title": "Divers Destination Who-Ville Underwater",
-"start": "2026-12-05T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Diver's Destination of Louisiana",
-"address": "201 Guilbeau Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎄🤿 WHO’S READY TO PARTY, WHOVILLE STYLE?! 💚✨\nOur Whoville Underwater Christmas Party is coming to Diver’s Destination, and we’re ready for a night FULL of fun!\n📅 December 5th\n⏰ 6 PM–until!\nIf you’ve ever been to one of our parties, you already KNOW how much fun we have! 🥳 If you’ve never joined us, THIS is your chance! Bring your friends, meet our dive tribe, and celebrate with us!\n🎶 LIVE MUSIC\n🎟️ RAFFLES\n🎁 AWESOME DIVE GEAR GIVEAWAYS\n🎅💚 Whoville hair, Grinch gear, ugly Christmas sweaters—the more festive, the better! We’d LOVE to see you dress up and join the theme, but costumes are completely optional. Come as you are and be ready for a great time!\nTag your party crew and start planning those outfits! 🎄👇",
-"url": "https://happeningnext.com/event/divers-destination-who-ville-underwater-eid3a0e9utwia",
-"image": "https://cdn.happeningnext.com/events6/banners/6e92dd02b794b697f856acdaa4915af258e398ca0e656b331a4691962ef568b3-rimg-w1122-h1402-dcf8f8e8-gmir?v=1794075482",
-"source": "Happening Next (Lafayette live music)",
-"id": "7cf1eda817"
-},
-{
-"title": "Home for the Holidays with the Dopsie Family: Christmas Tree Concert",
-"start": "2026-12-05T18:00",
-"end": "2026-12-05T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Parc Sans Souci",
-"address": "201 Polk St",
-"price": "Free",
-"free": true,
-"cats": [
-"music",
-"family"
-],
-"desc": "There's no place like Downtown for the holidays!\nJoin us on Saturday, December 5th, as we transform Parc Sans Souci into a festive winter wonderland for an evening of live music, holiday cheer, and the lighting of Downtown Lafayette’s 25-foot Christmas tree!\nThis year’s Christmas concert is extra special as we present Home for the Holidays with the Dopsie Family! For a one-of-a-kind holiday celebration, we're bringing the Dopsie family together on stage for an unforgettable evening of music, family, and Christmas magic with performances by Mike Dopsie & the Zydeco Entourage and Rockin' Dopsie & the Zydeco Twisters!\nThe holiday fun doesn't stop there! Enjoy a special appearance by the Grinch, the iconic Coca-Cola Christmas truck and beloved Coca-Cola Polar Bear, festive activities with our Downtown Ambassadors, and hands-on fun with CMA on the Go!\nGather your family and friends, enjoy delicious food from local vendors, and celebrate the most wonderful time of the year with us in the heart of Downtown Lafayette!\n📅 Saturday, December 5th\n⏰ 6 PM – 9 PM\n📍 Parc Sans Souci | Downtown Lafayette\nFood Vendors:\nReggie's Soulfood\nBoss Eatz\nDomochi Donuts\nDowntown’s Merry & Bright Holiday Experience is presented by Lafayette Coca-Cola Bottling Company, with support from Lafayette Travel, The Acadiana Advocate, and Chase Tower.\nCome celebrate the season with us as we bring the community together for a Downtown holiday tradition filled with music, memories, and a little Christmas magic!",
-"url": "https://www.downtownlafayette.org/event/rockin-around-the-christmas-tree-concert",
-"image": "https://cdn.happeningnext.com/events2/banners/5ff7bf0ba2df7bdd294fa2829994695a5650c61bce38da00dc946dbdd92cb6d9-rimg-w1200-h603-dc080808-gmir?v=1794390549",
-"source": "Downtown Lafayette",
-"alsoOn": [
-"Happening Next (Lafayette live music)",
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
-"id": "74041e49a6"
-},
-{
-"title": "The reunion show",
-"start": "2026-12-05T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Feed N Seed Lafayette",
-"address": "106 N Grant St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Performing live with Golgothan and Soul Giant",
-"url": "https://happeningnext.com/event/the-reunion-show-eid3a0dxatrq5",
-"image": "https://cdn.happeningnext.com/events2/banners/49e2d1800aec63a834bd3339ce1e68d5b314d05998b6865a8e8640a8cf582aa5-rimg-w960-h960-dcf8f8f8-gmir?v=1788224971",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)"
-],
-"id": "700a2a6183"
-},
-{
-"title": "Live at Sala: The James Family Band + Aaron Johnston with Lyle Begnaud",
-"start": "2026-12-05T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nSaturday night belongs to family harmony and heartfelt songwriting: The James Family Band opens, and Aaron Johnston with Lyle Begnaud close the night.\nEvent details\n• When: Saturday, December 5, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nSábado Night Live, in two sets. The James Family Band kicks things off with Gulf Coast energy: New Orleans soul, Texas honky-tonk and three-part family harmonies. Then the room settles in for Aaron Johnston and Lyle Begnaud's intimate duo set, where two guitars and Aaron's songs take center stage. It's a night that moves from dancing feet to close listening.\nAbout the artists\nThe James Family Band\nThe James Family Band is a Houston based, family power trio that blends the soul of their home town, New Orleans, the heart of Texas honky-tonk, and the laid-back spirit of the Gulf Coast into a sound all their own. Their music is rooted in authentic American traditions while embracing a fresh, modern energy that connects with audiences of every age.\nThe James Family Band is made up of Joel James and his two sons, Jack and Charlie James. The trio delivers an engaging mix of original songs filled with rich harmonies, skilled musicianship, and an unmistakable family chemistry. Whether they're playing an intimate listening room or an outdoor festival, the James Family Band brings an infectious energy that gets feet moving and leaves audiences wanting more.\nThough Jack and Charlie are still young, they've spent years honing their craft and have developed musicianship well beyond their age. Their talent, confidence, and passion regularly impress even seasoned professional musicians, while Joel's steady musical foundation and years of performing experience tie the trio together into a dynamic live act.\nFrom heartfelt storytelling to upbeat songs that capture the spirit of the Gulf Coast, the James Family Band creates music that makes your soul yearn, your heart smile, and your feet move. Proudly representing Houston and the Gulf Coast, they're carrying on the tradition of family bands while creating a sound—and a story—that is uniquely their own.\nAaron Johnston with Lyle Begnaud\nOriginally from West Tennessee, Aaron Johnston grew up playing bluegrass with his father and singing harmonies with his brother. Those roots still run through his music, with beautiful songwriting, sincere vocals, and a little country twang.\nFor this intimate duo performance, Aaron is joined by longtime friend Lyle Begnaud on guitar. With Aaron's songs at the center, the interplay of guitars and vocals creates a sound that draws you in, giving the melodies and lyrics room to breathe and the emotion of the songs room to come through.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-the-james-family-band-aaron-johnston-with-lyle-begnaud-eid3a0edwxpvh",
-"image": "https://cdn.happeningnext.com/events8/banners/5e81c5f072b4309564bcd1ee5cb111ebb25a899c1ef7ae7b78bae938b34e5897-rimg-w1200-h628-dc382828-gmir?v=1796088642",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (festivals)",
-"Happening Next (music)"
-],
-"id": "2337fb64d0"
-},
-{
-"title": "Ruben Moreno",
-"start": "2026-12-05T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "Ruben Moreno is a musical alchemist whose Zydeco journey began at the tender age of 7, when the rhythmic patter of a washboard first sparked his creative fire. By 10, he was lighting up the stage at Austin’s iconic Continental Club with Leroy Thomas & the Zydeco Roadrunners, setting the tone for a career that blends tradition with innovation.\nMentored by legends like Leroy Thomas, C.J. Chenier, and Andre Thierry, Ruben quickly emerged as the youngest gem in C.J. Chenier’s Red-Hot Louisiana Band. His 2011 debut solo album, Por Ti Volare, produced by Thierry, soared like a phoenix, earning accolades from icons such as Buckwheat Zydeco.\nEver the boundary-breaker, Ruben weaves Zydeco with soulful threads of blues, Chicano grooves, and hip-hop. His creative ventures include a Certified Gold collaboration on Texas Sun with Khruangbin and Leon Bridges, as well as dynamic projects with Baby Bash that bridge the gap between classic Zydeco rhythms and contemporary beats. His latest work showcases that versatility: At the Trailride: Live at Stubb’s has already surpassed 175K streams across platforms, while his single The Recipe (This Heart) has earned more than 1 million streams and continues to grow, spotlighting his ability to craft music that is both deeply authentic and universally relatable.\nFrom enchanting nights at the New Orleans Jazz Fest to electrifying 70,000-strong audiences at Austin City Limits Festival 2024, Ruben’s performances are vibrant canvases where passion meets innovation. With international tours, competition accolades, and congressional recognition for his community contributions, Ruben Moreno continues to light the way—blending the timeless spirit of Zydeco with the pulse of tomorrow.",
-"url": "https://happeningnext.com/event/ruben-moreno-eid3a0ec642tk",
-"image": "https://cdn.happeningnext.com/events3/banners/a7e0b3d9f86ce003791da66f5da8b01086250b8fe785b74246678d614322fcf6-rimg-w1200-h630-dc080808-gmir?v=1795356913",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (festivals)",
-"Happening Next (music)"
-],
-"id": "a09a14f006"
-},
-{
 "title": "WHOP BEZZY LIVE IN CONCERT!!!",
 "start": "2026-12-05T20:00",
 "end": "2026-12-06T01:00",
@@ -758,44 +293,6 @@
 "id": "d6ae0152e2"
 },
 {
-"title": "Shotgun Lillie | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-05T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Saturday night rock is on! Shotgun Lillie brings the rock to Rock'n'Bowl® de Lafayette on Saturday, December 5 at 9:00 PM. Turn it up and come out with us!",
-"url": "https://happeningnext.com/event/shotgun-lillie-rocknbowl-de-lafayette-eid3a0eb54luq",
-"image": "https://cdn.happeningnext.com/events2/banners/61cfb77b9205027ccbf306ce912efc778ec031090f6c88fbc83305ae5ca24b6c-rimg-w1200-h800-dc080808-gmir?v=1794730737",
-"source": "Happening Next (Lafayette live music)",
-"id": "6bf10893d8"
-},
-{
-"title": "The Debtors",
-"start": "2026-12-05T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://events.timely.fun/kw4jncf1/event/78486830/20261205210000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/the%20debtors_JoJi.jpg",
-"source": "Blue Moon Saloon",
-"id": "47ccf823b1"
-},
-{
 "title": "Whop Bezzy live in Concert Hosted by Scarface from Baddies & Mr.Cut water",
 "start": "2026-12-05T21:00",
 "end": "2026-12-06T02:00",
@@ -817,44 +314,6 @@
 "Happening Next (music)"
 ],
 "id": "9b75815698"
-},
-{
-"title": "Blonde Roses",
-"start": "2026-12-05T22:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://events.timely.fun/kw4jncf1/event/78485763/20261205220000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/896373499_1667410154753409_4785516380160416170_n_M8ut.jpg",
-"source": "Blue Moon Saloon",
-"id": "45a8289299"
-},
-{
-"title": "The Links",
-"start": "2026-12-05T23:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "The Links\n\nStraight out of Lafayette, Louisiana, The Links bring a fresh and distinctive sound to the South Louisiana music scene, blending psychedelic rock, surf-inspired guitars, and the infectious melodies of Brit-pop.\n\nWith a sound that feels equal parts nostalgic and modern, The Links create an atmosphere filled with shimmering guitar tones, catchy hooks, hazy psychedelic textures, and alternative rock energy. Drawing from the spirit of British pop and the sun-soaked sounds of surf rock, the band delivers a musical experience that stands apart from the ordinary.\n\nRooted in Acadiana but reaching beyond regional boundaries, The Links bring an adventurous approach to independent rock, combining melodic songwriting with a sound that's both laid-back and electrifying.\n\nWhether you're a fan of psychedelic rock, indie pop, surf music, or just great live guitar-driven music, The Links offer something worth discovering.",
-"url": "https://events.timely.fun/kw4jncf1/event/78512332/20261205230000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/the%20links%20red_TRH8.jpg",
-"source": "Blue Moon Saloon",
-"id": "bee7490a72"
 },
 {
 "title": "Domingão Braziliana ft. DJ RV",
@@ -918,6 +377,28 @@
 "id": "b26ac1e832"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-06T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-06",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-06T09:00",
 "end": "2026-12-06T17:00",
@@ -938,6 +419,50 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "19169ee122"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-06T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-06",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-06T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-06",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Teddy Bear Tea 2026",
@@ -1025,6 +550,7 @@
 "url": "https://www.lafayettetravel.com/event/sonic-christmas-parade/27992/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/sonic-parade_0908b060-5056-b3a8-49558ed42cd675f4.jpg",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "be35969641"
 },
 {
@@ -4109,6 +3635,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "796ae41d15"
 },
 {
@@ -6612,6 +6139,27 @@
 "Happening Next (music)"
 ],
 "id": "1e93fb7fe8"
+},
+{
+"title": "Ragin' Cajuns Men's Basketball vs Louisiana Tech - Mardi Gras",
+"start": "2027-02-03T19:00",
+"end": "2027-02-03T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15471&sport_id=6",
+"image": "img/cajundome.jpg",
+"source": "Ragin' Cajuns home games",
+"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
+"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"id": "5df8347b7d"
 }
 ]
 }

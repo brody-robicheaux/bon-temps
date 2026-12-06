@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T07:20:51Z",
+"updated": "2026-12-06T09:00:42Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 50
+"count": 49
 },
 {
 "name": "Happening Next (theatre)",
@@ -2948,25 +2948,6 @@
 "Happening Next (Lafayette live music)"
 ],
 "id": "d38d2bf4e6"
-},
-{
-"title": "Papa Noel's VIP Party 2026",
-"start": "2026-12-18T18:00",
-"end": "2026-12-18T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"music"
-],
-"desc": "Join us for a night of Christmas Magic!\nAbout this Event\nPapa Noel's VIP Party\nJoin us for a special evening at Christmas in the Park presented by First Horizon Bank! We've created an exclusive holiday VIP experience, made magical by Darnall, Sikes, & Frederick CPA & Cetera on the first night of this festival holiday celebration, Friday, December 18th.\nYour VIP access includes:\nComplimentary drinks\nPremium viewing area for live music by The Skyliners Big Band Jazz\nThis festive experience is perfect for all ages, but space is limited.\nPlease reserve a ticket for each member of your party (i.e. the Boudreaux family, 2 adults + 2 kids = 4 tickets reserved . )\nCloser to the event date, a Moncus Park Team Member will be hand delivering your exact wristband count to the company office you specified in your registration. This wristband will serve as your 'ticket' into the December 18th, Papa Noel VIP Event.\nCome celebrate the season in style at Moncus Park!",
-"url": "https://happeningnext.com/event/papa-noels-vip-party-2026-eid1ef0l8b68lba",
-"image": "https://cdn.happeningnext.com/events10/banners/6fa50457df413913ed04ad6d60638eb8cfa34d768c1ed8cd3467a64da51ca276-rimg-w1200-h675-dcf8f8f8-gmir.jpg?v=1794549667",
-"source": "Happening Next (Lafayette live music)",
-"id": "a9cba6446a"
 },
 {
 "title": "Ballet de Noël Acadien",

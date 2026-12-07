@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T07:45:13Z",
+"updated": "2026-12-07T09:39:25Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 48
+"count": 47
 },
 {
 "name": "Happening Next (theatre)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 21
+"count": 20
 },
 {
 "name": "Happening Next (health wellness)",
@@ -1181,13 +1181,13 @@
 "id": "14f2e62a25"
 },
 {
-"title": "Louisiana Surf Department @ Blue Moon Saloon",
+"title": "Louisiana Surf Department",
 "start": "2026-12-11T20:00",
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Blue Moon Guesthouse",
-"address": "215 East Convent Street, Lafayette",
+"venue": "Blue Moon Saloon",
+"address": "215 E Convent St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -1195,15 +1195,15 @@
 "arts",
 "theater"
 ],
-"desc": "The Louisiana Surf Department is a swampadelic-country-rock band founded January 1, 2024 in Austin, Texas. They take over the legendary Blue Moon Saloon stage in Lafayette Louisiana on Friday December 11.",
-"url": "https://happeningnext.com/event/louisiana-surf-department-blue-moon-saloon-eid3a0eexhb9j",
-"image": "https://cdn.happeningnext.com/events7/banners/6972e9943a23f653b73fe1b56785bf6dd2ea2c1bba9bc540c07ff96ecaad981c-rimg-w610-h811-dc282828-gmir?v=1796553309",
+"desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
+"url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
+"image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Blue Moon Saloon",
 "Happening Next (music)"
 ],
-"id": "314f035ece"
+"id": "385ed7fe1a"
 },
 {
 "title": "Candlelight: Tribute to Fleetwood Mac",
@@ -1858,25 +1858,6 @@
 "image": "https://cdn.happeningnext.com/events3/banners/4aca6e3692d9802d22bd3a265bf2c779e36b69785414eb1e4d0ce4ef2cce2486-rimg-w1200-h675-dcc8f808-gmir?v=1791996231",
 "source": "Happening Next (fitness)",
 "id": "0a849420bd"
-},
-{
-"title": "River Ranch HOA Christmas Gumbo",
-"start": "2026-12-13T11:00",
-"end": "2026-12-13T13:00",
-"allDay": false,
-"ongoing": false,
-"venue": "POUR Restaurant & Bar",
-"address": "1 Degaulle Square, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food"
-],
-"desc": "Get ready to spice up your holiday with some tasty gumbo and good vibes at the River Ranch HOA bash!\nAbout this Event\n\nRiver Ranch HOA Christmas Gumbo Date & Time: December 13, 2026 at 11:00 AM (Central Standard Time)\nVenue: POUR Restaurant & Bar\nGet ready for a festive feast featuring Christmas Gumbo and delicious potato salad that will make your taste buds dance like holiday elves!\nBring your jumping shoes for some fun jumps —because nothing says Christmas like bouncing around with joy.\nDon’t forget to capture the magic with photos with Santa —perfect for your holiday cards or just to prove you were on the nice list.\nJoin us for food, fun, and festive memories at POUR Restaurant & Bar. Santa’s waiting!",
-"url": "https://happeningnext.com/event/river-ranch-hoa-christmas-gumbo-eid1ef0l8x2sdjr",
-"image": "https://cdn.happeningnext.com/events5/banners/ff963736e346468cf44e543fa04dee00ac1b76418a8dee6b7c75cd6005f21627-rimg-w1200-h800-dc080808-gmir.jpg?v=1794549678",
-"source": "Happening Next (food & drinks)",
-"id": "dc903f44a0"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 2",

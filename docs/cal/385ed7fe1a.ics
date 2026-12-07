@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:385ed7fe1a@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261211T200000
+DTEND;TZID=America/Chicago:20261211T220000
+SUMMARY:Louisiana Surf Department
+LOCATION:Blue Moon Saloon\, 215 E Convent St\, Lafayette
+DESCRIPTION:Mark your calendars! Louisiana Surf Department is rolling back 
+ into the Blue Moon Saloon on Friday\, December 11! 🎸🤘 Don’t miss o
+ ut on this special night of live music\, good vibes\, and a whole lot of f
+ un! 🍻\n🗓️ Friday\, December 11\n📍 Blue Moon Saloon\n🚗💨 DO
+ N’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FU
+ LL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE
+  SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music
+  without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.c
+ om to learn more and book your stay!\nGrab your crew\, come catch some wav
+ es of sound\, and make it a night to remember! 🌊🎶🔥\n\nhttps://hap
+ peningnext.com/event/louisiana-surf-department-eid3a0eeciwqp
+URL:https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Louisiana Surf Department
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

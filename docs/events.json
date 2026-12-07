@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-07T21:09:59Z",
+"updated": "2026-12-07T23:15:50Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Acadiana Center for the Arts",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 47
+"count": 48
 },
 {
 "name": "Happening Next (theatre)",
@@ -1228,6 +1228,25 @@
 ],
 "hot": true,
 "id": "aa3d26ce8e"
+},
+{
+"title": "5TH AVENUE LIVE - ROCK N BOWL LAFAYETTE",
+"start": "2026-12-11T21:00",
+"end": "2026-12-12T00:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock 'n' Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "YA'LL COMIN'? THIS FRIDAY NIGHT...THE FUNK WILL BE IN THE HOUSE WITH OUR SPECIAL GUEST MISS AMY ARCENEAUX. BRINGING YOU THE DANCE HITS FROM THE 70'S AND BEYOND. WE HOPE TO SEE YOU IN THE CROWD....",
+"url": "https://happeningnext.com/event/5th-avenue-live-rock-n-bowl-lafayette-eid3a0efadkap",
+"image": "https://cdn.happeningnext.com/events5/banners/44ccd85669bfb4661a099510e073283147e52ef4b5253b50f80745884970bc63-rimg-w1200-h457-dc080808-gmir?v=1796675913",
+"source": "Happening Next (Lafayette live music)",
+"id": "f391b4a0de"
 },
 {
 "title": "2026 USATF National Junior Olympic Cross Country Championships",
@@ -5211,26 +5230,6 @@
 "image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=LL_2026_250x250.jpg&cb=395ebb6f",
 "source": "Heymann Performing Arts Center",
 "id": "30d898d097"
-},
-{
-"title": "Bienvenu Lecture Series: Dorothea Lange",
-"start": "2027-01-21T17:00",
-"end": "2027-01-21T18:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Hilliard Art Museum",
-"address": "710 E St Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"community"
-],
-"desc": "Join the Hilliard Art Museum for the 2026 John B. Bienvenu Lecture, a deep dive into the legacy of photographer Dorothea Lange, one of the greatest 20th century photographers, whose work is featured in the exhibition Century in Focus: 20th Century Photography by Women .\n\n5 p.m. Reception\n\n5:30 p.m. Lecture",
-"url": "https://hilliardartmuseum.org/event/bienvenu-lecture-series-dorothea-lange/",
-"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/Dorothea-Lange-American-1895–1965-Greg-Running-1958-Gelatin-silver-print-printed-1965-e1787000143362.webp",
-"source": "Hilliard Art Museum",
-"id": "c0703ceabf"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Louisiana Tech",

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:91545678ec@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261209T000000
+DTEND;TZID=America/Chicago:20261213T000000
+SUMMARY:USATF National Jr. XC Championship!
+LOCATION:Moncus Park\, 2913 Johnston St\, Lafayette
+DESCRIPTION:Lafayette is hosting the USATF Jr. Cross Country National Champ
+ ionships Dec. 9-13! Want to be a part of our Cajun hospitality? Volunteers
+  are needed for a variety of shifts. Sign here! https://evergreen.humanitr
+ u.com/web/campaigns/moncus-park~junior-olympics-volunteer?tab_7521=\n\nhtt
+ ps://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc
+ 28
+URL:https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a
+ 0eexhc28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USATF National Jr. XC Championship!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

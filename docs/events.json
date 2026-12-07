@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T22:56:04Z",
+"updated": "2026-12-07T01:24:31Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 29
+"count": 27
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 85
+"count": 83
 },
 {
 "name": "Happening Next (art)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Cité des Arts",
@@ -134,8 +134,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 7
+"ok": false,
+"count": 7,
+"note": "RuntimeError: no event links on the events page (48047 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -286,7 +287,6 @@
 "image": "https://cdn.happeningnext.com/events5/banners/fccdbc8dcb74d2791b1bc6a90d72af9114dd809fe0ab7d442061a0241b73c56c-rimg-w1200-h652-dc080808-gmir.jpg?v=1791925279",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (performances)"
 ],
 "id": "d6ae0152e2"
@@ -308,18 +308,14 @@
 "url": "https://happeningnext.com/event/whop-bezzy-live-in-concert-hosted-by-scarface-from-baddies-andamp-mrcut-water-eid27punbglkmk",
 "image": "https://cdn.happeningnext.com/events2/banners/68030bf0-e3b2-11f1-afaa-49835c778578-rimg-w1200-h1230-dc080808-gmir.png?v=1795049081",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
 "id": "9b75815698"
 },
 {
 "title": "Domingão Braziliana ft. DJ RV",
 "start": "2026-12-06T00:00",
-"end": null,
+"end": "2026-12-13T00:00",
 "allDay": true,
-"ongoing": false,
+"ongoing": true,
 "venue": "425 Jefferson Street, Lafayette",
 "address": "",
 "price": "",
@@ -331,7 +327,7 @@
 "url": "https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-eid3a0ed4r94s",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80YmY3OGZiNTg1NDU5NTUwODFlMTU3MzE4NjI2ODY3YzkxOGU4ZTE1MTU4NDI3OGU3OTI2YWJlMTdlN2IyMzgyLXJpbWctdzEyMDAtaDYyOC1kYzM4MjgyOC1nbWlyP3Y9MTc5NTY5MTUyOA.avif",
 "source": "Happening Next (music)",
-"id": "4cde17d265"
+"id": "eb9b66f85b"
 },
 {
 "title": "The Real Story of Christmas // A Broadway Style Musical",
@@ -396,25 +392,6 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-06T09:00",
-"end": "2026-12-06T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-06",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "19169ee122"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -523,9 +500,7 @@
 "image": "https://cdn.happeningnext.com/events7/banners/d5df4d38220a9635d3af2c79a5a8dd6a3a2f34178b801d718edfff2239d6cf15-rimg-w468-h330-dc080808-gmir?v=1792789400",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (dance)",
-"Happening Next (festivals)",
-"Happening Next (music)"
+"Happening Next (dance)"
 ],
 "id": "1656ef4028"
 },
@@ -662,7 +637,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-07",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "46a6efb867"
 },
 {
@@ -682,7 +660,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5"
+"id": "ac7306e0d5",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -740,7 +719,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074"
+"id": "925c27b074",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -802,6 +782,25 @@
 "id": "d7556321fa"
 },
 {
+"title": "USATF National Jr. XC Championship!",
+"start": "2026-12-09T00:00",
+"end": "2026-12-13T00:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Moncus Park",
+"address": "2913 Johnston St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "Lafayette is hosting the USATF Jr. Cross Country National Championships Dec. 9-13! Want to be a part of our Cajun hospitality? Volunteers are needed for a variety of shifts. Sign here! https://evergreen.humanitru.com/web/campaigns/moncus-park~junior-olympics-volunteer?tab_7521=",
+"url": "https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc28",
+"image": "https://cdn.happeningnext.com/events6/banners/19cb303ae3b51d6418a9b95e34660477065ac894331fcd43e377f069fba8936a-rimg-w680-h339-dca8c8f8-gmir?v=1796553316",
+"source": "Happening Next (festivals)",
+"id": "91545678ec"
+},
+{
 "title": "Mahj & Music",
 "start": "2026-12-09T08:30",
 "end": null,
@@ -837,7 +836,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324"
+"id": "4f89739324",
+"alsoOn": []
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -1050,7 +1050,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -1300,7 +1301,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1782,7 +1784,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3519,7 +3522,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -6028,8 +6032,7 @@
 "image": "https://cdn.happeningnext.com/events7/banners/f0605cf7863ce3d5a0dc1aeb5baa94abac63e40b8b69ccc7a649884676d61063-rimg-w900-h900-dc080818-gmir.jpg?v=1794549675",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (dance)",
-"Happening Next (festivals)"
+"Happening Next (dance)"
 ],
 "id": "2731bbc022"
 },

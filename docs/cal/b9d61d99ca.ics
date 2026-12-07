@@ -21,24 +21,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f70e8583a3@bontemps
+UID:b9d61d99ca@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20261230T200000
 DTEND;TZID=America/Chicago:20261230T220000
-SUMMARY:Cajun Jam
+SUMMARY:Cajun Jam led by Adeline Miller
 LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
  ette
-DESCRIPTION:Cajun Jam\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • 
- $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music k
- icks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing t
- o the show? If you book a room at Blue Moon Saloon the night of the gig\, 
- you get free entry + a free drink. Stay where the show is  https://shr.pn
- /BookNow\n\nhttps://events.timely.fun/kw4jncf1/event/78437899/202612302000
- 00
+DESCRIPTION:Cajun Jam led by Adeline Miller\n\n \n\n• Happy Hour ALL NIG
+ HT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 do
+ uble wells • Music kicks off at 8 PM Bring your instrument and join the 
+ fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon t
+ he night of the gig\, you get free entry + a free drink. Stay where the sh
+ ow is  https://shr.pn/BookNow\n\nhttps://events.timely.fun/kw4jncf1/event
+ /78437899/20261230200000
 URL:https://events.timely.fun/kw4jncf1/event/78437899/20261230200000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Cajun Jam
+DESCRIPTION:Cajun Jam led by Adeline Miller
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

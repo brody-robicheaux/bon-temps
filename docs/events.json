@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:12:21Z",
+"updated": "2026-12-07T21:09:59Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48047 bytes) (showing last good results)"
+"ok": true,
+"count": 6
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -151,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 17
+"count": 20
 },
 {
 "name": "Wonderland Performing Arts",
@@ -311,26 +310,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "USA Boxing National Championships",
-"start": "2026-12-07T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
-},
-{
 "title": "Noël Acadien au Village",
 "start": "2026-12-07T17:30",
 "end": "2026-12-07T21:00",
@@ -406,8 +385,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -524,8 +502,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -738,8 +715,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -991,8 +967,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1267,7 +1242,7 @@
 "cats": [
 "sports"
 ],
-"desc": "On Saturday, December 12, Moncus Park hosts the 2026 USATF National Junior Olympic Cross Country Championships. In fact, it's the first national championship held here since the park opened in 2022. Qualifying athletes ages 7 to 18 will travel from across the country to race for national titles. Race distances range from 3K to 5K. Also, every runner on the start line earned a spot through association and regional meets. As a result, you'll see some of the best young talent in American cross country, right here on our grounds. Lafayette Travel and the Lafayette Convention and Visitors Commission are hosting the championships locally. Because of that partnership, thousands of families will visit Acadiana for the weekend. That gives us a chance to show visitors what we already know. This park, and this place, are worth the trip. Plus, the championships return to Lafayette again in 2027! Event Details Date: Saturday, December 12, 2026 Location: Moncus Park, 2913 Johnston St, Lafayette Athlete registration: Opens November 2 at 6:00 AM PT. Closes December 6 at 11:59 PM PT. Qualifying: Athletes qualify through association or regional meets. Watch live: https://usatf.tv More info: usatf.org Parking & Shuttle Parking for spectators and athletes is $20. First, head to Cajunfield Parking Lots 1, 2, and 3 at 2351 W Congress St. Then, enter through the designated gates on Congress Street. Lots are open 8:00 AM to 6:00 PM, Wednesday through Saturday. From there, university shuttles will take you to Moncus Park. Watch Live Can't make it out? Instead, catch the races streaming live on USATF.tv. Know Before You Go Heads up for regular park visitors: course areas will be closed on Friday, December 11, and Saturday, December 12. The rest of the park stays open, but expect a busy weekend. December in Acadiana can swing from warm to chilly in a day. Dress in layers, and bring a chair or blanket for cheering between races. For park rules and FAQs, visit moncuspark.org/rules.",
+"desc": "On Saturday, December 12, Moncus Park hosts the 2026 USATF National Junior Olympic Cross Country Championships. In fact, it's the first national championship held here since the park opened in 2022. Qualifying athletes ages 7 to 18 will travel from across the country to race for national titles. Race distances range from 2K to 5K. Also, every runner on the start line earned a spot through association and regional meets. As a result, you'll see some of the best young talent in American cross country, right here on our grounds. Lafayette Travel and the Lafayette Convention and Visitors Commission are hosting the championships locally. Because of that partnership, thousands of families will visit Acadiana for the weekend. That gives us a chance to show visitors what we already know. This park, and this place, are worth the trip. Plus, the championships return to Lafayette again in 2027! Event Details Date: Saturday, December 12, 2026 Races: 9:00 AM to about 2:30 PM. See the full race schedule Location: Moncus Park, 2913 Johnston St, Lafayette. Venue map · Course maps Athlete registration: Closed December 6. Meet info on Athletic.net Qualifying: Athletes qualify through association or regional meets. Qualification information Watch live: USATF.tv Live results: Results on Adkins Trak More info: Official event page on USATF.org · A to Z quick reference guide Parking & Shuttle Parking for spectators and athletes is $20. First, head to Cajunfield Parking Lots 1, 2, and 3 at 2351 W Congress St. Then, enter through the designated gates on Congress Street. Lots are open 8:00 AM to 6:00 PM, Wednesday through Saturday. From there, university shuttles will take you to Moncus Park. For the layout on site, see the venue map. Watch Live Can't make it out? Instead, catch the races streaming live on USATF.tv, and follow along with live results. Know Before You Go Heads up for regular park visitors: course areas will be closed on Friday, December 11, and Saturday, December 12. The rest of the park stays open, but expect a busy weekend. December in Acadiana can swing from warm to chilly in a day. Dress in layers, and bring a chair or blanket for cheering between races. Athletes and families can find check-in details and course rules in the USATF A to Z quick reference guide. For park rules and FAQs, visit moncuspark.org/rules.",
 "url": "https://moncuspark.org/calendar-events/usatf/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/09/Logo-IconWordmark_Horizontal_Color-On-Light.jpg",
 "source": "Moncus Park",
@@ -1474,8 +1449,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -2351,7 +2325,7 @@
 "id": "05bc7975aa"
 },
 {
-"title": "Cajun Jam",
+"title": "Cajun Jam led by Forest Huval",
 "start": "2026-12-16T20:00",
 "end": null,
 "allDay": false,
@@ -2363,11 +2337,11 @@
 "cats": [
 "music"
 ],
-"desc": "Cajun Jam\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
+"desc": "Cajun Jam led by Forest Huval\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
 "url": "https://events.timely.fun/kw4jncf1/event/78437893/20261216200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam_L9F2.png",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20FOREST%20HUVAL%2012-16_7tJo.png",
 "source": "Blue Moon Saloon",
-"id": "64ca9f440c"
+"id": "19ac8636af"
 },
 {
 "title": "OPEN MIC STONER ROCK JAM",
@@ -3213,8 +3187,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -3690,7 +3663,7 @@
 "id": "bb624d87ee"
 },
 {
-"title": "Cajun Jam",
+"title": "Cajun Jam led by Horace Trahan",
 "start": "2026-12-23T20:00",
 "end": null,
 "allDay": false,
@@ -3702,11 +3675,11 @@
 "cats": [
 "music"
 ],
-"desc": "Cajun Jam\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
+"desc": "Cajun Jam led by Horace Trahan\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
 "url": "https://events.timely.fun/kw4jncf1/event/78437896/20261223200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam_L9F2.png",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20HORACE%20TRAHAN%2012-23_5OiQ.png",
 "source": "Blue Moon Saloon",
-"id": "cc37ff3044"
+"id": "36c7ec9003"
 },
 {
 "title": "OPEN MIC STONER ROCK JAM",
@@ -3867,6 +3840,25 @@
 ],
 "hot": true,
 "id": "c68863470c"
+},
+{
+"title": "Horace Trahan and the Ossun Express",
+"start": "2026-12-26T22:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Horace Trahan, the maker of the hit single, “That Butt Thing,” in 1999, is a world renowned Cajun and Zydeco artist, respected for his ability to pull the hell out of an accordion and belt out vocals that will give you chills. Having over-stepped boundaries and bypassed the stereotypes of naysayers, this native of Ossun, Louisiana, has made a huge and highly anticipated comeback on the music scene!",
+"url": "https://events.timely.fun/kw4jncf1/event/78533755/20261226220000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/horace%20trahan%20pic_Oxb5.jpg",
+"source": "Blue Moon Saloon",
+"id": "943cbf428d"
 },
 {
 "title": "Chubby Carrier & Bayou Swamp Band | Rock'n'Bowl® de Lafayette",
@@ -4035,7 +4027,7 @@
 "id": "b244040364"
 },
 {
-"title": "Cajun Jam",
+"title": "Cajun Jam led by Adeline Miller",
 "start": "2026-12-30T20:00",
 "end": null,
 "allDay": false,
@@ -4047,11 +4039,11 @@
 "cats": [
 "music"
 ],
-"desc": "Cajun Jam\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
+"desc": "Cajun Jam led by Adeline Miller\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
 "url": "https://events.timely.fun/kw4jncf1/event/78437899/20261230200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam_L9F2.png",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20ADELINE%20MILLER%2012-30_ChX7.png",
 "source": "Blue Moon Saloon",
-"id": "f70e8583a3"
+"id": "b9d61d99ca"
 },
 {
 "title": "OPEN MIC STONER ROCK JAM",
@@ -4302,6 +4294,25 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "2c6853d3ec"
+},
+{
+"title": "Amis Du Teche",
+"start": "2027-01-02T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Amis du Teche\n\nRooted in the rich musical traditions of South Louisiana, Amis du Teche celebrates the sounds, culture, and heritage of Acadiana through the timeless spirit of Cajun music. Drawing inspiration from the communities along the Teche, the band embraces the melodies, rhythms, and storytelling that have made Louisiana music such a treasured part of the region's identity.\n\nWith a love for traditional sounds and the lively spirit of a good Louisiana dancehall, Amis du Teche brings music made for two-stepping, waltzing, and gathering with friends. Their music honors the generations of musicians who came before them while keeping the Cajun tradition alive for new audiences.\n\nWhether you're a lifelong Cajun music fan or simply looking for an authentic taste of South Louisiana, Amis du Teche brings the kind of music that makes you want to stay for one more dance.\n\nCome celebrate the music, culture, and spirit of Acadiana with Amis du Teche!",
+"url": "https://events.timely.fun/kw4jncf1/event/78533772/20270102200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
+"source": "Blue Moon Saloon",
+"id": "af802eb5bf"
 },
 {
 "title": "SING, SIP, DANCE & SOCIALIZE! 🎤🥂",
@@ -5100,6 +5111,25 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "ef8432ce0f"
+},
+{
+"title": "Everstatic | Passenger Eleven | AllHopeCameDown | Kriss Russ",
+"start": "2027-01-16T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://events.timely.fun/kw4jncf1/event/78533775/20270116200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/everstatic%201-16_jHoN.jpg",
+"source": "Blue Moon Saloon",
+"id": "faf1c6cca6"
 },
 {
 "title": "A Knight to Toast the Saints",

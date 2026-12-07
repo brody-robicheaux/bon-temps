@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T05:26:46Z",
+"updated": "2026-12-07T07:45:13Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 17
+"count": 15
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 51
+"count": 48
 },
 {
 "name": "Happening Next (theatre)",
@@ -84,17 +84,17 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 23
+"count": 21
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Happening Next (fitness)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 16
+"count": 17
 },
 {
 "name": "Cité des Arts",
@@ -160,7 +160,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 18
+"count": 17
 }
 ],
 "events": [
@@ -204,44 +204,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "WHOP BEZZY LIVE IN CONCERT!!!",
-"start": "2026-12-05T20:00",
-"end": "2026-12-06T01:00",
-"allDay": false,
-"ongoing": false,
-"venue": "GRANT ST DANCE HALL",
-"address": "113 W GRANT ST, LAFAYETTE",
-"price": "$34",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "One BIG AZZ SAGITTARIUS PARTY WHOP BEZZY LIVE IN CONCERT!!\nAbout this Event\nSagittarius Saturday @ GRANT STREET\nPerforming Live Whop Bezzy* Sounds by DJ ROCKY\nHigh-Energy crowd Biggg ENERGY!\nSecurity will be present for a safe and fun experience.\nStarts at 9pm-2am 113 W Grant St Lafayette, La 70501\nFor more info, to perform, host, or section availablity: Call / Text 337-519-0668 or DM @Lani_jb or @enoughsaid_shea1\nDONT MISS OUT-THIS IS WHERE THE CITY WILL BE!",
-"url": "https://happeningnext.com/event/whop-bezzy-live-in-concert-eid1ef0l8j8e33r",
-"image": "https://cdn.happeningnext.com/events5/banners/fccdbc8dcb74d2791b1bc6a90d72af9114dd809fe0ab7d442061a0241b73c56c-rimg-w1200-h652-dc080808-gmir.jpg?v=1791925279",
-"source": "Happening Next (Lafayette live music)",
-"id": "d6ae0152e2"
-},
-{
-"title": "Whop Bezzy live in Concert Hosted by Scarface from Baddies & Mr.Cut water",
-"start": "2026-12-05T21:00",
-"end": "2026-12-06T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "GRANT ST DANCE HALL",
-"address": "113 W Grant St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🔥💎 LAFAYETTE, GET READY! THE BADDIES ARE TAKING OVER GRANT STREET! 💎🔥\n🚨 SATURDAY, DECEMBER 5TH, 2026! 🚨\nIt’s going DOWN at GRANT STREET with WHOP BEEZY in the building! 🎤🔥\n🎉 Hosted by VELL CUT WATER & SCARFACE!\nDj Rocky on the turntables\nLadies, bring your girls! Fellas, grab your crew! It’s time to pop bottles, turn up, and enjoy a night full of beautiful people, grown vibes, and unforgettable energy! 🍾🥂\n📍 113 W. Grant St., Lafayette, LA\n🍾 VIP SECTIONS AVAILABLE!\n📲 Text 337-519-0668 or 337-967-5719\n🔥 DON’T HEAR ABOUT IT — BE ABOUT IT! 🔥\n🚂 ROUTE RUNNERS PROMOTION — FOLLOW THE TRAIN!\n#Baddies #WhopBeezy #GrantStreet #LafayetteLouisiana #RouteRunnersPromotion #FollowTheTrain #December5th #TheExperience",
-"url": "https://happeningnext.com/event/whop-bezzy-live-in-concert-hosted-by-scarface-from-baddies-andamp-mrcut-water-eid27punbglkmk",
-"image": "https://cdn.happeningnext.com/events2/banners/68030bf0-e3b2-11f1-afaa-49835c778578-rimg-w1200-h1230-dc080808-gmir.png?v=1795049081",
-"source": "Happening Next (Lafayette live music)",
-"id": "9b75815698"
-},
-{
 "title": "Domingão Braziliana ft. DJ RV",
 "start": "2026-12-06T00:00",
 "end": "2026-12-13T00:00",
@@ -261,47 +223,8 @@
 "id": "eb9b66f85b"
 },
 {
-"title": "The Real Story of Christmas // A Broadway Style Musical",
-"start": "2026-12-06T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Crossroads Church",
-"address": "150 Verona Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "The Real Story of Christmas is a broadway-style musical that gives life to some of the best-loved stories of Christmas in a way that is centered around the true story of Christmas. A lively and interactive event, the show has a powerful message for the whole family. Grace Doll is a misfit toy who feels broken and discarded. As Santa’s helpers try to cheer her up, Santa and Mrs. Claus tell their favorite Christmas stories to a stage full of dancing and singing elves. From Frosty the Snowman and Rudolph the Red-nosed Reindeer to The “Cajun” Night Before Christmas, these stories come alive in a way that has everyone laughing and singing along! With brand new scenes and songs, this year’s show will not disappoint! The climax of the show is when Santa and Mrs. Claus call for the REAL story of Christmas to be shared and the beautiful characters of the Nativity, including live camels and sheep, appear on stage bringing their gifts and adoration to the baby Jesus. After the show, families are invited to have their pictures taken with Santa, Mrs. Claus, and the nativity characters free of charge!",
-"url": "https://www.lafayettetravel.com/event/the-real-story-of-christmas-a-broadway-style-musical/49710/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/1920x1080-Promo_61536615-C60C-3A25-93BDB516994CB7C1_6167939b-ba1b-c4b9-1544b90df72e9a2c.png",
-"source": "Lafayette Travel",
-"id": "38322c3874"
-},
-{
-"title": "LoRe Art Studio Christmas Market",
-"start": "2026-12-06T08:00",
-"end": "2026-12-06T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "109 Greenhaven Dr. Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"community"
-],
-"desc": "Come shop at our in-home art studio!\nJoin LoRe Studio and friends to get your Christmas shopping done!\n✅ original artwork\n✅ vintage finds\n✅ gourmet baked goods",
-"url": "https://happeningnext.com/event/lore-art-studio-christmas-market-eid3a0edp3g60",
-"image": "https://cdn.happeningnext.com/events7/banners/c2edc53527fd96749213b299eefad740eebc63d5e0cd504201fbfac4e81ff057-rimg-w940-h788-dcf8f8f8-gmir?v=1795971600",
-"source": "Happening Next (food & drinks)",
-"id": "b26ac1e832"
-},
-{
 "title": "Artists’ Alliance",
-"start": "2026-12-06T09:00",
+"start": "2026-12-07T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -313,195 +236,14 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-06",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-07",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-06T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-06",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-06T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-06",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Teddy Bear Tea 2026",
-"start": "2026-12-06T10:00",
-"end": "2026-12-06T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "$66",
-"free": false,
-"cats": [
-"food",
-"arts",
-"wellness"
-],
-"desc": "Celebrate the season with a family-friendly holiday event full of sweet treats, festive fun, and unforgettable memories!\nAbout this Event\nTeddy Bear Tea: December 6, 2026\nPresented by Roots Pediatric Dentistry\nStep into a holiday full of sparkle and surprise at Moncus Park. Bring the whole family for festive fun, good food, and a keepsake to treasure all season long.\nTwo Seatings Available\nMorning: 10:00 AM to 12:00 PM\nAfternoon: 2:00 PM to 4:00 PM\nWhat's Included\nTeddy Bear Building (child tickets): Each child builds and takes home a brand-new cuddly friend. Every teddy bear gets a checkup from our Elf of Good Health, presented by Ochsner Lafayette General.\nMimosa Bar (adult tickets): Sip, savor, and toast the season. Presented by Southern OBGYN.\nGingerbread Men Decorating: Hands-on holiday fun for all ages. Presented by The Little Needlepoint Shop.\nReindeer Food Making: Presented by Camellia Orthodontics.\nKids Crafts\nPhotos with Santa\nBrunch Buffet: Seasonal bites from Zea's to enjoy together.\nTickets are sold per person and are required for both adults and children.\n📍 Moncus Park, 2913 Johnston Street, Lafayette\n📅 Sunday, December 6, 2026\n🚗 Parking is reserved for ticket holders at the Doerle Pavilion. Take the second right at the roundabout when you enter the park.\nSpace is limited and this event sells out quickly. Reserve your seats today.\nThank You to Our Sponsors\n✨ Roots Pediatric Dentistry, Presenting Sponsor\n✨ Ochsner Lafayette General, Elf of Good Health\n✨ Southern OBGYN, Mimosa Bar\n✨ Camellia Orthodontics, Reindeer Food\n✨ The Little Needlepoint Shop, Gingerbread Men\n✨ Acadiana Profile Magazine",
-"url": "https://happeningnext.com/event/teddy-bear-tea-2026-eid1ef0l8b6g65a",
-"image": "https://cdn.happeningnext.com/events8/banners/7462653bc935c6c073cc1b81e1cb5dfffcf119333eb85317c30c2998583fde91-rimg-w1200-h600-dcf8e8e8-gmir.jpg?v=1791213425",
-"source": "Happening Next (food & drinks)",
-"id": "b451979f30"
-},
-{
-"title": "City Club Sunday Brunch",
-"start": "2026-12-06T11:00",
-"end": "2026-12-06T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "Make Sunday brunch part of your weekend routine! Join us every Sunday from 11 AM – 2 PM for a buffet featuring soup, salad, entrées, breakfast favorites, and dessert.\n\n$24.95 per person | $12.95 for kids\n\nBring the family and enjoy brunch at City Club! Call (337) 216-6507 to make your reservation.",
-"url": "https://happeningnext.com/event/city-club-sunday-brunch-eid3a0ee5jfim",
-"image": "https://cdn.happeningnext.com/events1/banners/1f0d5cfb4e43123efa6f491366505c05f1ff850ce1e4ea8aca42b1cb8c1fb3ee-rimg-w1200-h818-dcf8f8f8-gmir?v=1796172402",
-"source": "Happening Next (food & drinks)",
-"id": "214da6f310"
-},
-{
-"title": "Bal du Dimanche -- Prends Courage",
-"start": "2026-12-06T13:00",
-"end": "2026-12-06T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Bayou Vermilion District & Vermilionville host the Bal du Dimanche (Sunday Dance) EVERY WEEK (may be pre-empted by private events). This live music series is held in Vermilionville’s Performance Center and rustic dancehall from 1-4 p.m. Admission is $12 and includes a self-guided tour of the Vermilionville Living History Museum.\nCome early and grab lunch at Vermilionville’s restaurant, La Cuisine de Maman. The restaurant is open every Sunday from 11 a.m.-2 p.m. and features authentic Cajun and Creole cuisine. On Sundays, the restaurant features an all-you-can-eat Sunday buffet. Le Bal du Dimanche is broadcast live on KRVS Public Media 1-3 PM.\nSunday, December 6: Prends Courage\nAdmission to the Live Concert Series is included in your Bayou Vermilion District & Vermilionville membership. To purchase or renew your membership online, visit this link:\nhttps://bayouvermiliondistrict.org/membership\">https://bayouvermiliondistrict.org/membership\nAll proceeds from this event go towards helping the Bayou Vermilion District and Vermilionville fulfill their local, environmental and cultural missions.",
-"url": "https://happeningnext.com/event/bal-du-dimanche-prends-courage-eid3a0e7lfk72",
-"image": "https://cdn.happeningnext.com/events7/banners/d5df4d38220a9635d3af2c79a5a8dd6a3a2f34178b801d718edfff2239d6cf15-rimg-w468-h330-dc080808-gmir?v=1792789400",
-"source": "Happening Next (Lafayette live music)",
-"id": "1656ef4028"
-},
-{
-"title": "Sonic Christmas Parade",
-"start": "2026-12-06T13:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Downtown to the Oil Center",
-"address": "Downtown to the Oil Center, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "The annual parade marks the official arrival of Santa in Lafayette. Santa is the star of the parade which will also have floats, high school marching bands and dance clubs. Kids should bring any letters for Santa to the parade where they will be collected and mailed to the North Pole. The Sonic Christmas Parade is a perfect opportunity to get into the holiday spirit. The parade begins at 1:00 PM at the Jefferson Street underpass in Downtown. The parade will travel down Jefferson Street toward Johnston on its way toward the Oil Center. After the parade passes through Downtown, there will be an after-party held at Parc International with a chance to take pictures with Santa and enjoy the North Pole installation at the parc. For parade details call (337) 501-2600.",
-"url": "https://www.lafayettetravel.com/event/sonic-christmas-parade/27992/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/sonic-parade_0908b060-5056-b3a8-49558ed42cd675f4.jpg",
-"source": "Lafayette Travel",
 "hot": true,
-"id": "be35969641"
-},
-{
-"title": "Teddy Bear Tea",
-"start": "2026-12-06T14:00",
-"end": "2026-12-06T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Teddy Bear Tea, presented by Roots Pediatric Dentistry, invites families to share a magical holiday experience filled with warmth, wonder, and whimsy. Enjoy sweet treats, festive activities, and seasonal surprises. Each child receives a special keepsake to remember the day. Reserved complimentary parking will be available for ticket purchasers. TICKETS COMING SOON! Learn more at www.moncuspark.org/teddybeartea",
-"url": "https://moncuspark.org/calendar-events/teddy-bear-tea-2/",
-"image": "https://moncuspark.org/wp-content/uploads/2025/10/Teddy-Bear-Tea-2025-19.png",
-"source": "Moncus Park",
-"alsoOn": [],
-"id": "099ad75325"
-},
-{
-"title": "Reiki Sound Journey - Allison",
-"start": "2026-12-06T15:00",
-"end": "2026-12-06T16:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Paths to Restoration",
-"address": "107 Montrose Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "A deeply restorative experience combining gentle energy work, breath, and sound.\nThis immersive journey begins with hands-on Reiki and calming breathwork to help you settle into a state of relaxation, presence, and connection. As you begin to unwind, you'll be guided into a full Sound Journey featuring singing bowls, gongs, and other therapeutic sound instruments.\nAs resonant tones surround you, the experience invites deep rest, mindfulness, and inner reflection. The combination of Reiki and sound creates a peaceful space to release tension, reconnect with yourself, and cultivate a greater sense of balance and calm.\nWhether you're new to Reiki and sound journeys or already have a personal practice, this experience offers a welcoming opportunity to slow down, breathe, and receive.\nCome as you are. Allow yourself time to rest, reconnect, and restore.",
-"url": "https://happeningnext.com/event/reiki-sound-journey-allison-eid3a0e7lfwv7",
-"image": "https://cdn.happeningnext.com/events4/banners/7f07ebcbe42769fd671cf265757ee81cb4658e6396b662b19e0a45c2fdb99239-rimg-w1200-h675-dc383838-gmir?v=1792789450",
-"source": "Happening Next (health wellness)",
-"id": "8a819bf720"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-06T17:30",
-"end": "2026-12-06T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "390f341ddf"
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -524,6 +266,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "46a6efb867"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-07T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-07",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-07T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-07",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "USA Boxing National Championships",
@@ -562,6 +349,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "9e1cf85b1a"
 },
 {
@@ -1037,6 +825,7 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "229015b717"
 },
 {
@@ -1582,6 +1371,7 @@
 "Happening Next (festivals)",
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "cd076f8365"
 },
 {
@@ -3534,7 +3324,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "796ae41d15"
 },
 {
@@ -6016,6 +5805,66 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "5df8347b7d"
+},
+{
+"title": "Roux Fest Gumbo Cookoff powered by Lagcoe",
+"start": "2027-02-04T17:00",
+"end": "2027-02-04T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Blackham Coliseum",
+"address": "2330 Johnston Street, Lafayette",
+"price": "$23",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Bold, flavorful, and full of heart! Roux Fest is Lafayette’s tastiest showdown, blending gumbo, community, and the energy industry.\nAbout this Event\nJoin us for one of Louisiana’s most flavorful celebrations!\nThe Roux Fest Gumbo Cookoff powered by Lagcoe is back—serving up delicious gumbo, friendly competition, and the vibrant culture that makes Lafayette shine. Whether you're competing or just coming to enjoy, this event is the perfect way to kick off Mardi Gras season.\nCome for the flavor, stay for the fun—and support a great cause while you're at it. A portion of the proceeds will benefit a local charity.",
+"url": "https://happeningnext.com/event/roux-fest-gumbo-cookoff-powered-by-lagcoe-eid1ef0l77hwhma",
+"image": "https://cdn.happeningnext.com/events10/banners/6e8d7b87e886601103d622cb1d773542f8b2034152167367b3070f48c82d3e77-rimg-w690-h300-dce8e8e8-gmir.jpg?v=1789600578",
+"source": "Happening Next (food & drinks)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"id": "8c14f90919"
+},
+{
+"title": "Le Festival de Mardi Gras à Lafayette",
+"start": "2027-02-05T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajun Field",
+"address": "2351 W Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Cajun Field, Lafayette. Carnival rides & games, live music, food vendors, and parades roll through the festival grounds. Times vary. GoMardiGras.com. Check Back For 2027 Live Music Schedule",
+"url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
+"source": "Lafayette Travel",
+"id": "890c7de0bf"
+},
+{
+"title": "Objects of Intention Makers’ Show",
+"start": "2027-02-05T00:00",
+"end": "2027-02-07T00:00",
+"allDay": true,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/objects-of-intention-makers’-show-eid1ef0la2b9jnr",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85YTAxZTgwOTJkMTIxODkzZWQ2M2NiMTJmNTBhNjZiMmU4ZmZjYmI4MzI2ODlhZmE1MDZmYWZjNzA4YzdhMzIwLXJpbWctdzEyMDAtaDIxNTAtZGNjOGI4YjgtZ21pci5qcGc_dj0xNzk2MDY3MDc0.avif",
+"source": "Happening Next (exhibitions)",
+"id": "4d93fcd5c7"
 }
 ]
 }

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8c14f90919@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270204T170000
+DTEND;TZID=America/Chicago:20270204T200000
+SUMMARY:Roux Fest Gumbo Cookoff powered by Lagcoe
+LOCATION:Blackham Coliseum\, 2330 Johnston Street\, Lafayette
+DESCRIPTION:Bold\, flavorful\, and full of heart! Roux Fest is Lafayette’
+ s tastiest showdown\, blending gumbo\, community\, and the energy industry
+ .\nAbout this Event\nJoin us for one of Louisiana’s most flavorful celeb
+ rations!\nThe Roux Fest Gumbo Cookoff powered by Lagcoe is back—serving 
+ up delicious gumbo\, friendly competition\, and the vibrant culture that m
+ akes Lafayette shine. Whether you're competing or just coming to enjoy\, t
+ his event is the perfect way to kick off Mardi Gras season.\nCome for the 
+ flavor\, stay for the fun—and support a great cause while you're at it. 
+ A portion of the proceeds will benefit a local charity.\n\nhttps://happeni
+ ngnext.com/event/roux-fest-gumbo-cookoff-powered-by-lagcoe-eid1ef0l77hwhma
+URL:https://happeningnext.com/event/roux-fest-gumbo-cookoff-powered-by-lagc
+ oe-eid1ef0l77hwhma
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Roux Fest Gumbo Cookoff powered by Lagcoe
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

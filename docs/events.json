@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T13:30:41Z",
+"updated": "2026-12-07T15:17:09Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,7 +49,7 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (performances)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -262,9 +262,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-07",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "46a6efb867"
 },
 {
@@ -370,6 +367,25 @@
 "image": "https://cdn.happeningnext.com/events8/banners/e26bd2ab7663ae337e4388904f0eaaf051763ae6c61f4b7b4d3187101383fe2f-rimg-w1200-h675-dc585868-gmir?v=1794309608",
 "source": "Happening Next (health wellness)",
 "id": "9925a69856"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-08T09:00",
+"end": "2026-12-08T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-08",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "1d13707606"
 },
 {
 "title": "USA Boxing National Championships",
@@ -4770,23 +4786,20 @@
 {
 "title": "The Wiz",
 "start": "2027-01-11T19:30",
-"end": "2027-01-11T21:30",
+"end": null,
 "allDay": false,
 "ongoing": false,
 "venue": "Heymann Performing Arts Center",
-"address": "1373 S. College Rd, Lafayette",
+"address": "1373 S College Rd, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "theater"
 ],
 "desc": "AGES 1 AND UP NEED A TICKET\nThe Tony® Award-winning Best Musical that took the world by storm is back.",
-"url": "https://happeningnext.com/event/the-wiz-eid13twljmsou8",
-"image": "https://cdn.happeningnext.com/events2/banners/de5c5240-eb1c-11f1-ae7e-31c56c87bd9f-rimg-w1170-h700-dc080808-gmir.jpg?v=1795864465",
-"source": "Happening Next (theatre)",
-"alsoOn": [
-"Heymann Performing Arts Center"
-],
+"url": "https://www.heymanncenter.com/events/2025/the-wiz",
+"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=LAF26_VENUE_250x250_WIZ.jpg&cb=4192c330",
+"source": "Heymann Performing Arts Center",
 "id": "23f2205ce6"
 },
 {

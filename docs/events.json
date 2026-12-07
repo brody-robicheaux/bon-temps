@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T03:08:46Z",
+"updated": "2026-12-07T05:26:46Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -678,6 +678,7 @@
 "url": "https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc28",
 "image": "https://cdn.happeningnext.com/events6/banners/19cb303ae3b51d6418a9b95e34660477065ac894331fcd43e377f069fba8936a-rimg-w680-h339-dca8c8f8-gmir?v=1796553316",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "91545678ec"
 },
 {
@@ -3332,7 +3333,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "a65b31e064"
 },
 {

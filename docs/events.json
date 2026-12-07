@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T01:24:31Z",
+"updated": "2026-12-07T03:08:46Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 12
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 57
+"count": 55
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 20
+"count": 18
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 41
+"count": 39
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Happening Next (fitness)",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 7,
-"note": "RuntimeError: no event links on the events page (48047 bytes) (showing last good results)"
+"ok": true,
+"count": 7
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -205,71 +204,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "It's a Wonderful Life: A Live Radio Play",
-"start": "2026-12-03T19:00",
-"end": "2026-12-06T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts",
-"theater"
-],
-"desc": "Ascension Episcopal School 8th-12th graders present It's a Wonderful Life: A Live Radio Play\nAbout this Event\n\nIt's a Wonderful Life: A Live Radio Play Join us for a captivating performance of It's a Wonderful Life: A Live Radio Play at the Cité des Arts . Experience this beloved classic brought to life through the charm and nostalgia of live radio theater.\nThe event will take place on December 3, 4, 5 at 7:00 PM (Central Standard Time) and December 6 at 2 pm . Immerse yourself in the timeless story and enjoy an evening of theatrical storytelling in a unique format.",
-"url": "https://happeningnext.com/event/its-a-wonderful-life-a-live-radio-play-eid1ef0l8wvvoxa",
-"image": "https://cdn.happeningnext.com/events2/banners/0adca7956a16db5266533745c7f27a22a4adb2db5048b7b6ac3dddc8b5370bc1-rimg-w1200-h600-dc082858-gmir.jpg?v=1793404933",
-"source": "Happening Next (theatre)",
-"id": "671eaabbe2"
-},
-{
-"title": "The Real Story of Christmas",
-"start": "2026-12-04T10:00",
-"end": "2026-12-06T10:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Crossroads Church",
-"address": "150 Verona Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"theater",
-"family"
-],
-"desc": "🎄 The Real Story of Christmas is Back—and Better Than Ever! 🎄\nJoin us for a Broadway-style musical experience that brings some of the most beloved Christmas stories to life—each one pointing back to the true meaning of Christmas!\n📅 Show Dates:\nFriday, December 5 — 7 PM\nSaturday, December 6 — 1 PM | 4 PM | 7 PM\nSunday, December 7 — 10 AM | 1 PM | 4 PM\n🎟️ Admission:\nFree General Admission\nReserved Seating — $10 per seat\nhttps://cclftla.booktix.com/\nDon’t miss this unforgettable Christmas celebration for the whole family!",
-"url": "https://happeningnext.com/event/the-real-story-of-christmas-eid3a0e9kbxkv",
-"image": "https://cdn.happeningnext.com/events2/banners/aaf4e7f54caa3309a35b9cbad98f6c7085b461d6726c5cb0177a4fedc64b79ff-rimg-w1200-h628-dca81818-gmir?v=1793936955",
-"source": "Happening Next (performances)",
-"id": "9aa7d7d404"
-},
-{
-"title": "🦌 Rudolph the Red-Nosed Reindeer JR. 🎄",
-"start": "2026-12-04T14:00",
-"end": "2026-12-06T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Wonderland Performing Arts",
-"address": "2807 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"theater",
-"family"
-],
-"desc": "🦌Rudolph the Red-Nosed Reindeer JR. 🎄\nGet ready for a magical holiday adventure with Wonderland Performing Arts!\nJoin Rudolph as he sets off on a journey to find where he truly belongs! Along the way, he meets some unforgettable misfits, discovers the importance of friendship and acceptance, and learns that being different might just be what saves Christmas! ❤️\nCome celebrate the magic of the season as our talented young performers bring this beloved Christmas classic to life on stage! 🎭❄️\n🎭 4 SHOWTIMES:\n* Friday, 12/4 at 7 PM\n* Saturday, 12/5 at 2 PM & 7 PM\n* Sunday, 12/6 at 2 PM\n📍 Wonderland Performing Arts\n2807 Johnston Street, Lafayette, LA\n🎅 A heartwarming holiday adventure for the whole family!\n🎟️ Get your tickets now before they’re gone!",
-"url": "https://happeningnext.com/event/rudolph-the-red-nosed-reindeer-jr-eid3a0ebg3xun",
-"image": "https://cdn.happeningnext.com/events6/banners/a2ce3e5da5b644ae6ab21111c8ed36b2c36c2582f7b120eea72b546e2d4e9af0-rimg-w480-h480-dce8e8e8-gmir?v=1794938419",
-"source": "Happening Next (theatre)",
-"alsoOn": [
-"Happening Next (performances)"
-],
-"id": "216fa05720"
-},
-{
 "title": "WHOP BEZZY LIVE IN CONCERT!!!",
 "start": "2026-12-05T20:00",
 "end": "2026-12-06T01:00",
@@ -286,9 +220,6 @@
 "url": "https://happeningnext.com/event/whop-bezzy-live-in-concert-eid1ef0l8j8e33r",
 "image": "https://cdn.happeningnext.com/events5/banners/fccdbc8dcb74d2791b1bc6a90d72af9114dd809fe0ab7d442061a0241b73c56c-rimg-w1200-h652-dc080808-gmir.jpg?v=1791925279",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (performances)"
-],
 "id": "d6ae0152e2"
 },
 {
@@ -365,10 +296,7 @@
 "desc": "Come shop at our in-home art studio!\nJoin LoRe Studio and friends to get your Christmas shopping done!\n✅ original artwork\n✅ vintage finds\n✅ gourmet baked goods",
 "url": "https://happeningnext.com/event/lore-art-studio-christmas-market-eid3a0edp3g60",
 "image": "https://cdn.happeningnext.com/events7/banners/c2edc53527fd96749213b299eefad740eebc63d5e0cd504201fbfac4e81ff057-rimg-w940-h788-dcf8f8f8-gmir?v=1795971600",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
+"source": "Happening Next (food & drinks)",
 "id": "b26ac1e832"
 },
 {
@@ -456,9 +384,6 @@
 "url": "https://happeningnext.com/event/teddy-bear-tea-2026-eid1ef0l8b6g65a",
 "image": "https://cdn.happeningnext.com/events8/banners/7462653bc935c6c073cc1b81e1cb5dfffcf119333eb85317c30c2998583fde91-rimg-w1200-h600-dcf8e8e8-gmir.jpg?v=1791213425",
 "source": "Happening Next (food & drinks)",
-"alsoOn": [
-"Happening Next (health wellness)"
-],
 "id": "b451979f30"
 },
 {
@@ -491,17 +416,12 @@
 "price": "",
 "free": false,
 "cats": [
-"music",
-"food",
-"arts"
+"music"
 ],
 "desc": "Bayou Vermilion District & Vermilionville host the Bal du Dimanche (Sunday Dance) EVERY WEEK (may be pre-empted by private events). This live music series is held in Vermilionville’s Performance Center and rustic dancehall from 1-4 p.m. Admission is $12 and includes a self-guided tour of the Vermilionville Living History Museum.\nCome early and grab lunch at Vermilionville’s restaurant, La Cuisine de Maman. The restaurant is open every Sunday from 11 a.m.-2 p.m. and features authentic Cajun and Creole cuisine. On Sundays, the restaurant features an all-you-can-eat Sunday buffet. Le Bal du Dimanche is broadcast live on KRVS Public Media 1-3 PM.\nSunday, December 6: Prends Courage\nAdmission to the Live Concert Series is included in your Bayou Vermilion District & Vermilionville membership. To purchase or renew your membership online, visit this link:\nhttps://bayouvermiliondistrict.org/membership\">https://bayouvermiliondistrict.org/membership\nAll proceeds from this event go towards helping the Bayou Vermilion District and Vermilionville fulfill their local, environmental and cultural missions.",
 "url": "https://happeningnext.com/event/bal-du-dimanche-prends-courage-eid3a0e7lfk72",
 "image": "https://cdn.happeningnext.com/events7/banners/d5df4d38220a9635d3af2c79a5a8dd6a3a2f34178b801d718edfff2239d6cf15-rimg-w468-h330-dc080808-gmir?v=1792789400",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (dance)"
-],
 "id": "1656ef4028"
 },
 {
@@ -545,25 +465,6 @@
 "id": "099ad75325"
 },
 {
-"title": "Between The Pages",
-"start": "2026-12-06T15:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Synergy Metaphysical Shop",
-"address": "292 Ridge Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "📚 BETWEEN THE PAGES\nA Synergy Book Swap\nGot books on your shelf that you’ve loved, finished, or are simply ready to pass along? Bring them to Synergy and let them find their next reader.\nJoin us Sunday, December 6 at 3 PM for a FREE afternoon of books, games, laughs, and a little friendly competition.\nBring up to 5 gently used books in good condition to add to our swap. Then we’ll play a few fun games to determine picking order as we make our way through the books. So this won’t be a free-for-all around a table. Everyone will get their turn to browse, choose, and hopefully discover something they wouldn’t have picked up otherwise.\nAll kinds of books are welcome: fiction, fantasy, romance, mystery, horror, spirituality, witchcraft, mythology, self-development, poetry, memoirs, and more.\n📚 Bring 1–5 books\n🎲 We’ll play games to determine picking order\n📖 Choose new-to-you books to take home\n✨ All genres welcome\n🤎 Completely FREE\nCome hang out, meet other readers, play with us, and give a few old books a brand-new chapter.\nSunday, December 6 • 3 PM\n📍 Synergy Metaphysical Shop\nFREE\nBring books you’ve loved. Leave with something new to love.",
-"url": "https://happeningnext.com/event/between-the-pages-eid3a0e6736r2",
-"image": "https://cdn.happeningnext.com/events1/banners/57c63bb12a6c892ca59d9658833966860bc6099ce804d0fde3a9b576319f6f3a-rimg-w1024-h1536-dce8d8c8-gmir?v=1791826721",
-"source": "Happening Next (art)",
-"id": "e585edfdb8"
-},
-{
 "title": "Reiki Sound Journey - Allison",
 "start": "2026-12-06T15:00",
 "end": "2026-12-06T16:30",
@@ -601,25 +502,6 @@
 "image": "",
 "source": "Bon Temps",
 "id": "390f341ddf"
-},
-{
-"title": "Steve Riley and Mamou Playboys",
-"start": "2026-12-06T19:00",
-"end": "2026-12-06T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/steve-riley-and-mamou-playboys-2789r-y6e8l",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1763165843912-UQWAXNHH111S4J03JMIC/577656520_1412007647591110_9083918814041354754_n.jpg",
-"source": "Hideaway on Lee",
-"id": "6807c3728b"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -660,8 +542,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "ac7306e0d5",
-"alsoOn": []
+"id": "ac7306e0d5"
 },
 {
 "title": "Noël Acadien au Village",
@@ -719,8 +600,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -836,8 +716,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -1050,8 +929,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -1200,7 +1078,8 @@
 "image": "https://cdn.happeningnext.com/events3/banners/15a2818cb335dc73fff68f1a2ec848c5f5c93836977bb742b95378ccc203dd5a-rimg-w1200-h628-dc382828-gmir?v=1796553311",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (music)"
+"Happening Next (music)",
+"Happening Next (performances)"
 ],
 "id": "3190d39700"
 },
@@ -1301,8 +1180,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1784,8 +1662,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3522,8 +3399,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -6013,28 +5889,6 @@
 "Happening Next (dance)"
 ],
 "id": "92e8fce263"
-},
-{
-"title": "LA Moves Dance Festival 2027",
-"start": "2027-01-30T08:00",
-"end": "2027-01-30T18:00",
-"allDay": false,
-"ongoing": false,
-"venue": "McLaurin Hall",
-"address": "140 Boucher Drive, Lafayette",
-"price": "$16",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "A high-energy celebration bringing together Louisiana’s dancers and dance educators for an unforgettable weekend of movement and connection!\nAbout this Event\nA high-energy celebration bringing together Louisiana’s dancers and dance educators for an unforgettable day of movement and connection! Featuring masterclasses in Hip-Hop, Contemporary, and Ballet, students will train in age-based blocks — with senior dancers earning the chance for on-the-spot scholarships from top Summer programs and the UL Lafayette Dance Program.",
-"url": "https://happeningnext.com/event/la-moves-dance-festival-2027-eid1ef0l8lm14hr",
-"image": "https://cdn.happeningnext.com/events7/banners/f0605cf7863ce3d5a0dc1aeb5baa94abac63e40b8b69ccc7a649884676d61063-rimg-w900-h900-dc080818-gmir.jpg?v=1794549675",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (dance)"
-],
-"id": "2731bbc022"
 },
 {
 "title": "The Essentials of Tai Chi",

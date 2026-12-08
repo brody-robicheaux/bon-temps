@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T13:29:03Z",
+"updated": "2026-12-08T15:15:27Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 28
+"count": 27
 },
 {
 "name": "Happening Next (music)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Cité des Arts",
@@ -1114,8 +1114,6 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (art)",
-"Happening Next (concerts)",
-"Happening Next (festivals)",
 "Happening Next (music)",
 "Happening Next (performances)",
 "Hideaway on Lee"

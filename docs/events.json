@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:02:07Z",
+"updated": "2026-12-08T23:09:19Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 49
+"count": 48
 },
 {
 "name": "Happening Next (theatre)",
@@ -246,25 +246,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-08T09:00",
-"end": "2026-12-08T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-08",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "1d13707606"
-},
-{
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
 "start": "2026-12-08T09:00",
 "end": "2026-12-23T17:00",
@@ -424,7 +405,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-09",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "e9da0bf7aa"
 },
 {
@@ -1130,9 +1114,8 @@
 "desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
 "url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (music)",
 "alsoOn": [
-"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"

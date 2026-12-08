@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:19:32Z",
+"updated": "2026-12-08T11:08:11Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 48
+"count": 49
 },
 {
 "name": "Happening Next (theatre)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Happening Next (health wellness)",
@@ -2215,25 +2215,6 @@
 "Happening Next (music)"
 ],
 "id": "4302497616"
-},
-{
-"title": "CGI Social Club Holiday Party",
-"start": "2026-12-16T17:30",
-"end": "2026-12-16T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"food"
-],
-"desc": "Get ready to mix, mingle, and celebrate the holidays with the CGI crew in a chill, festive vibe!\nAbout this Event\nJoin us for a festive celebration with food & drinks and a fun photo booth to capture the holiday spirit!\nPartner plus one are both invited to bring a gift for The Great Gift Exchange —let’s make this holiday party unforgettable together!",
-"url": "https://happeningnext.com/event/cgi-social-club-holiday-party-eid1ef0l9dol2or",
-"image": "https://cdn.happeningnext.com/events9/banners/87b069a73abc5403e7b1b8d5fb08babc5ca3a61adce1b6d79ccc58b72bd3a70e-rimg-w1200-h849-dc080808-gmir.jpg?v=1794549670",
-"source": "Happening Next (food & drinks)",
-"id": "62938cffa6"
 },
 {
 "title": "Noël Acadien au Village",
@@ -4690,8 +4671,9 @@
 "desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
 "url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
 "image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1796633233",
-"source": "Happening Next (concerts)",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "6a209abac2"

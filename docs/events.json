@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T23:15:50Z",
+"updated": "2026-12-08T01:25:22Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 83
+"count": 85
 },
 {
 "name": "Happening Next (art)",
@@ -134,8 +134,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 6
+"ok": false,
+"count": 6,
+"note": "RuntimeError: no event links on the events page (48047 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -246,25 +247,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-07T09:00",
-"end": "2026-12-07T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-07",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "46a6efb867"
-},
-{
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
 "start": "2026-12-07T09:00",
 "end": "2026-12-23T17:00",
@@ -365,7 +347,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-08",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "1d13707606"
 },
 {
@@ -385,7 +370,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074"
+"id": "925c27b074",
+"alsoOn": []
 },
 {
 "title": "Noël Acadien au Village",
@@ -502,7 +488,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324"
+"id": "4f89739324",
+"alsoOn": []
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -715,7 +702,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -967,7 +955,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1246,6 +1235,9 @@
 "url": "https://happeningnext.com/event/5th-avenue-live-rock-n-bowl-lafayette-eid3a0efadkap",
 "image": "https://cdn.happeningnext.com/events5/banners/44ccd85669bfb4661a099510e073283147e52ef4b5253b50f80745884970bc63-rimg-w1200-h457-dc080808-gmir?v=1796675913",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "f391b4a0de"
 },
 {
@@ -1468,7 +1460,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -1585,6 +1578,27 @@
 "image": "https://cdn.happeningnext.com/events3/banners/ebfa738682cab7b4c4f9265665d651c7961577dfeab844228b0282bd3ed94b89-rimg-w1200-h675-dca8c8b8-gmir?v=1795016495",
 "source": "Happening Next (art)",
 "id": "57d009c8b2"
+},
+{
+"title": "Holiday Playathon",
+"start": "2026-12-12T17:00",
+"end": "2026-12-12T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"theater",
+"community"
+],
+"desc": "Local music students take turns performing holiday pieces throughout the evening. It’s casual and festive, and it serves a dual purpose: students gain performance experience while raising money for a great cause.\nThe Holiday Playathon is one of LAMTA’s signature fundraisers. Suggested donations ($10) support LAMTA’s programs and the Louisiana Music Teachers Association’s SOS (Save Our Students) Fund. Originally established as a disaster relief fund following Hurricane Katrina, the SOS Fund now also provides financial assistance to students and teachers facing difficult circumstances so they can continue their musical pursuits. For more info: https://lafayettemta.org/holiday-playathon/",
+"url": "https://happeningnext.com/event/holiday-playathon-eid3a0efadj6v",
+"image": "https://cdn.happeningnext.com/events8/banners/8f5842aa1814038a019780486e7e7f3080accbbe442d96690592e3f828246973-rimg-w517-h656-dcf8e8e8-gmir?v=1796675867",
+"source": "Happening Next (music)",
+"id": "d4abbd7bdd"
 },
 {
 "title": "Energy Gala",
@@ -1934,27 +1948,6 @@
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "9141c8ae71"
-},
-{
-"title": "A Christmas Cantata",
-"start": "2026-12-13T15:00",
-"end": "2026-12-13T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Trinity Christian Methodist Episcopal Church",
-"address": "604 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family",
-"community"
-],
-"desc": "To celebrate the holidays the Acadiana Ecumenical choir of the Gospel Music Workshop of America will present music by the late great Glen Burleigh’s Christmas Cantata. Free to the public and family friendly event.",
-"url": "https://happeningnext.com/event/a-christmas-cantata-eid3a0e7lfwgf",
-"image": "https://cdn.happeningnext.com/events1/banners/57ca94334a7c8173143888f6fc35674ce0bd5939e93c403a35f78956b50106fa-rimg-w1103-h1470-dce8e8e8-gmir?v=1792789451",
-"source": "Happening Next (music)",
-"id": "7d98a7febf"
 },
 {
 "title": "Sounds of the Season",
@@ -3206,7 +3199,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4721,6 +4715,25 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-4_9EC54678-D29E-C676-901C3E3833CF026A_9ec7576c-b17e-db9b-7a6f59ffb2a8f10e.png",
 "source": "Lafayette Travel",
 "id": "2758e39907"
+},
+{
+"title": "A Celebration of Music by Black Composers",
+"start": "2027-01-09T17:00",
+"end": "2027-01-09T18:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
+"url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
+"image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1796633233",
+"source": "Happening Next (music)",
+"id": "6a209abac2"
 },
 {
 "title": "January ArtWalk",

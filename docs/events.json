@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:15:27Z",
+"updated": "2026-12-08T17:23:02Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 56
+"count": 55
 },
 {
 "name": "Happening Next (comedy)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 7
+"count": 8
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Happening Next (fitness)",
@@ -262,9 +262,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-08",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "1d13707606"
 },
 {
@@ -429,6 +426,25 @@
 "image": "https://cdn.happeningnext.com/events1/banners/c60b09bc1e3ff19b4f086756bd3419fbf4ff873b9e4536ee1c03cc686b227376-rimg-w1200-h675-dc083828-gmir?v=1794938412",
 "source": "Happening Next (music)",
 "id": "d089cd9b20"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-09T09:00",
+"end": "2026-12-09T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-09",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "e9da0bf7aa"
 },
 {
 "title": "USA Boxing National Championships",
@@ -934,6 +950,28 @@
 "id": "0cd33390cf"
 },
 {
+"title": "Speakeasy Gallery - Enter the Portal Experience",
+"start": "2026-12-11T17:00",
+"end": "2026-12-11T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "SpeakEasy Gallery",
+"address": "409 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "🎄✨ The SpeakEasy Gallery is OPEN this Friday & Saturday, December 11th & 12th, from 5–8 PM!\nStill looking for the perfect Christmas gifts? Come shop unique, one-of-a-kind pieces from our amazing local artists and find something special for the ones you love! 🎁\nSkip the ordinary and give the gift of local art this Christmas! 💚\n📍 SpeakEasy Gallery\nCome experience the portal!",
+"url": "https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-experience-eid3a0efcp3gs",
+"image": "https://cdn.happeningnext.com/events7/banners/17eb2c88d21da89cf1952bd9378b9255bc55f33470d4da11ef08b5843353c8ff-rimg-w850-h315-dcf8f8f8-gmir?v=1796719987",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (exhibitions)"
+],
+"id": "56d490df3a"
+},
+{
 "title": "2026 Diocesan Celebration of Our Lady of Guadalupe",
 "start": "2026-12-11T17:30",
 "end": null,
@@ -1113,9 +1151,7 @@
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (art)",
 "Happening Next (music)",
-"Happening Next (performances)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
@@ -1682,6 +1718,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "620ef67a0a"
 },
 {

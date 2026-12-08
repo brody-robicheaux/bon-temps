@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:56d490df3a@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261211T170000
+DTEND;TZID=America/Chicago:20261211T200000
+SUMMARY:Speakeasy Gallery - Enter the Portal Experience
+LOCATION:SpeakEasy Gallery\, 409 Lee Ave\, Lafayette
+DESCRIPTION:🎄✨ The SpeakEasy Gallery is OPEN this Friday & Saturday\, 
+ December 11th & 12th\, from 5–8 PM!\nStill looking for the perfect Chris
+ tmas gifts? Come shop unique\, one-of-a-kind pieces from our amazing local
+  artists and find something special for the ones you love! 🎁\nSkip the 
+ ordinary and give the gift of local art this Christmas! 💚\n📍 SpeakEa
+ sy Gallery\nCome experience the portal!\n\nhttps://happeningnext.com/event
+ /speakeasy-gallery-enter-the-portal-experience-eid3a0efcp3gs
+URL:https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-expe
+ rience-eid3a0efcp3gs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Speakeasy Gallery - Enter the Portal Experience
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

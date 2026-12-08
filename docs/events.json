@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T03:07:28Z",
+"updated": "2026-12-08T05:16:49Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 55
+"count": 56
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 18
+"count": 19
 },
 {
 "name": "Happening Next (concerts)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Happening Next (fitness)",
@@ -310,25 +310,6 @@
 "source": "Bon Temps",
 "hot": true,
 "id": "9e1cf85b1a"
-},
-{
-"title": "2026 State of Homelessness Forum",
-"start": "2026-12-07T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Lafayette Public Library, Main Branch",
-"address": "301 W Congress St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"civic"
-],
-"desc": "What does the latest data tell us about homelessness in Acadiana? What's changing, what's working, and what comes next?\nJoin the Acadiana Regional Coalition on Homelessness & Housing (ARCH) for our fourth annual State of Homelessness Forum on Monday, December 7, at 6 p.m. at the Lafayette Public Library – Main Branch.\nThis year's forum will move beyond the basics to take a closer look at:\n🔢The numbers - Current homelessness data, regional trends, and what they tell us about our community.\n💪The work - New initiatives, housing stabilization efforts, emerging partnerships, and lessons learned from an eventful year.\n🖼️The bigger picture - Housing needs across Acadiana, the changing policy landscape, and opportunities for community involvement.\n⏭️What's next - The challenges, priorities, and decisions that will shape our region's response in 2027.\nWe'll hear from local and statewide partners, share updates on ARCH's work, and make time for questions from the community.\nThis gathering also serves as ARCH's Annual Meeting.\nEvent Details:\nMonday, December 7, 2026 | 6 p.m.\nLafayette Public Library – Main Branch\n2nd Floor Conference Room\n301 W. Congress Street, Lafayette\nFREE and OPEN to the public. Registration encouraged due to limited seating. Walk-ins welcome as space allows.",
-"url": "https://happeningnext.com/event/2026-state-of-homelessness-forum-eid3a0eae2jf6",
-"image": "https://cdn.happeningnext.com/events8/banners/e26bd2ab7663ae337e4388904f0eaaf051763ae6c61f4b7b4d3187101383fe2f-rimg-w1200-h675-dc585868-gmir?v=1794309608",
-"source": "Happening Next (health wellness)",
-"id": "9925a69856"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -1231,6 +1212,7 @@
 "image": "https://cdn.happeningnext.com/events5/banners/44ccd85669bfb4661a099510e073283147e52ef4b5253b50f80745884970bc63-rimg-w1200-h457-dc080808-gmir?v=1796675913",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (dance)",
 "Happening Next (music)"
 ],
 "id": "f391b4a0de"
@@ -1591,7 +1573,10 @@
 "desc": "Local music students take turns performing holiday pieces throughout the evening. It’s casual and festive, and it serves a dual purpose: students gain performance experience while raising money for a great cause.\nThe Holiday Playathon is one of LAMTA’s signature fundraisers. Suggested donations ($10) support LAMTA’s programs and the Louisiana Music Teachers Association’s SOS (Save Our Students) Fund. Originally established as a disaster relief fund following Hurricane Katrina, the SOS Fund now also provides financial assistance to students and teachers facing difficult circumstances so they can continue their musical pursuits. For more info: https://lafayettemta.org/holiday-playathon/",
 "url": "https://happeningnext.com/event/holiday-playathon-eid3a0efadj6v",
 "image": "https://cdn.happeningnext.com/events8/banners/8f5842aa1814038a019780486e7e7f3080accbbe442d96690592e3f828246973-rimg-w517-h656-dcf8e8e8-gmir?v=1796675867",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "d4abbd7bdd"
 },
 {

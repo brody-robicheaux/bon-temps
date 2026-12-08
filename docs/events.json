@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T05:16:49Z",
+"updated": "2026-12-08T07:30:21Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 19
+"count": 21
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -49,7 +49,7 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (dance)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 20
+"count": 21
 },
 {
 "name": "Happening Next (festivals)",
@@ -150,7 +150,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 20
+"count": 21
 },
 {
 "name": "Wonderland Performing Arts",
@@ -160,7 +160,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 17
+"count": 16
 }
 ],
 "events": [
@@ -224,7 +224,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-07T09:00",
+"start": "2026-12-08T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -236,7 +236,7 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-07",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-08",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
@@ -244,72 +244,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-07T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-07",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-07T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-07",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-07T17:30",
-"end": "2026-12-07T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "9e1cf85b1a"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -332,6 +266,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "1d13707606"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-08T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-08",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-08T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-08",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "USA Boxing National Championships",
@@ -370,6 +349,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "892c9b87b9"
 },
 {
@@ -5910,6 +5890,105 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85YTAxZTgwOTJkMTIxODkzZWQ2M2NiMTJmNTBhNjZiMmU4ZmZjYmI4MzI2ODlhZmE1MDZmYWZjNzA4YzdhMzIwLXJpbWctdzEyMDAtaDIxNTAtZGNjOGI4YjgtZ21pci5qcGc_dj0xNzk2MDY3MDc0.avif",
 "source": "Happening Next (exhibitions)",
 "id": "4d93fcd5c7"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-02-05T08:30",
+"end": "2027-02-05T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0fipg",
+"image": "https://cdn.happeningnext.com/events7/banners/6f17bf332bd9dd46f445972c0d33b0db0f8a63875d181c5357461fd864de952e-rimg-w960-h540-dcd8c8b8-gmir?v=1796107546",
+"source": "Happening Next (fitness)",
+"id": "312823ac94"
+},
+{
+"title": "Krewe of Allons \"Kick-Off\" Parade",
+"start": "2027-02-05T18:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Pontiac Point to Cajun Field, Lafayette. 6:30 p.m. GoMardiGras.com.",
+"url": "https://www.lafayettetravel.com/event/krewe-of-allons-kick-off-parade/46606/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-1_4684BC19-90B0-1B57-4D7C659535CB6A5E_4684f4f0-9e26-3f7f-de6afc8c85b3d21b.png",
+"source": "Lafayette Travel",
+"id": "5d1a47661f"
+},
+{
+"title": "The Debtors",
+"start": "2027-02-05T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "The Debtors\n\nHailing from Lafayette, Louisiana, The Debtors are part of Acadiana's vibrant independent music scene, bringing a thoughtful and engaging approach to modern rock. Blending melodic songwriting, laid-back grooves, and a touch of alternative influence, the band creates a sound that is as approachable as it is distinctive.\n\nWith an appreciation for strong melodies, genuine songwriting, and the connection that comes from playing live, The Debtors bring a refreshing presence to the stage. Their music strikes a balance between relaxed musical sensibilities and the energy of a great live band.\n\nRooted in Lafayette and shaped by the creative spirit of South Louisiana, The Debtors are carving out their own place in the local music community, one song and one show at a time.\n\nCome spend an evening with The Debtors and enjoy some good music from one of Acadiana's homegrown bands.",
+"url": "https://events.timely.fun/kw4jncf1/event/78533782/20270205200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/the%20Debtors%20img%201_QRyu.png",
+"source": "Blue Moon Saloon",
+"id": "cbe4bd3548"
+},
+{
+"title": "Stoned vs Drunk vs Sober vs Mardi Gras - SPECIAL EDITION!",
+"start": "2027-02-05T20:30",
+"end": "2027-02-05T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Stoned vs Drunk vs Sober vs Mardi Gras - SPECIAL EDITION!\nFriday February 5th, 2027 - 8:30PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents \"Stoned vs Drunk vs Sober vs MARDI GRAS\" on Friday, Feb. 5th at 8:30 p.m. at Club 337 inside the Doubletree Hotel.\nDoors open at 8:00 p.m.\nAges 18+\nSPECIAL MARDI GRAS EDITION! The 8th annual SvDvSvMG!\nTHE BIGGEST COMEDY SHOW IN LOUISIANA!!!\n\"One of the 9 most unique comedy shows in the nation\" - The Laugh Button\nStoned vs Drunk vs Sober is a stand-up comedy competition featuring three teams of comics that try to answer the question, \"What if comics got stoned, drunk, or sober and then gave it their best as they perform on the edge?*\"\nComedians will perform their stand-up sets and the winning team will be voted on by the audience.\nThis month we have added Team Mardi Gras. This may be any combination of \"states of mind\" and then some!\n*altered states are for the purposes of performance\n1 Stage, 3 4 States of Consciousness - Choose vicely!\n$20 advance (plus service fee: $5.40, tax: $1.80 = $27.20).\nSame price at the door.\nMerchandise available for pre-order and will be given at the door.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nAges 18+\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
+"url": "https://happeningnext.com/event/stoned-vs-drunk-vs-sober-vs-mardi-gras-special-edition-eid3a0eanoccg",
+"image": "https://cdn.happeningnext.com/events3/banners/83cf849b18d0bd257b7b16e7acfca4cf7226650be20ac7e77dc588046b34445f-rimg-w1200-h675-dc080808-gmir?v=1794477096",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (art)",
+"Happening Next (comedy)"
+],
+"id": "4afbe77a5f"
+},
+{
+"title": "Le Festival de Mardi Gras à Lafayette",
+"start": "2027-02-06T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajun Field",
+"address": "2351 W Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Cajun Field, Lafayette. Carnival rides & games, live music, food vendors, and parades roll through the festival grounds. Times vary. GoMardiGras.com. Check Back For 2027 Live Music Schedule",
+"url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
+"source": "Lafayette Travel",
+"id": "0915e8e81e"
 }
 ]
 }

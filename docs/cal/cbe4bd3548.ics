@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cbe4bd3548@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270205T200000
+DTEND;TZID=America/Chicago:20270205T220000
+SUMMARY:The Debtors
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:The Debtors\n\nHailing from Lafayette\, Louisiana\, The Debtors
+  are part of Acadiana's vibrant independent music scene\, bringing a thoug
+ htful and engaging approach to modern rock. Blending melodic songwriting\,
+  laid-back grooves\, and a touch of alternative influence\, the band creat
+ es a sound that is as approachable as it is distinctive.\n\nWith an apprec
+ iation for strong melodies\, genuine songwriting\, and the connection that
+  comes from playing live\, The Debtors bring a refreshing presence to the 
+ stage. Their music strikes a balance between relaxed musical sensibilities
+  and the energy of a great live band.\n\nRooted in Lafayette and shaped by
+  the creative spirit of South Louisiana\, The Debtors are carving out thei
+ r own place in the local music community\, one song and one show at a time
+ .\n\nCome spend an evening with The Debtors and enjoy some good music from
+  one of Acadiana's homegrown bands.\n\nhttps://events.timely.fun/kw4jncf1/
+ event/78533782/20270205200000
+URL:https://events.timely.fun/kw4jncf1/event/78533782/20270205200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Debtors
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

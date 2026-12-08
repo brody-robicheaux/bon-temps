@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4afbe77a5f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270205T203000
+DTEND;TZID=America/Chicago:20270205T220000
+SUMMARY:Stoned vs Drunk vs Sober vs Mardi Gras - SPECIAL EDITION!
+LOCATION:Club 337\, 1521 W Pinhook Rd\, Lafayette
+DESCRIPTION:Stoned vs Drunk vs Sober vs Mardi Gras - SPECIAL EDITION!\nFrid
+ ay February 5th\, 2027 - 8:30PM\nClub 337 1521 W Pinhook Rd\, Lafayette\, 
+ LA\nLafayette Comedy presents "Stoned vs Drunk vs Sober vs MARDI GRAS" on 
+ Friday\, Feb. 5th at 8:30 p.m. at Club 337 inside the Doubletree Hotel.\nD
+ oors open at 8:00 p.m.\nAges 18+\nSPECIAL MARDI GRAS EDITION! The 8th annu
+ al SvDvSvMG!\nTHE BIGGEST COMEDY SHOW IN LOUISIANA!!!\n"One of the 9 most 
+ unique comedy shows in the nation" - The Laugh Button\nStoned vs Drunk vs 
+ Sober is a stand-up comedy competition featuring three teams of comics tha
+ t try to answer the question\, "What if comics got stoned\, drunk\, or sob
+ er and then gave it their best as they perform on the edge?*"\nComedians w
+ ill perform their stand-up sets and the winning team will be voted on by t
+ he audience.\nThis month we have added Team Mardi Gras. This may be any co
+ mbination of "states of mind" and then some!\n*altered states are for the 
+ purposes of performance\n1 Stage\, 3 4 States of Consciousness - Choose vi
+ cely!\n$20 advance (plus service fee: $5.40\, tax: $1.80 = $27.20).\nSame 
+ price at the door.\nMerchandise available for pre-order and will be given 
+ at the door.\nUnless otherwise stated\, please consider all of our shows a
+ s “adult subject matter.”\nNo refunds will be issued unless the show i
+ s canceled or rescheduled.\nAges 18+\nClub 337 is located inside the Doubl
+ etree Hotel located at 1521 W Pinhook Rd\, Lafayette\, LA. (Free Parking)\
+ nClub 337 has theater-style seating as a first-come basis | Drinks can be 
+ purchased at the bar | 2 full bars with a restaurant on site.\n\nhttps://h
+ appeningnext.com/event/stoned-vs-drunk-vs-sober-vs-mardi-gras-special-edit
+ ion-eid3a0eanoccg
+URL:https://happeningnext.com/event/stoned-vs-drunk-vs-sober-vs-mardi-gras-
+ special-edition-eid3a0eanoccg
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stoned vs Drunk vs Sober vs Mardi Gras - SPECIAL EDITION!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

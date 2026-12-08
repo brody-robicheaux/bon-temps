@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T01:25:22Z",
+"updated": "2026-12-08T03:07:28Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 27
+"count": 28
 },
 {
 "name": "Happening Next (music)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Cité des Arts",
@@ -134,9 +134,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 6,
-"note": "RuntimeError: no event links on the events page (48047 bytes) (showing last good results)"
+"ok": true,
+"count": 6
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -370,8 +369,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "925c27b074",
-"alsoOn": []
+"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",
@@ -488,8 +486,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "4f89739324",
-"alsoOn": []
+"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -702,8 +699,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -955,8 +951,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1460,8 +1455,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3199,8 +3193,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4732,7 +4725,10 @@
 "desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
 "url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
 "image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1796633233",
-"source": "Happening Next (music)",
+"source": "Happening Next (concerts)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "6a209abac2"
 },
 {

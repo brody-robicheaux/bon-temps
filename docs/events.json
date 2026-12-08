@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T17:23:02Z",
+"updated": "2026-12-08T19:10:54Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -135,7 +135,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 6
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -308,25 +308,6 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "e607e2d6a3"
-},
-{
-"title": "USA Boxing National Championships",
-"start": "2026-12-08T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "925c27b074"
 },
 {
 "title": "Noël Acadien au Village",

@@ -56,7 +56,7 @@ CATEGORIES = {
     "arts": r"\bart\b|\barts\b|museum|gallery|exhibit|\bfilm|movie|poetry|\bbook|author|artwalk|art walk|\bcraft|painting|\bscreen(?:ing)?s?\b|film festival|selection of works|artist talk",
     "theater": r"theat(?:er|re)|musical|broadway|\ba play\b|stage play|new play|\bplays\b|shakespeare|playwright|ballet|nutcracker|opera\b|\bimprov\b|comedy|comedian|stand-up|drag show|cabaret|readers.? theat|on stage|\bthe wiz\b|saturday night live|\bsnl\b|late night with|netflix special|comedy central",
     "wellness": r"yoga|\brun\b|\b5k\b|\b10k\b|marathon|half marathon|\bwalk\b|fitness|workout|meditation|sound bath|wellness|\bhealth|pilates|\bbike|cycling|\bhike|tai chi|blood drive|zumba|mental health|run club",
-    "family": r"\bkids?\b|children|family|storytime|story time|toddler|\bteens?\b|sensory|playtime|\bcamp\b|santa|easter egg|trick or treat|\bbaby|preschool",
+    "family": r"\bkids?\b|children|family|storytime|story time|toddler|\bteens?\b|sensory|playtime|\bcamp\b|santa|easter egg|trick or treat|\bbab(?:y|ies) (?:time|& |and |me\b)|\bbabies\b|preschool",  # not band names like "Silver Cap Baby"
     "civic": r"town ?hall|public (?:forum|meeting|hearing|comment|input)|community (?:meeting|forum|conversation|input)|listening session|speak ?out|\brally\b|protest|\bmarch (?:for|against|on)\b|\bcandidates?\b|\bdebate|\belections?\b|\bvoters?\b|\bvoting\b|\bcity council|parish council|school board|legislat|lawmakers?|elected officials?|advocacy|\bforum\b|state of (?:the|homelessness)|\bcivic|ballot|petition|\bvigil\b|know your rights",
     "sports": r"basketball|football|baseball|softball|volleyball|soccer|ragin.? cajuns|\btennis\b|track (?:and|&) field|\bgolf (?:tournament|classic)|\brodeo\b|\bboxing\b|wrestling|tailgat|\bgame day\b|championships?\b",
     "community": r"volunteer|clean ?up|fundraiser|benefit|charity|workshop|lecture|\btalk\b|seminar|networking|parade|\bfair\b|market|festival|\bclass\b",
@@ -231,7 +231,9 @@ def make_event(src: dict, *, title, start, end=None, all_day=False, venue="", ad
     if not title or not s:
         return None
     e, _ = parse_when(end)
-    if e and e <= s:
+    if e and e <= s and e + timedelta(days=1) - s <= timedelta(hours=12):
+        e += timedelta(days=1)  # "7 PM to 12 AM" or "9 PM to 2 AM" ends after midnight
+    elif e and e <= s:
         e = None
     all_day = bool(all_day) or date_only
     price_text, free = price_info(price)
@@ -258,7 +260,7 @@ def make_event(src: dict, *, title, start, end=None, all_day=False, venue="", ad
         "_guess": guessed,
         "desc": desc,
         "url": url or src.get("url", ""),
-        "image": image if isinstance(image, str) and image.startswith("http") else "",
+        "image": image if isinstance(image, str) and image.startswith(("http", "img/")) else "",  # img/: saved on the site
         "source": src["name"],
     }
 
@@ -1194,13 +1196,41 @@ def apply_photos(events: list[dict], config: dict) -> None:
 _PHOTOS: dict[str, str] = {}
 
 
+SUBMITTED_IMG = ROOT / "docs" / "img" / "submitted"
+_IMG_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif"}
+
+
 def _photo_url(link: str) -> str:
-    """A submitted "Photo or flyer" link -> an image address. A direct image link is used as is;
-    for a page (a venue's website, an Eventbrite or Facebook event), its preview picture
-    (og:image) is used when the page shares one. Instagram hides it, so those come back empty."""
+    """A submitted "Photo or flyer" link -> a picture saved on the site (docs/img/submitted/).
+    The link can be the image itself or a page that shows it (an Instagram post, a venue's page,
+    an Eventbrite event: its preview picture is used). Saving a copy matters because sites like
+    Instagram hand out picture addresses that expire after a few days, and a new one each time."""
     link = (link or "").strip()
     if not link.startswith(("http://", "https://")):
         return ""
+    name = hashlib.sha1(link.encode()).hexdigest()[:12]
+    have = next(iter(SUBMITTED_IMG.glob(name + ".*")), None) if SUBMITTED_IMG.exists() else None
+    if have:  # already saved: no need to look it up again
+        return f"img/submitted/{have.name}"
+    image = _find_picture(link)
+    if not image:
+        return ""
+    try:
+        req = urllib.request.Request(image, headers={"User-Agent": USER_AGENT, "Accept": "image/*"})
+        with urllib.request.urlopen(req, timeout=30, context=_SSL) as r:
+            kind = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            data = r.read(8_000_001)
+        if kind not in _IMG_TYPES or len(data) > 8_000_000:
+            return image  # not a normal picture, or huge: link to it instead of saving a copy
+        SUBMITTED_IMG.mkdir(parents=True, exist_ok=True)
+        (SUBMITTED_IMG / f"{name}.{_IMG_TYPES[kind]}").write_bytes(data)
+        return f"img/submitted/{name}.{_IMG_TYPES[kind]}"
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return image
+
+
+def _find_picture(link: str) -> str:
+    """The image a link points to: the link itself, or the page's preview picture (og:image)."""
     if re.search(r"\.(?:jpe?g|png|webp|gif|avif)(?:\?|$)", link, re.I) or "googleusercontent.com" in link:
         return link
     if link not in _PHOTOS:

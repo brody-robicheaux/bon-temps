@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:213b36c084@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20261213T190000
-DTEND;TZID=America/Chicago:20261213T210000
+DTEND;TZID=America/Chicago:20261214T000000
 SUMMARY:Mayrunner | Silver Cap Baby | Elle H
 LOCATION:The Loose Caboose\, 201 McKinley St\, Lafayette
 DESCRIPTION:Mayrunner\, Silver Cap Baby\, and Elle H live at the Loose Cabo

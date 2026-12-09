@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca3ccf52c5@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261215T180000
+DTEND;TZID=America/Chicago:20261215T200000
+SUMMARY:Lafayette High School Choir Holiday Concert
+LOCATION:Lafayette High School\, 3000 W Congress St\, Lafayette
+DESCRIPTION:Join the Lafayette high school choir for an evening of traditio
+ nal holiday music!\n\nhttps://happeningnext.com/event/lafayette-high-schoo
+ l-choir-holiday-concert-eid3a0eff7jvs
+URL:https://happeningnext.com/event/lafayette-high-school-choir-holiday-con
+ cert-eid3a0eff7jvs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lafayette High School Choir Holiday Concert
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

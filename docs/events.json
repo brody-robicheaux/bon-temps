@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T00:24:13Z",
+"updated": "2026-12-09T00:46:42Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 85
+"count": 87
 },
 {
 "name": "Happening Next (art)",
@@ -1113,16 +1113,12 @@
 "price": "",
 "free": false,
 "cats": [
-"music",
-"community"
+"music"
 ],
-"desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
-"url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
-"image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Hideaway on Lee"
-],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/julian-primeaux-3-w92yy-g9tnb-jtzps-aklzs-45ldw-apmcp-4w9tt-aebt8",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1753064011097-M91GXXEMY7QU6JSXHHGY/518337892_1310893694369173_3083855644395358307_n.jpg",
+"source": "Hideaway on Lee",
 "id": "14f2e62a25"
 },
 {
@@ -2066,7 +2062,7 @@
 {
 "title": "Mayrunner | Silver Cap Baby | Elle H",
 "start": "2026-12-13T19:00",
-"end": null,
+"end": "2026-12-14T00:00",
 "allDay": false,
 "ongoing": false,
 "venue": "The Loose Caboose",
@@ -2074,12 +2070,11 @@
 "price": "$10",
 "free": false,
 "cats": [
-"music",
-"family"
+"music"
 ],
 "desc": "Mayrunner, Silver Cap Baby, and Elle H live at the Loose Caboose for Mayrunner’s curtain call!",
 "url": "https://www.instagram.com/p/DgLi_QRR6Dd/?gwpx=MXZveW9laThreHN1dw==",
-"image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/927999043_1885810523552444_1757710809479156408_n.jpg?stp=c309.0.927.927a_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IjXBbPOlEoYQ7kNvwEel34J&_nc_oc=AdpAcSSazjaWKyaqNaa2UvVyC85ZzdWZsafgtqeZQMUfNS9fd7Nb_1NrdJ-vGFAy-2c&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=D9Y9nVjYw1wL4KIestWCCQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXA6KwVHfF7UPP91JJFPlGo-gBiLsczlPcpy9Kxxk_BIg&oe=6B1E69CC",
+"image": "img/submitted/006b4ad0a1aa.jpg",
 "source": "Submitted",
 "id": "213b36c084"
 },
@@ -2200,6 +2195,25 @@
 "id": "747705d75b"
 },
 {
+"title": "Christmas Jazz Crawl",
+"start": "2026-12-15T17:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rêve Coffee Lab - River Ranch",
+"address": "1042 Camellia Blvd No. 6, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us at Rêve Coffee Lab- River Ranch on Tuesday, December 15th as Standing Wave fills the room with smooth, soulful renditions of your favorite swing tune, holiday classics and winter standards. Whether you're looking for a festive date night, a relaxing evening with friends, or a quiet spot to unwind from the holiday rush, grab a seat and soak in the sounds of the season.",
+"url": "https://happeningnext.com/event/christmas-jazz-crawl-eid3a0eff7j85",
+"image": "https://cdn.happeningnext.com/events10/banners/9bb209d1ea4c60d4a1e7a1424e5360ddf0184c8ca9445e17443243e004888840-rimg-w1200-h675-dcf8f8f8-gmir?v=1796751765",
+"source": "Happening Next (music)",
+"id": "48f970b008"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-15T17:30",
 "end": "2026-12-15T21:00",
@@ -2239,6 +2253,25 @@
 "id": "6309d38c40"
 },
 {
+"title": "Lafayette High School Choir Holiday Concert",
+"start": "2026-12-15T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Lafayette High School",
+"address": "3000 W Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join the Lafayette high school choir for an evening of traditional holiday music!",
+"url": "https://happeningnext.com/event/lafayette-high-school-choir-holiday-concert-eid3a0eff7jvs",
+"image": "https://cdn.happeningnext.com/events1/banners/0f1617234be9c077c309ecae4af1dbf5f95683611b8d1cf856af07be21d515d6-rimg-w1200-h1552-dc184818-gmir?v=1796751770",
+"source": "Happening Next (music)",
+"id": "ca3ccf52c5"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2026-12-15T18:00",
 "end": "2026-12-15T19:00",
@@ -2276,8 +2309,7 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (food & drinks)",
-"Happening Next (music)"
+"Happening Next (food & drinks)"
 ],
 "id": "4302497616"
 },
@@ -3321,7 +3353,7 @@
 {
 "title": "Geno Delafose & French Rockin' Boogie | Rock'n'Bowl® de Lafayette",
 "start": "2026-12-20T17:00",
-"end": null,
+"end": "2026-12-21T00:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Rock'n'Bowl de Lafayette",
@@ -5832,6 +5864,27 @@
 "Happening Next (music)"
 ],
 "id": "f4aa8ef988"
+},
+{
+"title": "TobyMac Lafayette",
+"start": "2027-01-31T17:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome, Lafayette, LA",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"theater",
+"family"
+],
+"desc": "TobyMac Lafayette\nLafayette closes out January with a celebration of Christian music on January 31 as TobyMac performs alongside Jeremy Camp, Seph Schlueter, and Katy Nichole. From uplifting rhythms to intimate moments of worship, the lineup embraces different ways of expressing faith through song.\nTobyMac's 'Faithfully,' 'Promised Land,' 'Scars,' 'Everything,' and 'Speak Life' explore perseverance, gratitude, and finding hope through difficult seasons. With Jeremy Camp and the younger voices of Seph Schlueter and Katy Nichole adding their own musical perspectives, Sunday is a wonderful opportunity to reconnect with family, friends, and your wider community.\n#LafayetteLA #TobyMac #JeremyCamp #SephSchlueter #KatyNichole #SundayMusic #FaithAndHope #Louisiana",
+"url": "https://happeningnext.com/event/tobymac-lafayette-eid3a0eff10ur",
+"image": "https://cdn.happeningnext.com/events4/banners/fb67ce90b960951bcd7523e07c2eddc823fbfb2b25ea7875c713f8efc4c31aa6-rimg-w960-h540-dc08a8e8-gmir?v=1796750367",
+"source": "Happening Next (music)",
+"id": "c54fd267e9"
 },
 {
 "title": "TobyMac Tickets",

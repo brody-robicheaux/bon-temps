@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:48f970b008@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261215T170000
+DTEND;TZID=America/Chicago:20261215T190000
+SUMMARY:Christmas Jazz Crawl
+LOCATION:Rêve Coffee Lab - River Ranch\, 1042 Camellia Blvd No. 6\, Lafaye
+ tte
+DESCRIPTION:Join us at Rêve Coffee Lab- River Ranch on Tuesday\, December 
+ 15th as Standing Wave fills the room with smooth\, soulful renditions of y
+ our favorite swing tune\, holiday classics and winter standards. Whether y
+ ou're looking for a festive date night\, a relaxing evening with friends\,
+  or a quiet spot to unwind from the holiday rush\, grab a seat and soak in
+  the sounds of the season.\n\nhttps://happeningnext.com/event/christmas-ja
+ zz-crawl-eid3a0eff7j85
+URL:https://happeningnext.com/event/christmas-jazz-crawl-eid3a0eff7j85
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas Jazz Crawl
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

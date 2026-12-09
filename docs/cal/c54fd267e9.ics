@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c54fd267e9@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270131T173000
+DTEND;TZID=America/Chicago:20270131T193000
+SUMMARY:TobyMac Lafayette
+LOCATION:Cajundome\, Lafayette\, LA\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:TobyMac Lafayette\nLafayette closes out January with a celebrat
+ ion of Christian music on January 31 as TobyMac performs alongside Jeremy 
+ Camp\, Seph Schlueter\, and Katy Nichole. From uplifting rhythms to intima
+ te moments of worship\, the lineup embraces different ways of expressing f
+ aith through song.\nTobyMac's 'Faithfully\,' 'Promised Land\,' 'Scars\,' '
+ Everything\,' and 'Speak Life' explore perseverance\, gratitude\, and find
+ ing hope through difficult seasons. With Jeremy Camp and the younger voice
+ s of Seph Schlueter and Katy Nichole adding their own musical perspectives
+ \, Sunday is a wonderful opportunity to reconnect with family\, friends\, 
+ and your wider community.\n#LafayetteLA #TobyMac #JeremyCamp #SephSchluete
+ r #KatyNichole #SundayMusic #FaithAndHope #Louisiana\n\nhttps://happeningn
+ ext.com/event/tobymac-lafayette-eid3a0eff10ur
+URL:https://happeningnext.com/event/tobymac-lafayette-eid3a0eff10ur
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TobyMac Lafayette
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

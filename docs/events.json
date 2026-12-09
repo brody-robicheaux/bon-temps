@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T21:18:24Z",
+"updated": "2026-12-09T23:18:52Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 4
+"ok": false,
+"count": 4,
+"note": "RuntimeError: no event links on the events page (48090 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -564,7 +565,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -817,7 +819,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1381,7 +1384,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3211,7 +3215,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",

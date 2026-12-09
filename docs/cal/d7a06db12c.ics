@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d7a06db12c@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261211T200000
+DTEND;TZID=America/Chicago:20261212T000000
+SUMMARY:Live at Sala: beatlesgirl909 + current husband
+LOCATION:Sala\, 425 Jefferson St\, Lafayette
+DESCRIPTION:TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online 
+ (taxes and fees added at checkout)\, $20 at the door (card only). Sala hol
+ ds about 50 guests\, so get yours early.\nLIVE AT SALA · Ticketed show\nA
+  night of Fab Four love: beatlesgirl909's Beatles tribute singalong\, plus
+  current husband's mods-and-mop-tops rock and roll.\nEvent details\n• Wh
+ en: Friday\, December 11\, 2026 · 8 PM\n• Where: Sala Good Vibes\, 425 
+ Jefferson St\, Lafayette\, LA\n• Tickets: $15 online (taxes and fees add
+ ed at checkout) · $20 at the door (card only)\n• Capacity: Sala holds a
+ bout 50 guests\, so advance tickets are the safest bet\nWhat to expect\nFr
+ iday Night Live\, British Invasion style. current husband brings sharp\, '
+ 60s-flavored rock and roll\, and beatlesgirl909 turns the living room into
+  one big singalong of Beatles classics and deep cuts. Come ready to sing e
+ very word.\nAbout the artists\nbeatlesgirl909\nbeatlesgirl909 is a Beatles
+  tribute project featuring a group of friends and musicians with a shared 
+ love of the Fab Four. Come together for an evening of classic songs\, deep
+  cuts\, and singalongs. Featuring Renée Reed\, Amanda Sphar\, Chad Viator
+ \, Dylan Babineaux\, and Ethan Brasseaux.\ncurrent husband\ncurrent husban
+ d is a rock and roll quartet in the tradition of mods and mop tops. Featur
+ ing Brett Hebert\, Christiaan Mader\, Frank Novak and Peter DeHart.\nBora 
+ pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events\n\nh
+ ttps://happeningnext.com/event/live-at-sala-beatlesgirl909-current-husband
+ -eid3a0efhdtbq
+URL:https://happeningnext.com/event/live-at-sala-beatlesgirl909-current-hus
+ band-eid3a0efhdtbq
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Live at Sala: beatlesgirl909 + current husband
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

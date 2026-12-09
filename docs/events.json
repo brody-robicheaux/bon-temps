@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:49:38Z",
+"updated": "2026-12-09T13:47:40Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 87
+"count": 88
 },
 {
 "name": "Happening Next (art)",
@@ -1055,13 +1055,36 @@
 "price": "",
 "free": false,
 "cats": [
+"music",
+"community"
+],
+"desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
+"url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
+"image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Hideaway on Lee"
+],
+"id": "14f2e62a25"
+},
+{
+"title": "Live at Sala: beatlesgirl909 + current husband",
+"start": "2026-12-11T20:00",
+"end": "2026-12-12T00:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
 "music"
 ],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/julian-primeaux-3-w92yy-g9tnb-jtzps-aklzs-45ldw-apmcp-4w9tt-aebt8",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1753064011097-M91GXXEMY7QU6JSXHHGY/518337892_1310893694369173_3083855644395358307_n.jpg",
-"source": "Hideaway on Lee",
-"id": "14f2e62a25"
+"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nA night of Fab Four love: beatlesgirl909's Beatles tribute singalong, plus current husband's mods-and-mop-tops rock and roll.\nEvent details\n• When: Friday, December 11, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nFriday Night Live, British Invasion style. current husband brings sharp, '60s-flavored rock and roll, and beatlesgirl909 turns the living room into one big singalong of Beatles classics and deep cuts. Come ready to sing every word.\nAbout the artists\nbeatlesgirl909\nbeatlesgirl909 is a Beatles tribute project featuring a group of friends and musicians with a shared love of the Fab Four. Come together for an evening of classic songs, deep cuts, and singalongs. Featuring Renée Reed, Amanda Sphar, Chad Viator, Dylan Babineaux, and Ethan Brasseaux.\ncurrent husband\ncurrent husband is a rock and roll quartet in the tradition of mods and mop tops. Featuring Brett Hebert, Christiaan Mader, Frank Novak and Peter DeHart.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
+"url": "https://happeningnext.com/event/live-at-sala-beatlesgirl909-current-husband-eid3a0efhdtbq",
+"image": "https://cdn.happeningnext.com/events2/banners/038cff6521063248816a6ac9e5fba460e59a0ff817b719c8b9a4a7424f6ac7cd-rimg-w1200-h675-dc382828-gmir?v=1796782644",
+"source": "Happening Next (music)",
+"id": "d7a06db12c"
 },
 {
 "title": "Louisiana Surf Department",
@@ -4385,6 +4408,25 @@
 "id": "a713981777"
 },
 {
+"title": "Big Sunday French Dance!",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "422 Refinery St, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Come shake off the holidays at The Sidecar! Le Bal de Lafayette Playboys will play the old hits of Aldus Roger, the King of the French Accordion. Roddie Romero on accordion, Luke Huval and Blake Miller on fiddles, Drew Simon on drums, Lyle Begnaud on steel guitar, and Joe Vidrine on bass. Everybody welcome. Allons danser!",
+"url": "https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr",
+"image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h628-dcf8f8e8-gmir?v=1796766525",
+"source": "Happening Next (music)",
+"id": "067d862b8c"
+},
+{
 "title": "Acadian Special",
 "start": "2027-01-03T19:00",
 "end": "2027-01-03T21:00",
@@ -4927,7 +4969,6 @@
 "image": "https://cdn.happeningnext.com/events2/banners/5738f47592ed07b321290ce2ebb65951a37ada4ad6199e0f464f310d48c0a0aa-rimg-w820-h360-dc080808-gmir?v=1791353580",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"
@@ -5860,27 +5901,6 @@
 "Happening Next (music)"
 ],
 "id": "f4aa8ef988"
-},
-{
-"title": "TobyMac Lafayette",
-"start": "2027-01-31T17:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome, Lafayette, LA",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater",
-"family"
-],
-"desc": "TobyMac Lafayette\nLafayette closes out January with a celebration of Christian music on January 31 as TobyMac performs alongside Jeremy Camp, Seph Schlueter, and Katy Nichole. From uplifting rhythms to intimate moments of worship, the lineup embraces different ways of expressing faith through song.\nTobyMac's 'Faithfully,' 'Promised Land,' 'Scars,' 'Everything,' and 'Speak Life' explore perseverance, gratitude, and finding hope through difficult seasons. With Jeremy Camp and the younger voices of Seph Schlueter and Katy Nichole adding their own musical perspectives, Sunday is a wonderful opportunity to reconnect with family, friends, and your wider community.\n#LafayetteLA #TobyMac #JeremyCamp #SephSchlueter #KatyNichole #SundayMusic #FaithAndHope #Louisiana",
-"url": "https://happeningnext.com/event/tobymac-lafayette-eid3a0eff10ur",
-"image": "https://cdn.happeningnext.com/events4/banners/fb67ce90b960951bcd7523e07c2eddc823fbfb2b25ea7875c713f8efc4c31aa6-rimg-w960-h540-dc08a8e8-gmir?v=1796750367",
-"source": "Happening Next (music)",
-"id": "c54fd267e9"
 },
 {
 "title": "TobyMac Tickets",

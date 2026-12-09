@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:067d862b8c@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270103T170000
+DTEND;TZID=America/Chicago:20270103T190000
+SUMMARY:Big Sunday French Dance!
+LOCATION:422 Refinery St\, Lafayette
+DESCRIPTION:Come shake off the holidays at The Sidecar! Le Bal de Lafayette
+  Playboys will play the old hits of Aldus Roger\, the King of the French A
+ ccordion. Roddie Romero on accordion\, Luke Huval and Blake Miller on fidd
+ les\, Drew Simon on drums\, Lyle Begnaud on steel guitar\, and Joe Vidrine
+  on bass. Everybody welcome. Allons danser!\n\nhttps://happeningnext.com/e
+ vent/big-sunday-french-dance-eid3a0efgaxrr
+URL:https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Big Sunday French Dance!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

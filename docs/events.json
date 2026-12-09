@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:47:40Z",
+"updated": "2026-12-09T15:50:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 15
+"count": 16
 },
 {
 "name": "Cité des Arts",
@@ -1063,6 +1063,7 @@
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
 "source": "Happening Next (music)",
 "alsoOn": [
+"Happening Next (festivals)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"

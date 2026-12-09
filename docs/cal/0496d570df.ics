@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0496d570df@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T170000
+DTEND;TZID=America/Chicago:20261212T200000
+SUMMARY:December ArtWalk at Basin Arts
+LOCATION:Basin Arts\, 126 S Buchanan St\, Lafayette
+DESCRIPTION:Join us at Basin Arts for our final ArtWalk of 2026! Enjoy an e
+ vening of local artwork\, live performance\, and creativity in Downtown La
+ fayette.\n🎨 BARE Walls 2026 Annual Group Exhibition | 5–8 PM\nIt's th
+ e final weekend to experience our BARE Walls Annual Group Exhibition\, fea
+ turing original artwork by 68 artists participating in our BARE Walls prog
+ ram. Explore a diverse collection of works across a variety of styles\, si
+ zes\, and mediums\, and find a one-of-a-kind piece to take home this holid
+ ay season.\nThe exhibition remains on view through December 14.\n♻️ Pa
+ rish Proud's Trashion Show Workshop | 5–7 PM\nParish Proud will host the
+  first of three design workshops for high school students participating in
+  its inaugural Trashion Show Contest. Students will work alongside creativ
+ e experts to explore sustainability\, creativity\, and design through the 
+ use of trash and upcycled materials in wearable art.\nThe workshop is supp
+ orted through a Keep Louisiana Beautiful grant\, with special thanks to De
+ signing Women of Acadiana\, JSQ Creative Agency\, and Krewe de CANAILLES.\
+ n🎄 Mama Jingle’s Campy Christmas | 6:30–7 PM\nEnjoy an all-ages sne
+ ak peek of Mama Jingle’s Campy Christmas\, a new original show at Cité 
+ des Arts. Get a taste of this magical performance about love\, Christmas\,
+  and chosen family ahead of its full production later this December.\n🗓
+ ️ Saturday\, December 12 | 5–8 PM\n📍 Basin Arts | 126 S. Buchanan S
+ t.\, Lafayette\n🎟️ FREE ADMISSION\n\nhttps://happeningnext.com/event/
+ december-artwalk-at-basin-arts-eid3a0eff7q4c
+URL:https://happeningnext.com/event/december-artwalk-at-basin-arts-eid3a0ef
+ f7q4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:December ArtWalk at Basin Arts
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

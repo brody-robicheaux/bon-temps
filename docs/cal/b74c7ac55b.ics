@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b74c7ac55b@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T100000
+DTEND;TZID=America/Chicago:20270109T113000
+SUMMARY:The Acadiana Regional: ESU National Shakespeare Competition
+LOCATION:Acadiana Center for the Arts\, 101 W. Vermilion St\, Lafayette
+DESCRIPTION:Come watch Acadiana's high school champions perform Shakespeare
+ !\nOn Saturday\, January 9\, the winners of this year's school rounds take
+  the stage at the Acadiana Center for the Arts for Acadiana's first region
+ al of the English-Speaking Union's National Shakespeare Competition. Each 
+ student performs a monologue and a sonnet\, from memory\, for a panel of w
+ orking artists and scholars.\nOne of them will be named Acadiana's champio
+ n and go on to the national finals in New York!\nThe first student perform
+ s at 10:00 AM sharp in the Moncus Theater. Admission is free\, and everyon
+ e is welcome.\nCompeting so far: Lafayette High\, Southside High and Catho
+ lic High of New Iberia. Teachers\, it's not too late for your school to si
+ gn up! Send us a message and we'll get you started.\nacadianashakespearefe
+ stival.org\n\nhttps://happeningnext.com/event/the-acadiana-regional-esu-na
+ tional-shakespeare-competition-eid3a0eff7iff
+URL:https://happeningnext.com/event/the-acadiana-regional-esu-national-shak
+ espeare-competition-eid3a0eff7iff
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Acadiana Regional: ESU National Shakespeare Competition
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

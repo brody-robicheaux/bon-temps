@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T03:24:52Z",
+"updated": "2026-12-09T05:44:46Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 55
+"count": 58
 },
 {
 "name": "Happening Next (comedy)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 21
+"count": 20
 },
 {
 "name": "Happening Next (festivals)",
@@ -335,25 +335,6 @@
 "image": "https://cdn.happeningnext.com/events5/banners/6a9ca7005f4c2f1c1441a6a500a91a47f3462623cd8872a904582c7a8231094b-rimg-w960-h398-dce8e8e8-gmir?v=1796397139",
 "source": "Happening Next (food & drinks)",
 "id": "ba2f7b0aec"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-08T18:00",
-"end": "2026-12-08T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Tuesday from 6:00–7:00 PM for Cardio Tennis, a complimentary group tennis clinic designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to spend your Tuesday evening.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club at River Ranch tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ecta48b",
-"image": "https://cdn.happeningnext.com/events7/banners/ac97165479fe6d1227896627230fe586b9512828b76d9fd80b576dfa7fceca4e-rimg-w960-h540-dcd8c8b8-gmir?v=1795601995",
-"source": "Happening Next (fitness)",
-"id": "d7556321fa"
 },
 {
 "title": "USATF National Jr. XC Championship!",
@@ -898,6 +879,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
+"hot": true,
 "id": "5876381c12"
 },
 {
@@ -1435,6 +1417,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
+"hot": true,
 "id": "c0d1dca356"
 },
 {
@@ -1535,23 +1518,28 @@
 "id": "0b3ce48c26"
 },
 {
-"title": "December ArtWalk",
+"title": "December ArtWalk at Basin Arts",
 "start": "2026-12-12T17:00",
-"end": "2026-12-12T21:00",
+"end": "2026-12-12T20:00",
 "allDay": false,
 "ongoing": false,
-"venue": "Downtown Lafayette",
-"address": "",
+"venue": "Basin Arts",
+"address": "126 S Buchanan St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "arts"
 ],
-"desc": "ArtWalk showcases the creative side of Downtown Lafayette’s cultural district. Museums, independent galleries, studios, craft stores and art houses of Downtown all participate in the monthly showcase of Acadiana’s artistic talent. Those who come will leave inspired as they explore the Downtown cultural district.\n​\nArtWalk takes place every second Saturday of the month—rain or shine. There is no one organization responsible for planning the activities. Instead, each museum, gallery, or studio hosts their own unique event, featuring local artists and performers. Follow the official ArtWalk Lafayette Facebook Page to stay informed on monthly events.\nBecome a Vendor\nWe are excited to be partnering with Lafayette Arts & Fleas for our events to highlight local talent! Additionally, we are always looking to bring new artisans and vendors to Downtown for ArtWalk or other various events and activities hosted by Downtown Lafayette.\nEmail lafartsfleas@gmail.com to become a vendor for future ArtWalks.",
-"url": "https://www.downtownlafayette.org/event/artwalk-76663",
-"image": "",
-"source": "Downtown Lafayette",
-"id": "e9e5d17fb7"
+"desc": "Join us at Basin Arts for our final ArtWalk of 2026! Enjoy an evening of local artwork, live performance, and creativity in Downtown Lafayette.\n🎨 BARE Walls 2026 Annual Group Exhibition | 5–8 PM\nIt's the final weekend to experience our BARE Walls Annual Group Exhibition, featuring original artwork by 68 artists participating in our BARE Walls program. Explore a diverse collection of works across a variety of styles, sizes, and mediums, and find a one-of-a-kind piece to take home this holiday season.\nThe exhibition remains on view through December 14.\n♻️ Parish Proud's Trashion Show Workshop | 5–7 PM\nParish Proud will host the first of three design workshops for high school students participating in its inaugural Trashion Show Contest. Students will work alongside creative experts to explore sustainability, creativity, and design through the use of trash and upcycled materials in wearable art.\nThe workshop is supported through a Keep Louisiana Beautiful grant, with special thanks to Designing Women of Acadiana, JSQ Creative Agency, and Krewe de CANAILLES.\n🎄 Mama Jingle’s Campy Christmas | 6:30–7 PM\nEnjoy an all-ages sneak peek of Mama Jingle’s Campy Christmas, a new original show at Cité des Arts. Get a taste of this magical performance about love, Christmas, and chosen family ahead of its full production later this December.\n🗓️ Saturday, December 12 | 5–8 PM\n📍 Basin Arts | 126 S. Buchanan St., Lafayette\n🎟️ FREE ADMISSION",
+"url": "https://happeningnext.com/event/december-artwalk-at-basin-arts-eid3a0eff7q4c",
+"image": "https://cdn.happeningnext.com/events9/banners/0838be1347b27037f2bd1c06793e471063e08cbdef0065e668a1b059b9cabaea-rimg-w960-h540-dc683838-gmir?v=1796751788",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Downtown Lafayette",
+"Happening Next (art)",
+"Happening Next (exhibitions)"
+],
+"id": "0496d570df"
 },
 {
 "title": "December's Crafty Cavaliers!",
@@ -2268,8 +2256,9 @@
 "desc": "Join the Lafayette high school choir for an evening of traditional holiday music!",
 "url": "https://happeningnext.com/event/lafayette-high-school-choir-holiday-concert-eid3a0eff7jvs",
 "image": "https://cdn.happeningnext.com/events1/banners/0f1617234be9c077c309ecae4af1dbf5f95683611b8d1cf856af07be21d515d6-rimg-w1200-h1552-dc184818-gmir?v=1796751770",
-"source": "Happening Next (concerts)",
+"source": "Happening Next (performances)",
 "alsoOn": [
+"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "ca3ccf52c5"
@@ -4713,6 +4702,29 @@
 "image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/HilliardMuseum_SpringFete_April2026_298-e1786995625565.webp",
 "source": "Hilliard Art Museum",
 "id": "589bfe0dce"
+},
+{
+"title": "The Acadiana Regional: ESU National Shakespeare Competition",
+"start": "2027-01-09T10:00",
+"end": "2027-01-09T11:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W. Vermilion St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater",
+"civic"
+],
+"desc": "Come watch Acadiana's high school champions perform Shakespeare!\nOn Saturday, January 9, the winners of this year's school rounds take the stage at the Acadiana Center for the Arts for Acadiana's first regional of the English-Speaking Union's National Shakespeare Competition. Each student performs a monologue and a sonnet, from memory, for a panel of working artists and scholars.\nOne of them will be named Acadiana's champion and go on to the national finals in New York!\nThe first student performs at 10:00 AM sharp in the Moncus Theater. Admission is free, and everyone is welcome.\nCompeting so far: Lafayette High, Southside High and Catholic High of New Iberia. Teachers, it's not too late for your school to sign up! Send us a message and we'll get you started.\nacadianashakespearefestival.org",
+"url": "https://happeningnext.com/event/the-acadiana-regional-esu-national-shakespeare-competition-eid3a0eff7iff",
+"image": "https://cdn.happeningnext.com/events7/banners/222cf78ea10384a981dc1b44e12d4c840816f7faf6c4c3088ed2aa78b7eeb511-rimg-w1200-h628-dc282858-gmir?v=1796751757",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (performances)"
+],
+"id": "b74c7ac55b"
 },
 {
 "title": "Ragin' Cajuns Men's Basketball vs James Madison - Kid's Day",

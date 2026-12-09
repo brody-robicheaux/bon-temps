@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T00:16:08Z",
+"updated": "2026-12-09T00:24:13Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 1
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -417,6 +417,25 @@
 "id": "e9da0bf7aa"
 },
 {
+"title": "USA Boxing National Championships",
+"start": "2026-12-09T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"id": "4f89739324"
+},
+{
 "title": "Line Dance Class & Holiday Social",
 "start": "2026-12-09T17:30",
 "end": "2026-12-09T18:30",
@@ -609,6 +628,25 @@
 "Happening Next (health wellness)"
 ],
 "id": "aeb50c4902"
+},
+{
+"title": "USA Boxing National Championships",
+"start": "2026-12-10T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -842,6 +880,25 @@
 "image": "https://cdn.happeningnext.com/events3/banners/959a8248978d8d15e68cb0b40d49dd74f6e394da44edc09022a378b074c8aea6-rimg-w960-h540-dcd8c8b8-gmir?v=1796107432",
 "source": "Happening Next (fitness)",
 "id": "1a077b4b77"
+},
+{
+"title": "USA Boxing National Championships",
+"start": "2026-12-11T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1364,6 +1421,25 @@
 "image": "https://cdn.happeningnext.com/events10/banners/2f5537d9feed6f2d70f5fb3e53834440ae00f6f35a65c976464034aaa28dadae-rimg-w1200-h1552-dce8f8f8-gmir?v=1791176738",
 "source": "Happening Next (food & drinks)",
 "id": "e158a4b8ee"
+},
+{
+"title": "USA Boxing National Championships",
+"start": "2026-12-12T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T15:50:24Z",
+"updated": "2026-12-09T17:45:53Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 58
+"count": 59
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 19
+"count": 20
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 41
+"count": 43
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 5
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -306,9 +306,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-09",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "e9da0bf7aa"
 },
 {
@@ -355,25 +352,6 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "e607e2d6a3"
-},
-{
-"title": "USA Boxing National Championships",
-"start": "2026-12-09T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "4f89739324"
 },
 {
 "title": "Line Dance Class & Holiday Social",
@@ -546,6 +524,25 @@
 "image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/Hilliard_MemberHolidayParty_December2025_089-e1786999973206.webp",
 "source": "Hilliard Art Museum",
 "id": "5793a9b13e"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-10T09:00",
+"end": "2026-12-10T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-10",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "bf48de4996"
 },
 {
 "title": "Creative Fitness For Seniors",
@@ -1061,9 +1058,11 @@
 "desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
 "url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (festivals)",
+"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
@@ -1693,7 +1692,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "620ef67a0a"
 },
 {
@@ -4342,6 +4340,25 @@
 "id": "2c6853d3ec"
 },
 {
+"title": "SALSA CLUB - BOWLING NIGHT",
+"start": "2027-01-02T13:30",
+"end": "2027-01-02T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock 'n' Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "CALLING ALL ADULTS WITH DISABILITIES IN ACADIANA TO COME CELEBRATE THE NEW YEAR WITH US!!!\n🎉 Join us for Families Helping Families Of Acadiana's S.A.L.S.A CLUB JANUARY 2027 EVENT! 🎉\nThis Club is intended for Adults with Disabilities (18+) to meet others and engage in fun activities. Our Mission for this group is to provide support and encouragement for these individuals to become stronger Leaders and Self-Advocates by giving them an inclusive environment to enjoy social activities and create lasting friendships!\nThis Bowling Night Is completely free to participants, but registration is required.\nHOPE TO SEE YOU THERE!\nENTRY IS FREE FOR SALSA PARTICAPANTS ONLY. ANY OTHER ATTENDEES WILL HAVE TO PAY $31.75 per person IF THEY PLAN TO BOWL OR EAT. DSWs MUST ONLY ASSIST THEIR CLIENT. IF A DSW CHOOSES TO EAT OR BOWL; THEY MUST PAY THEIR $31.75. ALL FRIENDS 18+ ARE WELCOME, BUT EVERYONE MUST GET A TICKET.",
+"url": "https://happeningnext.com/event/salsa-club-bowling-night-eid3a0efelfjd",
+"image": "https://cdn.happeningnext.com/events3/banners/f6d130fa66f1680dd6ec86a179277782ee737f0c312e0039653088863438fd79-rimg-w741-h960-dc080838-gmir?v=1796745143",
+"source": "Happening Next (dance)",
+"id": "7e336c982f"
+},
+{
 "title": "Amis Du Teche",
 "start": "2027-01-02T20:00",
 "end": null,
@@ -4952,9 +4969,9 @@
 "id": "92f54edc7d"
 },
 {
-"title": "Dog Man: The Musical",
+"title": "Dog Man The Musical",
 "start": "2027-01-12T18:00",
-"end": null,
+"end": "2027-01-12T19:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Heymann Performing Arts Center",
@@ -4965,11 +4982,12 @@
 "music",
 "theater"
 ],
-"desc": "Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and heartwarming production following the chronicles of Dog Man, who, with the head of a dog and the body of a policeman, loves to fight crime and chew on the furniture.\nBut while trying his best to be a good boy, can he save the city from Flippy the cyborg fish and his army of Beasty Buildings? Can he catch Petey, the world’s most evil cat, who has cloned himself to exact revenge on the doggy do-gooder? And will George and Harold finish their show before lunchtime?? Find out in this epic musical adventure featuring the hilarity and heart of beloved characters from Dav Pilkey, the creator of Captain Underpants and Cat Kid Comic Club.\nFeaturing an exciting book and lyrics by Kevin Del Aguila, music by Brad Alexander, and original direction and choreography by Jen Wineman. Recommended for ages 6+.",
-"url": "https://happeningnext.com/event/dog-man-the-musical-eid3a0e5hmqow",
-"image": "https://cdn.happeningnext.com/events2/banners/5738f47592ed07b321290ce2ebb65951a37ada4ad6199e0f464f310d48c0a0aa-rimg-w820-h360-dc080808-gmir?v=1791353580",
-"source": "Happening Next (Lafayette live music)",
+"desc": "Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and heartwarming production following the chronicles of Dog Man, who, with the head of a dog and the body of a policeman, loves to fight crime and chew on the furniture.\nBut while trying his best to be a good boy, can he save the city from Flippy the cyborg fish and his army of Beasty Buildings? Can he catch Petey, the world’s most evil cat, who has cloned himself to exact revenge on the doggy do-gooder? And will George and Harold finish their show before lunchtime?? Find out in this epic musical adventure featuring the hilarity and heart of beloved characters from Dav Pilkey, the creator of Captain Underpants and Cat Kid Comic Club.",
+"url": "https://happeningnext.com/event/dog-man-the-musical-eid1ar5kd50eh",
+"image": "https://cdn2.happeningnext.com/thumbs/thumb6b187badad537.jpg",
+"source": "Happening Next (theatre)",
 "alsoOn": [
+"Happening Next (Lafayette live music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"

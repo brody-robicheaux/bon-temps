@@ -24,8 +24,8 @@ BEGIN:VEVENT
 UID:664e331244@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20270112T180000
-DTEND;TZID=America/Chicago:20270112T200000
-SUMMARY:Dog Man: The Musical
+DTEND;TZID=America/Chicago:20270112T190000
+SUMMARY:Dog Man The Musical
 LOCATION:Heymann Performing Arts Center\, 1373 S College Rd\, Lafayette
 DESCRIPTION:Based on the worldwide bestselling hit series by Dav Pilkey\, D
  og Man: The Musical is a hilarious and heartwarming production following t
@@ -37,14 +37,12 @@ DESCRIPTION:Based on the worldwide bestselling hit series by Dav Pilkey\, D
  gooder? And will George and Harold finish their show before lunchtime?? Fi
  nd out in this epic musical adventure featuring the hilarity and heart of 
  beloved characters from Dav Pilkey\, the creator of Captain Underpants and
-  Cat Kid Comic Club.\nFeaturing an exciting book and lyrics by Kevin Del A
- guila\, music by Brad Alexander\, and original direction and choreography 
- by Jen Wineman. Recommended for ages 6+.\n\nhttps://happeningnext.com/even
- t/dog-man-the-musical-eid3a0e5hmqow
-URL:https://happeningnext.com/event/dog-man-the-musical-eid3a0e5hmqow
+  Cat Kid Comic Club.\n\nhttps://happeningnext.com/event/dog-man-the-musica
+ l-eid1ar5kd50eh
+URL:https://happeningnext.com/event/dog-man-the-musical-eid1ar5kd50eh
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Dog Man: The Musical
+DESCRIPTION:Dog Man The Musical
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

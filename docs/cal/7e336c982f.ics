@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7e336c982f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270102T133000
+DTEND;TZID=America/Chicago:20270102T160000
+SUMMARY:SALSA CLUB - BOWLING NIGHT
+LOCATION:Rock 'n' Bowl de Lafayette\, 905 Jefferson St\, Lafayette
+DESCRIPTION:CALLING ALL ADULTS WITH DISABILITIES IN ACADIANA TO COME CELEBR
+ ATE THE NEW YEAR WITH US!!!\n🎉 Join us for Families Helping Families Of
+  Acadiana's S.A.L.S.A CLUB JANUARY 2027 EVENT! 🎉\nThis Club is intended
+  for Adults with Disabilities (18+) to meet others and engage in fun activ
+ ities. Our Mission for this group is to provide support and encouragement 
+ for these individuals to become stronger Leaders and Self-Advocates by giv
+ ing them an inclusive environment to enjoy social activities and create la
+ sting friendships!\nThis Bowling Night Is completely free to participants\
+ , but registration is required.\nHOPE TO SEE YOU THERE!\nENTRY IS FREE FOR
+  SALSA PARTICAPANTS ONLY. ANY OTHER ATTENDEES WILL HAVE TO PAY $31.75 per 
+ person IF THEY PLAN TO BOWL OR EAT. DSWs MUST ONLY ASSIST THEIR CLIENT. IF
+  A DSW CHOOSES TO EAT OR BOWL\; THEY MUST PAY THEIR $31.75. ALL FRIENDS 18
+ + ARE WELCOME\, BUT EVERYONE MUST GET A TICKET.\n\nhttps://happeningnext.c
+ om/event/salsa-club-bowling-night-eid3a0efelfjd
+URL:https://happeningnext.com/event/salsa-club-bowling-night-eid3a0efelfjd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SALSA CLUB - BOWLING NIGHT
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

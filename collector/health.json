@@ -75,7 +75,7 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 5
+  "usual": 1
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2
@@ -89,5 +89,8 @@
  "Wonderland Performing Arts": {},
  "Bon Temps": {
   "usual": 16
+ },
+ "Louisiana Secretary of State (elections)": {
+  "usual": 1
  }
 }

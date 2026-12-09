@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:921e8f96dc@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T070000
+DTEND;TZID=America/Chicago:20261212T200000
+SUMMARY:Election Day: December election
+LOCATION:Your polling place
+DESCRIPTION:Lafayette voters have items on this ballot\, including the City
+  of Lafayette.\n\nPolls are open 7 AM to 8 PM.\n\nLook up your sample ball
+ ot and polling place on the Secretary of State's Voter Portal: https://vot
+ erportal.sos.la.gov/\nQuestions: Elections Hotline\, 1-800-883-2805.\n\nht
+ tps://voterportal.sos.la.gov/
+URL:https://voterportal.sos.la.gov/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Election Day: December election
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

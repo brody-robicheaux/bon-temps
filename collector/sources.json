@@ -228,6 +228,59 @@
       "_note": "LCG's public events calendar. Routine business (regular council and commission meetings, office closures, classes) is skipped so only bigger public events show."
     },
     {
+      "name": "Louisiana Secretary of State (elections)",
+      "type": "elections",
+      "link": "https://voterportal.sos.la.gov/",
+      "cats": [
+        "civic"
+      ],
+      "_note": "Election days and early voting for elections with something on Lafayette Parish ballots. Copied by hand from sos.la.gov/elections-voting/election-dates (the site asks automated tools not to read it). Add new elections as they're scheduled; past ones drop off by themselves.",
+      "elections": [
+        {
+          "date": "2026-12-12",
+          "name": "December election",
+          "about": "Lafayette voters have items on this ballot, including the City of Lafayette."
+        },
+        {
+          "date": "2027-04-17",
+          "name": "BESE party primary & municipal primary",
+          "earlyVoting": [
+            "2027-04-03",
+            "2027-04-10"
+          ],
+          "about": "Party primary for the Board of Elementary and Secondary Education (BESE), plus any municipal races in your area."
+        },
+        {
+          "date": "2027-05-29",
+          "name": "BESE 2nd party primary & municipal general",
+          "earlyVoting": [
+            "2027-05-15",
+            "2027-05-22"
+          ],
+          "about": "Second BESE party primary and municipal general elections, where there are races."
+        },
+        {
+          "date": "2027-10-09",
+          "name": "Governor's primary",
+          "earlyVoting": [
+            "2027-09-25",
+            "2027-10-02"
+          ],
+          "about": "Statewide primary for Governor and other statewide offices, plus the BESE general election and local races."
+        },
+        {
+          "date": "2027-11-20",
+          "name": "Governor's general election",
+          "earlyVoting": [
+            "2027-11-05",
+            "2027-11-13"
+          ],
+          "earlyNote": " and Thursday, November 11",
+          "about": "Statewide general election for Governor and other offices still undecided after the primary."
+        }
+      ]
+    },
+    {
       "name": "Ragin' Cajuns home games",
       "type": "ical",
       "url": "https://ragincajuns.com/calendar.ashx/calendar.ics",
@@ -436,7 +489,12 @@
     "1604 W Pinhook Rd": "The Hidden Gator",
     "300 Flores Ct": "Couret Farms",
     "150 Verona Dr": "Crossroads Church",
-    "400 Polly Ln": "The Blake at Lafayette"
+    "400 Polly Ln": "The Blake at Lafayette",
+    "300 McKinley St": "The Freetown Boom Boom Room",
+    "302 Jefferson St": "Cavalier House Books",
+    "425 Jefferson St": "Sala",
+    "2811 Johnston St": "Melodi's Belles & Beaus",
+    "120 Curran Ln": "Anubis Games & Hobby"
   },
   "bigEvents": [
     {

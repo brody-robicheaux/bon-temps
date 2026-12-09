@@ -842,6 +842,33 @@ def src_lafayette_travel(src, start, end):
     return out
 
 
+# ---------- source: election dates (from the Secretary of State's calendar) ----------
+
+def src_elections(src, start, end):
+    """Election Day and the first and last days of early voting for each election in
+    src["elections"] (dates copied from sos.la.gov/elections-voting/election-dates, which asks
+    automated tools not to read it; elections are set far in advance, so a short list kept by
+    hand is enough)."""
+    portal = src.get("link", "https://voterportal.sos.la.gov/")
+    out = []
+    for el in src.get("elections", []):
+        about = (el.get("about", "") + "\n\n").lstrip()
+        info = ("Look up your sample ballot and polling place on the Secretary of State's Voter Portal: "
+                f"{portal}\nQuestions: Elections Hotline, 1-800-883-2805.")
+        out.append(make_event(src, title=f"Election Day: {el['name']}", start=f"{el['date']}T07:00",
+                              end=f"{el['date']}T20:00", venue="Your polling place", url=portal, price="Free",
+                              desc=f"{about}Polls are open 7 AM to 8 PM.\n\n{info}"))
+        if el.get("earlyVoting"):
+            first, last = el["earlyVoting"]
+            ev_desc = (f"{about}Early voting for the {el['name'].lower()} ({el['date']}) runs "
+                       f"{first} to {last}, 8:30 AM to 6 PM, except Sundays{el.get('earlyNote', '')}. "
+                       f"Lafayette Parish voters can vote early at any of the parish's early voting sites.\n\n{info}")
+            for day, label in ((first, "Early voting starts"), (last, "Last day of early voting")):
+                out.append(make_event(src, title=f"{label}: {el['name']}", start=f"{day}T08:30", end=f"{day}T18:00",
+                                      venue="Lafayette Parish early voting sites", url=portal, price="Free", desc=ev_desc))
+    return out
+
+
 # ---------- source: Cajundome (one page per event) ----------
 
 _MONTHS = "January February March April May June July August September October November December".split()
@@ -1198,6 +1225,8 @@ def src_sheet(src, start, end):
         r = {k: "" if v in ("-", "—", "–") else v for k, v in r.items()}  # the site sends "-" for blanks
         if r.get("approved", "").lower() not in APPROVED:
             continue
+        if "correction" in r.get("category", "").lower() or r.get("event name", "").lower().startswith("correction:"):
+            continue  # "Something wrong with this listing?" notes are never published, even if marked yes
         date = _sheet_date(r.get("date", ""))
         if not date:
             continue
@@ -1208,11 +1237,32 @@ def src_sheet(src, start, end):
         if link and not link.startswith("http"):
             link = "https://" + link
         photo = next((v for k, v in r.items() if "photo" in k or "flyer" in k or "image" in k), "")
-        out.append(make_event(
+        e = make_event(
             s, title=r.get("event name"), start=f"{date}T{st}" if st else date,
             end=f"{date}T{et}" if et else None, venue=r.get("venue", ""), address=r.get("address", ""),
-            price=r.get("price", ""), url=link, desc=r.get("description", ""), image=_photo_url(photo)))
+            price=r.get("price", ""), url=link, desc=r.get("description", ""), image=_photo_url(photo))
+        if e and r.get("timestamp"):
+            e["_sid"] = r["timestamp"]  # the sheet row, so edits to it keep the same event ID
+        out.append(e)
     return out
+
+
+# A submission keeps the ID it was first published with, even after you edit its name, time or
+# date in the sheet, so saved copies update and shared links keep working.
+SUB_IDS_FILE = ROOT / "collector" / "submission-ids.json"
+
+
+def assign_ids(events: list[dict]) -> None:
+    try:
+        known = json.loads(SUB_IDS_FILE.read_text(encoding="utf-8")) if SUB_IDS_FILE.exists() else {}
+    except ValueError:
+        known = {}
+    for e in events:
+        fresh = hashlib.sha1(_key(e).encode()).hexdigest()[:10]
+        sid = e.get("_sid")
+        e["id"] = known.setdefault(sid, fresh) if sid else fresh
+        e.pop("_sid", None)
+    SUB_IDS_FILE.write_text(json.dumps(known, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
 # ---------- merge, dedupe, save ----------
@@ -1295,6 +1345,8 @@ def dedupe_pass(events: list[dict]) -> tuple[list[dict], list[str]]:
         also = set(twin.get("alsoOn", [])) | {e["source"]} | set(e.get("alsoOn", []))
         also.discard(twin["source"])
         twin["alsoOn"] = sorted(also)
+        if e.get("_sid") and not twin.get("_sid"):
+            twin["_sid"] = e["_sid"]
         notes.append(f"{e['start'][:10]}  “{twin['title'][:45]}” ({twin['source'][:22]})  =  “{e['title'][:45]}” ({e['source'][:22]})")
     return out, notes
 
@@ -1356,6 +1408,8 @@ def merge(events):
         also = set(keep.get("alsoOn", [])) | {other["source"]} | set(other.get("alsoOn", []))
         also.discard(keep["source"])
         keep["alsoOn"] = sorted(also)
+        if other.get("_sid") and not keep.get("_sid"):  # a submission merged in keeps its permanent ID
+            keep["_sid"] = other["_sid"]
         best[k] = keep
     return list(best.values())
 
@@ -1366,13 +1420,21 @@ ADDRESS_LIKE = re.compile(r"^\s*\d+[A-Za-z]?\s+\S")
 _DIRECTIONS = {"e", "w", "n", "s", "east", "west", "north", "south", "e.", "w.", "n.", "s."}
 
 
+_UNIT_WORDS = {"ste", "suite", "unit", "apt", "bldg", "building", "no"}
+
+
 def street_key(text: str) -> str:
-    """'215 E Convent St, Lafayette' -> '215 convent'"""
+    """'215 E Convent St, Lafayette' -> '215 convent'. Suite letters don't count:
+    '302 A Jefferson St' and '302A Jefferson St' are both '302 jefferson'."""
     words = re.sub(r"[^a-z0-9 ]", " ", (text or "").lower()).split()
-    if len(words) < 2 or not words[0].isdigit():
+    if len(words) < 2:
         return ""
-    rest = [w for w in words[1:] if w not in _DIRECTIONS and not w.isdigit()]  # "2801-2851 Johnston"
-    return f"{words[0]} {rest[0]}" if rest else ""
+    m = re.fullmatch(r"(\d+)[a-z]?", words[0])  # "302a" -> "302"
+    if not m:
+        return ""
+    rest = [w for w in words[1:] if w not in _DIRECTIONS and w not in _UNIT_WORDS
+            and not w.isdigit() and len(w) > 1]  # "2801-2851 Johnston", "302 A Jefferson"
+    return f"{m.group(1)} {rest[0]}" if rest else ""
 
 
 def resolve_venues(events, known: dict):
@@ -1427,7 +1489,7 @@ def venue_key(v: str) -> str:
 
 RUNNERS = {"tribe": src_tribe, "jsonld": src_jsonld, "ical": src_ical, "saffire": src_saffire,
            "squarespace": src_squarespace, "downtown": src_downtown, "lcg": src_lcg,
-           "lafayettetravel": src_lafayette_travel, "cajundome": src_cajundome, "sheet": src_sheet, "eventlinks": src_eventlinks,
+           "lafayettetravel": src_lafayette_travel, "cajundome": src_cajundome, "elections": src_elections, "sheet": src_sheet, "eventlinks": src_eventlinks,
            "wixsitemap": src_wixsitemap, "mecrest": src_mecrest,
            "ticketmaster": src_ticketmaster, "page": src_page}
 
@@ -1465,7 +1527,7 @@ def quick_submissions() -> None:
             continue
         for k in ("_guess", "_order", "_yield"):
             e.pop(k, None)
-        e["id"] = hashlib.sha1(_key(e).encode()).hexdigest()[:10]
+        assign_ids([e])
         events.append(e)
         added += 1
     events.sort(key=lambda e: (e["start"], e["title"]))
@@ -1637,8 +1699,8 @@ def main(argv):
     print(f"trending: {mark_trending(events, config)} events featured by local listing sites")
 
     events.sort(key=lambda e: (e["start"], e["title"]))
+    assign_ids(events)
     for e in events:
-        e["id"] = hashlib.sha1(_key(e).encode()).hexdigest()[:10]
         e.pop("_guess", None)
         e.pop("_order", None)
         e.pop("_yield", None)

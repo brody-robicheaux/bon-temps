@@ -292,7 +292,7 @@ footer h4 { margin: 0 0 6px; color: var(--ink); font-size: 15px; }
 
 <script>
 // Bump this whenever the page changes, so open apps notice and reload themselves.
-const APP_VERSION = "2026-11-21.6";
+const APP_VERSION = "2026-12-08.1";
 
 // "Submit an event" sends answers to this Google Form; they land in a Google Sheet for approval.
 // The numbers are the form's question IDs, in the form's question order.
@@ -789,7 +789,9 @@ function openSheet(id) {
   else when = `${fmtDate(s)} · ${fmtTime(s)}${en ? ` – ${fmtTime(en)}` : ""}`;
   const place = [e.venue, e.address].filter(Boolean).join(", ");
   const vkey = venueKey(e.venue), moreHere = vkey && state.data ? venueEvents(vkey).length : 0;
-  const map = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place + " Lafayette LA");
+  // Elections have no single place: "Your polling place" links to the state's polling-place lookup
+  const map = /^(?:your polling place|lafayette parish early voting sites)$/i.test(e.venue || "") && !e.address
+    ? e.url : "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place + " Lafayette LA");
   const cal = calLinks(e);
   // Descriptions that still look like code are hidden in favor of the "find more details" link.
   const looksLikeCode = /\[\/?[a-z_]+[\s\]]|[\w-]+="[^"]*"|<\/?[a-z]+[\s>]|\{"|":\s*"/.test(e.desc || "");

@@ -4,6 +4,13 @@ A plain-English list of updates, newest first. For the technical details, see th
 [page changes](https://github.com/brody-robicheaux/bon-temps/commits/main/docs/index.html) and
 [collector changes](https://github.com/brody-robicheaux/bon-temps/commits/main/collector/collect.py).
 
+## Dec 8, 2026: Election days
+
+- Election Day and early voting dates for elections on Lafayette ballots (Civic), with links to sample ballots and polling places. First up: Saturday, December 12.
+- Shows at 300 McKinley St now say The Freetown Boom Boom Room; Cavalier House Books, Sala, Melodi's and Anubis Games show by name too (addresses with suite letters like "302 A Jefferson" are recognized now).
+- Editing an approved submission in the sheet (new band, time or date) updates the same listing, so saved copies and shared links keep working.
+- "Something wrong with this listing?" notes are never published, even if marked yes.
+
 ## Nov 21, 2026: Top picks photo row, more sources, faster approvals
 
 - The site opens on **Top picks**, now with a swipeable row of photo cards. Events without a photo get a small Bon Temps poster with their name.

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T23:09:19Z",
+"updated": "2026-12-09T00:16:08Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -117,6 +117,11 @@
 "count": 1
 },
 {
+"name": "Louisiana Secretary of State (elections)",
+"ok": true,
+"count": 1
+},
+{
 "name": "Ragin' Cajuns home games",
 "ok": true,
 "count": 15
@@ -135,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 5
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -209,8 +214,8 @@
 "end": "2026-12-13T00:00",
 "allDay": true,
 "ongoing": true,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -412,25 +417,6 @@
 "id": "e9da0bf7aa"
 },
 {
-"title": "USA Boxing National Championships",
-"start": "2026-12-09T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "4f89739324"
-},
-{
 "title": "Line Dance Class & Holiday Social",
 "start": "2026-12-09T17:30",
 "end": "2026-12-09T18:30",
@@ -565,8 +551,8 @@
 "end": "2026-12-09T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -623,25 +609,6 @@
 "Happening Next (health wellness)"
 ],
 "id": "aeb50c4902"
-},
-{
-"title": "USA Boxing National Championships",
-"start": "2026-12-10T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -779,8 +746,8 @@
 "end": "2026-12-11T00:00",
 "allDay": false,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -821,8 +788,8 @@
 "end": null,
 "allDay": true,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -875,25 +842,6 @@
 "image": "https://cdn.happeningnext.com/events3/banners/959a8248978d8d15e68cb0b40d49dd74f6e394da44edc09022a378b074c8aea6-rimg-w960-h540-dcd8c8b8-gmir?v=1796107432",
 "source": "Happening Next (fitness)",
 "id": "1a077b4b77"
-},
-{
-"title": "USA Boxing National Championships",
-"start": "2026-12-11T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1239,8 +1187,8 @@
 "end": "2026-12-12T02:00",
 "allDay": false,
 "ongoing": false,
-"venue": "2811 Johnston St, Lafayette",
-"address": "",
+"venue": "Melodi's Belles & Beaus",
+"address": "2811 Johnston St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -1254,6 +1202,25 @@
 "Happening Next (art)"
 ],
 "id": "3362e41b0c"
+},
+{
+"title": "Election Day: December election",
+"start": "2026-12-12T07:00",
+"end": "2026-12-12T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Your polling place",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"civic"
+],
+"desc": "Lafayette voters have items on this ballot, including the City of Lafayette.\n\nPolls are open 7 AM to 8 PM.\n\nLook up your sample ballot and polling place on the Secretary of State's Voter Portal: https://voterportal.sos.la.gov/\nQuestions: Elections Hotline, 1-800-883-2805.",
+"url": "https://voterportal.sos.la.gov/",
+"image": "",
+"source": "Louisiana Secretary of State (elections)",
+"id": "921e8f96dc"
 },
 {
 "title": "Lafayette Farmers & Artisans Market",
@@ -1399,25 +1366,6 @@
 "id": "e158a4b8ee"
 },
 {
-"title": "USA Boxing National Championships",
-"start": "2026-12-12T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"id": "c0d1dca356"
-},
-{
 "title": "Fall '26 End of Season Shows: Day 1",
 "start": "2026-12-12T13:00",
 "end": "2026-12-12T22:00",
@@ -1443,13 +1391,32 @@
 "id": "53d7dc403e"
 },
 {
+"title": "A Jammin' Storytime with Jason Peterson & Shane Michael Duhon!",
+"start": "2026-12-12T15:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cavalier House Books",
+"address": "302 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family"
+],
+"desc": "🎶📖Get ready for a JAMMIN’ Storytime 🎶📖!\nJason Peterson will be at CHB Lafayette on Dec. 12 at 3 p.m. to read his latest book, *Blues with a Butter Knife.*\nJason will be joined by Shane Michael Duhon for a musical presentation and reading of *Blues with a Butter Knife* followed by a short activity for the kiddos to enjoy!\n🎶📖About *Blues with a Butter Knife* 🎶📖\nFor young CeDell Davis, the blues cut straight to his heart. He wanted to play, but he had no instrument. He became an inventor: nailing wire and a rusty barrel ring to the side of his house so he could jam all day.\nWhen he finally got a real guitar, CeDell played better than ever–but when he was about 10 years old, his body grew weak. After years spent battling polio in the hospital, he was finally well enough to come home and dust off his guitar. But he couldn’t play it. Polio had weakened his left, fretting hand and stiffened his right, strumming hand. Turning his guitar upside down and grabbing a butterknife from the kitchen, CeDell invented a whole new way to play the blues—a way that would one day get him up on stage, jamming with his musical idols.\nOrder your copy of *Blues with a Butter Knife* through Bon Temps Tix! Book tickets are available to order as your ticket until 11:59 p.m. on Dec. 11. *Blues with a Butter Knife* will also be available for purchase at storytime!\n🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶\n#CHBLafayette #DowntownLafayette #ShopLeauxcal #IndieBookstore #JasonPeterson",
+"url": "https://happeningnext.com/event/a-jammin-storytime-with-jason-peterson-andamp-shane-michael-duhon-eid3a0ee1k1lv",
+"image": "https://cdn.happeningnext.com/events10/banners/2c8fd93dfa4263861027d990cdca419a1a88872872da477427f5878cfd1e8408-rimg-w960-h540-dcf8d878-gmir?v=1796123129",
+"source": "Happening Next (music)",
+"id": "3e0dc4af1b"
+},
+{
 "title": "Saturday Matinee: Art Walk Vibes ft. DJ Hit-N-Run",
 "start": "2026-12-12T16:00",
 "end": "2026-12-12T19:00",
 "allDay": false,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -1520,7 +1487,7 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "302 A Jefferson Street, Lafayette",
+"venue": "Cavalier House Books",
 "address": "302 Jefferson St, Lafayette",
 "price": "",
 "free": false,
@@ -1746,6 +1713,28 @@
 "Hideaway on Lee"
 ],
 "id": "8cf29f0b06"
+},
+{
+"title": "Live at Sala: Northside Eric (opening) + First Class",
+"start": "2026-12-12T20:00",
+"end": "2026-12-13T00:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nLive at Sala: Northside Eric opens, then First Class, featuring Sharona Thomas on vocals: soul, R&B and blues, from Aretha and Whitney to Chaka Khan and Anita Baker.\nEvent details\n• When: Saturday, December 12, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nA big-voice Saturday night. Northside Eric opens, then First Class delivers soulful classics with power and infectious energy. Dance, sing along and soak it in.\nAbout the artists\nFirst Class, featuring Sharona Thomas\n\"First Class\" featuring Sharona Thomas on vocals is a dynamic and soulful group whose powerful performance and infectious energy uplift any room, rendering Soul, R&B, and Blues covering such artists as Aretha Franklin, Whitney Houston, Chaka Khan and Anita Baker, just to name a few.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
+"url": "https://happeningnext.com/event/live-at-sala-northside-eric-opening-first-class-eid3a0eexhb3n",
+"image": "https://cdn.happeningnext.com/events5/banners/fc5ab2169039b5c238babe28c1d08ea17effce887896b7aa51cf1a13dcaaecb1-rimg-w960-h502-dc382828-gmir?v=1796553309",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "29a4de1607"
 },
 {
 "title": "GOTH NIGHT @ THE CABOOSE",
@@ -2300,8 +2289,8 @@
 "end": "2026-12-16T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -2357,8 +2346,8 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "120 Curran Ln, Ste I, Lafayette",
-"address": "",
+"venue": "Anubis Games & Hobby",
+"address": "120 Curran Ln, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -2459,8 +2448,8 @@
 "end": "2026-12-17T23:45",
 "allDay": false,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -2500,8 +2489,8 @@
 "end": null,
 "allDay": true,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -2697,8 +2686,8 @@
 "end": "2026-12-18T23:45",
 "allDay": false,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -3146,8 +3135,8 @@
 "end": "2026-12-20T18:00",
 "allDay": false,
 "ongoing": false,
-"venue": "425 Jefferson Street, Lafayette",
-"address": "",
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -3638,8 +3627,8 @@
 "end": "2026-12-23T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -4002,8 +3991,8 @@
 "end": "2026-12-30T23:00",
 "allDay": false,
 "ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -4740,8 +4729,8 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "300 McKinley Street, Lafayette",
-"address": "",
+"venue": "The Freetown Boom Boom Room",
+"address": "300 McKinley St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
@@ -4801,7 +4790,7 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "302 A Jefferson Street, Lafayette",
+"venue": "Cavalier House Books",
 "address": "302 Jefferson St, Lafayette",
 "price": "",
 "free": false,

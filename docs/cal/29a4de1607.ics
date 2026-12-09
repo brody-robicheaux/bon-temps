@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:29a4de1607@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261213T000000
+SUMMARY:Live at Sala: Northside Eric (opening) + First Class
+LOCATION:Sala\, 425 Jefferson St\, Lafayette
+DESCRIPTION:TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online 
+ (taxes and fees added at checkout)\, $20 at the door (card only). Sala hol
+ ds about 50 guests\, so get yours early.\nLIVE AT SALA · Ticketed show\nL
+ ive at Sala: Northside Eric opens\, then First Class\, featuring Sharona T
+ homas on vocals: soul\, R&B and blues\, from Aretha and Whitney to Chaka K
+ han and Anita Baker.\nEvent details\n• When: Saturday\, December 12\, 20
+ 26 · 8 PM\n• Where: Sala Good Vibes\, 425 Jefferson St\, Lafayette\, LA
+ \n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the
+  door (card only)\n• Capacity: Sala holds about 50 guests\, so advance t
+ ickets are the safest bet\nWhat to expect\nA big-voice Saturday night. Nor
+ thside Eric opens\, then First Class delivers soulful classics with power 
+ and infectious energy. Dance\, sing along and soak it in.\nAbout the artis
+ ts\nFirst Class\, featuring Sharona Thomas\n"First Class" featuring Sharon
+ a Thomas on vocals is a dynamic and soulful group whose powerful performan
+ ce and infectious energy uplift any room\, rendering Soul\, R&B\, and Blue
+ s covering such artists as Aretha Franklin\, Whitney Houston\, Chaka Khan 
+ and Anita Baker\, just to name a few.\nBora pra Sala!\nTickets & RSVP: htt
+ ps://www.socialentertainment.net/events\n\nhttps://happeningnext.com/event
+ /live-at-sala-northside-eric-opening-first-class-eid3a0eexhb3n
+URL:https://happeningnext.com/event/live-at-sala-northside-eric-opening-fir
+ st-class-eid3a0eexhb3n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Live at Sala: Northside Eric (opening) + First Class
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

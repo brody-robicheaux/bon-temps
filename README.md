@@ -110,6 +110,9 @@ in its Google Sheet (*Bon Temps event submissions*).
 - **Photo or Flyer** (optional): a direct image link is used as is; for a page link (a website,
   an Eventbrite event) the page's preview picture is used. Instagram links don't give a picture.
 - **To take one down,** delete the `yes`.
+- **To change one** (new band, time, date, venue), edit its row and keep the `yes`. It stays the same
+  listing on the site (its ID is kept in `collector/submission-ids.json`), so saved copies and
+  shared links follow the change.
 - **Get an email for each new one:** in the Google Form, *Responses → ⋮ → Get email notifications
   for new responses*.
 - **Corrections:** "Something wrong with this listing?" on each event sends a row with Category

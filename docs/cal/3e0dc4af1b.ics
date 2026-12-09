@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3e0dc4af1b@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261212T150000
+DTEND;TZID=America/Chicago:20261212T170000
+SUMMARY:A Jammin' Storytime with Jason Peterson & Shane Michael Duhon!
+LOCATION:Cavalier House Books\, 302 Jefferson St\, Lafayette
+DESCRIPTION:🎶📖Get ready for a JAMMIN’ Storytime 🎶📖!\nJason Pe
+ terson will be at CHB Lafayette on Dec. 12 at 3 p.m. to read his latest bo
+ ok\, *Blues with a Butter Knife.*\nJason will be joined by Shane Michael D
+ uhon for a musical presentation and reading of *Blues with a Butter Knife*
+  followed by a short activity for the kiddos to enjoy!\n🎶📖About *Blu
+ es with a Butter Knife* 🎶📖\nFor young CeDell Davis\, the blues cut s
+ traight to his heart. He wanted to play\, but he had no instrument. He bec
+ ame an inventor: nailing wire and a rusty barrel ring to the side of his h
+ ouse so he could jam all day.\nWhen he finally got a real guitar\, CeDell 
+ played better than ever–but when he was about 10 years old\, his body gr
+ ew weak. After years spent battling polio in the hospital\, he was finally
+  well enough to come home and dust off his guitar. But he couldn’t play 
+ it. Polio had weakened his left\, fretting hand and stiffened his right\, 
+ strumming hand. Turning his guitar upside down and grabbing a butterknife 
+ from the kitchen\, CeDell invented a whole new way to play the blues—a w
+ ay that would one day get him up on stage\, jamming with his musical idols
+ .\nOrder your copy of *Blues with a Butter Knife* through Bon Temps Tix! B
+ ook tickets are available to order as your ticket until 11:59 p.m. on Dec.
+  11. *Blues with a Butter Knife* will also be available for purchase at st
+ orytime!\n🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖
+ 🎶📖🎶\n#CHBLafayette #DowntownLafayette #ShopLeauxcal #IndieBooksto
+ re #JasonPeterson\n\nhttps://happeningnext.com/event/a-jammin-storytime-wi
+ th-jason-peterson-andamp-shane-michael-duhon-eid3a0ee1k1lv
+URL:https://happeningnext.com/event/a-jammin-storytime-with-jason-peterson-
+ andamp-shane-michael-duhon-eid3a0ee1k1lv
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:A Jammin' Storytime with Jason Peterson & Shane Michael Duhon!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

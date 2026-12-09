@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T01:29:17Z",
+"updated": "2026-12-09T03:24:52Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 27
+"count": 28
 },
 {
 "name": "Happening Next (music)",
@@ -2268,7 +2268,10 @@
 "desc": "Join the Lafayette high school choir for an evening of traditional holiday music!",
 "url": "https://happeningnext.com/event/lafayette-high-school-choir-holiday-concert-eid3a0eff7jvs",
 "image": "https://cdn.happeningnext.com/events1/banners/0f1617234be9c077c309ecae4af1dbf5f95683611b8d1cf856af07be21d515d6-rimg-w1200-h1552-dc184818-gmir?v=1796751770",
-"source": "Happening Next (music)",
+"source": "Happening Next (concerts)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "ca3ccf52c5"
 },
 {

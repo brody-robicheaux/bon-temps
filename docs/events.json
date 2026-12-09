@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T10:01:31Z",
+"updated": "2026-12-09T11:49:38Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 48
+"count": 49
 },
 {
 "name": "Happening Next (theatre)",
@@ -2878,6 +2878,27 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "5ae9edb9d1"
+},
+{
+"title": "Dog Man: Scavenger Hunt",
+"start": "2026-12-19T10:00",
+"end": "2026-12-19T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Children's Museum of Acadiana",
+"address": "201 E Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"arts",
+"family"
+],
+"desc": "Join us at the Children's Museum for a Dog Man Scavenger Hunt! Grab a slip, find the hidden Dog Man characters, and complete the hunt to enter a raffle for free tickets to Dog Man: The Musical!\nDog Man: The Musical takes over the Heymann Center on January 12 at 6 PM! Grab tickets now for the ultimate Christmas gift for kids (and your inner child).",
+"url": "https://happeningnext.com/event/dog-man-scavenger-hunt-eid3a0efcp3ds",
+"image": "https://cdn.happeningnext.com/events10/banners/764db86af92d0c3fa66f36796ba57a2f9afd4ba10863bfb469484464cee11e23-rimg-w820-h360-dc080808-gmir?v=1796719986",
+"source": "Happening Next (Lafayette live music)",
+"id": "4c821ed641"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Coastal Carolina",

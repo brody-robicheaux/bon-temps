@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c821ed641@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261219T100000
+DTEND;TZID=America/Chicago:20261219T170000
+SUMMARY:Dog Man: Scavenger Hunt
+LOCATION:Children's Museum of Acadiana\, 201 E Congress St\, Lafayette
+DESCRIPTION:Join us at the Children's Museum for a Dog Man Scavenger Hunt! 
+ Grab a slip\, find the hidden Dog Man characters\, and complete the hunt t
+ o enter a raffle for free tickets to Dog Man: The Musical!\nDog Man: The M
+ usical takes over the Heymann Center on January 12 at 6 PM! Grab tickets n
+ ow for the ultimate Christmas gift for kids (and your inner child).\n\nhtt
+ ps://happeningnext.com/event/dog-man-scavenger-hunt-eid3a0efcp3ds
+URL:https://happeningnext.com/event/dog-man-scavenger-hunt-eid3a0efcp3ds
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dog Man: Scavenger Hunt
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

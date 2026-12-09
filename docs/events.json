@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T19:12:17Z",
+"updated": "2026-12-09T21:18:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -420,25 +420,6 @@
 "Happening Next (art)"
 ],
 "id": "fd5875d152"
-},
-{
-"title": "Trivia Night with Jay Steiner",
-"start": "2026-12-09T19:00",
-"end": "2026-12-09T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
-"source": "Hideaway on Lee",
-"id": "2a61ee2365"
 },
 {
 "title": "Silverbacks Improv Theatre Annual Holiday Show",
@@ -4442,25 +4423,6 @@
 "image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h628-dcf8f8e8-gmir?v=1796766525",
 "source": "Happening Next (music)",
 "id": "067d862b8c"
-},
-{
-"title": "Rusty Metoyer & Zydeco Krush",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
-"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

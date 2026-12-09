@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:474bb8ba20@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Le Festival de Mardi Gras à Lafayette
+LOCATION:Cajun Field\, 2351 W Congress St\, Lafayette
+DESCRIPTION:Cajun Field\, Lafayette. Carnival rides & games\, live music\, 
+ food vendors\, and parades roll through the festival grounds. Times vary. 
+ GoMardiGras.com. Check Back For 2027 Live Music Schedule\n\nhttps://www.la
+ fayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/
+URL:https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-
+ lafayette/46626/
+END:VEVENT
+END:VCALENDAR

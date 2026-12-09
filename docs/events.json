@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T05:44:46Z",
+"updated": "2026-12-09T07:57:11Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 21
+"count": 25
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 19
+"count": 18
 },
 {
 "name": "Happening Next (health wellness)",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Lafayette city government",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 21
+"count": 22
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 16
+"count": 15
 }
 ],
 "events": [
@@ -228,115 +228,6 @@
 "id": "eb9b66f85b"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-08T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-08",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-08T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-08",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-08T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-08",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-08T17:30",
-"end": "2026-12-08T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "892c9b87b9"
-},
-{
-"title": "AIA / CSI joint Holiday Social",
-"start": "2026-12-08T18:00",
-"end": "2026-12-08T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Oakbourne Country Club",
-"address": "3700 E Simcoe St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food",
-"arts"
-],
-"desc": "RSVP:\nhttps://docs.google.com/forms/d/e/1FAIpQLSfzGFY8cCp-Ye6VKFRNJXKC6u0FAUiNfMDRh699zy0ZeQMnHQ/viewform\nYou and your guest will enjoy two complementary drinks of either beer or wine along with cash bar.\nDinner entree choice is chicken or seafood.\nPlease bring a new or used book for the gift exchange. This is optional.\nWe will celebrate AIA and CSI award winning chapter members. We have a presentation and two HSW CEUs.\nPlease register ASAP, the venue capacity is limited.\nNon member (non guest) cost is $30.00 per person. A link to direct you to payment will appear upon completion of form.",
-"url": "https://happeningnext.com/event/aia-csi-joint-holiday-social-eid3a0eekk1j5",
-"image": "https://cdn.happeningnext.com/events5/banners/6a9ca7005f4c2f1c1441a6a500a91a47f3462623cd8872a904582c7a8231094b-rimg-w960-h398-dce8e8e8-gmir?v=1796397139",
-"source": "Happening Next (food & drinks)",
-"id": "ba2f7b0aec"
-},
-{
 "title": "USATF National Jr. XC Championship!",
 "start": "2026-12-09T00:00",
 "end": "2026-12-13T00:00",
@@ -376,6 +267,29 @@
 "id": "d089cd9b20"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-09T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-09",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-09T09:00",
 "end": "2026-12-09T17:00",
@@ -396,6 +310,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "e9da0bf7aa"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-09T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-09",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-09T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-09",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "USA Boxing National Championships",
@@ -458,6 +417,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "a5ae7af999"
 },
 {
@@ -6104,6 +6064,121 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
 "id": "0915e8e81e"
+},
+{
+"title": "The Essentials of Tai Chi",
+"start": "2027-02-06T08:00",
+"end": "2027-02-06T09:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
+"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-02-06-08-00",
+"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
+"source": "Cité des Arts",
+"id": "57c2eb6525"
+},
+{
+"title": "Youngsville Parade",
+"start": "2027-02-06T11:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "",
+"address": "201 Iberia St, Youngsville",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Youngsville. 11 a.m. Public Works building to Fountain View. Youngsville.us.",
+"url": "https://www.lafayettetravel.com/event/youngsville-parade/46609/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-2_46940D45-CBC3-B088-4C3A80B5F7A4CB8A_4694a88e-cb1e-d72f-cd13cef9317e4a65.png",
+"source": "Lafayette Travel",
+"id": "312b8f2bf1"
+},
+{
+"title": "Children's Parade",
+"start": "2027-02-06T12:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family",
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 12:30 p.m. GoMardiGras.com.",
+"url": "https://www.lafayettetravel.com/event/childrens-parade/46607/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-3_4689BB14-9F9A-AEFD-8D168F0CA5A6C339_468a22aa-9465-9230-7c0f693bc1419e97.png",
+"source": "Lafayette Travel",
+"id": "9ed8883031"
+},
+{
+"title": "Krewe of Bonaparte Parade",
+"start": "2027-02-06T18:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 6:30 p.m. KreweofBonaparte.org.",
+"url": "https://www.lafayettetravel.com/event/krewe-of-bonaparte-parade/46608/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-1_46919B82-F60A-F0D4-CFEC2A8748728D36_4691dad2-dc20-b08b-f5f81388dab1e393.png",
+"source": "Lafayette Travel",
+"id": "883698f096"
+},
+{
+"title": "Jourdan Thibodeaux et les Rodailleurs",
+"start": "2027-02-06T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Jourdan Thibodeaux et les Rôdailleurs\n\nJourdan Thibodeaux et les Rôdailleurs are keeping the heart and soul of Cajun music alive while pushing the tradition forward. Led by singer, songwriter, and fiddler Jourdan Thibodeaux, the band delivers an authentic blend of traditional Cajun sounds, original Louisiana French songwriting, and high-energy musicianship.\n\nA native Louisiana French speaker who learned the language from his grandmother, Jourdan writes songs inspired by the people, places, stories, and everyday life of Acadiana. His soulful vocals and expressive fiddle playing bring a deeply personal touch to music that celebrates the culture and traditions of South Louisiana.\n\nBacked by an extraordinary lineup of some of Acadiana's finest musicians, the Rôdailleurs combine generations of Cajun musical tradition with an adventurous, modern spirit. From lively two-steps and dancehall favorites to heartfelt ballads, their performances capture the full range of Cajun music.\n\nWith acclaimed releases including Boue, Boucane et Bouteilles and La Prière , the band has taken its music well beyond Louisiana, performing at major festivals and venues across the United States, Canada, and internationally, including New Orleans Jazz Fest and SXSW.\n\nMore than just a Cajun band, Jourdan Thibodeaux et les Rôdailleurs are ambassadors of a living culture, committed to keeping the Louisiana French language, music, and traditions thriving for generations to come.\n\nCome ready to dance, listen, and experience the real spirit of Cajun country.",
+"url": "https://events.timely.fun/kw4jncf1/event/78533785/20270206210000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/jourdan%20thib_yBvg.jpg",
+"source": "Blue Moon Saloon",
+"id": "7fbc475e1c"
+},
+{
+"title": "Le Festival de Mardi Gras à Lafayette",
+"start": "2027-02-07T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajun Field",
+"address": "2351 W Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Cajun Field, Lafayette. Carnival rides & games, live music, food vendors, and parades roll through the festival grounds. Times vary. GoMardiGras.com. Check Back For 2027 Live Music Schedule",
+"url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
+"source": "Lafayette Travel",
+"id": "474bb8ba20"
 }
 ]
 }

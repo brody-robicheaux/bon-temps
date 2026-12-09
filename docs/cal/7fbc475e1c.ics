@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7fbc475e1c@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270206T210000
+DTEND;TZID=America/Chicago:20270206T230000
+SUMMARY:Jourdan Thibodeaux et les Rodailleurs
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:Jourdan Thibodeaux et les Rôdailleurs\n\nJourdan Thibodeaux et
+  les Rôdailleurs are keeping the heart and soul of Cajun music alive whil
+ e pushing the tradition forward. Led by singer\, songwriter\, and fiddler 
+ Jourdan Thibodeaux\, the band delivers an authentic blend of traditional C
+ ajun sounds\, original Louisiana French songwriting\, and high-energy musi
+ cianship.\n\nA native Louisiana French speaker who learned the language fr
+ om his grandmother\, Jourdan writes songs inspired by the people\, places\
+ , stories\, and everyday life of Acadiana. His soulful vocals and expressi
+ ve fiddle playing bring a deeply personal touch to music that celebrates t
+ he culture and traditions of South Louisiana.\n\nBacked by an extraordinar
+ y lineup of some of Acadiana's finest musicians\, the Rôdailleurs combine
+  generations of Cajun musical tradition with an adventurous\, modern spiri
+ t. From lively two-steps and dancehall favorites to heartfelt ballads\, th
+ eir performances capture the full range of Cajun music.\n\nWith acclaimed 
+ releases including Boue\, Boucane et Bouteilles and La Prière \, the band
+  has taken its music well beyond Louisiana\, performing at major festivals
+  and venues across the United States\, Canada\, and internationally\, incl
+ uding New Orleans Jazz Fest and SXSW.\n\nMore than just a Cajun band\, Jou
+ rdan Thibodeaux et les Rôdailleurs are ambassadors of a living culture\, 
+ committed to keeping the Louisiana French language\, music\, and tradition
+ s thriving for generations to come.\n\nCome ready to dance\, listen\, and 
+ experience the real spirit of Cajun country.\n\nhttps://events.timely.fun/
+ kw4jncf1/event/78533785/20270206210000
+URL:https://events.timely.fun/kw4jncf1/event/78533785/20270206210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jourdan Thibodeaux et les Rodailleurs
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

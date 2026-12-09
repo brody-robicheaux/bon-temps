@@ -21,11 +21,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3fe3a06574@bontemps
+UID:22b62a5aac@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20261209T193000
-DTEND;TZID=America/Chicago:20261209T213000
-SUMMARY:Silverbacks' Annual Improvised Holiday Show
+DTEND;TZID=America/Chicago:20261209T210000
+SUMMARY:Silverbacks Improv Theatre Annual Holiday Show
 LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
 DESCRIPTION:It’s nearly that time of year again! On *Wednesday*\, Decembe
  r 9th\, Silverbacks Improv Theatre will interpret their signature improvis
@@ -42,13 +42,13 @@ DESCRIPTION:It’s nearly that time of year again! On *Wednesday*\, Decembe
  ive Yoga Day" (2019)\, "Don't Fit Day" (2020)\, "Balloon Heritage Day" (20
  22)\, "Sunphobia Day" (2023)\, "Arbor Day II" (2024)\, and "Hydro-Celebrat
  ion" (2025).\nWEDNESDAY\, December 9\, 2026\n7:30 pm at Cite des Arts\, MA
- IN Stage\nTickets are $15 online or at the door!\n\nhttps://happeningnext.
- com/event/silverbacks-annual-improvised-holiday-show-eid3a0ebmlpc7
-URL:https://happeningnext.com/event/silverbacks-annual-improvised-holiday-s
- how-eid3a0ebmlpc7
+ IN Stage\nTickets are $15 online or at the door!\n\nhttps://www.citedesart
+ s.org/events/silverbacks-improv-theatre-annual-holiday-show-1
+URL:https://www.citedesarts.org/events/silverbacks-improv-theatre-annual-ho
+ liday-show-1
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Silverbacks' Annual Improvised Holiday Show
+DESCRIPTION:Silverbacks Improv Theatre Annual Holiday Show
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

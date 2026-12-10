@@ -75,7 +75,9 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 3
+  "usual": 3,
+  "since": "2026-12-10T10:13:51+00:00",
+  "why": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 3

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T08:03:44Z",
+"updated": "2026-12-10T10:13:52Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 3,
+"note": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -417,7 +418,8 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628"
+"id": "93bac03628",
+"alsoOn": []
 },
 {
 "title": "The American Creed in Words and Images",
@@ -671,7 +673,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1236,7 +1239,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",

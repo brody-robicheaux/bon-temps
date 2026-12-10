@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T19:35:56Z",
+"updated": "2026-12-10T21:28:55Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -18,8 +18,9 @@
 },
 {
 "name": "Moncus Park",
-"ok": true,
-"count": 14
+"ok": false,
+"count": 11,
+"note": "TimeoutError: The read operation timed out (showing last good results)"
 },
 {
 "name": "Lafayette Travel",
@@ -145,7 +146,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -437,7 +438,8 @@
 "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/11/Member-Events-1080-x-1080-px-Facebook-Post-1.png",
 "source": "Moncus Park",
-"id": "0d8184e073"
+"id": "0d8184e073",
+"alsoOn": []
 },
 {
 "title": "Movies at Main",
@@ -1005,7 +1007,8 @@
 "url": "https://moncuspark.org/calendar-events/usatf/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/09/Logo-IconWordmark_Horizontal_Color-On-Light.jpg",
 "source": "Moncus Park",
-"id": "4c77b9d3a0"
+"id": "4c77b9d3a0",
+"alsoOn": []
 },
 {
 "title": "Christmas at The Bayou Christmas Concert",
@@ -1084,7 +1087,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "7aad40f12e"
+"id": "7aad40f12e",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -1659,7 +1663,8 @@
 "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/09/Champions-Course-5K.jpg",
 "source": "Moncus Park",
-"id": "015c41e6c1"
+"id": "015c41e6c1",
+"alsoOn": []
 },
 {
 "title": "Champions Course 5K",
@@ -1946,7 +1951,8 @@
 "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
 "image": "https://moncuspark.org/wp-content/uploads/2026/05/Pack-Walks-presented-by-Camp-Bow-Wow-at-Moncus-Park-2026.jpg",
 "source": "Moncus Park",
-"id": "491c3d8ef6"
+"id": "491c3d8ef6",
+"alsoOn": []
 },
 {
 "title": "Elf Trivia",
@@ -2702,7 +2708,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "e7adf71e82"
+"id": "e7adf71e82",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -2887,7 +2894,8 @@
 "url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
 "image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
 "source": "Moncus Park",
-"id": "c281a5f5bb"
+"id": "c281a5f5bb",
+"alsoOn": []
 },
 {
 "title": "Crystal Christmas - Holiday Singing with Crystal Harp",
@@ -3296,7 +3304,8 @@
 "url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
 "image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
 "source": "Moncus Park",
-"id": "cbfc6f6677"
+"id": "cbfc6f6677",
+"alsoOn": []
 },
 {
 "title": "Ballet de Noël Acadien",
@@ -3662,7 +3671,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "f4ebb824a6"
+"id": "f4ebb824a6",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -4160,7 +4170,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "640ad61fd0"
+"id": "640ad61fd0",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -4309,6 +4320,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

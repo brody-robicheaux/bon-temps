@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a63efe94e5@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261213T130000
+DTEND;TZID=America/Chicago:20261213T150000
+SUMMARY:An Afternoon with Keith Twitchell!
+LOCATION:Cavalier House Books\, 302 A Jefferson St
+DESCRIPTION:Join us at CHB Lafayette on Dec. 13 at 1 p.m. for a Reading\, Q
+ +A\, and book signing with Keith Twitchell!\nKeith will discuss his latest
+  book\, The Strangest Life\, which follows Ponchas\, a rare pink river dol
+ phin\, getting captured and brought to the United States. His intelligence
+  and perception far exceed the assumptions of those who confine him. Exper
+ iencing captivity with increasing clarity and despair\, Ponchas begins to 
+ observe human behavior with unsettling insight—our institutions\, our ri
+ tuals\, and our quiet justifications for domination. As he searches for a 
+ way home\, his fate becomes entangled with that of George Winslow\, the aq
+ uarium’s security chief\, a man whose methodical\, self-contained existe
+ nce begins to fracture as he is drawn into a pursuit that challenges every
+ thing he believes about responsibility\, freedom\, and the natural order o
+ f life.\nBlending environmental fiction\, myth\, and quiet suspense\, The 
+ Strangest Life is a colorful\, challenging meditation on captivity and con
+ science\, asking what it truly means to share a world with intelligences u
+ nlike our own—and whether understanding can arrive before it is too late
+ .\nOrder your copy of _The Strangest Life\, _and secure your seat through 
+ Bon Temps Tix! Book tickets will be available until 11:59 p.m. on Dec. 12.
+  General admission will remain open leading up to the event. RSVP today!\n
+ \nhttps://www.downtownlafayette.org/event/an-afternoon-with-keith-twitchel
+ l
+URL:https://www.downtownlafayette.org/event/an-afternoon-with-keith-twitche
+ ll
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:An Afternoon with Keith Twitchell!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

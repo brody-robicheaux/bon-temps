@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:81374832e9@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270207T173000
+DTEND;TZID=America/Chicago:20270207T193000
+SUMMARY:Mardi gras sip&shop pop-up
+LOCATION:A Southern Charm Venue\, 1017 East Saint Mary Boulevard\, Lafayett
+ e
+DESCRIPTION:�� My people! I’m so excited to announce that JJ’s will
+  be part of this amazing Mardi Gras event this February! ���\n\nCome
+  visit us and enjoy our delicious homemade cinnamon rolls\, freshly made w
+ ith love! ��\n\nWe can’t wait to see you all there! ��\n\nhttps:
+ //happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik
+URL:https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0e
+ fcp4ik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mardi gras sip&shop pop-up
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

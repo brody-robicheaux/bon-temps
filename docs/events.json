@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T01:49:36Z",
+"updated": "2026-12-10T03:51:15Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 16
+"count": 17
 },
 {
 "name": "Cité des Arts",
@@ -401,7 +401,6 @@
 "image": "https://static.wixstatic.com/media/62d2c2_ff35dc57941b4dfdbccc2cf4c1368cd6~mv2.png/v1/fill/w_1920,h_1080,al_c/62d2c2_ff35dc57941b4dfdbccc2cf4c1368cd6~mv2.png",
 "source": "Cité des Arts",
 "alsoOn": [
-"Happening Next (comedy)",
 "Happening Next (theatre)"
 ],
 "id": "22b62a5aac"
@@ -525,6 +524,9 @@
 "url": "https://happeningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti6",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Turkey+Taste+Test+Thursday+&date=Thu%2C+10+Dec%2C+2026+at+11%3A00+am&bg=1",
 "source": "Happening Next (food & drinks)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
 "id": "0d5eef2a43"
 },
 {
@@ -1041,7 +1043,6 @@
 "source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (art)",
-"Happening Next (festivals)",
 "Happening Next (music)",
 "Hideaway on Lee"
 ],
@@ -4932,6 +4933,7 @@
 "source": "Happening Next (theatre)",
 "alsoOn": [
 "Happening Next (Lafayette live music)",
+"Happening Next (comedy)",
 "Happening Next (music)",
 "Heymann Performing Arts Center"
 ],

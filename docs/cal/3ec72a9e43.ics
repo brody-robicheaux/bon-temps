@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3ec72a9e43@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261229T140000
+DTEND;TZID=America/Chicago:20261229T160000
+SUMMARY:Fiber Arts & Coffee
+LOCATION:CC's Coffee House (Congress at Ambassador Caffery Pkwy)\, 2825 Amb
+ assador Caffery Pkwy\, Lafayette
+DESCRIPTION:Fiber Arts Community\, let's meet up! Whether you crochet\, kni
+ t\, or cross stitch\, I'd love to get to know you.\nBring your current pro
+ ject to CC's Coffee at Ambassador Caffery and Congress St. on the 4th Tues
+ day of every month.\n\nhttps://happeningnext.com/event/fiber-arts-andamp-c
+ offee-eid3a0efknxde
+URL:https://happeningnext.com/event/fiber-arts-andamp-coffee-eid3a0efknxde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fiber Arts & Coffee
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T17:48:58Z",
+"updated": "2026-12-10T19:35:56Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 57
+"count": 58
 },
 {
 "name": "Happening Next (comedy)",
@@ -905,16 +905,12 @@
 "price": "",
 "free": false,
 "cats": [
-"music",
-"community"
+"music"
 ],
-"desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
-"url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
-"image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Hideaway on Lee"
-],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/julian-primeaux-3-w92yy-g9tnb-jtzps-aklzs-45ldw-apmcp-4w9tt-aebt8",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1753064011097-M91GXXEMY7QU6JSXHHGY/518337892_1310893694369173_3083855644395358307_n.jpg",
+"source": "Hideaway on Lee",
 "id": "14f2e62a25"
 },
 {
@@ -3855,6 +3851,25 @@
 "Happening Next (music)"
 ],
 "id": "4a9b74d45a"
+},
+{
+"title": "Fiber Arts & Coffee",
+"start": "2026-12-29T14:00",
+"end": "2026-12-29T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "CC's Coffee House (Congress at Ambassador Caffery Pkwy)",
+"address": "2825 Ambassador Caffery Pkwy, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Fiber Arts Community, let's meet up! Whether you crochet, knit, or cross stitch, I'd love to get to know you.\nBring your current project to CC's Coffee at Ambassador Caffery and Congress St. on the 4th Tuesday of every month.",
+"url": "https://happeningnext.com/event/fiber-arts-andamp-coffee-eid3a0efknxde",
+"image": "https://cdn.happeningnext.com/events6/banners/59c0a1f728938636c208e48c5a4f41f3abff802be0f56b7598d212d4059a0699-rimg-w709-h960-dc080808-gmir?v=1796819932",
+"source": "Happening Next (art)",
+"id": "3ec72a9e43"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Dillard",

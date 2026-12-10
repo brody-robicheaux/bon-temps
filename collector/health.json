@@ -9,9 +9,7 @@
   "usual": 8
  },
  "Moncus Park": {
-  "usual": 14,
-  "since": "2026-12-10T21:28:54+00:00",
-  "why": "TimeoutError: The read operation timed out (showing last good results)"
+  "usual": 14
  },
  "Lafayette Travel": {
   "usual": 26
@@ -77,10 +75,12 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 3
+  "usual": 3,
+  "since": "2026-12-10T23:32:41+00:00",
+  "why": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 3
+  "usual": 2
  },
  "Lafayette Public Library": {
   "usual": 3

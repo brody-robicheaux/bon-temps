@@ -27,12 +27,10 @@ DTSTART;TZID=America/Chicago:20270101T200000
 DTEND;TZID=America/Chicago:20270101T220000
 SUMMARY:Cedric Watson & Bijou Creole
 LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:https://www.hideawayonlee.com/events/cedric-watson-bijou-creole
- -3-ldmxc-gxmpg-mxawe-j9fj5-9efgd-ppgpx-rc4zx-a28w9-gwdaz-zekst-e22h9-lrsd5
- -y3k8t-9zjc4-aghgc-h2j3s-7re5s-zkw84-ndbr4
-URL:https://www.hideawayonlee.com/events/cedric-watson-bijou-creole-3-ldmxc
- -gxmpg-mxawe-j9fj5-9efgd-ppgpx-rc4zx-a28w9-gwdaz-zekst-e22h9-lrsd5-y3k8t-9
- zjc4-aghgc-h2j3s-7re5s-zkw84-ndbr4
+DESCRIPTION:Cedric Watson & Bijou Creole\n\nhttps://happeningnext.com/event
+ /cedric-watson-andamp-bijou-creole-eid3a0efla0bn
+URL:https://happeningnext.com/event/cedric-watson-andamp-bijou-creole-eid3a
+ 0efla0bn
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Cedric Watson & Bijou Creole

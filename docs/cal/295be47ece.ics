@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:295be47ece@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T190000
+DTEND;TZID=America/Chicago:20270109T220000
+SUMMARY:3rd Annual Lovers or Friends Social Event: 50 Shades of Red
+LOCATION:The Wilyard\, 710 Jefferson Blvd\, Lafayette
+DESCRIPTION:Get ready for the BREAKOUT EVENT OF 2027 that’s all about new
+  connections and dope vibes! Join us at The Wilyard on January 9\, 2027 at
+  7:00 PM for an unforgettable evening filled with good food & drinks and u
+ nique memories.\n\nWhether you’re coming with your lover or your best fr
+ iend\, this event promises fresh experiences every year to keep you on you
+ r toes. So bring your style\, your appetite\, and your good energy—becau
+ se this is where love\, friendship\, and fun collide in 50 shades of red!\
+ n\nGet ready for photo ops\, live music\, and new connections. Attire: Sem
+ i-formal in any shade of Red\n\nhttps://happeningnext.com/event/3rd-annual
+ -lovers-or-friends-social-event-50-shades-of-red-eid1ar6agdsiw
+URL:https://happeningnext.com/event/3rd-annual-lovers-or-friends-social-eve
+ nt-50-shades-of-red-eid1ar6agdsiw
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3rd Annual Lovers or Friends Social Event: 50 Shades of Red
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

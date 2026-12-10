@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0d5eef2a43@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261210T110000
+DTEND;TZID=America/Chicago:20261210T190000
+SUMMARY:Turkey Taste Test Thursday
+LOCATION:1601 Cameron st\, Lafayette
+DESCRIPTION:� TURKEY TAILS OUT NOW! ��\n\nSELLING THIS THURSDAY ! DON
+ T MISS OUT !!!\nIf you know Molly T’s\, then you already know we don’t
+  play about that flavor! �� We bringing y’all something different\, 
+ but you already know it’s seasoned with love and cooked to perfection!\n
+ Come get you a taste and see what everybody been talking about! Don’t wa
+ it until we sell out! ��\n� CATCH US OUT HERE:\n� Thursday & Frida
+ y – Grant St.\, Lafayette\, LA\n� 7 PM – 3 AM\n� Thursday\, Friday
+  & Saturday – The 4 Corners\n� 9 AM – 5 PM\nWhen the food gone\, the
+  flavor still there! SHAAAA! ���\n#viralreelsシ #337food #explorepa
+ ge #BoudinMan #turkeyboudin #turkeytail #foodiesoffacebook\n\nhttps://happ
+ eningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti6
+URL:https://happeningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti
+ 6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Turkey Taste Test Thursday
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

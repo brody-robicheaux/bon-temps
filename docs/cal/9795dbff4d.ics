@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9795dbff4d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261211T180000
+DTEND;TZID=America/Chicago:20261211T210000
+SUMMARY:Hugh & The Wrecking Crew
+LOCATION:Pedro's Tacos & Tequila Bar Lafayette\, 3323 Ambassador Caffery Pk
+ wy\, Lafayette
+DESCRIPTION:Party Band with a South Louisiana flavor playing Swamp Pop\, Da
+ nce Standards\, Zydeco\, Country\, R&B\, Soul\, and Blues.\n\nhttps://happ
+ eningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar5u8jk1g
+URL:https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar5u8
+ jk1g
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hugh & The Wrecking Crew
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

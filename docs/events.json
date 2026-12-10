@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T23:18:52Z",
+"updated": "2026-12-10T01:49:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 49
+"count": 50
 },
 {
 "name": "Happening Next (theatre)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 88
+"count": 87
 },
 {
 "name": "Happening Next (art)",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 4,
-"note": "RuntimeError: no event links on the events page (48090 bytes) (showing last good results)"
+"ok": true,
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -249,25 +248,6 @@
 "id": "91545678ec"
 },
 {
-"title": "Mahj & Music",
-"start": "2026-12-09T08:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "PC53 - Petroleum Club of Lafayette",
-"address": "111 Heymann Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "A Mahjong Tournament Benefiting the Acadiana Symphony Orchestra\nGather your mahjong friends and join us for a fabulous day of tiles, friendly competition, and giving back!\nHosted by the Acadiana Symphony Women’s League, Mahj & Music brings together mahjong enthusiasts for a day of spirited play, delicious food, exciting prizes, and community—all in support of the Acadiana Symphony Orchestra.\nWhether you're playing to win or simply enjoying a day around the table with friends, you'll have the opportunity to compete for wonderful prizes, browse our silent auction, and support the music and educational programs that enrich our Acadiana community.",
-"url": "https://happeningnext.com/event/mahj-andamp-music-eid3a0ebg3x40",
-"image": "https://cdn.happeningnext.com/events1/banners/c60b09bc1e3ff19b4f086756bd3419fbf4ff873b9e4536ee1c03cc686b227376-rimg-w1200-h675-dc083828-gmir?v=1794938412",
-"source": "Happening Next (music)",
-"id": "d089cd9b20"
-},
-{
 "title": "Artists’ Alliance",
 "start": "2026-12-09T09:00",
 "end": "2027-01-09T17:00",
@@ -289,25 +269,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-09T09:00",
-"end": "2026-12-09T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-09",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e9da0bf7aa"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -480,11 +441,7 @@
 "desc": "JOIN US FOR OUR WEEKLY OPEN JAM!\nHouse drum kit and amps provided, so bring your guitars, cymbals, and pedals, and let's jam!\n\nNo Cover!",
 "url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci7xwt",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+09+Dec%2C+2026+at+08%3A00+pm&bg=1",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)"
-],
+"source": "Happening Next (performances)",
 "id": "26128279c6"
 },
 {
@@ -522,7 +479,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-10",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "bf48de4996"
 },
 {
@@ -549,6 +509,25 @@
 "id": "aeb50c4902"
 },
 {
+"title": "Turkey Taste Test Thursday",
+"start": "2026-12-10T11:00",
+"end": "2026-12-10T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "1601 Cameron st, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "� TURKEY TAILS OUT NOW! ��\n\nSELLING THIS THURSDAY ! DONT MISS OUT !!!\nIf you know Molly T’s, then you already know we don’t play about that flavor! �� We bringing y’all something different, but you already know it’s seasoned with love and cooked to perfection!\nCome get you a taste and see what everybody been talking about! Don’t wait until we sell out! ��\n� CATCH US OUT HERE:\n� Thursday & Friday – Grant St., Lafayette, LA\n� 7 PM – 3 AM\n� Thursday, Friday & Saturday – The 4 Corners\n� 9 AM – 5 PM\nWhen the food gone, the flavor still there! SHAAAA! ���\n#viralreelsシ #337food #explorepage #BoudinMan #turkeyboudin #turkeytail #foodiesoffacebook",
+"url": "https://happeningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti6",
+"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Turkey+Taste+Test+Thursday+&date=Thu%2C+10+Dec%2C+2026+at+11%3A00+am&bg=1",
+"source": "Happening Next (food & drinks)",
+"id": "0d5eef2a43"
+},
+{
 "title": "USA Boxing National Championships",
 "start": "2026-12-10T11:30",
 "end": null,
@@ -565,8 +544,7 @@
 "url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
 "image": "",
 "source": "Cajundome",
-"id": "93bac03628",
-"alsoOn": []
+"id": "93bac03628"
 },
 {
 "title": "The American Creed in Words and Images",
@@ -819,8 +797,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -880,7 +857,6 @@
 "url": "https://happeningnext.com/event/2026-diocesan-celebration-of-our-lady-of-guadalupe-eid3a0eali0vf",
 "image": "https://cdn.happeningnext.com/events5/banners/b6ced64ec51bf2dd103b2d70ba270d24f339a466a2f6a6a46fd97213e913d314-rimg-w1200-h1600-dc080808-gmir?v=1794451813",
 "source": "Happening Next (festivals)",
-"hot": true,
 "id": "b9a57018c7"
 },
 {
@@ -952,6 +928,28 @@
 "id": "648f34aa1d"
 },
 {
+"title": "Hugh & The Wrecking Crew",
+"start": "2026-12-11T18:00",
+"end": "2026-12-11T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Pedro's Tacos & Tequila Bar Lafayette",
+"address": "3323 Ambassador Caffery Pkwy, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Party Band with a South Louisiana flavor playing Swamp Pop, Dance Standards, Zydeco, Country, R&B, Soul, and Blues.",
+"url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar5u8jk1g",
+"image": "https://cdn2.happeningnext.com/thumbs/thumb6b199580a91ab.jpg",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "9795dbff4d"
+},
+{
 "title": "Live Reading & Book Signing \" The Cajun Nativity \"",
 "start": "2026-12-11T19:00",
 "end": "2026-12-11T20:00",
@@ -993,7 +991,6 @@
 "Happening Next (performances)",
 "Happening Next (theatre)"
 ],
-"hot": true,
 "id": "b497d1b76a"
 },
 {
@@ -1049,25 +1046,6 @@
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
-},
-{
-"title": "Live at Sala: beatlesgirl909 + current husband",
-"start": "2026-12-11T20:00",
-"end": "2026-12-12T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nA night of Fab Four love: beatlesgirl909's Beatles tribute singalong, plus current husband's mods-and-mop-tops rock and roll.\nEvent details\n• When: Friday, December 11, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nFriday Night Live, British Invasion style. current husband brings sharp, '60s-flavored rock and roll, and beatlesgirl909 turns the living room into one big singalong of Beatles classics and deep cuts. Come ready to sing every word.\nAbout the artists\nbeatlesgirl909\nbeatlesgirl909 is a Beatles tribute project featuring a group of friends and musicians with a shared love of the Fab Four. Come together for an evening of classic songs, deep cuts, and singalongs. Featuring Renée Reed, Amanda Sphar, Chad Viator, Dylan Babineaux, and Ethan Brasseaux.\ncurrent husband\ncurrent husband is a rock and roll quartet in the tradition of mods and mop tops. Featuring Brett Hebert, Christiaan Mader, Frank Novak and Peter DeHart.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-beatlesgirl909-current-husband-eid3a0efhdtbq",
-"image": "https://cdn.happeningnext.com/events2/banners/038cff6521063248816a6ac9e5fba460e59a0ff817b719c8b9a4a7424f6ac7cd-rimg-w1200-h675-dc382828-gmir?v=1796782644",
-"source": "Happening Next (music)",
-"id": "d7a06db12c"
 },
 {
 "title": "Louisiana Surf Department",
@@ -1384,8 +1362,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -1656,29 +1633,6 @@
 "id": "05eb090cec"
 },
 {
-"title": "The Christmas Party Premiere: Characters Night Out",
-"start": "2026-12-12T19:00",
-"end": "2026-12-12T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sunday's",
-"address": "431 Jefferson Street, Lafayette",
-"price": "$8",
-"free": false,
-"cats": [
-"music",
-"arts"
-],
-"desc": "A festive night out where your favorite Christmas characters hit the party scene in person—come celebrate and make merry!\nAbout this Event\nThe Christmas Party Premiere: Characters Night Out is where all your faves will be.\nCome join us for a cozy and festive evening at Sunday's ! Who said dressing up is only for Halloween? Put on your favorite christmas movie character outfit and get ready to mingle with friends old and new. This in person event is the perfect way to kick off the holiday season. Enjoy delicious dishes, festive drinks, great music, and create new memories. Don't forget to bring your holiday spirit and your character's attitude!",
-"url": "https://happeningnext.com/event/the-christmas-party-premiere-characters-night-out-eid1ef0l93tr5oa",
-"image": "https://cdn.happeningnext.com/events4/banners/6bfa7fb0f14c0f823a5a7575ee01a198756051c4efa62314bb6fb6690403d616-rimg-w1200-h1789-dc085838-gmir.jpg?v=1793533564",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
-"id": "620ef67a0a"
-},
-{
 "title": "The Nutcracker - Evening",
 "start": "2026-12-12T19:00",
 "end": null,
@@ -1714,7 +1668,6 @@
 "url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-12-19-00",
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
-"hot": true,
 "id": "c5990c9724"
 },
 {
@@ -3215,8 +3168,7 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4218,10 +4170,13 @@
 "cats": [
 "music"
 ],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/cedric-watson-bijou-creole-3-ldmxc-gxmpg-mxawe-j9fj5-9efgd-ppgpx-rc4zx-a28w9-gwdaz-zekst-e22h9-lrsd5-y3k8t-9zjc4-aghgc-h2j3s-7re5s-zkw84-ndbr4",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1724638537801-HBKJEJ3LVV8R1G081USN/454723353_1028599772598568_7483294449994770911_n.jpg",
-"source": "Hideaway on Lee",
+"desc": "Cedric Watson & Bijou Creole",
+"url": "https://happeningnext.com/event/cedric-watson-andamp-bijou-creole-eid3a0efla0bn",
+"image": "https://cdn.happeningnext.com/events1/banners/dfa0c574ea0436c17e00a114069726fbfc163df6b7502ee3b6d09c3717a02c3f-rimg-w1200-h675-dcf8f8f8-gmir?v=1796837309",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Hideaway on Lee"
+],
 "id": "21fdb3f71e"
 },
 {
@@ -4836,23 +4791,27 @@
 "id": "3d65e22fb5"
 },
 {
-"title": "3rd Annual Lovers Or Friends: 50 Shades of Red",
+"title": "3rd Annual Lovers or Friends Social Event: 50 Shades of Red",
 "start": "2027-01-09T19:00",
 "end": "2027-01-09T22:00",
 "allDay": false,
 "ongoing": false,
 "venue": "The Wilyard",
-"address": "710 Jefferson Boulevard, Lafayette",
-"price": "$43",
+"address": "710 Jefferson Blvd, Lafayette",
+"price": "$35",
 "free": false,
 "cats": [
+"music",
 "food"
 ],
-"desc": "Celebrate love, friendship, and every shade in between at our 3rd Annual Lovers Or Friends: 50 Shades of Red!\nAbout this Event\n\n3rd Annual Lovers Or Friends: 50 Shades of Red Get ready for a night that’s all about new connections and dope vibes ! Join us at The Wilyard on January 9, 2027 at 7:00 PM for an unforgettable evening filled with good food & drinks and unique memories .\nWhether you’re coming with your lover or your best friend, this event promises fresh experiences every year to keep you on your toes. So bring your style, your appetite, and your good energy—because this is where love, friendship, and fun collide in 50 shades of red!\n\nhttps://www.youtube.com/shorts/Nsy3vUpeIdg",
-"url": "https://happeningnext.com/event/3rd-annual-lovers-or-friends-50-shades-of-red-eid1ef0l9gcgn1r",
-"image": "https://cdn.happeningnext.com/events3/banners/3b1476f6694a87d5f6db36e26810646e839dfd61ab0d217daf96a201ab2062f3-rimg-w1200-h1789-dc180808-gmir.jpg?v=1794439144",
-"source": "Happening Next (food & drinks)",
-"id": "ee6ab68ecb"
+"desc": "Get ready for the BREAKOUT EVENT OF 2027 that’s all about new connections and dope vibes! Join us at The Wilyard on January 9, 2027 at 7:00 PM for an unforgettable evening filled with good food & drinks and unique memories.\n\nWhether you’re coming with your lover or your best friend, this event promises fresh experiences every year to keep you on your toes. So bring your style, your appetite, and your good energy—because this is where love, friendship, and fun collide in 50 shades of red!\n\nGet ready for photo ops, live music, and new connections. Attire: Semi-formal in any shade of Red",
+"url": "https://happeningnext.com/event/3rd-annual-lovers-or-friends-social-event-50-shades-of-red-eid1ar6agdsiw",
+"image": "https://cdn2.happeningnext.com/thumbs/thumb6b19983822350.jpg",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (food & drinks)"
+],
+"id": "295be47ece"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -4973,6 +4932,7 @@
 "source": "Happening Next (theatre)",
 "alsoOn": [
 "Happening Next (Lafayette live music)",
+"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"
@@ -6108,6 +6068,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -6223,6 +6184,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "474bb8ba20"
 }
 ]

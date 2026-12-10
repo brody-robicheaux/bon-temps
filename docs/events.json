@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T03:51:15Z",
+"updated": "2026-12-10T05:53:41Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 59
+"count": 57
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 20
+"count": 21
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,12 +79,12 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 43
+"count": 46
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Happening Next (festivals)",
@@ -244,7 +244,6 @@
 "url": "https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc28",
 "image": "https://cdn.happeningnext.com/events6/banners/19cb303ae3b51d6418a9b95e34660477065ac894331fcd43e377f069fba8936a-rimg-w680-h339-dca8c8f8-gmir?v=1796553316",
 "source": "Happening Next (festivals)",
-"hot": true,
 "id": "91545678ec"
 },
 {
@@ -267,7 +266,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -290,7 +288,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -316,30 +313,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Line Dance Class & Holiday Social",
-"start": "2026-12-09T17:30",
-"end": "2026-12-09T18:30",
-"allDay": false,
-"ongoing": false,
-"venue": "GoodWolf Power Yoga / Pilates Reformer Studio",
-"address": "1921 Kaliste Saloom Rd, Ste 208A, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness",
-"community"
-],
-"desc": "🎄💃 LET’S LINE DANCE & CELEBRATE! 🐺\nGoodWolf Power Yoga / Pilates Reformer Studio is wrapping up an incredible 2026 with a little dancing, laughter, and holiday cheer! ❤️\nJoin us for a Line Dance Class & Holiday Social with Britlyn Delahoussaye!\n📅 Wednesday, December 9th\n⏰ 5:30–6:30 PM\n📍 GoodWolf Power Yoga / Pilates Reformer Studio\nThis is our way of saying THANK YOU for making 2026 such a wonderful year at GoodWolf! We appreciate our amazing community and can’t wait to celebrate with you!\nAnd here’s something exciting… 🤠\nWe’re bringing LINE DANCING to GoodWolf TWICE A MONTH in 2027! 🎉\nCome get a little sneak peek of what’s ahead!\n✨ No line dancing experience? No problem!\n👟 Wear comfortable clothing and shoes you can easily move and dance in.\n🥂 Light refreshments will be served!\nBring your friends, your holiday spirit, and your dancing feet! Whether you’re a seasoned dancer or have two left feet, come join the fun!\nLet’s dance our way into 2027, GoodWolf style! 🐺🩶💃\n#GoodWolf #yogastudio #pilatesstudio\n#LineDancing #HolidaySocial #GoodWolfCommunity #LafayetteLA",
-"url": "https://happeningnext.com/event/line-dance-class-andamp-holiday-social-eid3a0ebmlru4",
-"image": "https://cdn.happeningnext.com/events8/banners/6deef87d498f163389a79367e9a749a803f5435608da51856f446e97b5a9e7ab-rimg-w960-h960-dcf8f8f8-gmir?v=1795016512",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (fitness)",
-"Happening Next (health wellness)"
-],
-"id": "9612c19e6c"
-},
-{
 "title": "Noël Acadien au Village",
 "start": "2026-12-09T17:30",
 "end": "2026-12-09T21:00",
@@ -357,7 +330,6 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
-"hot": true,
 "id": "a5ae7af999"
 },
 {
@@ -378,9 +350,6 @@
 "url": "https://acadianacenterforthearts.org/events/artist-round-up-dioramas/?occurrence=2026-12-09",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Artist-Talk-Kate-Gordon-Website.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Happening Next (art)"
-],
 "id": "fd5875d152"
 },
 {
@@ -396,13 +365,10 @@
 "cats": [
 "theater"
 ],
-"desc": "It’s nearly that time of year again! On *Wednesday*, December 9th, Silverbacks Improv Theatre will interpret their signature improvisations through the lens of a brand new, completely made up Holiday!\nFor this show, each of the performers will be wearing a Holiday Sweater and invite the audience to do the same. ANY Holiday themed items are welcome – the audience is invited to wear their finest Christmas, Easter, Mardi Gras, or even Groundhog Day sweaters to add to the fun.\nOur previously invented and celebrated holidays are “Paper-Clip Appreciation Day” (2012), “Garden Gnome Day” (2013), “Leonardo DaVinci’s Mother’s Birthday” (2014), “Picasso-Palooza” (2015), “St. Lampshades Day” (2016), “Structural Support Day” (2017), and “Snowpocalypse: The Anniversary of that One Day It Snowed in Louisiana” (2018), \"Aggressive Yoga Day\" (2019), \"Don't Fit Day\" (2020), \"Balloon Heritage Day\" (2022), \"Sunphobia Day\" (2023), \"Arbor Day II\" (2024), and \"Hydro-Celebration\" (2025).\nWEDNESDAY, December 9, 2026\n7:30 pm at Cite des Arts, MAIN Stage\nTickets are $15 online or at the door!",
+"desc": "Have some holiday laughs with this festive improvised holiday show!",
 "url": "https://www.citedesarts.org/events/silverbacks-improv-theatre-annual-holiday-show-1",
 "image": "https://static.wixstatic.com/media/62d2c2_ff35dc57941b4dfdbccc2cf4c1368cd6~mv2.png/v1/fill/w_1920,h_1080,al_c/62d2c2_ff35dc57941b4dfdbccc2cf4c1368cd6~mv2.png",
 "source": "Cité des Arts",
-"alsoOn": [
-"Happening Next (theatre)"
-],
 "id": "22b62a5aac"
 },
 {
@@ -423,25 +389,6 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam_L9F2.png",
 "source": "Blue Moon Saloon",
 "id": "bd33f6cf07"
-},
-{
-"title": "OPEN MIC STONER ROCK JAM",
-"start": "2026-12-09T20:00",
-"end": "2026-12-09T23:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "JOIN US FOR OUR WEEKLY OPEN JAM!\nHouse drum kit and amps provided, so bring your guitars, cymbals, and pedals, and let's jam!\n\nNo Cover!",
-"url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci7xwt",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+09+Dec%2C+2026+at+08%3A00+pm&bg=1",
-"source": "Happening Next (performances)",
-"id": "26128279c6"
 },
 {
 "title": "Hilliard Society Holiday Party",
@@ -653,7 +600,6 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "229015b717"
 },
 {
@@ -859,6 +805,7 @@
 "url": "https://happeningnext.com/event/2026-diocesan-celebration-of-our-lady-of-guadalupe-eid3a0eali0vf",
 "image": "https://cdn.happeningnext.com/events5/banners/b6ced64ec51bf2dd103b2d70ba270d24f339a466a2f6a6a46fd97213e913d314-rimg-w1200-h1600-dc080808-gmir?v=1794451813",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "b9a57018c7"
 },
 {
@@ -947,6 +894,7 @@
 "image": "https://cdn2.happeningnext.com/thumbs/thumb6b199580a91ab.jpg",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (dance)",
 "Happening Next (music)"
 ],
 "id": "9795dbff4d"
@@ -1040,10 +988,9 @@
 "desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
 "url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (performances)",
+"source": "Happening Next (music)",
 "alsoOn": [
 "Happening Next (art)",
-"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
@@ -1280,7 +1227,6 @@
 "Happening Next (festivals)",
 "Happening Next (music)"
 ],
-"hot": true,
 "id": "cd076f8365"
 },
 {
@@ -2861,6 +2807,25 @@
 "id": "4c821ed641"
 },
 {
+"title": "Winter Color Study",
+"start": "2026-12-19T10:00",
+"end": "2026-12-19T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Johnston St, Lafayette, LA, United States",
+"address": "100 Broadmoor Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Join us for a winter color study using colored pencils. We will explore simple shapes, color blending and shading to create a winter-themed drawing. Suitable for beginners. Participants bring their own colored pencils, paper and eraser. Please note: the host is not trained to provide specialised support for students with additional needs.",
+"url": "https://happeningnext.com/event/winter-color-study-eid3a0eff7jb3",
+"image": "https://cdn.happeningnext.com/events7/banners/141f989053c8ce6a2662ff4364d7719c567b2a90254b895fe289400f149193ef-rimg-w555-h360-dcf8f8f8-gmir?v=1796751765",
+"source": "Happening Next (art)",
+"id": "9982902dae"
+},
+{
 "title": "Ragin' Cajuns Women's Basketball vs Coastal Carolina",
 "start": "2026-12-19T12:00",
 "end": "2026-12-19T14:00",
@@ -4377,12 +4342,15 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"arts"
 ],
 "desc": "Come shake off the holidays at The Sidecar! Le Bal de Lafayette Playboys will play the old hits of Aldus Roger, the King of the French Accordion. Roddie Romero on accordion, Luke Huval and Blake Miller on fiddles, Drew Simon on drums, Lyle Begnaud on steel guitar, and Joe Vidrine on bass. Everybody welcome. Allons danser!",
 "url": "https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr",
 "image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h628-dcf8f8e8-gmir?v=1796766525",
-"source": "Happening Next (music)",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "067d862b8c"
 },
 {
@@ -4704,6 +4672,7 @@
 "image": "https://cdn.happeningnext.com/events7/banners/222cf78ea10384a981dc1b44e12d4c840816f7faf6c4c3088ed2aa78b7eeb511-rimg-w1200-h628-dc282858-gmir?v=1796751757",
 "source": "Happening Next (theatre)",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (performances)"
 ],
 "id": "b74c7ac55b"
@@ -5314,8 +5283,8 @@
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "GoodWolf Power Yoga / Pilates Reformer Studio",
-"address": "1921 Kaliste Saloom Rd, Lafayette",
+"venue": "1921 Kaliste Saloom Rd, Ste 208A, Lafayette",
+"address": "",
 "price": "",
 "free": false,
 "cats": [
@@ -5650,7 +5619,11 @@
 "desc": "Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy presents Harland Williams: COMZILLA Comedy Tour\nSunday, January 24th at 6:30PM & 8:30PM\nTickets go on sale on Friday, Aug. 14th to the general public at 8:00 AM. Mailing list subscribers get early access now (check your email)\nVIP (reserved seating in the first 3 rows) and General Admission tickets available (plus taxes/fees).\nComedian and Actor Harland Williams is known the world over for his hilarious movie roles and outlandish stand up and sketch comedy routines. From his unforgettable roles in films such as Dumb and Dumber, Something about Mary, Half Baked, Rocketman, Sorority Boys, Down Periscope and so many more.\nHarland has been described as a scene stealing actor whose unique portrayals of his characters keep them etched in the minds of filmgoers everywhere. Add to this his incredible stand up comedy routines, which have been seen on Letterman, The Tonight Show, Conan O’Brian, HBO, Comedy Central and everywhere else.\nDescribed as sharp, witty, unpredictable and original; Harland is the true master of joke telling and crowd interaction. His improvisational skills led to him winning the award for best improviser on NBC’s prime time series, ‘Thank God You Are Here’ (available on YouTube ).\nHarland Williams is the rare comic artist who has managed to master both Stand Up and Sketch comedy and combine them both masterfully into his shows. Fresh, funny and always full of the unexpected, Harland’s incredible shows are not to be missed.\n\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is inside the DoubleTree Hotel at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating on a first-come, first-served basis | Drinks can be purchased at the bar | 2 full bars and a restaurant on-site.",
 "url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0e1u4r9t",
 "image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w1200-h675-dc080808-gmir?v=1788804678",
-"source": "Happening Next (comedy)",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (art)",
+"Happening Next (comedy)"
+],
 "id": "cb8f8181c6"
 },
 {

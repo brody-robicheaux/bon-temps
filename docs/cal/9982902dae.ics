@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9982902dae@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261219T100000
+DTEND;TZID=America/Chicago:20261219T120000
+SUMMARY:Winter Color Study
+LOCATION:Johnston St\, Lafayette\, LA\, United States\, 100 Broadmoor Blvd\
+ , Lafayette
+DESCRIPTION:Join us for a winter color study using colored pencils. We will
+  explore simple shapes\, color blending and shading to create a winter-the
+ med drawing. Suitable for beginners. Participants bring their own colored 
+ pencils\, paper and eraser. Please note: the host is not trained to provid
+ e specialised support for students with additional needs.\n\nhttps://happe
+ ningnext.com/event/winter-color-study-eid3a0eff7jb3
+URL:https://happeningnext.com/event/winter-color-study-eid3a0eff7jb3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winter Color Study
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-11T05:51:25Z",
+"updated": "2026-12-11T07:57:44Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Acadiana Center for the Arts",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 26
+"count": 29
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 58
+"count": 56
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 21
+"count": 20
 },
 {
 "name": "Happening Next (concerts)",
@@ -79,12 +79,12 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 46
+"count": 44
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 19
+"count": 18
 },
 {
 "name": "Happening Next (festivals)",
@@ -145,12 +145,12 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Blue Moon Saloon",
@@ -165,29 +165,10 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 14
+"count": 13
 }
 ],
 "events": [
-{
-"title": "Crit Nite",
-"start": "2026-11-12T18:00",
-"end": "2026-12-10T18:30",
-"allDay": false,
-"ongoing": true,
-"venue": "Basin Arts",
-"address": "126 S Buchanan St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/crit-nite-eid3a0e832j4j",
-"image": "https://cdn.happeningnext.com/events4/banners/905f676dfafbb33eb7d34879636ced3b553bc80def1f6b643411172b4310d4fe-rimg-w1200-h675-dcb8c878-gmir?v=1792973222",
-"source": "Happening Next (exhibitions)",
-"id": "2bc6311c38"
-},
 {
 "title": "Miracle on Jefferson St",
 "start": "2026-11-21T16:30",
@@ -246,238 +227,6 @@
 "source": "Happening Next (festivals)",
 "hot": true,
 "id": "91545678ec"
-},
-{
-"title": "Hilliard Society Holiday Party",
-"start": "2026-12-10T00:00",
-"end": "2026-12-10T23:59",
-"allDay": true,
-"ongoing": false,
-"venue": "Hilliard Art Museum",
-"address": "710 E St Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries. In the company of university leadership and the UL Lafayette Foundation Board, guests enjoy live jazz, holiday cocktails, and passed hors d’oeuvres amid the season’s exhibitions and the permanent collection.\n\nBy invitation | Cocktail attire\n\nTo learn more about becoming a member of the Hilliard Society, contact hilliard@louisiana.edu .",
-"url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
-"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/Hilliard_MemberHolidayParty_December2025_089-e1786999973206.webp",
-"source": "Hilliard Art Museum",
-"id": "5793a9b13e"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-10T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-10",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-10T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-10",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-10T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-10",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Creative Fitness For Seniors",
-"start": "2026-12-10T10:00",
-"end": "2026-12-10T10:45",
-"allDay": false,
-"ongoing": false,
-"venue": "Basin Arts",
-"address": "126 S Buchanan St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Join Aly Schexnayder for a welcoming, adaptable movement class designed to support mobility, balance, coordination, and overall well-being. Creative Fitness for Seniors offers a relaxed way to stay active, connect with others, and move at your own pace.\nNo dance or fitness experience necessary. Just wear something\ncomfortable and come ready to move!\n📅 Thursdays | September 17 to December 17, 2026 | No class November 26\n🕙 10:00 to 10:45 AM\n📍 Basin Arts | 126 S. Buchanan St.\n✨ FREE | Open to adults 60+\nREGISTER HERE: https://basinarts.as.me/schedule/45d24a52/?appointmentTypeIds[]=97749393",
-"url": "https://happeningnext.com/event/creative-fitness-for-seniors-eid3a0eekk65v",
-"image": "https://cdn.happeningnext.com/events3/banners/0720d2f6643f9d151c2ef2316d28d0f61bd7eabffc23afcd14f827814dfc46c0-rimg-w1200-h676-dce8f8f8-gmir?v=1796397168",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (fitness)",
-"Happening Next (health wellness)"
-],
-"id": "aeb50c4902"
-},
-{
-"title": "The American Creed in Words and Images",
-"start": "2026-12-10T16:30",
-"end": "2026-12-10T19:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W. Vermilion St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"community"
-],
-"desc": "For teachers of 6–12 grade\nAmerica’s 250th anniversary is an ideal time to reflect on and explore the American Creed, what economist Gunnar Myrdal refers to as “ (what) Americans of all national origins, classes, regions, creeds, and colors, have . . . in common: a social ethos, a political creed.” Since 2018, students around the country have been discussing American Creed videos (streaming on PBS LearningMedia) in class, with curricular support from the National Writing Project. Students have also been invited to create and share their own stories and reflections in photos, captions and/or essays via KQED’s national Youth Media Challenge publishing platform. This workshop supports adding Louisiana voices, which have been largely missing, to this nationwide initiative. Let’s get Acadiana students published!\nTwo National Writing Project Teacher Consultants, Lafayette Parish School System middle school teachers who have recently incorporated these exercises with their students, and the American Creed in Louisiana project lead, will guide middle and high school teachers through using photopoetry, a combination of art and literature that expresses feelings and emotions through both words and images. Participants will learn to guide students to create their own photopoems that capture the limitless potential and challenges of our American Creed.\nNo prior poetry or photography experience is required to participate. Bring your pens and phones and immerse yourself in easily adaptable exercises that can immediately be incorporated into classrooms to engage students in exploring these important foundational ideas of our nation in creative ways.\nABOUT THE PRESENTERS\nToby Daspit is Professor of Education and Emeritus Consultant with the National Writing Project of Acadiana at the University of Louisiana at Lafayette. He is the Project Lead for American Creed in Louisiana, funded by the National Writing Project. Toby has nearly four decades of experience as a middle, high school, and university educator. He is the founder of the Improving the Blank Page Youth Writing Program and is a featured poet for the 2026 Festival of Words.\nEmily Weber is a middle school English Language Arts teacher at Edgar Martin Middle School in Lafayette Parish. She is currently pursuing a Master’s degree in Educational Leadership at the University of Louisiana Monroe. Emily’s classroom is built around the belief that every student has a story worth telling. She has a particular passion for creative writing and strives to help students discover that writing is not just an academic skill but a powerful way to communicate, reflect, and connect with the world around them. Emily is a National Writing Project Teacher Consultant.\nKerrie Skerrett teaches gifted 6th grade English Language Arts at Edgar Martin Middle School and is entering her 14th year as an educator, with experience teaching in both general education and gifted settings. She is a graduate of both ULL and ULM. Kerrie, a National Writing Project Teacher Consultant, is involved in the American Creed Project because she is passionate about giving students opportunities to engage in authentic writing and make meaningful connections to the world around them.",
-"url": "https://happeningnext.com/event/the-american-creed-in-words-and-images-eid3a0e7lfooe",
-"image": "https://cdn.happeningnext.com/events5/banners/51758f21c0ec81afb88a2f1e32b274b9f294273cbdad8f1d6db9f6298fb36214-rimg-w1200-h675-dcf8f8f8-gmir?v=1792789414",
-"source": "Happening Next (art)",
-"id": "bcb604c719"
-},
-{
-"title": "Merry Movie Night – Members & Legacy Circle",
-"start": "2026-12-10T17:30",
-"end": "2026-12-10T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive! This year we’re celebrating our Friends of Moncus Park and Legacy Circle members with a holiday screening of Elf in the Doerle Pavilion. 🎄 Grab a hot cocoa, enjoy family activities, a special holiday train ride by All Aboard Party Headquarters, and snap a photo with Santa before the movie starts. It’s our way of saying thank you for being part of your park all year long. Please RSVP and let us know how many are coming, including kids, so we can save room for everyone! RSVP Not a member yet? Join at moncuspark.org/membership and come celebrate with us.",
-"url": "https://moncuspark.org/calendar-events/merry-movie-night/",
-"image": "https://moncuspark.org/wp-content/uploads/2026/11/Member-Events-1080-x-1080-px-Facebook-Post-1.png",
-"source": "Moncus Park",
-"id": "0d8184e073"
-},
-{
-"title": "Movies at Main",
-"start": "2026-12-10T17:30",
-"end": "2026-12-10T19:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Main Library",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Enjoy nostalgic movies at the Main Library. No registration required. Ages 14 and up. December 10: The Nightmare Before Christmas (PG, 1993). December 17: A Christmas Carol (PG, 2009).",
-"url": "https://lafayettela.libcal.com/event/17532845",
-"image": "",
-"source": "Lafayette Public Library",
-"id": "11aac89b9f"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-10T17:30",
-"end": "2026-12-10T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "5399829c44"
-},
-{
-"title": "*FREE SHOW!* the Has Beans",
-"start": "2026-12-10T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater"
-],
-"desc": "The Has Beans perform an eclectic mix of Cajun, Zydeco, Americana, Swamp Blues as well as an ever expanding repertoire of original songs. Unafraid to color outside of the lines, but always keeping that strong South Louisiana groove going. The Has Beans are a band that could only have come out of the fertile musical climate of Lafayette, Louisiana!\nMusicians Danny Kimball (drums), Ward Lormand (accordion), Blake Castille (guitar), Phil Kaelin (guitar), Tommy Bodin (bass), Henry Hample (fiddle) all spent years playing, absorbing and learning from the legends of Cajun, Creole and Zydeco music. Has Beans inspiration and namesake comes from Red Beans and Rice Revue (including original \"Bean\" Danny Kimball), who were one of the early influences of Cajun music to the youth of South Louisiana in the mid 1970’s.\nIn the early 70's dancehalls like Jay’s Lounge, Bon Ton Rouler’ and Hamilton Club became the foundation for a growing appreciation of local music. This is where groups like Red Beans and Rice Revue, Zachary Richard and Michael Doucet's pre - Beausoleil group \"Coteau\" were setting the old dancehalls on fire. The music pouring out of the dances was exciting, very danceable and yes, rebellious; Traditional Cajun tunes and instruments blended with the melodic, improvisational lead guitar influence of the Allman Brothers and GratefulDead. The music blasting out of these old dance halls turned a whole younger generation onto the indigenous music of South Louisiana.",
-"url": "https://happeningnext.com/event/free-show-the-has-beans-eid3a0ecv4dbu",
-"image": "https://cdn.happeningnext.com/events8/banners/48a4af12b42efa60280a6362b4a366d14ec337034e30ea55fe06e2478a65d9a1-rimg-w960-h540-dc184878-gmir?v=1795627828",
-"source": "Happening Next (performances)",
-"hot": true,
-"id": "229015b717"
-},
-{
-"title": "Dance This Holiday",
-"start": "2026-12-10T19:00",
-"end": "2026-12-10T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Wonderland Center for Performing Arts",
-"address": "2807 Johnston Street, Lafayette",
-"price": "$25",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Get into the holiday spirit, hit the dance floor, and celebrate the season together in person!\nAbout this Event\n\nDance This Holiday Join us as our talented dancers (ages 3-8) take the stage to weave a tapestry of holiday enchantment through their captivating performances.",
-"url": "https://happeningnext.com/event/dance-this-holiday-eid1ef0l92nedha",
-"image": "https://cdn.happeningnext.com/events2/banners/57e6feb9118c02b3d4569828eca8b46c623330ed452e9cf645b21e25ef48d188-rimg-w1200-h675-dc486868-gmir.jpg?v=1793404928",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (dance)"
-],
-"id": "ef854b1c18"
 },
 {
 "title": "Live at Sala: Dr. Geovane Santos Brazilian Jazz Trio + Steve Adams Trio",
@@ -583,6 +332,29 @@
 "id": "1a077b4b77"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-11T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-11",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-11T09:00",
 "end": "2026-12-11T17:00",
@@ -603,6 +375,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "c74432fd3c"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-11T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-11T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-11",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "USA Boxing National Championships",
@@ -703,6 +520,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "af88db8b41"
 },
 {
@@ -4268,6 +4086,25 @@
 "id": "067d862b8c"
 },
 {
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
+},
+{
 "title": "Acadian Special",
 "start": "2027-01-03T19:00",
 "end": "2027-01-03T21:00",
@@ -5957,6 +5794,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -6072,6 +5910,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -6091,6 +5930,7 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
+"hot": true,
 "id": "81374832e9"
 },
 {
@@ -6110,7 +5950,65 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "1a635b494a"
+},
+{
+"title": "Queen Evangeline’s Parade",
+"start": "2027-02-08T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 6 p.m. GoMardiGras.com.",
+"url": "https://www.lafayettetravel.com/event/queen-evangeline%e2%80%99s-parade/46623/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/March-4-2-_3747075B-CF22-1947-FF9A009D0CE3FCB1_37484a06-d3c6-a19c-e575104b894a90ee.jpg",
+"source": "Lafayette Travel",
+"id": "f0a6476fd1"
+},
+{
+"title": "Le Festival de Mardi Gras à Lafayette",
+"start": "2027-02-09T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajun Field",
+"address": "2351 W Congress St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Cajun Field, Lafayette. Carnival rides & games, live music, food vendors, and parades roll through the festival grounds. Times vary. GoMardiGras.com. Check Back For 2027 Live Music Schedule",
+"url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
+"source": "Lafayette Travel",
+"id": "afcfd141c1"
+},
+{
+"title": "Mardi Gras Show at Miami Moon",
+"start": "2027-02-09T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Simcoe Street",
+"address": "932 E Simcoe St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Miami Moon, Lafayette. SDFLafayette.org/Events/.",
+"url": "https://www.lafayettetravel.com/event/mardi-gras-show-at-miami-moon/46628/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-08-56-46-Search-results---Dropbox_378B2794-91EF-CEA9-38AB97326AE34AE1_3797da65-d7dd-b13a-ee134def0281ae48.png",
+"source": "Lafayette Travel",
+"id": "34e7971ba2"
 }
 ]
 }

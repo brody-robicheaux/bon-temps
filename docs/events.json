@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T23:32:42Z",
+"updated": "2026-12-11T01:47:38Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 3,
-"note": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
+"ok": true,
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -245,6 +244,7 @@
 "url": "https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc28",
 "image": "https://cdn.happeningnext.com/events6/banners/19cb303ae3b51d6418a9b95e34660477065ac894331fcd43e377f069fba8936a-rimg-w680-h339-dca8c8f8-gmir?v=1796553316",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "91545678ec"
 },
 {
@@ -286,7 +286,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -309,7 +308,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -458,7 +456,6 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
-"hot": true,
 "id": "5399829c44"
 },
 {
@@ -485,7 +482,6 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "229015b717"
 },
 {
@@ -653,8 +649,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -850,6 +845,7 @@
 "Happening Next (performances)",
 "Happening Next (theatre)"
 ],
+"hot": true,
 "id": "b497d1b76a"
 },
 {
@@ -1131,7 +1127,6 @@
 "Happening Next (festivals)",
 "Happening Next (music)"
 ],
-"hot": true,
 "id": "cd076f8365"
 },
 {
@@ -1214,8 +1209,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -1521,6 +1515,7 @@
 "url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-12-19-00",
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
+"hot": true,
 "id": "c5990c9724"
 },
 {
@@ -3059,8 +3054,8 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"id": "97310f388e",
-"alsoOn": []
+"hot": true,
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -5988,7 +5983,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -6104,7 +6098,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -6124,7 +6117,6 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
-"hot": true,
 "id": "81374832e9"
 },
 {
@@ -6144,7 +6136,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "1a635b494a"
 }
 ]

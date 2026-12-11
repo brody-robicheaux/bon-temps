@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:58:04Z",
+"updated": "2026-12-11T11:43:46Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 1
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -420,6 +420,26 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "e607e2d6a3"
+},
+{
+"title": "USA Boxing National Championships",
+"start": "2026-12-11T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"hot": true,
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -962,6 +982,26 @@
 "image": "https://cdn.happeningnext.com/events10/banners/2f5537d9feed6f2d70f5fb3e53834440ae00f6f35a65c976464034aaa28dadae-rimg-w1200-h1552-dce8f8f8-gmir?v=1791176738",
 "source": "Happening Next (food & drinks)",
 "id": "e158a4b8ee"
+},
+{
+"title": "USA Boxing National Championships",
+"start": "2026-12-12T11:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
+"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
+"image": "",
+"source": "Cajundome",
+"hot": true,
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",

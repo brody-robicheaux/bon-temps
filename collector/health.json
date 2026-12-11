@@ -24,7 +24,7 @@
   "usual": 12
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 49
+  "usual": 50
  },
  "Happening Next (theatre)": {
   "usual": 12
@@ -39,10 +39,10 @@
   "usual": 20
  },
  "Happening Next (concerts)": {
-  "usual": 28
+  "usual": 29
  },
  "Happening Next (music)": {
-  "usual": 86
+  "usual": 87
  },
  "Happening Next (art)": {
   "usual": 44
@@ -75,12 +75,10 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 3,
-  "since": "2026-12-11T15:46:16+00:00",
-  "why": "RuntimeError: no event links on the events page (48010 bytes) (showing last good results)"
+  "usual": 2
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 2
+  "usual": 3
  },
  "Lafayette Public Library": {
   "usual": 2

@@ -21,7 +21,7 @@
   "usual": 5
  },
  "Hideaway on Lee": {
-  "usual": 13
+  "usual": 12
  },
  "Happening Next (Lafayette live music)": {
   "usual": 49
@@ -60,7 +60,7 @@
   "usual": 19
  },
  "Happening Next (festivals)": {
-  "usual": 17
+  "usual": 15
  },
  "Cité des Arts": {
   "usual": 14
@@ -75,9 +75,7 @@
   "usual": 1
  },
  "Cajundome": {
-  "usual": 3,
-  "since": "2026-12-11T03:48:37+00:00",
-  "why": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
+  "usual": 3
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

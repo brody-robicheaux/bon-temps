@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T03:48:39Z",
+"updated": "2026-12-11T05:51:25Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 17
+"count": 15
 },
 {
 "name": "Cité des Arts",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 3,
-"note": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
+"ok": true,
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -359,25 +358,6 @@
 "id": "aeb50c4902"
 },
 {
-"title": "Turkey Taste Test Thursday",
-"start": "2026-12-10T11:00",
-"end": "2026-12-10T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "1601 Cameron st, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "� TURKEY TAILS OUT NOW! ��\n\nSELLING THIS THURSDAY ! DONT MISS OUT !!!\nIf you know Molly T’s, then you already know we don’t play about that flavor! �� We bringing y’all something different, but you already know it’s seasoned with love and cooked to perfection!\nCome get you a taste and see what everybody been talking about! Don’t wait until we sell out! ��\n� CATCH US OUT HERE:\n� Thursday & Friday – Grant St., Lafayette, LA\n� 7 PM – 3 AM\n� Thursday, Friday & Saturday – The 4 Corners\n� 9 AM – 5 PM\nWhen the food gone, the flavor still there! SHAAAA! ���\n#viralreelsシ #337food #explorepage #BoudinMan #turkeyboudin #turkeytail #foodiesoffacebook",
-"url": "https://happeningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti6",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Turkey+Taste+Test+Thursday+&date=Thu%2C+10+Dec%2C+2026+at+11%3A00+am&bg=1",
-"source": "Happening Next (festivals)",
-"id": "0d5eef2a43"
-},
-{
 "title": "The American Creed in Words and Images",
 "start": "2026-12-10T16:30",
 "end": "2026-12-10T19:30",
@@ -395,9 +375,6 @@
 "url": "https://happeningnext.com/event/the-american-creed-in-words-and-images-eid3a0e7lfooe",
 "image": "https://cdn.happeningnext.com/events5/banners/51758f21c0ec81afb88a2f1e32b274b9f294273cbdad8f1d6db9f6298fb36214-rimg-w1200-h675-dcf8f8f8-gmir?v=1792789414",
 "source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (festivals)"
-],
 "id": "bcb604c719"
 },
 {
@@ -462,7 +439,7 @@
 {
 "title": "*FREE SHOW!* the Has Beans",
 "start": "2026-12-10T19:00",
-"end": "2026-12-10T21:00",
+"end": null,
 "allDay": false,
 "ongoing": false,
 "venue": "Hideaway on Lee",
@@ -477,10 +454,6 @@
 "url": "https://happeningnext.com/event/free-show-the-has-beans-eid3a0ecv4dbu",
 "image": "https://cdn.happeningnext.com/events8/banners/48a4af12b42efa60280a6362b4a366d14ec337034e30ea55fe06e2478a65d9a1-rimg-w960-h540-dc184878-gmir?v=1795627828",
 "source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Hideaway on Lee"
-],
 "hot": true,
 "id": "229015b717"
 },
@@ -649,8 +622,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12",
-"alsoOn": []
+"id": "5876381c12"
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1211,8 +1183,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356",
-"alsoOn": []
+"id": "c0d1dca356"
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3058,8 +3029,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",

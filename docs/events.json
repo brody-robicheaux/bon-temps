@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T19:33:40Z",
+"updated": "2026-12-11T21:19:39Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (fitness)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -663,9 +663,11 @@
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (concerts)",
 "Happening Next (festivals)",
 "Happening Next (music)",
+"Happening Next (performances)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
@@ -3789,10 +3791,7 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
 "alsoOn": [
-"Happening Next (art)",
-"Happening Next (food & drinks)",
-"Happening Next (health wellness)",
-"Happening Next (performances)"
+"Happening Next (food & drinks)"
 ],
 "hot": true,
 "id": "4cbe456574"
@@ -4087,6 +4086,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T21:19:39Z",
+"updated": "2026-12-11T23:19:37Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -3543,28 +3543,10 @@
 "image": "https://cdn.happeningnext.com/events4/banners/09a0cdca2200ff12c3760f7f688858e271b7c1efaca52cff14a4dd5c2719445c-rimg-w1200-h628-dc3878b8-gmir?v=1795357636",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (music)"
+"Happening Next (music)",
+"Rock'n'Bowl de Lafayette"
 ],
 "id": "ca5d635c8b"
-},
-{
-"title": "Chubby Carrier plus Creole Connection",
-"start": "2026-12-27T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday! Two Shows for 1 Ticket",
-"url": "https://www.rocknbowl.com/events/chubby-carrier-plus-creole-connection-12-27-26",
-"image": "https://static.wixstatic.com/media/79b74f_41720cd3d1a5421ab053e77e95bb55d9~mv2.jpg/v1/fill/w_1000,h_638,al_c,q_85/79b74f_41720cd3d1a5421ab053e77e95bb55d9~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "c396dffaa7"
 },
 {
 "title": "BAG O' BANDS 3000",
@@ -4086,25 +4068,6 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
-},
-{
-"title": "Rusty Metoyer & Zydeco Krush",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
-"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

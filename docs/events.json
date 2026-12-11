@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T13:48:23Z",
+"updated": "2026-12-11T15:46:17Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 3,
+"note": "RuntimeError: no event links on the events page (48010 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -371,9 +372,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-11",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "c74432fd3c"
 },
 {
@@ -439,7 +437,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -898,6 +897,25 @@
 "id": "5f219264ab"
 },
 {
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-12T09:00",
+"end": "2026-12-12T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-12",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "28326a01d1"
+},
+{
 "title": "Old Time Holiday Traditions Family Day",
 "start": "2026-12-12T09:00",
 "end": "2026-12-12T16:00",
@@ -1001,7 +1019,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -2847,7 +2866,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",

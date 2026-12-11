@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T01:47:38Z",
+"updated": "2026-12-11T03:48:39Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 50
+"count": 49
 },
 {
 "name": "Happening Next (theatre)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 19
+"count": 18
 },
 {
 "name": "Happening Next (health wellness)",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 3,
+"note": "RuntimeError: no event links on the events page (48056 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -286,6 +287,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -308,6 +310,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -371,10 +374,7 @@
 "desc": "� TURKEY TAILS OUT NOW! ��\n\nSELLING THIS THURSDAY ! DONT MISS OUT !!!\nIf you know Molly T’s, then you already know we don’t play about that flavor! �� We bringing y’all something different, but you already know it’s seasoned with love and cooked to perfection!\nCome get you a taste and see what everybody been talking about! Don’t wait until we sell out! ��\n� CATCH US OUT HERE:\n� Thursday & Friday – Grant St., Lafayette, LA\n� 7 PM – 3 AM\n� Thursday, Friday & Saturday – The 4 Corners\n� 9 AM – 5 PM\nWhen the food gone, the flavor still there! SHAAAA! ���\n#viralreelsシ #337food #explorepage #BoudinMan #turkeyboudin #turkeytail #foodiesoffacebook",
 "url": "https://happeningnext.com/event/turkey-taste-test-thursday-eid3a0efk8ti6",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Turkey+Taste+Test+Thursday+&date=Thu%2C+10+Dec%2C+2026+at+11%3A00+am&bg=1",
-"source": "Happening Next (food & drinks)",
-"alsoOn": [
-"Happening Next (festivals)"
-],
+"source": "Happening Next (festivals)",
 "id": "0d5eef2a43"
 },
 {
@@ -456,6 +456,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "5399829c44"
 },
 {
@@ -475,13 +476,12 @@
 "desc": "The Has Beans perform an eclectic mix of Cajun, Zydeco, Americana, Swamp Blues as well as an ever expanding repertoire of original songs. Unafraid to color outside of the lines, but always keeping that strong South Louisiana groove going. The Has Beans are a band that could only have come out of the fertile musical climate of Lafayette, Louisiana!\nMusicians Danny Kimball (drums), Ward Lormand (accordion), Blake Castille (guitar), Phil Kaelin (guitar), Tommy Bodin (bass), Henry Hample (fiddle) all spent years playing, absorbing and learning from the legends of Cajun, Creole and Zydeco music. Has Beans inspiration and namesake comes from Red Beans and Rice Revue (including original \"Bean\" Danny Kimball), who were one of the early influences of Cajun music to the youth of South Louisiana in the mid 1970’s.\nIn the early 70's dancehalls like Jay’s Lounge, Bon Ton Rouler’ and Hamilton Club became the foundation for a growing appreciation of local music. This is where groups like Red Beans and Rice Revue, Zachary Richard and Michael Doucet's pre - Beausoleil group \"Coteau\" were setting the old dancehalls on fire. The music pouring out of the dances was exciting, very danceable and yes, rebellious; Traditional Cajun tunes and instruments blended with the melodic, improvisational lead guitar influence of the Allman Brothers and GratefulDead. The music blasting out of these old dance halls turned a whole younger generation onto the indigenous music of South Louisiana.",
 "url": "https://happeningnext.com/event/free-show-the-has-beans-eid3a0ecv4dbu",
 "image": "https://cdn.happeningnext.com/events8/banners/48a4af12b42efa60280a6362b4a366d14ec337034e30ea55fe06e2478a65d9a1-rimg-w960-h540-dc184878-gmir?v=1795627828",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "229015b717"
 },
 {
@@ -649,7 +649,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "5876381c12"
+"id": "5876381c12",
+"alsoOn": []
 },
 {
 "title": "Holiday Chocolate Tasting",
@@ -1127,6 +1128,7 @@
 "Happening Next (festivals)",
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "cd076f8365"
 },
 {
@@ -1209,7 +1211,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -3055,7 +3058,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -4719,7 +4723,8 @@
 "image": "https://cdn2.happeningnext.com/thumbs/thumb6b19983822350.jpg",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (food & drinks)"
+"Happening Next (food & drinks)",
+"Happening Next (music)"
 ],
 "id": "295be47ece"
 },
@@ -4843,7 +4848,6 @@
 "alsoOn": [
 "Happening Next (Lafayette live music)",
 "Happening Next (comedy)",
-"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"

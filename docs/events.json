@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T03:37:21Z",
+"updated": "2026-12-12T05:39:29Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 50
+"count": 43
 },
 {
 "name": "Happening Next (theatre)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Happening Next (health wellness)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -244,10 +244,9 @@
 "desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nA jazz night that crosses the equator: Brazilian jazz from the Dr. Geovane Santos Brazilian Jazz Trio, with special guests the Steve Adams Trio.\nEvent details\n• When: Thursday, December 10, 2026 · 7 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nA jazz night at Sala. The Dr. Geovane Santos Brazilian Jazz Trio brings samba-swung grooves and lyrical Brazilian guitar, and the Steve Adams Trio adds Louisiana R&B, soul and swamp pop. It's a listening-room night with plenty of rhythm, in a space small enough to catch every note.\nAbout the artists\nDr. Geovane Santos Brazilian Jazz Trio\nGuitarist Dr. Geovane Santos (@gpstheguitarist) plays Brazilian jazz and jazz guitar. His new album, Ciranda, has been called \"a tour-de-force for a young artist fully inhabiting his new home, his instrument, and his ability as a composer.\" He also leads The GRIOT Series, a multimedia project celebrating the musical legacy of older Black New Orleans jazz musicians.\nSteve Adams Trio\nA powerful trio: an educator, a Grammy winner and a Louisiana Music Hall of Famer, delivering the best of R&B, funk, blues and soul.\nSteve Adams (Steve P. Adams) is a Lafayette-based rhythm-and-blues, soul and swamp-pop drummer and vocalist, inducted into the Louisiana Music Hall of Fame. Raised in Gretna in the New Orleans suburbs, he moved to Lafayette in 1994 after commuting to perform with T.K. Hulin. A self-taught drummer who started in garage bands, he became known as a singing drummer before stepping out front with his own band.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
 "url": "https://happeningnext.com/event/live-at-sala-dr-geovane-santos-brazilian-jazz-trio-steve-adams-trio-eid3a0eexhbig",
 "image": "https://cdn.happeningnext.com/events3/banners/15a2818cb335dc73fff68f1a2ec848c5f5c93836977bb742b95378ccc203dd5a-rimg-w1200-h628-dc382828-gmir?v=1796553311",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "id": "3190d39700"
 },
@@ -499,12 +498,11 @@
 "desc": "⭐ Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Lafayette. Get your tickets now to discover the music of Michael Jackson at Petroleum Club of Lafayette under the gentle glow of candlelight. This is a tribute concert experience. It is not affiliated with, endorsed by, or sponsored by the artist, their estate, or official representatives. General Info 📍 Venue: Petroleum Club of Lafayette 📅 Dates and times: select your dates/times directly in the ticket selector ⏳ Duration: 60 minutes. Doors open 60 minutes before the show. No entry once it starts 👤 Age requirement: 8 years old or older. Anyone under the age of 16 must be accompanied by an adult ♿ Accessibility: the venue is ADA compliant ❓ View the FAQs for this event here 🪑 Seating is assigned on a first come first served basis in each zone 🕯️ If you would like to book a private concert or buy regular tickets for a large group (+30 people), click here 🎻 Check out all the Candlelight concerts in Lafayette 🎁 To treat your friends and family to a Candlelight gift card, click here Tentative Program Bad Rock With You Human Nature Billie Jean Say Say Say We Are the World Man in the Mirror Smooth Criminal Black or White Heal the World Remember the Tim Earth Song They Don't Really Care About Us Thriller Performers String Quartet Seating Map",
 "url": "https://happeningnext.com/event/candlelight-tribute-to-michael-jackson-eid1afw9wub5h1",
 "image": "https://cdn.happeningnext.com/events2/banners/8cf7e930-de85-11f1-a7be-298b5c0ef5b1-rimg-w550-h550-dc180808-gmir.jpg?v=1794480087",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "hot": true,
 "id": "a80c31712f"
@@ -545,9 +543,8 @@
 "desc": "Party Band with a South Louisiana flavor playing Swamp Pop, Dance Standards, Zydeco, Country, R&B, Soul, and Blues.",
 "url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar5u8jk1g",
 "image": "https://cdn2.happeningnext.com/thumbs/thumb6b199580a91ab.jpg",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (dance)",
 "alsoOn": [
-"Happening Next (dance)",
 "Happening Next (music)"
 ],
 "id": "9795dbff4d"
@@ -619,7 +616,6 @@
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (comedy)",
-"Happening Next (food & drinks)",
 "Happening Next (performances)"
 ],
 "hot": true,
@@ -642,13 +638,12 @@
 "desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
 "url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
 "image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (concerts)",
 "Happening Next (festivals)",
 "Happening Next (music)",
-"Happening Next (performances)",
 "Hideaway on Lee"
 ],
 "id": "14f2e62a25"
@@ -670,10 +665,9 @@
 "desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
 "url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
 "image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (music)",
 "alsoOn": [
-"Blue Moon Saloon",
-"Happening Next (music)"
+"Blue Moon Saloon"
 ],
 "id": "385ed7fe1a"
 },
@@ -3567,10 +3561,9 @@
 "desc": "Live Cajun music with Forest Huval at Hideaway on Lee.",
 "url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
 "image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
 "Happening Next (music)",
-"Happening Next (performances)",
 "Hideaway on Lee"
 ],
 "id": "f48b9dac2c"
@@ -3748,17 +3741,13 @@
 "price": "",
 "free": false,
 "cats": [
-"food",
 "arts",
-"wellness"
+"family"
 ],
 "desc": "Get ready for an unforgettable experience at the 29th Annual New Year’s Noon Carnival and Countdown at the Children’s Museum of Acadiana! This is the place to be for kids and families to welcome 2026! What to expect: 🎉 Double the Confetti Fun! A spectacular confetti blast inside and outside to celebrate the countdown to NOON! 🎵 Live Music Magic! 🤹 Amazement in the Air! Be wowed by the incredible stunts of the Amazing Bacon Stilt Walker, an entertainer like no other. 🎁 Win Big! Participate in games and activities with amazing prizes up for grabs. 👒 Dress the Part! Enjoy free wearable party favors that will have you looking celebration-ready. 🎨 Hands-On Fun! Interactive exhibits, festive crafts, and so much more to spark creativity and joy. 📅 When: December 31 🕙 Time: 10:00 AM – 2:00 PM (Countdown at Noon!) 📍 Where: Children’s Museum of Acadiana, Downtown Lafayette",
 "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
 "hot": true,
 "id": "4cbe456574"
 },
@@ -4052,6 +4041,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

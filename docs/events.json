@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T19:23:29Z",
+"updated": "2026-12-12T21:15:04Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 11
+"count": 13
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -3530,28 +3530,6 @@
 "id": "d3a988c432"
 },
 {
-"title": "Chère Elise",
-"start": "2027-01-02T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/chère-elise-eid3a0eekk96a",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNWQ5ZTBmZWM3NzdlMTBlOTIwODdlNWRiMDkzMjk2YmJjN2I5OWRlZGY0N2M0YTE5NjUwNmJhN2E2M2RiZmY2OC1yaW1nLXcxMjAwLWg2MzAtZGMxODI4NTgtZ21pcj92PTE3OTYzOTcyMTA.avif",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (performances)"
-],
-"id": "e347bef12e"
-},
-{
 "title": "Lafayette Farmers & Artisans Market",
 "start": "2027-01-02T08:00",
 "end": "2027-01-02T12:00",
@@ -3670,6 +3648,29 @@
 "id": "af802eb5bf"
 },
 {
+"title": "Chere Elise",
+"start": "2027-01-02T20:00",
+"end": "2027-01-02T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/chere-elise-after-festival-party-shth5",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1789928699466-A8TRZNU3HMHPWA2961FM/810182326_1614032410119160_3713631351196025040_n.jpg",
+"source": "Hideaway on Lee",
+"alsoOn": [
+"Happening Next (Lafayette live music)",
+"Happening Next (performances)"
+],
+"id": "20e2c8a3c9"
+},
+{
 "title": "SING, SIP, DANCE & SOCIALIZE! 🎤🥂",
 "start": "2027-01-02T21:00",
 "end": null,
@@ -3740,25 +3741,6 @@
 "id": "067d862b8c"
 },
 {
-"title": "Rusty Metoyer & Zydeco Krush",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
-"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "9213fead96"
-},
-{
 "title": "Acadian Special",
 "start": "2027-01-03T19:00",
 "end": "2027-01-03T21:00",
@@ -3769,12 +3751,15 @@
 "price": "",
 "free": false,
 "cats": [
-"arts"
+"music"
 ],
 "desc": "The Acadian special. Featuring Burke Riley, Avelin thibodeaux, Madelyn meza, and Robert miller.",
 "url": "https://happeningnext.com/event/acadian-special-eid3a0eedeu3n",
 "image": "https://cdn.happeningnext.com/events7/banners/b4a1a157670e6f99eb0351a234503cd6f46d717a34e220883362b63f4952a49d-rimg-w1078-h641-dc080808-gmir?v=1796290841",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Hideaway on Lee"
+],
 "id": "1ff99a5210"
 },
 {

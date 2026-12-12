@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T21:15:04Z",
+"updated": "2026-12-12T23:08:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 47
+"count": 46
 },
 {
 "name": "Happening Next (comedy)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Happening Next (fitness)",
@@ -1954,8 +1954,7 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
-"Acadiana Center for the Arts (all events)",
-"Happening Next (performances)"
+"Acadiana Center for the Arts (all events)"
 ],
 "id": "f72725da5f"
 },

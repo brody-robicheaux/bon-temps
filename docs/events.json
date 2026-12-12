@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T15:14:41Z",
+"updated": "2026-12-12T17:18:53Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 2
+"ok": false,
+"count": 2,
+"note": "RuntimeError: no event links on the events page (48087 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -603,7 +604,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "c0d1dca356"
+"id": "c0d1dca356",
+"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -2474,7 +2476,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T13:28:10Z",
+"updated": "2026-12-12T15:14:41Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -452,9 +452,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-12",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "28326a01d1"
 },
 {
@@ -1020,6 +1017,25 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
 "source": "Lafayette Travel",
 "id": "b2a5f02f83"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-13T09:00",
+"end": "2026-12-13T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-13",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "a81cebc8f8"
 },
 {
 "title": "The Champions Course 5K",
@@ -5434,7 +5450,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -5550,7 +5565,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -5570,7 +5584,6 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
-"hot": true,
 "id": "81374832e9"
 },
 {
@@ -5590,7 +5603,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "1a635b494a"
 },
 {

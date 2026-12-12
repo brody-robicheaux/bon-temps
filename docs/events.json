@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T17:18:53Z",
+"updated": "2026-12-12T19:23:29Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 31
+"count": 34
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -139,14 +139,13 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 2,
-"note": "RuntimeError: no event links on the events page (48087 bytes) (showing last good results)"
+"ok": true,
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -276,6 +275,26 @@
 "Happening Next (music)"
 ],
 "id": "f391b4a0de"
+},
+{
+"title": "2026 USA Boxing National Championships",
+"start": "2026-12-12T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
+"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
+"image": "",
+"source": "Lafayette Travel",
+"hot": true,
+"id": "f82f3ca352"
 },
 {
 "title": "2026 USATF National Junior Olympic Cross Country Championships",
@@ -585,27 +604,6 @@
 "image": "https://cdn.happeningnext.com/events10/banners/2f5537d9feed6f2d70f5fb3e53834440ae00f6f35a65c976464034aaa28dadae-rimg-w1200-h1552-dce8f8f8-gmir?v=1791176738",
 "source": "Happening Next (food & drinks)",
 "id": "e158a4b8ee"
-},
-{
-"title": "USA Boxing National Championships",
-"start": "2026-12-12T11:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "USA Boxing National Championships & Professional Pathway Tournament\nCAJUNDOME\nPublic Admission Daily December 7-12, 2026, Starting at 10:30 AM\nDecember 7-10:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)\nSession 2: 5 PM\nDecember 11-12:\nSession 1: 11:30 AM (Box Office Opens at 10 AM)",
-"url": "https://www.cajundome.com/events/detail/usa-boxing-2026",
-"image": "",
-"source": "Cajundome",
-"hot": true,
-"id": "c0d1dca356",
-"alsoOn": []
 },
 {
 "title": "Fall '26 End of Season Shows: Day 1",
@@ -1002,6 +1000,26 @@
 "id": "e781ae1be0"
 },
 {
+"title": "2026 USA Boxing National Championships",
+"start": "2026-12-13T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
+"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
+"image": "",
+"source": "Lafayette Travel",
+"hot": true,
+"id": "18f2bf4a56"
+},
+{
 "title": "Christmas at The Bayou Christmas Concert",
 "start": "2026-12-13T00:00",
 "end": null,
@@ -1304,6 +1322,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/309%20vs%20earth%2012-13_ZdXx.jpg",
 "source": "Blue Moon Saloon",
 "id": "fb0d5cf3d8"
+},
+{
+"title": "2026 USA Boxing National Championships",
+"start": "2026-12-14T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
+"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
+"image": "",
+"source": "Lafayette Travel",
+"id": "15f4dce32d"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1873,7 +1910,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "aaad90ae48"
 },
 {
@@ -2476,8 +2512,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -3680,7 +3715,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "a713981777"
 },
 {
@@ -3704,6 +3738,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

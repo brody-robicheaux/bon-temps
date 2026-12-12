@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:18f2bf4a56@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:2026 USA Boxing National Championships
+LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:The 2026 USA Boxing National Championships will bring the natio
+ n's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from De
+ cember 5–13\, 2026. Athletes from the Bantam\, Intermediate\, Junior\, Y
+ outh\, and Elite divisions will compete for national titles and valuable U
+ SA Boxing rankings in one of the organization's premier annual events. The
+  nine-day championship is expected to attract thousands of athletes\, coac
+ hes\, officials\, and spectators from across the country\, further cementi
+ ng Lafayette's reputation as a premier destination for national sporting e
+ vents while generating a significant economic impact for the region.\n\nht
+ tps://www.lafayettetravel.com/event/2026-usa-boxing-national-championships
+ /48274/
+URL:https://www.lafayettetravel.com/event/2026-usa-boxing-national-champion
+ ships/48274/
+END:VEVENT
+END:VCALENDAR

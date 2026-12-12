@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T07:43:53Z",
+"updated": "2026-12-12T09:32:10Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 48
+"count": 47
 },
 {
 "name": "Happening Next (comedy)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 10
+"count": 13
 },
 {
 "name": "Happening Next (fitness)",
@@ -3186,13 +3186,10 @@
 "cats": [
 "music"
 ],
-"desc": "Live Cajun music with Forest Huval at Hideaway on Lee.",
-"url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
-"image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Hideaway on Lee"
-],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/forest-huval-4-r9xbg-ajgar-5cstb-3x93z-6c428-yejy7-jrmc2-4m4fw-6l58k-wjwxj-ch275-d8j74",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1705449288273-SMDYMZ3JIZZUED93ZPGK/417756670_876852487773298_3622251623947512531_n.jpg",
+"source": "Hideaway on Lee",
 "id": "f48b9dac2c"
 },
 {
@@ -3537,6 +3534,27 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "339a8b4ae4"
+},
+{
+"title": "IYKYK Healthy Hygiene & Body Positivity Workshop for Girls (Ages 8-11) w/ The Confidence Campaign",
+"start": "2027-01-02T09:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "InspireHER Center",
+"address": "900 General Mouton Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"wellness",
+"community"
+],
+"desc": "🎉 New Year, New Habits, Confident HER! 💜💚\nLet's GLOW into 2027 with healthy habits, self-love, and a whole lot of confidence! ✨\nJoin The Confidence Campaign for our fun and interactive I.Y.K.Y.K. Healthy Hygiene Habits & Body Positivity Workshop, designed especially for girls ages 8–11!\nWe'll take the awkwardness out of growing up through laughter, hands-on activities, and empowering conversations about:\n🫧 Healthy hygiene habits\n🌸 Puberty and body changes\n🩷 Menstrual health basics\n🪞 Body positivity\n✨ Confidence and self-awareness\n🎁 Each girl receives a personal hygiene kit!\n📅 Saturday, January 2, 2027\n⏰ 9:30 AM – 11:30 AM\n📍 InspireHER Center | Lafayette, LA\n💵 $20 per girl\nBring a bestie, invite a cousin, or come ready to make new friends!\nLet's make 2027 the year she embraces growing up with CONFIDENCE! 💜\n🚨 Space is limited! Register today:\nhttps://givebutter.com/iykyk-Jan022027\nBecause when a girl KNOWS, she GLOWS! ✨\n#TheConfidenceCampaign #IYKYK #InspireHER #NewYearNewHabits #ConfidentGirls #IfYouKnowYouGlow #theconfidencecampaignofacadiana #bodypositivity",
+"url": "https://happeningnext.com/event/iykyk-healthy-hygiene-andamp-body-positivity-workshop-for-girls-ages-8-11-w-the-confidence-campaign-eid3a0eg07drg",
+"image": "https://cdn.happeningnext.com/events7/banners/d2e9056cdd995f91451bb7ac488ce8f0c807a90febeb66fd42453fc13346a0a2-rimg-w1199-h1312-dcf8f8f8-gmir?v=1796984449",
+"source": "Happening Next (health wellness)",
+"id": "b9b8cbc65d"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Georgia State",
@@ -4590,6 +4608,25 @@
 "Happening Next (performances)"
 ],
 "id": "a5ed1948da"
+},
+{
+"title": "Restorative Yoga with Sound Bath - Alison",
+"start": "2027-01-18T10:00",
+"end": "2027-01-18T11:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Paths to Restoration",
+"address": "107 Montrose Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Give yourself permission to slow down, breathe deeply, and simply be.\nThis deeply relaxing experience begins with Restorative Yoga, where you'll be guided into gentle, fully supported poses designed to help release tension and quiet the mind. Using blankets, bolsters, straps, mats, and other props, you'll be invited to settle into comfort while your body gradually softens with the support of gravity and stillness.\nThroughout the practice, you'll be encouraged to notice where you're holding stress, reconnect with your body, and let go of the demands of daily life. There is no need to push, stretch deeply, or strive. This class is about finding ease, presence, and rest.\nThe experience concludes with a soothing sound bath featuring crystal singing bowls, metal singing bowls, and other therapeutic sound instruments. As you rest comfortably, layers of resonant tones create an immersive soundscape that invites deep relaxation and meditation. Many participants leave feeling grounded, refreshed, and more connected to themselves.\nWhether you're looking to reduce stress, support your overall well-being, or simply enjoy intentional rest, this class offers a peaceful space to unwind.\nNo yoga experience is necessary. Come as you are. We'll provide the props, the space, and the support.",
+"url": "https://happeningnext.com/event/restorative-yoga-with-sound-bath-alison-eid3a0eg079cr",
+"image": "https://cdn.happeningnext.com/events2/banners/259c81275688f03848e1a49241218fe170f7d9eea6ec7a3bb83cce3824ee83cb-rimg-w1200-h675-dc484848-gmir?v=1796984426",
+"source": "Happening Next (health wellness)",
+"id": "d94775f3dd"
 },
 {
 "title": "Liverpool Legends",

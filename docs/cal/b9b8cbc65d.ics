@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b9b8cbc65d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270102T093000
+DTEND;TZID=America/Chicago:20270102T113000
+SUMMARY:IYKYK Healthy Hygiene & Body Positivity Workshop for Girls (Ages 8-
+ 11) w/ The Confidence Campaign
+LOCATION:InspireHER Center\, 900 General Mouton Ave\, Lafayette
+DESCRIPTION:🎉 New Year\, New Habits\, Confident HER! 💜💚\nLet's GLO
+ W into 2027 with healthy habits\, self-love\, and a whole lot of confidenc
+ e! ✨\nJoin The Confidence Campaign for our fun and interactive I.Y.K.Y.K
+ . Healthy Hygiene Habits & Body Positivity Workshop\, designed especially 
+ for girls ages 8–11!\nWe'll take the awkwardness out of growing up throu
+ gh laughter\, hands-on activities\, and empowering conversations about:\n
+ 🫧 Healthy hygiene habits\n🌸 Puberty and body changes\n🩷 Menstrual
+  health basics\n🪞 Body positivity\n✨ Confidence and self-awareness\n
+ 🎁 Each girl receives a personal hygiene kit!\n📅 Saturday\, January 2
+ \, 2027\n⏰ 9:30 AM – 11:30 AM\n📍 InspireHER Center | Lafayette\, LA
+ \n💵 $20 per girl\nBring a bestie\, invite a cousin\, or come ready to m
+ ake new friends!\nLet's make 2027 the year she embraces growing up with CO
+ NFIDENCE! 💜\n🚨 Space is limited! Register today:\nhttps://givebutter
+ .com/iykyk-Jan022027\nBecause when a girl KNOWS\, she GLOWS! ✨\n#TheConf
+ idenceCampaign #IYKYK #InspireHER #NewYearNewHabits #ConfidentGirls #IfYou
+ KnowYouGlow #theconfidencecampaignofacadiana #bodypositivity\n\nhttps://ha
+ ppeningnext.com/event/iykyk-healthy-hygiene-andamp-body-positivity-worksho
+ p-for-girls-ages-8-11-w-the-confidence-campaign-eid3a0eg07drg
+URL:https://happeningnext.com/event/iykyk-healthy-hygiene-andamp-body-posit
+ ivity-workshop-for-girls-ages-8-11-w-the-confidence-campaign-eid3a0eg07drg
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IYKYK Healthy Hygiene & Body Positivity Workshop for Girls (Age
+ s 8-11) w/ The Confidence Campaign
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

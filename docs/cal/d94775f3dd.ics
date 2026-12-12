@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d94775f3dd@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270118T100000
+DTEND;TZID=America/Chicago:20270118T110000
+SUMMARY:Restorative Yoga with Sound Bath - Alison
+LOCATION:Paths to Restoration\, 107 Montrose Ave\, Lafayette
+DESCRIPTION:Give yourself permission to slow down\, breathe deeply\, and si
+ mply be.\nThis deeply relaxing experience begins with Restorative Yoga\, w
+ here you'll be guided into gentle\, fully supported poses designed to help
+  release tension and quiet the mind. Using blankets\, bolsters\, straps\, 
+ mats\, and other props\, you'll be invited to settle into comfort while yo
+ ur body gradually softens with the support of gravity and stillness.\nThro
+ ughout the practice\, you'll be encouraged to notice where you're holding 
+ stress\, reconnect with your body\, and let go of the demands of daily lif
+ e. There is no need to push\, stretch deeply\, or strive. This class is ab
+ out finding ease\, presence\, and rest.\nThe experience concludes with a s
+ oothing sound bath featuring crystal singing bowls\, metal singing bowls\,
+  and other therapeutic sound instruments. As you rest comfortably\, layers
+  of resonant tones create an immersive soundscape that invites deep relaxa
+ tion and meditation. Many participants leave feeling grounded\, refreshed\
+ , and more connected to themselves.\nWhether you're looking to reduce stre
+ ss\, support your overall well-being\, or simply enjoy intentional rest\, 
+ this class offers a peaceful space to unwind.\nNo yoga experience is neces
+ sary. Come as you are. We'll provide the props\, the space\, and the suppo
+ rt.\n\nhttps://happeningnext.com/event/restorative-yoga-with-sound-bath-al
+ ison-eid3a0eg079cr
+URL:https://happeningnext.com/event/restorative-yoga-with-sound-bath-alison
+ -eid3a0eg079cr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Restorative Yoga with Sound Bath - Alison
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

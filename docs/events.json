@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T05:39:29Z",
+"updated": "2026-12-12T07:43:53Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 29
+"count": 31
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -39,52 +39,52 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 43
+"count": 42
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 56
+"count": 48
 },
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 29
+"count": 24
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 87
+"count": 79
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 44
+"count": 38
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -99,17 +99,17 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 16
+"count": 14
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Lafayette city government",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 21
+"count": 20
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 13
+"count": 12
 }
 ],
 "events": [
@@ -229,350 +229,10 @@
 "id": "91545678ec"
 },
 {
-"title": "Live at Sala: Dr. Geovane Santos Brazilian Jazz Trio + Steve Adams Trio",
-"start": "2026-12-10T19:00",
-"end": "2026-12-11T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nA jazz night that crosses the equator: Brazilian jazz from the Dr. Geovane Santos Brazilian Jazz Trio, with special guests the Steve Adams Trio.\nEvent details\n• When: Thursday, December 10, 2026 · 7 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nA jazz night at Sala. The Dr. Geovane Santos Brazilian Jazz Trio brings samba-swung grooves and lyrical Brazilian guitar, and the Steve Adams Trio adds Louisiana R&B, soul and swamp pop. It's a listening-room night with plenty of rhythm, in a space small enough to catch every note.\nAbout the artists\nDr. Geovane Santos Brazilian Jazz Trio\nGuitarist Dr. Geovane Santos (@gpstheguitarist) plays Brazilian jazz and jazz guitar. His new album, Ciranda, has been called \"a tour-de-force for a young artist fully inhabiting his new home, his instrument, and his ability as a composer.\" He also leads The GRIOT Series, a multimedia project celebrating the musical legacy of older Black New Orleans jazz musicians.\nSteve Adams Trio\nA powerful trio: an educator, a Grammy winner and a Louisiana Music Hall of Famer, delivering the best of R&B, funk, blues and soul.\nSteve Adams (Steve P. Adams) is a Lafayette-based rhythm-and-blues, soul and swamp-pop drummer and vocalist, inducted into the Louisiana Music Hall of Fame. Raised in Gretna in the New Orleans suburbs, he moved to Lafayette in 1994 after commuting to perform with T.K. Hulin. A self-taught drummer who started in garage bands, he became known as a singing drummer before stepping out front with his own band.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-dr-geovane-santos-brazilian-jazz-trio-steve-adams-trio-eid3a0eexhbig",
-"image": "https://cdn.happeningnext.com/events3/banners/15a2818cb335dc73fff68f1a2ec848c5f5c93836977bb742b95378ccc203dd5a-rimg-w1200-h628-dc382828-gmir?v=1796553311",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "3190d39700"
-},
-{
-"title": "Christmas at The Bayou Christmas Concert",
+"title": "UNE CHANSON DE NOËL AU LAC BIJOU",
 "start": "2026-12-11T00:00",
-"end": null,
+"end": "2026-12-13T00:00",
 "allDay": true,
-"ongoing": false,
-"venue": "The Bayou Church",
-"address": "2234 Kaliste Saloom Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and celebrate the birth of Jesus throughout December. Christmas Concert Friday, December 13 | 7:00pm Saturday, December 14 | 3:00pm, 5:00pm Sunday, December 15 | 1:00pm, 3:00pm, 5:00pm Sunday, December 15 | 5:00pm | Online (Facebook or YouTube) Reserve Your Tickets We invite you and all of Acadiana to experience the sounds of the season at our annual Christmas concert. This festive event has something for the whole family to enjoy. We will transport you to a Christmas wonderland as we set the tone for this joyful season through music, community, and fun surprises for all ages. Our pastor will share a brief message about the hope that was born on Christmas for all to receive. There is no childcare as we encourage you to enjoy the concert as a family. Please join us for this family-friendly event! To ensure the best experience for all, we're asking you to reserve a FREE ticket for everyone in your family who will be attending. We will not be offering normal Sunday services on December 15 ... come and enjoy the concert! We will also stream the concert via our Facebook page and our YouTube channel on Sunday, December 15, at 5:00pm. Afterwards, the concert will be available to watch at your convenience online.",
-"url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
-"source": "Lafayette Travel",
-"id": "074fbb368e"
-},
-{
-"title": "Good Vibes Happy Hour ft. DJ Snuz Butt’n · Sojourn Tea & Goods Tasting",
-"start": "2026-12-11T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/good-vibes-happy-hour-ft-dj-snuz-butt’n-·-sojourn-tea-andamp-goods-tasting-eid3a0ed4r8r2",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZWQwZTlhMmI5YTc0NzBlYTgzYWVlZTQ4MzU3MjRiZTk5ODEyNGNmM2QyOTgxMDM1NmM3YmZiOTNjZTJjMTRiNy1yaW1nLXc5NjAtaDUwMy1kYzI4MjgyOC1nbWlyP3Y9MTc5NTY5MTUyNw.avif",
-"source": "Happening Next (music)",
-"id": "b2bfab3a37"
-},
-{
-"title": "Lafayette Gay Men’s Chorus Inaugural Holiday Concert",
-"start": "2026-12-11T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "First United Methodist Church Lafayette, La",
-"address": "703 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/lafayette-gay-men’s-chorus-inaugural-holiday-concert-eid3a0ebonerp",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lZDRlNjEwNGQzMjEwZGFhZTAyOWI2MzZlZDYzZDVlNjFmZmU1ODNlNGU4NzA3ZWI5MTcyMGU1OWQyMGZlNmQ4LXJpbWctdzc0Mi1oOTYwLWRjMTgzODQ4LWdtaXI_dj0xNzk1MDcyNjQz.avif",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "42d950b013"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-11T08:30",
-"end": "2026-12-11T09:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0d44s",
-"image": "https://cdn.happeningnext.com/events3/banners/959a8248978d8d15e68cb0b40d49dd74f6e394da44edc09022a378b074c8aea6-rimg-w960-h540-dcd8c8b8-gmir?v=1796107432",
-"source": "Happening Next (fitness)",
-"id": "1a077b4b77"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-11T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-11",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-11T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-11T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-11",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Holiday Chocolate Tasting",
-"start": "2026-12-11T15:30",
-"end": "2026-12-11T16:30",
-"allDay": false,
-"ongoing": false,
-"venue": "East Regional Library",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "Help decide East Regional's favorite type of chocolate. Visit the branch to sample a variety of chocolates, then vote for the one you think is best. While supplies last.\n\nAges 12-18\n\nNo registration required.",
-"url": "https://lafayettela.libcal.com/event/17555232",
-"image": "",
-"source": "Lafayette Public Library",
-"id": "0cd33390cf"
-},
-{
-"title": "Speakeasy Gallery - Enter the Portal Experience",
-"start": "2026-12-11T17:00",
-"end": "2026-12-11T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "SpeakEasy Gallery",
-"address": "409 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "🎄✨ The SpeakEasy Gallery is OPEN this Friday & Saturday, December 11th & 12th, from 5–8 PM!\nStill looking for the perfect Christmas gifts? Come shop unique, one-of-a-kind pieces from our amazing local artists and find something special for the ones you love! 🎁\nSkip the ordinary and give the gift of local art this Christmas! 💚\n📍 SpeakEasy Gallery\nCome experience the portal!",
-"url": "https://happeningnext.com/event/speakeasy-gallery-enter-the-portal-experience-eid3a0efcp3gs",
-"image": "https://cdn.happeningnext.com/events7/banners/17eb2c88d21da89cf1952bd9378b9255bc55f33470d4da11ef08b5843353c8ff-rimg-w850-h315-dcf8f8f8-gmir?v=1796719987",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (exhibitions)"
-],
-"id": "56d490df3a"
-},
-{
-"title": "2026 Diocesan Celebration of Our Lady of Guadalupe",
-"start": "2026-12-11T17:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cathedral of St. John the Evangelist",
-"address": "914 St John St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "Join us for a special celebration honoring the Feast Day of Our Lady of Guadalupe on December 11 at the Cathedral of St. John the Evangelist in Lafayette. The evening will begin with a bilingual recitation of the Rosary at 5:30 PM in the Cathedral Carmel School Yard Pavilion, followed by a procession outside the Cathedral at 6:00 PM. A bilingual Mass will take place inside the Cathedral at 6:30 PM, concluding with a reception at 7:30 PM. The Diocese of Lafayette's Office of Hispanic Ministry proudly sponsors this public event. All are welcome!",
-"url": "https://happeningnext.com/event/2026-diocesan-celebration-of-our-lady-of-guadalupe-eid3a0eali0vf",
-"image": "https://cdn.happeningnext.com/events5/banners/b6ced64ec51bf2dd103b2d70ba270d24f339a466a2f6a6a46fd97213e913d314-rimg-w1200-h1600-dc080808-gmir?v=1794451813",
-"source": "Happening Next (festivals)",
-"hot": true,
-"id": "b9a57018c7"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-11T17:30",
-"end": "2026-12-11T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "af88db8b41"
-},
-{
-"title": "Candlelight: Tribute to Michael Jackson",
-"start": "2026-12-11T18:00",
-"end": "2026-12-11T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Petroleum Club of Lafayette",
-"address": "111 Heymann Boulevard, Lafayette//, Lafayette",
-"price": "$50",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "⭐ Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Lafayette. Get your tickets now to discover the music of Michael Jackson at Petroleum Club of Lafayette under the gentle glow of candlelight. This is a tribute concert experience. It is not affiliated with, endorsed by, or sponsored by the artist, their estate, or official representatives. General Info 📍 Venue: Petroleum Club of Lafayette 📅 Dates and times: select your dates/times directly in the ticket selector ⏳ Duration: 60 minutes. Doors open 60 minutes before the show. No entry once it starts 👤 Age requirement: 8 years old or older. Anyone under the age of 16 must be accompanied by an adult ♿ Accessibility: the venue is ADA compliant ❓ View the FAQs for this event here 🪑 Seating is assigned on a first come first served basis in each zone 🕯️ If you would like to book a private concert or buy regular tickets for a large group (+30 people), click here 🎻 Check out all the Candlelight concerts in Lafayette 🎁 To treat your friends and family to a Candlelight gift card, click here Tentative Program Bad Rock With You Human Nature Billie Jean Say Say Say We Are the World Man in the Mirror Smooth Criminal Black or White Heal the World Remember the Tim Earth Song They Don't Really Care About Us Thriller Performers String Quartet Seating Map",
-"url": "https://happeningnext.com/event/candlelight-tribute-to-michael-jackson-eid1afw9wub5h1",
-"image": "https://cdn.happeningnext.com/events2/banners/8cf7e930-de85-11f1-a7be-298b5c0ef5b1-rimg-w550-h550-dc180808-gmir.jpg?v=1794480087",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
-"hot": true,
-"id": "a80c31712f"
-},
-{
-"title": "Copy of Cypress Street Studios featuring Hijack The Float",
-"start": "2026-12-11T18:00",
-"end": "2026-12-11T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "AOC Community Media",
-"address": "101 Jefferson Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts",
-"community"
-],
-"desc": "CSS is an immersive training event where volunteers learn the art of live show production, focusing on camera operation and directing.\nAbout this Event\nThreshold is an immersive training event where volunteers learn the art of live show production, focusing on camera operation, audio management, and promotional photography.\nArrival time: 6 pm\nTraining: 6 - 7 pm\nLIVE Show: 7 - 8 pm",
-"url": "https://happeningnext.com/event/copy-of-cypress-street-studios-featuring-hijack-the-float-eid1ef0l8mjlw2r",
-"image": "https://cdn.happeningnext.com/events1/banners/e4bf3c113ac5acb6933eca0c51a7a850976feee669e1470d0f625cadfb7e3569-rimg-w1037-h1230-dc486848-gmir.png?v=1794549672",
-"source": "Happening Next (art)",
-"id": "648f34aa1d"
-},
-{
-"title": "Hugh & The Wrecking Crew",
-"start": "2026-12-11T18:00",
-"end": "2026-12-11T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Pedro's Tacos & Tequila Bar Lafayette",
-"address": "3323 Ambassador Caffery Pkwy, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Party Band with a South Louisiana flavor playing Swamp Pop, Dance Standards, Zydeco, Country, R&B, Soul, and Blues.",
-"url": "https://happeningnext.com/event/hugh-andamp-the-wrecking-crew-eid1ar5u8jk1g",
-"image": "https://cdn2.happeningnext.com/thumbs/thumb6b199580a91ab.jpg",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "9795dbff4d"
-},
-{
-"title": "Live Reading & Book Signing \" The Cajun Nativity \"",
-"start": "2026-12-11T19:00",
-"end": "2026-12-11T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "\"Join me for a live reading and book signing of 'The Cajun Nativity.' Immerse yourself in our regional heritage with stories of bayou culture and tradition.\" Find me at the Pavilion.",
-"url": "https://happeningnext.com/event/live-reading-andamp-book-signing-andquot-the-cajun-nativity-andquot-eid3a0e37q0iq",
-"image": "https://cdn.happeningnext.com/events9/banners/4a52df4117ddf392c5bf24caea0ac802944e1971413d1670b5a30b5ae98248bd-rimg-w1080-h1421-dc181818-gmir?v=1789262562",
-"source": "Happening Next (performances)",
-"id": "86dd0f6796"
-},
-{
-"title": "UNE CHANSON DE NOËL AU LAC BIJOU!",
-"start": "2026-12-11T19:00",
-"end": "2026-12-11T20:30",
-"allDay": false,
 "ongoing": false,
 "venue": "Cité des Arts",
 "address": "109 Vine St, Lafayette",
@@ -581,37 +241,9 @@
 "cats": [
 "theater"
 ],
-"desc": "Grab your tickets and the Louisiana French holiday spirit today!",
-"url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-11-19-00",
-"image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
-"source": "Cité des Arts",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (comedy)",
-"Happening Next (performances)",
-"Happening Next (theatre)"
-],
-"hot": true,
-"id": "b497d1b76a"
-},
-{
-"title": "Brian Posehn (Mandalorian, Just Shoot Me, Seinfeld, The Big Bang Theory)",
-"start": "2026-12-11T19:30",
-"end": "2026-12-11T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Club 337",
-"address": "Doubletree-Lafayette, 1521 W Pinhook Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food",
-"arts",
-"theater"
-],
-"desc": "Friday, Dec. 11th @ 7:30PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents the return of BRIAN POSEHN (as seen on Mandalorian, Just Shoot Me, Seinfeld, The Big Bang Theory) on Friday, Dec. 11th @ 7:30 PM at Club 337.\nTickets are on sale now:\nVIP (reserved seating in the first 3 rows, center, left, and right of stage): $35 (plus taxes/fees)\nGeneral Admission (entry & a seat): $30 (plus taxes/fees)\nDoors open for 6:15 PM.\nAges 18+\nBrian Posehn has been busy for a while. As a writer/actor/stand-up comic, he doesn’t have a ton of downtime. He just recorded his fourth hour-long stand-up special. He’s currently co-creating and starring in an upcoming cartoon for Nickelodeon with Fall Out Boy’s Joe Trohman. Brian was an NSA intern on TruTV’s Top Secret Videos. You can also catch Brian on the popular Disney Plus show The Mandalorian, the acclaimed Netflix show Lady Dynamite, FX’s You’re The Worst, and in his recurring roles on The Big Bang Theory and New Girl. He was one of the stars of Comedy Central's popular show, The Sarah Silverman Program. He has also appeared on such seminal sitcoms as Seinfeld, NewsRadio, Everybody Loves Raymond, Friends, The Neighborhood, and a recurring role on Just Shoot Me.\n\nIn the sketch comedy world, he’s known as one of the writers and performers on HBO's acclaimed Mr. Show, in 2015 he co-produced Odenkirk and Cross’s return to sketch with the Netflix hit, With Bob and David. He was featured in the films Devil’s Rejects and The Five-Year Engagement. In 2015, he starred in the dark, indie comedy Uncle Nick.\nIn stand-up comedy, he’s known as one of the original members of the Comedians of Comedy. He’s released two half-hour specials for Comedy Central, four comedy albums, and three hour-long specials--The Fartist, Criminally Posehn, and 25 X 2.\n\nIn voice acting, he’s done everything from Scooby Doo to a recent role on The Simpsons. He starred on the animated shows Mission Hill and 3 South and has turned up in Adventure Time, American Dad, Bob’s Burgers, and Steven Universe, to name a few. His voice was featured in the 2017 DreamWorks animated comedy, Captain Underpants.\n\nIn the last several years, he’s also been able to produce and host a popular D&D comedy podcast, Nerd Poker, and co-write 45 issues of the best-selling Marvel comic book series Deadpool. In 2018, he released his first book, Forever Nerdy. In 2019, he completed a comedy metal album, Grandpa Metal, featuring metal legends from Anthrax, Dethklok, Slayer and Soundgarden.\n\nGrandpa Metal was released to rave reviews in the metal world in February of 2020. In May, he was featured on Celebrity Worst Cooks on Food Network. He currently has a weekly two-hour show spinning his favorite metal songs on GimmeMetal.com. In 2021, he plans to compete on American Ninja Warrior, Top Chef, and So You Think You Can Dance. After he breaks TMZ and the Internet, when footage of him beating up a narwhal surfaces, he plans to quit showbiz.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | Never a drink minimum | 2 full bars with a restaurant on site.",
-"url": "https://happeningnext.com/event/brian-posehn-mandalorian-just-shoot-me-seinfeld-the-big-bang-theory-eid3a0dqs1cpw",
-"image": "https://cdn.happeningnext.com/events5/banners/b25f4201caa0e7bfc11abe30e8d6a98fe872213dd70ef8fe6fe4eb107c66c9e7-rimg-w1200-h675-dc080808-gmir?v=1788388769",
+"desc": "",
+"url": "https://happeningnext.com/event/une-chanson-de-noËl-au-lac-bijou-eid3a0e2uu3um",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9kYWUzOTk5MmU1ODIwMTYzMGMwMDA3OGYxMGVlNmJhODAwOTVkZWEzNjU2ZTYwNmVhMDY1MjEwMWIwZjVjZTgyLXJpbWctdzEwNzktaDg4MC1kY2Q4ZThmOC1nbWlyP3Y9MTc4ODkwMjQzNA.avif",
 "source": "Happening Next (theatre)",
 "alsoOn": [
 "Happening Next (art)",
@@ -619,85 +251,7 @@
 "Happening Next (performances)"
 ],
 "hot": true,
-"id": "a3c02a4671"
-},
-{
-"title": "Julian Primeaux",
-"start": "2026-12-11T20:00",
-"end": "2026-12-11T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"community"
-],
-"desc": "Julian Primeaux is the bastard son of rock’n’roll and southern gospel. Hailing from the swamps of Louisiana and sounding like a Gritty Rock 'N' Roll Freight Train guided through a Dirty Blues Spiritual Explosion. The blues runs deep in his songs of both heartache & joy. Revelation don’t come on the mountain, it comes way down in the valley where you’ll find him preaching his electric sermons.\n\nAs a fourth generation musician, Julian has been groomed from a young age to perform. His passion for playing guitar started when he was 8 and by age 12, Julian was performing live on a regular basis. Ever since, he has sang & played everywhere from clubs in Louisiana to Times Square in New York to concert halls & festivals all over Europe.��In 2009 he released his first solo album, 'Flowers From My Bones'. 'Rock 'n Roll Boy' followed in 2011 and his third album, 'This Guilded, Swaying Heart' in 2016.\nHe has performed and/or opened for a who’s who of local, national and international artists/acts, including Gary Clark Jr., Dr. John, Dick Dale, Rev. Horton Heat, Dax Riggs, Lazy Lester, Lil’ Nathan & The Zydeco Big Timers, Grammy-nominee Corey Ledet, and many more.",
-"url": "https://happeningnext.com/event/julian-primeaux-eid3a0ec6437f",
-"image": "https://cdn.happeningnext.com/events5/banners/d9a49d8a4ec70251527165d5f689f391d9e46e0b0339f80bd9175680eb3de84e-rimg-w1200-h675-dc683838-gmir?v=1795356916",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (concerts)",
-"Happening Next (festivals)",
-"Happening Next (music)",
-"Hideaway on Lee"
-],
-"id": "14f2e62a25"
-},
-{
-"title": "Louisiana Surf Department",
-"start": "2026-12-11T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts"
-],
-"desc": "Mark your calendars! Louisiana Surf Department is rolling back into the Blue Moon Saloon on Friday, December 11! 🎸🤘 Don’t miss out on this special night of live music, good vibes, and a whole lot of fun! 🍻\n🗓️ Friday, December 11\n📍 Blue Moon Saloon\n🚗💨 DON’T WANT TO DRIVE HOME? WE’VE GOT YOU COVERED! 🛏️🌙\nGet the FULL Blue Moon experience! Book a room with us and receive FREE ENTRY TO THE SALOON + A FREE DRINK! 🍹🎟️ Make a night of it and enjoy the music without worrying about the drive home!\n👉 Visit www.BlueMoonPresents.com to learn more and book your stay!\nGrab your crew, come catch some waves of sound, and make it a night to remember! 🌊🎶🔥",
-"url": "https://happeningnext.com/event/louisiana-surf-department-eid3a0eeciwqp",
-"image": "https://cdn.happeningnext.com/events4/banners/ee49044a9f9ed5437ea3a22a101d74c833b0850cf372a611e5717d72bc738360-rimg-w719-h960-dca8a8a8-gmir?v=1796277077",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Blue Moon Saloon"
-],
-"id": "385ed7fe1a"
-},
-{
-"title": "Candlelight: Tribute to Fleetwood Mac",
-"start": "2026-12-11T20:30",
-"end": "2026-12-11T22:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Petroleum Club of Lafayette",
-"address": "111 Heymann Boulevard, Lafayette//, Lafayette",
-"price": "$46",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "⭐ Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Lafayette. Get your tickets now to discover the music of Fleetwood Mac at Petroleum Club of Lafayette under the gentle glow of candlelight. This is a tribute concert experience. It is not affiliated with, endorsed by, or sponsored by the artist, their estate, or official representatives. General Info 📍 Venue: Petroleum Club of Lafayette 📅 Dates and times: select your dates/times directly in the ticket selector ⏳ Duration: 60 minutes. Doors open 60 minutes before the show. No entry once it starts 👤 Age requirement: 8 years old or older. Anyone under the age of 16 must be accompanied by an adult ♿ Accessibility: the venue is ADA compliant ❓ View the FAQs for this event here 🪑 Seating is assigned on a first come first served basis in each zone 🕯️ If you would like to book a private concert or buy regular tickets for a large group (+30 people), click here 🎻 Check out all the Candlelight concerts in Lafayette 🎁 To treat your friends and family to a Candlelight gift card, click here Tentative Program Everywhere Gypsy You Make Loving Fun Never Going Back Again Don't Stop Gold Dust Woman Go Your Own Way Landslide Little Lies Songbird Rhiannon The Chain Dreams Say You Love Me Second Hand News Performers String Quartet Seating Map",
-"url": "https://happeningnext.com/event/candlelight-tribute-to-fleetwood-mac-eid1afw9x4sxwm",
-"image": "https://cdn.happeningnext.com/events4/banners/69656ca0-de84-11f1-a7be-298b5c0ef5b1-rimg-w550-h550-dc080808-gmir.jpg?v=1794480079",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)"
-],
-"hot": true,
-"id": "aa3d26ce8e"
+"id": "b497d1b76a"
 },
 {
 "title": "5TH AVENUE LIVE - ROCK N BOWL LAFAYETTE",
@@ -859,6 +413,29 @@
 "id": "5f219264ab"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-12T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-12",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-12T09:00",
 "end": "2026-12-12T17:00",
@@ -903,6 +480,51 @@
 ],
 "hot": true,
 "id": "cd076f8365"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-12T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-12T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-12",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Create & Play Café",
@@ -1862,7 +1484,8 @@
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (concerts)",
-"Happening Next (food & drinks)"
+"Happening Next (food & drinks)",
+"Happening Next (music)"
 ],
 "id": "4302497616"
 },
@@ -2232,6 +1855,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "aaad90ae48"
 },
 {
@@ -2302,6 +1926,7 @@
 "Happening Next (comedy)",
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "85449cfe52"
 },
 {
@@ -2416,6 +2041,7 @@
 "url": "https://happeningnext.com/event/cajun-country-run-2026-—-half-marathon-10k-5k-andamp-fun-run-eid3a0ebra7ju",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zNGJkNDQ1ZjBmNGU4YTBhNjAzNDg0MWZiYjliYWNiZWUyNGRiMjhhMmE0NTk1ZmRmZTU0ZThlNjhlN2I5ZWUzLXJpbWctdzc0MS1oOTYwLWRjMDgyODI4LWdtaXI_dj0xNzk1MTAxMDIw.avif",
 "source": "Happening Next (fitness)",
+"hot": true,
 "id": "a7e0f7d81e"
 },
 {
@@ -2709,6 +2335,7 @@
 "alsoOn": [
 "Heymann Performing Arts Center"
 ],
+"hot": true,
 "id": "0b7914fcdd"
 },
 {
@@ -2763,6 +2390,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "a65b31e064"
 },
 {
@@ -3563,7 +3191,6 @@
 "image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc183828-gmir?v=1796397139",
 "source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (music)",
 "Hideaway on Lee"
 ],
 "id": "f48b9dac2c"
@@ -3748,7 +3375,6 @@
 "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "4cbe456574"
 },
 {
@@ -3790,7 +3416,6 @@
 "url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
 "image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
 "source": "Happening Next (music)",
-"hot": true,
 "id": "43a1592abb"
 },
 {
@@ -4018,6 +3643,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "a713981777"
 },
 {
@@ -4041,25 +3667,6 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
-},
-{
-"title": "Rusty Metoyer & Zydeco Krush",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
-"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "9213fead96"
 },
 {
 "title": "Acadian Special",
@@ -4592,6 +4199,25 @@
 "id": "92f54edc7d"
 },
 {
+"title": "Remake the Music",
+"start": "2027-01-12T15:30",
+"end": "2027-01-12T16:30",
+"allDay": false,
+"ongoing": false,
+"venue": "East Regional Library",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Tap, boom, thrum! Can you hear it? Let's remake the music by making homemade instruments with recyclable materials.\n\nAges 6-12\n\nRegistration is required and begins two weeks before the program start date.",
+"url": "https://lafayettela.libcal.com/event/17915340",
+"image": "",
+"source": "Lafayette Public Library",
+"id": "36142e19c0"
+},
+{
 "title": "Dog Man The Musical",
 "start": "2027-01-12T18:00",
 "end": "2027-01-12T19:00",
@@ -4612,6 +4238,7 @@
 "alsoOn": [
 "Happening Next (Lafayette live music)",
 "Happening Next (comedy)",
+"Happening Next (music)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"
@@ -4882,6 +4509,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/everstatic%201-16_jHoN.jpg",
 "source": "Blue Moon Saloon",
 "id": "faf1c6cca6"
+},
+{
+"title": "Family Harmony Sound Experience - CeCe & Cami",
+"start": "2027-01-17T12:00",
+"end": "2027-01-17T13:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Paths to Restoration",
+"address": "107 Montrose Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family"
+],
+"desc": "Family Harmony: A Parent & Caregiver-Child Sound Experience\nSlow down, connect, and experience the wonder of sound together.\nFamily Harmony is a unique sound experience designed for parents, caregivers, and children to share a meaningful moment of relaxation and connection. Set within the enchanting Forest Room at Paths to Restoration, this special event invites families to unwind beneath a glowing fiber-optic star ceiling enhanced by a magical galaxy projection, creating an atmosphere of peace, curiosity, and awe.\nAs you relax together on comfortable mats, soothing sounds from crystal singing bowls, chimes, rain sticks, and other sound instruments will gently fill the space, encouraging mindfulness, imagination, and quiet connection. This shared experience offers a rare opportunity to step away from busy schedules, slow down, and simply enjoy being present with one another.\nWhether it's your first sound bath or a favorite family tradition, this immersive experience is designed to create lasting memories in a calm, welcoming environment.\nEvent Details:\n-Recommended for children ages 9 and up\n-Registration includes one parent or caregiver and one child\n-Additional children may be added during checkout (maximum of three children per registered parent/caregiver)\n-A waiver completed by the parent or caregiver covers all attending children\nCome experience the stars, the sounds, and the joy of slowing down together. ✨",
+"url": "https://happeningnext.com/event/family-harmony-sound-experience-cece-andamp-cami-eid3a0eftgc5u",
+"image": "https://cdn.happeningnext.com/events9/banners/1d37b0b180263068e93a9b75af7d71f1d8e23f71b7fd14891add2d48f68655a7-rimg-w1200-h675-dc383838-gmir?v=1796939534",
+"source": "Happening Next (music)",
+"id": "fadb0fdcfb"
 },
 {
 "title": "A Knight to Toast the Saints",
@@ -5966,6 +5612,82 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-08-56-46-Search-results---Dropbox_378B2794-91EF-CEA9-38AB97326AE34AE1_3797da65-d7dd-b13a-ee134def0281ae48.png",
 "source": "Lafayette Travel",
 "id": "34e7971ba2"
+},
+{
+"title": "King Gabriel’s Parade",
+"start": "2027-02-09T10:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 9 a.m. GoMardiGras.com.",
+"url": "https://www.lafayettetravel.com/event/king-gabriel%e2%80%99s-parade/46629/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_38BD48FD-FBC9-ADCE-5EA006A8F69247D4_38be7886-cb6f-3a31-fe16f7336f93e4b7.png",
+"source": "Lafayette Travel",
+"id": "2d43d8104f"
+},
+{
+"title": "Opelousas Mardi Gras Parade & Celebration",
+"start": "2027-02-09T11:00",
+"end": "2027-02-09T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "E Landry, turn left on Liberty and travel back up Vine St.",
+"address": "E Landry, turn left on Liberty and travel back up Vine St, Opelousas",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Opelousas Mardi Gras Parade & Celebration. Parade runs down E Landry, turn left on Liberty and travel back up Vine St. Opelousas. 11 a.m. – 2 p.m. CajunTravel.com.",
+"url": "https://www.lafayettetravel.com/event/opelousas-mardi-gras-parade-%26-celebration/46633/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-3_76B81544-A7E1-5FA5-ED1D9C6103F8243E_76bf9cf6-9f94-64d7-672936ad7594a541.png",
+"source": "Lafayette Travel",
+"id": "99c9f7f7bb"
+},
+{
+"title": "Lafayette Mardi Gras Festival Parade",
+"start": "2027-02-09T13:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 1 p.m. GoMardiGras.com.",
+"url": "https://www.lafayettetravel.com/event/lafayette-mardi-gras-festival-parade/46630/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/March-4-3-_37A52667-91E1-714D-5F84AE9165483766_37a66cc0-cd93-ef65-2e9106b33b698fa5.jpg",
+"source": "Lafayette Travel",
+"id": "f3e9290572"
+},
+{
+"title": "Independent Parade",
+"start": "2027-02-09T14:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Downtown Lafayette to Cajun Field",
+"address": "200 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "Downtown to Cajun Field, Lafayette. 2:30 p.m. GoMardiGras.com. Independent Parade Float Entry Form.",
+"url": "https://www.lafayettetravel.com/event/independent-parade/46631/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-01-33-Search-results---Dropbox_37B33602-F631-6A36-664875B239FB6CD5_37b3fc3f-f2d9-a69a-48021052d14b9454.png",
+"source": "Lafayette Travel",
+"id": "f9d93aca0a"
 }
 ]
 }

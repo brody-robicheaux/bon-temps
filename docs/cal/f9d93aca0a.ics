@@ -21,20 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0cd33390cf@bontemps
+UID:f9d93aca0a@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261211T153000
-DTEND;TZID=America/Chicago:20261211T163000
-SUMMARY:Holiday Chocolate Tasting
-LOCATION:East Regional Library
-DESCRIPTION:Help decide East Regional's favorite type of chocolate. Visit t
- he branch to sample a variety of chocolates\, then vote for the one you th
- ink is best. While supplies last.\n\nAges 12-18\n\nNo registration require
- d.\n\nhttps://lafayettela.libcal.com/event/17555232
-URL:https://lafayettela.libcal.com/event/17555232
+DTSTART;TZID=America/Chicago:20270209T143000
+DTEND;TZID=America/Chicago:20270209T163000
+SUMMARY:Independent Parade
+LOCATION:Downtown Lafayette to Cajun Field\, 200 Garfield St\, Lafayette
+DESCRIPTION:Downtown to Cajun Field\, Lafayette. 2:30 p.m. GoMardiGras.com.
+  Independent Parade Float Entry Form.\n\nhttps://www.lafayettetravel.com/e
+ vent/independent-parade/46631/
+URL:https://www.lafayettetravel.com/event/independent-parade/46631/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Holiday Chocolate Tasting
+DESCRIPTION:Independent Parade
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

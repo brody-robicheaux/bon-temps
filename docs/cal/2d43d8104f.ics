@@ -21,18 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9213fead96@bontemps
+UID:2d43d8104f@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270103T170000
-DTEND;TZID=America/Chicago:20270103T200000
-SUMMARY:Rusty Metoyer & Zydeco Krush
-LOCATION:Rock'n'Bowl® de Lafayette\, 905 Jefferson St\, Lafayette
-DESCRIPTION:Zydeco Sunday!\n\nhttps://www.rocknbowl.com/events/rusty-metoye
- r-zydeco-krush-1-3-27
-URL:https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27
+DTSTART;TZID=America/Chicago:20270209T100000
+DTEND;TZID=America/Chicago:20270209T120000
+SUMMARY:King Gabriel’s Parade
+LOCATION:Downtown Lafayette to Cajun Field\, 200 Garfield St\, Lafayette
+DESCRIPTION:Downtown to Cajun Field\, Lafayette. 9 a.m. GoMardiGras.com.\n\
+ nhttps://www.lafayettetravel.com/event/king-gabriel%e2%80%99s-parade/46629
+ /
+URL:https://www.lafayettetravel.com/event/king-gabriel%e2%80%99s-parade/466
+ 29/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rusty Metoyer & Zydeco Krush
+DESCRIPTION:King Gabriel’s Parade
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

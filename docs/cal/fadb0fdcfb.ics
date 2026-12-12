@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fadb0fdcfb@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270117T120000
+DTEND;TZID=America/Chicago:20270117T130000
+SUMMARY:Family Harmony Sound Experience - CeCe & Cami
+LOCATION:Paths to Restoration\, 107 Montrose Ave\, Lafayette
+DESCRIPTION:Family Harmony: A Parent & Caregiver-Child Sound Experience\nSl
+ ow down\, connect\, and experience the wonder of sound together.\nFamily H
+ armony is a unique sound experience designed for parents\, caregivers\, an
+ d children to share a meaningful moment of relaxation and connection. Set 
+ within the enchanting Forest Room at Paths to Restoration\, this special e
+ vent invites families to unwind beneath a glowing fiber-optic star ceiling
+  enhanced by a magical galaxy projection\, creating an atmosphere of peace
+ \, curiosity\, and awe.\nAs you relax together on comfortable mats\, sooth
+ ing sounds from crystal singing bowls\, chimes\, rain sticks\, and other s
+ ound instruments will gently fill the space\, encouraging mindfulness\, im
+ agination\, and quiet connection. This shared experience offers a rare opp
+ ortunity to step away from busy schedules\, slow down\, and simply enjoy b
+ eing present with one another.\nWhether it's your first sound bath or a fa
+ vorite family tradition\, this immersive experience is designed to create 
+ lasting memories in a calm\, welcoming environment.\nEvent Details:\n-Reco
+ mmended for children ages 9 and up\n-Registration includes one parent or c
+ aregiver and one child\n-Additional children may be added during checkout 
+ (maximum of three children per registered parent/caregiver)\n-A waiver com
+ pleted by the parent or caregiver covers all attending children\nCome expe
+ rience the stars\, the sounds\, and the joy of slowing down together. ✨\
+ n\nhttps://happeningnext.com/event/family-harmony-sound-experience-cece-an
+ damp-cami-eid3a0eftgc5u
+URL:https://happeningnext.com/event/family-harmony-sound-experience-cece-an
+ damp-cami-eid3a0eftgc5u
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Family Harmony Sound Experience - CeCe & Cami
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

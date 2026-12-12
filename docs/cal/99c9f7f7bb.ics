@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:99c9f7f7bb@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270209T110000
+DTEND;TZID=America/Chicago:20270209T140000
+SUMMARY:Opelousas Mardi Gras Parade & Celebration
+LOCATION:E Landry\, turn left on Liberty and travel back up Vine St.\, E La
+ ndry\, turn left on Liberty and travel back up Vine St\, Opelousas
+DESCRIPTION:Opelousas Mardi Gras Parade & Celebration. Parade runs down E L
+ andry\, turn left on Liberty and travel back up Vine St. Opelousas. 11 a.m
+ . – 2 p.m. CajunTravel.com.\n\nhttps://www.lafayettetravel.com/event/ope
+ lousas-mardi-gras-parade-%26-celebration/46633/
+URL:https://www.lafayettetravel.com/event/opelousas-mardi-gras-parade-%26-c
+ elebration/46633/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Opelousas Mardi Gras Parade & Celebration
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

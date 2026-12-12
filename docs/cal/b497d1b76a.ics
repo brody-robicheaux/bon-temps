@@ -23,19 +23,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:b497d1b76a@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261211T190000
-DTEND;TZID=America/Chicago:20261211T203000
-SUMMARY:UNE CHANSON DE NOËL AU LAC BIJOU!
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:UNE CHANSON DE NOËL AU LAC BIJOU
 LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
-DESCRIPTION:Grab your tickets and the Louisiana French holiday spirit today
- !\n\nhttps://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2
- 026-12-11-19-00
-URL:https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-202
- 6-12-11-19-00
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:UNE CHANSON DE NOËL AU LAC BIJOU!
-TRIGGER:-PT1H
-END:VALARM
+DESCRIPTION:https://happeningnext.com/event/une-chanson-de-noËl-au-lac-bij
+ ou-eid3a0e2uu3um
+URL:https://happeningnext.com/event/une-chanson-de-noËl-au-lac-bijou-eid3a
+ 0e2uu3um
 END:VEVENT
 END:VCALENDAR

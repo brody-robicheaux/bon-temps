@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T19:22:40Z",
+"updated": "2026-12-13T21:08:07Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Happening Next (theatre)",
@@ -3671,6 +3671,25 @@
 "image": "https://cdn.happeningnext.com/events6/banners/0cafebbe050384f856924c3fe24c85045ec99a9feecd281e870586e7208d9bac-rimg-w1000-h1500-dcf8f8f8-gmir?v=1795844944",
 "source": "Happening Next (music)",
 "id": "d6c19e9a12"
+},
+{
+"title": "Scott Sean White, Live, at Parish Church",
+"start": "2027-01-09T21:00",
+"end": "2027-01-09T23:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Parish Church",
+"address": "1400 W University Ave, Lafayette",
+"price": "$20",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Enjoy singer-songwriter and storyteller Scott Sean White, Live, at Parish Church in Lafayette Louisiana\nAbout this Event\nSinger, Songwriter, Scott Sean White\nSaturday January 9\nTickets $20\nFree admission for children 16 and younger\nDoors open 6pm\nShowtime 7pm\nParish Church\n1400 W University (corner at W Congress St)\nLafayette Louisiana\nhttps://www.scottseanwhite.com/\nhttps://www.ourparishchurch.com/",
+"url": "https://happeningnext.com/event/scott-sean-white-live-at-parish-church-eid1ef0lajeo0sa",
+"image": "https://cdn.happeningnext.com/events8/banners/160ee77eb5e2186d8b1556d94d06e215ee94b8f5057311531ef231214709bb64-rimg-w946-h602-dc080808-gmir.jpg?v=1797159668",
+"source": "Happening Next (Lafayette live music)",
+"id": "b926a818fd"
 },
 {
 "title": "Trouble Down Teche",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T06:12:00Z",
+"updated": "2026-12-13T08:04:47Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -254,74 +254,6 @@
 "id": "b497d1b76a"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-12T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-12",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-12T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-12T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-12",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
 "title": "Live at Sala: Northside Eric (opening) + First Class",
 "start": "2026-12-12T20:00",
 "end": "2026-12-13T00:00",
@@ -360,7 +292,6 @@
 "url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
 "image": "",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "18f2bf4a56"
 },
 {
@@ -381,6 +312,28 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
 "source": "Lafayette Travel",
 "id": "b2a5f02f83"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-13T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-13",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -405,6 +358,28 @@
 "id": "a81cebc8f8"
 },
 {
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-13T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "87f8b83e87"
+},
+{
 "title": "The Champions Course 5K",
 "start": "2026-12-13T09:00",
 "end": "2026-12-13T13:00",
@@ -422,6 +397,28 @@
 "image": "https://moncuspark.org/wp-content/uploads/2026/09/Champions-Course-5K.jpg",
 "source": "Moncus Park",
 "id": "015c41e6c1"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-13T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-13",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Champions Course 5K",
@@ -591,6 +588,7 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
+"hot": true,
 "id": "0a06593c7e"
 },
 {
@@ -611,6 +609,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "dbaf84abdc"
 },
 {
@@ -1257,6 +1256,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "aaad90ae48"
 },
 {
@@ -1441,7 +1441,6 @@
 "url": "https://happeningnext.com/event/cajun-country-run-2026-—-half-marathon-10k-5k-andamp-fun-run-eid3a0ebra7ju",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zNGJkNDQ1ZjBmNGU4YTBhNjAzNDg0MWZiYjliYWNiZWUyNGRiMjhhMmE0NTk1ZmRmZTU0ZThlNjhlN2I5ZWUzLXJpbWctdzc0MS1oOTYwLWRjMDgyODI4LWdtaXI_dj0xNzk1MTAxMDIw.avif",
 "source": "Happening Next (fitness)",
-"hot": true,
 "id": "a7e0f7d81e"
 },
 {
@@ -1920,6 +1919,7 @@
 "url": "https://happeningnext.com/event/a-drag-brunch-christmas-special-eid1ef0l9vsi2ha",
 "image": "https://cdn.happeningnext.com/events8/banners/b695c371e25b27807aeff39defefdf64a8c1806993b4a9c94f93553b1054168f-rimg-w1161-h1151-dcf8f8f8-gmir.jpg?v=1795559477",
 "source": "Happening Next (performances)",
+"hot": true,
 "id": "ceba6260d4"
 },
 {
@@ -3062,6 +3062,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "a713981777"
 },
 {
@@ -3085,25 +3086,6 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
-},
-{
-"title": "Rusty Metoyer & Zydeco Krush",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
-"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

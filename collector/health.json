@@ -1,69 +1,69 @@
 {
  "Hilliard Art Museum": {
-  "usual": 2
+  "usual": 1
  },
  "Acadiana Center for the Arts": {
-  "usual": 12
- },
- "Acadiana Center for the Arts (all events)": {
-  "usual": 8
- },
- "Moncus Park": {
-  "usual": 13
- },
- "Lafayette Travel": {
-  "usual": 34
- },
- "Heymann Performing Arts Center": {
-  "usual": 8
- },
- "Downtown Lafayette": {
-  "usual": 5
- },
- "Hideaway on Lee": {
-  "usual": 13
- },
- "Happening Next (Lafayette live music)": {
-  "usual": 42
- },
- "Happening Next (theatre)": {
   "usual": 11
  },
+ "Acadiana Center for the Arts (all events)": {
+  "usual": 7
+ },
+ "Moncus Park": {
+  "usual": 11
+ },
+ "Lafayette Travel": {
+  "usual": 30
+ },
+ "Heymann Performing Arts Center": {
+  "usual": 7
+ },
+ "Downtown Lafayette": {
+  "usual": 4
+ },
+ "Hideaway on Lee": {
+  "usual": 12
+ },
+ "Happening Next (Lafayette live music)": {
+  "usual": 39
+ },
+ "Happening Next (theatre)": {
+  "usual": 10
+ },
  "Happening Next (performances)": {
-  "usual": 46
+  "usual": 39
  },
  "Happening Next (comedy)": {
   "usual": 9
  },
  "Happening Next (dance)": {
-  "usual": 19
+  "usual": 17
  },
  "Happening Next (concerts)": {
   "usual": 24
  },
  "Happening Next (music)": {
-  "usual": 79
+  "usual": 65
  },
  "Happening Next (art)": {
-  "usual": 38
+  "usual": 30
  },
  "Happening Next (exhibitions)": {
-  "usual": 8
+  "usual": 5
  },
  "Happening Next (food & drinks)": {
-  "usual": 17
+  "usual": 16
  },
  "Happening Next (health wellness)": {
-  "usual": 14
+  "usual": 11
  },
  "Happening Next (fitness)": {
-  "usual": 17
+  "usual": 15
  },
  "Happening Next (festivals)": {
-  "usual": 14
+  "usual": 12
  },
  "Cité des Arts": {
-  "usual": 13
+  "usual": 11
  },
  "Lafayette city government": {
   "usual": 1
@@ -78,19 +78,21 @@
   "usual": 1
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 2
+  "usual": 3
  },
  "Lafayette Public Library": {
   "usual": 2
  },
  "Blue Moon Saloon": {
-  "usual": 20
+  "usual": 19
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 12
+  "usual": 11
  },
  "Louisiana Secretary of State (elections)": {
-  "usual": 1
+  "usual": 1,
+  "since": "2026-12-13T06:11:59+00:00",
+  "why": "found no events (it usually has some)"
  }
 }

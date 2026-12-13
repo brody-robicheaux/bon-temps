@@ -1,60 +1,60 @@
 {
-"updated": "2026-12-13T03:53:15Z",
+"updated": "2026-12-13T06:12:00Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 13
+"count": 11
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 34
+"count": 30
 },
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Downtown Lafayette",
 "ok": true,
-"count": 5
+"count": 4
 },
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 42
+"count": 39
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 46
+"count": 39
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 19
+"count": 17
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,42 +74,42 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 79
+"count": 65
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 38
+"count": 30
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 8
+"count": 5
 },
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 14
+"count": 11
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 17
+"count": 15
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 14
+"count": 12
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 13
+"count": 11
 },
 {
 "name": "Lafayette city government",
@@ -119,7 +119,7 @@
 {
 "name": "Louisiana Secretary of State (elections)",
 "ok": true,
-"count": 1
+"count": 0
 },
 {
 "name": "Ragin' Cajuns home games",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 12
+"count": 11
 }
 ],
 "events": [
@@ -254,185 +254,6 @@
 "id": "b497d1b76a"
 },
 {
-"title": "5TH AVENUE LIVE - ROCK N BOWL LAFAYETTE",
-"start": "2026-12-11T21:00",
-"end": "2026-12-12T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock 'n' Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "YA'LL COMIN'? THIS FRIDAY NIGHT...THE FUNK WILL BE IN THE HOUSE WITH OUR SPECIAL GUEST MISS AMY ARCENEAUX. BRINGING YOU THE DANCE HITS FROM THE 70'S AND BEYOND. WE HOPE TO SEE YOU IN THE CROWD....",
-"url": "https://happeningnext.com/event/5th-avenue-live-rock-n-bowl-lafayette-eid3a0efadkap",
-"image": "https://cdn.happeningnext.com/events5/banners/44ccd85669bfb4661a099510e073283147e52ef4b5253b50f80745884970bc63-rimg-w1200-h457-dc080808-gmir?v=1796675913",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (dance)",
-"Happening Next (music)"
-],
-"id": "f391b4a0de"
-},
-{
-"title": "2026 USA Boxing National Championships",
-"start": "2026-12-12T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
-"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
-"image": "",
-"source": "Lafayette Travel",
-"hot": true,
-"id": "f82f3ca352"
-},
-{
-"title": "2026 USATF National Junior Olympic Cross Country Championships",
-"start": "2026-12-12T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"sports"
-],
-"desc": "On Saturday, December 12, Moncus Park hosts the 2026 USATF National Junior Olympic Cross Country Championships. In fact, it's the first national championship held here since the park opened in 2022. Qualifying athletes ages 7 to 18 will travel from across the country to race for national titles. Race distances range from 2K to 5K. Also, every runner on the start line earned a spot through association and regional meets. As a result, you'll see some of the best young talent in American cross country, right here on our grounds. Lafayette Travel and the Lafayette Convention and Visitors Commission are hosting the championships locally. Because of that partnership, thousands of families will visit Acadiana for the weekend. That gives us a chance to show visitors what we already know. This park, and this place, are worth the trip. Plus, the championships return to Lafayette again in 2027! Event Details Date: Saturday, December 12, 2026 Races: 9:00 AM to about 2:30 PM. See the full race schedule Location: Moncus Park, 2913 Johnston St, Lafayette. Venue map · Course maps Athlete registration: Closed December 6. Meet info on Athletic.net Qualifying: Athletes qualify through association or regional meets. Qualification information Watch live: USATF.tv Live results: Results on Adkins Trak More info: Official event page on USATF.org · A to Z quick reference guide Parking & Shuttle Parking for spectators and athletes is $20. First, head to Cajunfield Parking Lots 1, 2, and 3 at 2351 W Congress St. Then, enter through the designated gates on Congress Street. Lots are open 8:00 AM to 6:00 PM, Wednesday through Saturday. From there, university shuttles will take you to Moncus Park. For the layout on site, see the venue map. Watch Live Can't make it out? Instead, catch the races streaming live on USATF.tv, and follow along with live results. Know Before You Go Heads up for regular park visitors: course areas will be closed on Friday, December 11, and Saturday, December 12. The rest of the park stays open, but expect a busy weekend. December in Acadiana can swing from warm to chilly in a day. Dress in layers, and bring a chair or blanket for cheering between races. Athletes and families can find check-in details and course rules in the USATF A to Z quick reference guide. For park rules and FAQs, visit moncuspark.org/rules.",
-"url": "https://moncuspark.org/calendar-events/usatf/",
-"image": "https://moncuspark.org/wp-content/uploads/2026/09/Logo-IconWordmark_Horizontal_Color-On-Light.jpg",
-"source": "Moncus Park",
-"id": "4c77b9d3a0"
-},
-{
-"title": "Christmas at The Bayou Christmas Concert",
-"start": "2026-12-12T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "The Bayou Church",
-"address": "2234 Kaliste Saloom Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and celebrate the birth of Jesus throughout December. Christmas Concert Friday, December 13 | 7:00pm Saturday, December 14 | 3:00pm, 5:00pm Sunday, December 15 | 1:00pm, 3:00pm, 5:00pm Sunday, December 15 | 5:00pm | Online (Facebook or YouTube) Reserve Your Tickets We invite you and all of Acadiana to experience the sounds of the season at our annual Christmas concert. This festive event has something for the whole family to enjoy. We will transport you to a Christmas wonderland as we set the tone for this joyful season through music, community, and fun surprises for all ages. Our pastor will share a brief message about the hope that was born on Christmas for all to receive. There is no childcare as we encourage you to enjoy the concert as a family. Please join us for this family-friendly event! To ensure the best experience for all, we're asking you to reserve a FREE ticket for everyone in your family who will be attending. We will not be offering normal Sunday services on December 15 ... come and enjoy the concert! We will also stream the concert via our Facebook page and our YouTube channel on Sunday, December 15, at 5:00pm. Afterwards, the concert will be available to watch at your convenience online.",
-"url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
-"source": "Lafayette Travel",
-"id": "f2e3b26e87"
-},
-{
-"title": "Silhouette Artist coming to Melodi's",
-"start": "2026-12-12T00:00",
-"end": "2026-12-12T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Melodi's Belles & Beaus",
-"address": "2811 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "After nearly TWO YEARS, our beloved Silhouette Artist is coming back Saturday, December 12! 🎄\nIn just 5 minutes per child, he creates a timeless keepsake that will be treasured for generations. What a beautiful Christmas gift for grandparents and loved ones! 🎁\nWe don't know when he'll be back again, so don't miss this special opportunity!\n❤️ Sign-up here or click on the link on our website homepage: https://www.signupgenius.com/go/melodisbabykidtween\nFacebook now limits our free links to 2 per month! Find everything on our website. 💕\n@followers",
-"url": "https://happeningnext.com/event/silhouette-artist-coming-to-melodis-eid3a0ebmlrx3",
-"image": "https://cdn.happeningnext.com/events1/banners/6e89102e4907406ab1d5396cfee534c36e9616a9466978a44655a5f10c85d0aa-rimg-w960-h960-dcf8f8e8-gmir?v=1795016513",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (art)"
-],
-"id": "3362e41b0c"
-},
-{
-"title": "Election Day: December election",
-"start": "2026-12-12T07:00",
-"end": "2026-12-12T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Your polling place",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"civic"
-],
-"desc": "Lafayette voters have items on this ballot, including the City of Lafayette.\n\nPolls are open 7 AM to 8 PM.\n\nLook up your sample ballot and polling place on the Secretary of State's Voter Portal: https://voterportal.sos.la.gov/\nQuestions: Elections Hotline, 1-800-883-2805.",
-"url": "https://voterportal.sos.la.gov/",
-"image": "",
-"source": "Louisiana Secretary of State (elections)",
-"id": "921e8f96dc"
-},
-{
-"title": "Lafayette Farmers & Artisans Market",
-"start": "2026-12-12T08:00",
-"end": "2026-12-12T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
-"url": "https://moncuspark.org/calendar-events/farmersmarket/",
-"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
-"source": "Moncus Park",
-"id": "7aad40f12e"
-},
-{
-"title": "The Essentials of Tai Chi",
-"start": "2026-12-12T08:00",
-"end": "2026-12-12T09:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
-"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-12-08-00",
-"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "99c66dbde9"
-},
-{
-"title": "Vermilion River Run 10 Miler & 5 Mile",
-"start": "2026-12-12T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Picard Park",
-"address": "130 Park Ln, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Vermilion River Run 10 Miler\nSaturday, December 12, 2026 | 8:00 AM | Picard Park, Milton, Louisiana\nThe Vermilion River Run is the final race of the Triple Crown Challenge — and it’s strategically placed on the calendar before many spring marathons and half marathons. At 10 miles, it’s the perfect distance to fit right into your training build-up. The event is held at the scenic Picard Park in Milton, Louisiana.\nRace Options:\n10 Mile: Full course from start to finish\n5 Mile Option: Runners turn around at 2.5 miles and follow the same route back to the finish\nNote: There are no cash awards for the 5 Mile option. The top 5 male and top 5 female finishers will receive an award.\nTriple Crown Registration & Swag Eligibility:\nRegister for all three Triple Crown races together to qualify for exclusive Cajun Road Runners swag!\nIf you initially registered for races individually and would like to switch to the Triple Crown package, please notify us by October 24, 2026 to guarantee your swag. Triple Crown registrations made after October 24th may not include swag.\nPricing:\nThrough July 14: $55\nJuly 15 – October 14: $60\nOctober 15 – December 10: $65\nPacket Pick-Up & Race Day: $70\nOnline registration closes December 12, 2026 at 7:00 AM. Race day registration is available, but shirt sizes are limited and not guaranteed.\nRegister by November 12, 2026 to be guaranteed a shirt in your size. There will be no reorders or reprints.\nCRRC Club members save an additional $5. Not valid for the virtual option.\nPacket Pick-Up:\nFriday, December 11, 2026: Adopted Dog Brewing from 12:30 PM - 5:30 PM\nRace Morning: Picard Park, 6:30 AM – 7:30 AM\nWe strongly encourage you to pick up your packet on Friday so race morning runs smoothly for everyone. We do not mail swag you must pick it up in person.\nAwards 10 Miler:\nTop 3 Overall Male & Female: Cash prize\nTop 3 in Each Age Group: Award\nAge groups: 12 & Under, 13–19, 20–29, 30–39, 40–49, 50–59, 60+. Additional groups added in 10-year increments as needed.\n5 Mile Option: Top 5 Male & Top 5 Female: Award (no cash prizes)\nRace Day Parking:\nLimited parking is available at Picard Park, 130 Park Lane, Milton, LA. For runner safety, you will not be able to exit the parking lot until the road has reopened. Please plan accordingly.",
-"url": "https://happeningnext.com/event/vermilion-river-run-10-miler-andamp-5-mile-eid3a0dnwh39q",
-"image": "https://cdn.happeningnext.com/events4/banners/8fe281d381ec66e7dc68f9f93d5f098088e813ccacaca00fdb06906964013192-rimg-w600-h200-dcf8f8f8-gmir?v=1786966096",
-"source": "Happening Next (fitness)",
-"id": "5f219264ab"
-},
-{
 "title": "Artists’ Alliance",
 "start": "2026-12-12T09:00",
 "end": "2027-01-09T17:00",
@@ -454,30 +275,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Old Time Holiday Traditions Family Day",
-"start": "2026-12-12T09:00",
-"end": "2026-12-12T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family"
-],
-"desc": "Bring the family and celebrate Old Time Holiday Traditions Family Day at Vermilionville December 12! Enjoy Christmas caroling, a French Mass at 10 AM, plus holiday stories, music of the season, cooking demonstration, a singing French Table, holiday crafts for the whole family and more! Admission is $5 for ages 2 and up.\nFestival Schedule\n9 AM doors open\n9:30 AM Caroling\n10 AM French Mass in the Chapel\n10 AM - 2 PM Ms. Dee's Holiday Sweet Shop in the Cooking School\n12 Noon Cajun Nativity reading with author Christopher Johnson in the Schoolhouse\n1 PM UL Quarter performance in the Performance Center\n2:30 PM Ragin' Blues in the Performance Center\n2:30 PM Beignet Demo in the Cooking School\nThroughout the village all day:\nPomanders\nPopcorn/Cranberry wreaths\nChristmas stories\nWish Chains\nChristmas Caroling\nCandledipping\nPoinsettias\nSoapmaking\nCrafts",
-"url": "https://happeningnext.com/event/old-time-holiday-traditions-family-day-eid3a0edwxp1u",
-"image": "https://cdn.happeningnext.com/events4/banners/ee48980d1d8f3e1ea6f2cf7df5b9dc4afe12a6bd12d24112f8c831831518972a-rimg-w960-h663-dcf8f8f8-gmir?v=1796088636",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (festivals)",
-"Happening Next (music)"
-],
-"hot": true,
-"id": "cd076f8365"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -525,398 +322,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Create & Play Café",
-"start": "2026-12-12T10:00",
-"end": "2026-12-12T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hilliard Art Museum",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"family"
-],
-"desc": "A monthly drop-in program that transforms art education into engaging family experiences. Designed for ages 4 and up, each session features hands-on creative activities that connect directly to current exhibitions and make art concepts accessible and inspiring for young minds. Beginning September 13th, families can enjoy art-making together while local food vendors provide snacks, creating a welcoming community space where creativity flourishes and new connections are made. Children 10 and under participate free, ensuring art education remains accessible to all families in our community.\n\nAges 4 and up \n\nNo pre-registration required",
-"url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/",
-"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/HilliardMuseum_SpringFete_April2026_298-e1786995625565.webp",
-"source": "Hilliard Art Museum",
-"id": "1049ae4a9a"
-},
-{
-"title": "Family Nutcracker Painting Class",
-"start": "2026-12-12T10:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cake Society, 1507 Kaliste Saloom Rd, Lafayette, LA",
-"address": "1507 Kaliste Saloom Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"family",
-"community"
-],
-"desc": "Who’s painting theirs hot pink? 🎨🎄\nJoin us for our Family Nutcracker Paint Class at Cake Society Studio! Come with a friend, bring the family, or grab a seat for yourself. Everyone gets their own 12-inch wooden nutcracker to paint and take home. Go classic Christmas or pick the boldest colors on the table. We’ll guide you along the way and have hot cocoa and coffee ready.\n📅 Saturday, December 12 at 10 a.m.\n📍 Cake Society Studio • 1507 Kaliste Saloom Rd, Suite B, Lafayette\n🎟️ $35 per painter or $110 for four painters • All supplies included\nAll ages and skill levels are welcome. Children 12 and under must be accompanied by a ticketed adult.\nReserve your seats at https://cakesocietystudio.com/classes/nutcracker-paint-party",
-"url": "https://happeningnext.com/event/family-nutcracker-painting-class-eid3a0ebau7i5",
-"image": "https://cdn.happeningnext.com/events8/banners/f454f3bc04384616da9e0906453507b6d881248e22f4b1f5c6e37c11f27c285c-rimg-w960-h502-dcf8f8f8-gmir?v=1794860668",
-"source": "Happening Next (art)",
-"id": "0e93be7752"
-},
-{
-"title": "Sip & Thrift Ugly Sweater Party",
-"start": "2026-12-12T10:00",
-"end": "2026-12-12T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Mall Cir, Lafayette, LA 70503, United States",
-"address": "773 Acadiana Mall Cir, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"community"
-],
-"desc": "Ugly Sweater Sip & Thrift Bus Tour\nGrab your ugliest Christmas sweater and get ready for a festive day of sipping, thrifting, and holiday fun!\nJoin us on December 12th from 10 AM–3 PM as we head to Sunset and Grand Coteau to shop some amazing local spots.\n•TTMT pet pantry and flea market\n•Sunset rail stop flea market\n•Le Petit Cadeaux\nTickets are $50 per person.\nParking: Acadiana Mall at the Dillard’s entrance closest to the food court.\nBus loads: 9:30 AM\nTour: 10 AM–3 PM\nAlcohol will be provided. You are also welcome to bring your own drinks and snacks. The bus has a bathroom and storage available for your purchases.\nCome dressed in your best ugly Christmas sweater and get ready to shop, sip, laugh, and celebrate the Christmas season with us.\nMusic Disclaimer: Music will be played throughout the bus ride and may be loud. Song requests are welcome. We try to play edited versions when available, but some songs may contain explicit words or mature language.\nTickets are non-refundable.",
-"url": "https://happeningnext.com/event/sip-andamp-thrift-ugly-sweater-party-eid3a0e55wnxo",
-"image": "https://cdn.happeningnext.com/events10/banners/2f5537d9feed6f2d70f5fb3e53834440ae00f6f35a65c976464034aaa28dadae-rimg-w1200-h1552-dce8f8f8-gmir?v=1791176738",
-"source": "Happening Next (food & drinks)",
-"id": "e158a4b8ee"
-},
-{
-"title": "Fall '26 End of Season Shows: Day 1",
-"start": "2026-12-12T13:00",
-"end": "2026-12-12T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Feed N Seed Lafayette",
-"address": "106 N Grant St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater",
-"family"
-],
-"desc": "An all ages event!\nSCHEDULE\nRock 101 (Wed/Fri), 1:00 PM - 2:00 PM | ROCK 101\nPop Punk & Emo, 2:00 PM - 4:00 PM | PERFORMANCE PROGRAM\nHair Metal, 4:00 PM - 6:00 PM | PERFORMANCE PROGRAM\nBest of the 2000's, 6:00 PM - 8:00 PM | PERFORMANCE PROGRAM\nYacht Rock (Adult Band), 8:00 PM - 10:00 PM | ADULT PERFORMANCE PROGRAM\nLOCATION\nFeed N Seed | 106 N Grant St, Lafayette, LA 70501\nhttps://belleviehospitality.com/properties/feed-n-seed\nTICKETS AT THE DOOR\n$10 cash only cover per person at the door. Tickets are not available in advance.\n\nABOUT ROCK 101\nRock 101 is one of School of Rock Lafayette's top programs for kids and beginners. Students have one weekly group rehearsal where they learn to play classic rock songs that have been simplified for beginner musicians. Additionally, Rock 101 students in Lafayette have a weekly private music lesson with an instructor who helps them learn the concepts and skills behind their performance songs.\nABOUT THE PERFORMANCE PROGRAM\nThe Performance Program at School of Rock Lafayette is our hallmark music program, where tens of thousands of students enroll each year. It consists of a weekly group rehearsal where kids and teens learn by playing rock music's most iconic songs with a band composed of their peers. Students are assigned songs and parts that are tailored to them based on their age, experience and ability to learn new skills and concepts. Students then work through their parts in weekly private music lessons, refining the skills and concepts that those songs introduce. The goal of this curriculum is to prepare kids and teens for live performances. Every few months, School of Rock Lafayette Performance Program students take the stage and play at local Lafayette music venues in front of a live audience.\nABOUT THE ADULT BAND\nSchool of Rock Lafayette's Adult Program is for students over 18 years old who are looking to either improve their musical proficiency or pick up an instrument with no prior musical experience. As with most School of Rock music programs, the Adult Program uses a performance-based music education approach. This means the curriculum focuses on learning music concepts and applying them in a live performance setting. Our Adult Music Program includes one weekly private music lesson and a weekly group rehearsal. Every student at School of Rock Lafayette is placed in a band of fellow adults and then assigned specific songs as a way of learning key music concepts and skills. Adult students then take the stage to play at a live show in Lafayette.",
-"url": "https://happeningnext.com/event/fall-26-end-of-season-shows-day-1-eid3a0ea1rhq8",
-"image": "https://cdn.happeningnext.com/events1/banners/3a93a2200d19e3928d43dd2f6b7c5b1930c01bee0f30bbca41a6a10e2255db99-rimg-w1200-h675-dc080808-gmir?v=1794149104",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (festivals)",
-"Happening Next (music)"
-],
-"id": "53d7dc403e"
-},
-{
-"title": "A Jammin' Storytime with Jason Peterson & Shane Michael Duhon!",
-"start": "2026-12-12T15:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cavalier House Books",
-"address": "302 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family"
-],
-"desc": "🎶📖Get ready for a JAMMIN’ Storytime 🎶📖!\nJason Peterson will be at CHB Lafayette on Dec. 12 at 3 p.m. to read his latest book, *Blues with a Butter Knife.*\nJason will be joined by Shane Michael Duhon for a musical presentation and reading of *Blues with a Butter Knife* followed by a short activity for the kiddos to enjoy!\n🎶📖About *Blues with a Butter Knife* 🎶📖\nFor young CeDell Davis, the blues cut straight to his heart. He wanted to play, but he had no instrument. He became an inventor: nailing wire and a rusty barrel ring to the side of his house so he could jam all day.\nWhen he finally got a real guitar, CeDell played better than ever–but when he was about 10 years old, his body grew weak. After years spent battling polio in the hospital, he was finally well enough to come home and dust off his guitar. But he couldn’t play it. Polio had weakened his left, fretting hand and stiffened his right, strumming hand. Turning his guitar upside down and grabbing a butterknife from the kitchen, CeDell invented a whole new way to play the blues—a way that would one day get him up on stage, jamming with his musical idols.\nOrder your copy of *Blues with a Butter Knife* through Bon Temps Tix! Book tickets are available to order as your ticket until 11:59 p.m. on Dec. 11. *Blues with a Butter Knife* will also be available for purchase at storytime!\n🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶📖🎶\n#CHBLafayette #DowntownLafayette #ShopLeauxcal #IndieBookstore #JasonPeterson",
-"url": "https://happeningnext.com/event/a-jammin-storytime-with-jason-peterson-andamp-shane-michael-duhon-eid3a0ee1k1lv",
-"image": "https://cdn.happeningnext.com/events10/banners/2c8fd93dfa4263861027d990cdca419a1a88872872da477427f5878cfd1e8408-rimg-w960-h540-dcf8d878-gmir?v=1796123129",
-"source": "Happening Next (music)",
-"id": "3e0dc4af1b"
-},
-{
-"title": "Saturday Matinee: Art Walk Vibes ft. DJ Hit-N-Run",
-"start": "2026-12-12T16:00",
-"end": "2026-12-12T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"wellness"
-],
-"desc": "Downtown ArtWalk stops at Sala: local artists and DJ Hit-N-Run. Free · RSVP at https://www.socialentertainment.net/events (only 50 spots). Part of 12 Days of Good Vibes at Sala Good Vibes. Bora pra Sala!",
-"url": "https://happeningnext.com/event/saturday-matinee-art-walk-vibes-ft-dj-hit-n-run-eid3a0ed4r9pj",
-"image": "https://cdn.happeningnext.com/events8/banners/a45d4fe5fc3bb6a201a744de7ee6db8508ab24397ab28c71db161252b921f414-rimg-w960-h503-dc282828-gmir?v=1795691533",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (exhibitions)",
-"Happening Next (music)"
-],
-"id": "a8e26c3b96"
-},
-{
-"title": "Artist Talk: Artists’ Alliance & Tattooed Walls",
-"start": "2026-12-12T16:30",
-"end": "2026-12-12T18:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts",
-"community"
-],
-"desc": "Join former members of the Artists' Alliance as they perform a demonstration of one of their most famous art formats: Tattooed Walls. Through the use of an overhead projector, Tattooed Walls turns visual artmaking into a shifting performance piece that transforms in real time. As building sized images take shape, warp, and disappear, musicians and dancers respond in kind, creating a jazz-like improvisational experience that defies disciplinary boundaries. After the performance, our artists will join AcA Visual Arts Director Jaik Faulk in a discussion of their inspirations and process, as well as the history and legacy of the Tattoed Walls form.",
-"url": "https://acadianacenterforthearts.org/events/artists-alliance-and-tattooed-walls/?occurrence=2026-12-12",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Alliance-Tattooed-Walls-Website.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)",
-"Happening Next (art)",
-"Happening Next (exhibitions)",
-"Happening Next (performances)",
-"Happening Next (theatre)"
-],
-"id": "0b3ce48c26"
-},
-{
-"title": "December ArtWalk at Basin Arts",
-"start": "2026-12-12T17:00",
-"end": "2026-12-12T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Basin Arts",
-"address": "126 S Buchanan St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Join us at Basin Arts for our final ArtWalk of 2026! Enjoy an evening of local artwork, live performance, and creativity in Downtown Lafayette.\n🎨 BARE Walls 2026 Annual Group Exhibition | 5–8 PM\nIt's the final weekend to experience our BARE Walls Annual Group Exhibition, featuring original artwork by 68 artists participating in our BARE Walls program. Explore a diverse collection of works across a variety of styles, sizes, and mediums, and find a one-of-a-kind piece to take home this holiday season.\nThe exhibition remains on view through December 14.\n♻️ Parish Proud's Trashion Show Workshop | 5–7 PM\nParish Proud will host the first of three design workshops for high school students participating in its inaugural Trashion Show Contest. Students will work alongside creative experts to explore sustainability, creativity, and design through the use of trash and upcycled materials in wearable art.\nThe workshop is supported through a Keep Louisiana Beautiful grant, with special thanks to Designing Women of Acadiana, JSQ Creative Agency, and Krewe de CANAILLES.\n🎄 Mama Jingle’s Campy Christmas | 6:30–7 PM\nEnjoy an all-ages sneak peek of Mama Jingle’s Campy Christmas, a new original show at Cité des Arts. Get a taste of this magical performance about love, Christmas, and chosen family ahead of its full production later this December.\n🗓️ Saturday, December 12 | 5–8 PM\n📍 Basin Arts | 126 S. Buchanan St., Lafayette\n🎟️ FREE ADMISSION",
-"url": "https://happeningnext.com/event/december-artwalk-at-basin-arts-eid3a0eff7q4c",
-"image": "https://cdn.happeningnext.com/events9/banners/0838be1347b27037f2bd1c06793e471063e08cbdef0065e668a1b059b9cabaea-rimg-w960-h540-dc683838-gmir?v=1796751788",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Downtown Lafayette",
-"Happening Next (art)",
-"Happening Next (exhibitions)"
-],
-"id": "0496d570df"
-},
-{
-"title": "December's Crafty Cavaliers!",
-"start": "2026-12-12T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cavalier House Books",
-"address": "302 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "📖🎄🎨Cozy Craft Alert!!🎨🎄📖\nWe are hosting Crafty Cavaliers at CHB Lafayette, during Artwalk (second Saturday of the month)! Join us on Dec. 12 at 5 p.m. for our holiday club where we will be making bookish greeting cards! We will have all the supplies you will need to create a festive greeting card or holiday decoration!\nFor only $5 to cover materials, you can get your craft on with us during Artwalk! Tickets are available through Bon Temps Tix or at the register in the bookshop. We do encourage signing up beforehand and arriving by 5:30 so that we know how many seats to have ready for Crafty Cavaliers!\nCome craft a good time with us!\n🎨🎄📖🎨🎄📖🎨🎄📖🎨🎄📖🎨🎄📖",
-"url": "https://happeningnext.com/event/decembers-crafty-cavaliers-eid3a0ebmlq1t",
-"image": "https://cdn.happeningnext.com/events3/banners/ebfa738682cab7b4c4f9265665d651c7961577dfeab844228b0282bd3ed94b89-rimg-w1200-h675-dca8c8b8-gmir?v=1795016495",
-"source": "Happening Next (art)",
-"id": "57d009c8b2"
-},
-{
-"title": "Holiday Playathon",
-"start": "2026-12-12T17:00",
-"end": "2026-12-12T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater",
-"community"
-],
-"desc": "Local music students take turns performing holiday pieces throughout the evening. It’s casual and festive, and it serves a dual purpose: students gain performance experience while raising money for a great cause.\nThe Holiday Playathon is one of LAMTA’s signature fundraisers. Suggested donations ($10) support LAMTA’s programs and the Louisiana Music Teachers Association’s SOS (Save Our Students) Fund. Originally established as a disaster relief fund following Hurricane Katrina, the SOS Fund now also provides financial assistance to students and teachers facing difficult circumstances so they can continue their musical pursuits. For more info: https://lafayettemta.org/holiday-playathon/",
-"url": "https://happeningnext.com/event/holiday-playathon-eid3a0efadj6v",
-"image": "https://cdn.happeningnext.com/events8/banners/8f5842aa1814038a019780486e7e7f3080accbbe442d96690592e3f828246973-rimg-w517-h656-dcf8e8e8-gmir?v=1796675867",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "d4abbd7bdd"
-},
-{
-"title": "Energy Gala",
-"start": "2026-12-12T17:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "PC53 - Petroleum Club of Lafayette",
-"address": "111 Heymann Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "The Lagcoe Energy Gala is an evening of celebration, connection, and recognition! Join us for a night of great music, dinner, an engaging guest speaker, and an awards ceremony honoring individuals and organizations making a difference in the energy industry.\nIt's an opportunity to come together, celebrate our industry's achievements, reconnect with colleagues, and enjoy a memorable evening with the energy community.",
-"url": "https://happeningnext.com/event/energy-gala-eid3a0ea1rbm6",
-"image": "https://cdn.happeningnext.com/events3/banners/1fe9483ed708474e39cf541adbff08913222cf417dc89c06e351bbce760e9caf-rimg-w480-h270-dc081828-gmir?v=1794149070",
-"source": "Happening Next (music)",
-"id": "3a80258181"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-12T17:30",
-"end": "2026-12-12T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "911e42d0b1"
-},
-{
-"title": "Christmas Holiday Hoot Night",
-"start": "2026-12-12T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"wellness"
-],
-"desc": "🎄🌙 IT’S THE MOST WONDERFUL NIGHT OF THE YEAR! 🌙🎄\nANNUAL CHRISTMAS HOOT NIGHT AT THE BLUE MOON SALOON!\nGrab your Christmas spirit and join us for our annual Christmas Hoot Night! ❤️🎶\n🎅 Depart from the Moon at 6 PM and hit the streets for some Christmas caroling during Art Walk!\n🎤 Then, come back to the Blue Moon, pick your favorite Christmas carol, and take the stage with our very own Blue Moon Christmas Band featuring:\n✨ Dave Trainer\n✨ Lee Tedrow\n✨ Danny Devillier\n☕ Hot toddies, candy canes, Christmas cheer, and plenty of holiday singing!\nWhether you're ready to belt out your favorite carol or just soak up the holiday magic, there's a place for you at the Moon.",
-"url": "https://happeningnext.com/event/christmas-holiday-hoot-night-eid3a0eeciw04",
-"image": "https://cdn.happeningnext.com/events2/banners/cc2974d5902e9174d68a75bd5d531d2ef817d936f41816ef9830642e64e6e96a-rimg-w960-h960-dc083848-gmir?v=1796277072",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Blue Moon Saloon",
-"Happening Next (art)",
-"Happening Next (music)"
-],
-"id": "07dfc1b5cd"
-},
-{
-"title": "Thrift It, Wear It, Rock It!",
-"start": "2026-12-12T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "DOF Cafe, 409 Patterson St., Lafayette, LA",
-"address": "409 Patterson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎄✨ I’VE GOT SOMETHING NEW FOR YOU! ✨🎄\nGet ready for a little HOLIDAY FUN with a fashion twist! 🎁👗💃🏽\nIf you love thrifting, fashion, finding a good bargain, getting dressed up, laughing with the girls, and making memories… this one is for YOU! 🛍️❤️\nCotton Creations is taking THRIFT SHOPPING TO THE RUNWAY!\n🔥 THRIFT IT • WEAR IT • ROCK IT! 🔥\nFind the treasure.\nStyle the look.\nOwn the runway!\nWe're bringing together fashion, creativity, confidence, holiday fun, music, games, prizes, photos and GIRLFRIEND TIME for a festive night that's about so much more than fashion!\n✨ 15 RUNWAY PARTICIPANT SPOTS ONLY!\n💰 $30 to participate\n📅 Saturday, December 12, 2026\n⏰ 6:00 PM\n📍 DOF Cafe\n409 Patterson St., Lafayette, LA\nSo grab your girls or guys, find that fabulous thrifted treasure, and get ready to WEAR IT & ROCK IT! 👠🔥\n📲 Text Rene at 337/288-2664 for more information and to register to participate.\n🎄 Let’s make this holiday season stylish, fun and unforgettable!\nTHRIFT IT • WEAR IT • ROCK IT!\n💕 More Than Fashion… It’s a Vibe!",
-"url": "https://happeningnext.com/event/thrift-it-wear-it-rock-it-eid3a0e6hl4sv",
-"image": "https://cdn.happeningnext.com/events4/banners/e0dee3ec9cb62165dc00048e6c8a3872f523b80bd65e8ff62af01528a4875abf-rimg-w1024-h1536-dcf8f8f8-gmir?v=1792115363",
-"source": "Happening Next (music)",
-"id": "b11aa84dce"
-},
-{
-"title": "2026 SOLA TubaChristmas and Yuleslide",
-"start": "2026-12-12T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "We’re almost a week away from our annual TubaChristmas and Yuleslide event! Please share this flyer with all your low brass friends! We look forward to seeing many familiar and new faces on 12/12! Please register beforehand if possible, but we’ll gladly welcome anyone who shows up, even if they don't.\nRegister here:\nhttps://forms.gle/rHbggREjGqLZRi19A",
-"url": "https://happeningnext.com/event/2026-sola-tubachristmas-and-yuleslide-eid3a0eekk37b",
-"image": "https://cdn.happeningnext.com/events6/banners/5626b88e302cbc9e5768d1bb9ec804a9a5b3a6fa88b6fd6aab0df7a031d530e6-rimg-w1200-h1553-dcf8f8f8-gmir?v=1796397148",
-"source": "Happening Next (music)",
-"id": "05eb090cec"
-},
-{
-"title": "The Nutcracker - Evening",
-"start": "2026-12-12T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Heymann Performing Arts Center",
-"address": "1373 S College Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "ALL AGES NEED A TICKET\n\nAcadiana's Favorite Family Holiday Tradition",
-"url": "https://www.heymanncenter.com/events/2026/the-nutcracker---evening2",
-"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=24-138-005__HeymannGraphics_250x250.png&cb=007A1AD5",
-"source": "Heymann Performing Arts Center",
-"id": "de20c45a30"
-},
-{
-"title": "UNE CHANSON DE NOËL AU LAC BIJOU!",
-"start": "2026-12-12T19:00",
-"end": "2026-12-12T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Grab your tickets and the Louisiana French holiday spirit today!",
-"url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-12-19-00",
-"image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
-"source": "Cité des Arts",
-"hot": true,
-"id": "c5990c9724"
-},
-{
-"title": "Alphonse Ardoin & Zydeco Kingz",
-"start": "2026-12-12T20:00",
-"end": "2026-12-12T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Alphonse Ardoin & Zydeco Kingz",
-"url": "https://happeningnext.com/event/alphonse-ardoin-andamp-zydeco-kingz-eid3a0eci7fp7",
-"image": "https://cdn.happeningnext.com/events5/banners/6d455f4594a6513fedc8f9875bb890caaf83669cfb25a32409eb0fd116115462-rimg-w1200-h675-dcc8a898-gmir?v=1795494517",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)",
-"Hideaway on Lee"
-],
-"id": "8cf29f0b06"
-},
-{
 "title": "Live at Sala: Northside Eric (opening) + First Class",
 "start": "2026-12-12T20:00",
 "end": "2026-12-13T00:00",
@@ -937,48 +342,6 @@
 "Happening Next (music)"
 ],
 "id": "29a4de1607"
-},
-{
-"title": "GOTH NIGHT @ THE CABOOSE",
-"start": "2026-12-12T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "The Loose Caboose",
-"address": "201 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Doors @ 7, DJs @ 9",
-"url": "https://happeningnext.com/event/goth-night-the-caboose-eid3a0ecta4q1",
-"image": "https://cdn.happeningnext.com/events8/banners/bb3bd12d00221739f17f0db1b94663eaa2be94ca3a921651ec41304e3c19bb03-rimg-w1080-h1382-dc080808-gmir?v=1795601997",
-"source": "Happening Next (music)",
-"id": "4770cef3c9"
-},
-{
-"title": "Nik-L Beer | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-12T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Pop the top on Saturday night! Nik-L Beer, the party band, takes over Rock'n'Bowl® de Lafayette on Saturday, December 12. Bring your crew and party with us!",
-"url": "https://happeningnext.com/event/nik-l-beer-rocknbowl-de-lafayette-eid3a0ec65q56",
-"image": "https://cdn.happeningnext.com/events4/banners/1f242155142bbd4ad950068c09340f32cc1a90ec9d67a9bb747a61441e8e65e6-rimg-w1200-h628-dc080818-gmir?v=1795357652",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "e781ae1be0"
 },
 {
 "title": "2026 USA Boxing National Championships",
@@ -3722,6 +3085,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",

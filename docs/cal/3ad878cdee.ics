@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3ad878cdee@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270206T210000
+DTEND;TZID=America/Chicago:20270206T230000
+SUMMARY:Dusty Miller and the Spurflowers
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:Hailing from Austin\, Texas\, Dusty Miller and the Spurflowers 
+ bring together the timeless twang of classic country\, the soulful edge of
+  Americana\, and the grit of Southern rock. Formed in 2023\, the band deli
+ vers a sound built on infectious melodies\, powerful vocals\, and soaring 
+ guitar riffs\, blending vintage influences with a fresh\, modern energy.\n
+ \nLed by singer and guitarist Dusty Miller\, alongside Barrett O'Donnell o
+ n bass\, Peter Dominguez on guitar\, and Lee Longfellow on drums\, the gro
+ up has quickly made its mark on the Austin music scene. With appearances a
+ t iconic venues like the Saxon Pub\, Sagebrush\, The Continental Club\, an
+ d the Austin Rodeo\, as well as features on Austin Artist Spotlight\, Texa
+ s Radio Live\, and Local Sets ATX\, the Spurflowers continue to build a re
+ putation for their high-energy live performances.\n\nRooted in country tra
+ dition but never afraid to turn up the volume\, Dusty Miller and the Spurf
+ lowers deliver a little Southern soul\, a little rock 'n' roll\, and a who
+ le lot of Texas spirit.\n\nhttps://events.timely.fun/kw4jncf1/event/785388
+ 82/20270206210000
+URL:https://events.timely.fun/kw4jncf1/event/78538882/20270206210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dusty Miller and the Spurflowers
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

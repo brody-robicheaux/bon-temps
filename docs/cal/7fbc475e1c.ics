@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:7fbc475e1c@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270206T210000
-DTEND;TZID=America/Chicago:20270206T230000
+DTSTART;TZID=America/Chicago:20270206T230000
+DTEND;TZID=America/Chicago:20270207T010000
 SUMMARY:Jourdan Thibodeaux et les Rodailleurs
 LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
  ette
@@ -50,8 +50,8 @@ DESCRIPTION:Jourdan Thibodeaux et les Rôdailleurs\n\nJourdan Thibodeaux et
  committed to keeping the Louisiana French language\, music\, and tradition
  s thriving for generations to come.\n\nCome ready to dance\, listen\, and 
  experience the real spirit of Cajun country.\n\nhttps://events.timely.fun/
- kw4jncf1/event/78533785/20270206210000
-URL:https://events.timely.fun/kw4jncf1/event/78533785/20270206210000
+ kw4jncf1/event/78533785/20270206230000
+URL:https://events.timely.fun/kw4jncf1/event/78533785/20270206230000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jourdan Thibodeaux et les Rodailleurs

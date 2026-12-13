@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5ccca097d5@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270107T200000
+DTEND;TZID=America/Chicago:20270107T220000
+SUMMARY:Los Swamp Monsters
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:Formed in 2012 by frontman and multi-instrumentalist C.J. Benoi
+ t aka Squeezebox Slim\, Los Swamp Monsters is an eclectic and electric ban
+ d that fuses Rock and Roll\, Cajun\, Blues\, Tejano\, Soul\, Zydeco\, Honk
+ y-Tonk and Swamp Pop for a unique sound that's right at home in the Cowboy
+  Bars\, Juke Joints\, and Punk Clubs where they cut their teeth as they ar
+ e at the Street Festivals and Stages alongside both icons like DC Blues le
+ gends the Nighthawks\, Alt-Country hero Jason Ringenberg\, Gulf Coast icon
+  Nick Gaitan (Los Skarnales\, Umbrella Man\, Billy Joe Shaver) and Art Pun
+ k icons Half Japanese to up and coming artists like Conjunto Diferencia\, 
+ Catfish Seminar\, Shantelle and the Juke Joint Band\, Andi Jane & the Honk
+ y-Tonk Cabaret\, Tennessee Troubadour Rabblers\, Deb Guy\, and more . . . 
+ and with fans and friends including Wild Bill Perkins (Ruben Ramos & the M
+ exican Revolution)\, Shawn Sahm (Texas Tornados\, Shawn Sahm and Friends)\
+ , and Half Japanese co-founder Dave Fair\, the boys are showing no sign of
+  slowing down!\n\nLos Swamp Monsters also has appeared in the Studio too\,
+  being one of the first (if not the first) Tex-Mex band to record at FAME 
+ Studios in Muscle Shoals\, AL\, joining such icons such as Aretha Franklin
+ \, Duane Allman\, Wilson Pickett\, and Jason Isbell as well as releasing l
+ ive bootlegs independently on livestreaming and Bandcamp (their most recen
+ t streaming bootleg\, Live in Texas\, is compiled from the five-record ser
+ ies available on Bandcamp\, recorded live on their January tour of the Lon
+ e Star State joining a studio record\, two eps\, a single and three full-l
+ ength bootlegs . . . not bad for an independent band) and achieved chart s
+ uccess in France and Belgium and Radio play as far out as Australia!\n\nBu
+ t LSM's sound isn't some run-of-the-mill sound. Fusing Saxophone\, Harmoni
+ cas\, Maracas\, and the occasional Rubboard as well as C.J.'s trusty Hohne
+ r Accordions alongside Rock and roll Guitars\, Bass\, and Drums\, the band
+ 's Gulf Coast Rock n' Roll sound brings comparisons to the Texas Tornados\
+ , NRBQ\, Los Texmaniacs\, and the Grateful Dead. If you're looking for a r
+ ockin' good time\, Los Swamp Monsters is here!\n\nhttps://events.timely.fu
+ n/kw4jncf1/event/78538881/20270107200000
+URL:https://events.timely.fun/kw4jncf1/event/78538881/20270107200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Swamp Monsters
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

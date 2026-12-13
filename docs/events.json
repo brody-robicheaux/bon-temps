@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T15:18:24Z",
+"updated": "2026-12-13T17:18:21Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 19
+"count": 26
 },
 {
 "name": "Wonderland Performing Arts",
@@ -606,7 +606,6 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
-"hot": true,
 "id": "0a06593c7e"
 },
 {
@@ -627,7 +626,6 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
-"hot": true,
 "id": "dbaf84abdc"
 },
 {
@@ -2853,6 +2851,25 @@
 "id": "43a1592abb"
 },
 {
+"title": "Under the Black Pirate Troupe",
+"start": "2026-12-31T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "UNDER THE BLACK PIRATE TROUPE\n\nUnder the Black Pirate Troupe brings a bold blend of rock and reggae, infused with traditional sea shanties, raucous drinking songs, and pirate-inspired twists on modern rock hits. With a unique mix of African, Irish, American, and Spanish instrumentation, they deliver a one-of-a-kind sound perfect for Renaissance festivals, weddings, divorces, bar mitzvahs, mutinies, and even the occasional street brawl. Ready to turn any event into an unforgettable adventure!",
+"url": "https://events.timely.fun/kw4jncf1/event/78538876/20261231210000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/under%20the%20black%20pirate%20troupe%20pic_TEyn.jpg",
+"source": "Blue Moon Saloon",
+"id": "374ea96545"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2027-01-01T08:30",
 "end": "2027-01-01T09:30",
@@ -3147,6 +3164,25 @@
 "id": "1ff99a5210"
 },
 {
+"title": "Acadiana Talent Open Mic Night Hosted by Jason Harrington",
+"start": "2027-01-05T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "STORYTELLER’S OPEN MIC NIGHT\n\n \n\nJoin us Tuesday, January 5 at Blue Moon Saloon for a night of original songs, great stories, and good vibes!\n\nPresented by Acadiana Talent, hosted by Jason Harrington!\n\n \n\nWhether you're ready to share your songs with the crowd or just want to kick back and enjoy some live music, there's a place for you here!\n\nSIGN-UP: 6:00 PM\nMUSIC STARTS: 6:30 PM\nBAR OPENS EARLY: 5:00 PM\nHAPPY HOUR: 5–8 PM\nCOVER: Just $5!\n\n \n\nBring your guitar, bring your friends, share your stories, and come be part of the music. Or grab a drink, find a seat, and vibe with us!",
+"url": "https://events.timely.fun/kw4jncf1/event/78538878/20270105180000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/AT%20open%20mic%20final%20postable_UUGU.png",
+"source": "Blue Moon Saloon",
+"id": "0d793e74c5"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2027-01-05T18:00",
 "end": "2027-01-05T19:00",
@@ -3167,6 +3203,25 @@
 "Happening Next (fitness)"
 ],
 "id": "628b2ee34e"
+},
+{
+"title": "Cajun Jam led by Adeline Miller",
+"start": "2027-01-06T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Cajun Jam Hosted by Adeline Miller\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM\n• $3 Crown\n• $3 Jameson\n• $4 local beers\n• $5 double wells\n• Music kicks off at 8 PM\nBring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is\nhttps://shr.pn/BookNow",
+"url": "https://events.timely.fun/kw4jncf1/event/78538879/20270106200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20ADELINE%20MILLER%201-6_Yrr9.png",
+"source": "Blue Moon Saloon",
+"id": "f37d723ab2"
 },
 {
 "title": "Mid-Winter Fair Rodeo",
@@ -3230,6 +3285,25 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "478cd4284a"
+},
+{
+"title": "Los Swamp Monsters",
+"start": "2027-01-07T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Formed in 2012 by frontman and multi-instrumentalist C.J. Benoit aka Squeezebox Slim, Los Swamp Monsters is an eclectic and electric band that fuses Rock and Roll, Cajun, Blues, Tejano, Soul, Zydeco, Honky-Tonk and Swamp Pop for a unique sound that's right at home in the Cowboy Bars, Juke Joints, and Punk Clubs where they cut their teeth as they are at the Street Festivals and Stages alongside both icons like DC Blues legends the Nighthawks, Alt-Country hero Jason Ringenberg, Gulf Coast icon Nick Gaitan (Los Skarnales, Umbrella Man, Billy Joe Shaver) and Art Punk icons Half Japanese to up and coming artists like Conjunto Diferencia, Catfish Seminar, Shantelle and the Juke Joint Band, Andi Jane & the Honky-Tonk Cabaret, Tennessee Troubadour Rabblers, Deb Guy, and more . . . and with fans and friends including Wild Bill Perkins (Ruben Ramos & the Mexican Revolution), Shawn Sahm (Texas Tornados, Shawn Sahm and Friends), and Half Japanese co-founder Dave Fair, the boys are showing no sign of slowing down!\n\nLos Swamp Monsters also has appeared in the Studio too, being one of the first (if not the first) Tex-Mex band to record at FAME Studios in Muscle Shoals, AL, joining such icons such as Aretha Franklin, Duane Allman, Wilson Pickett, and Jason Isbell as well as releasing live bootlegs independently on livestreaming and Bandcamp (their most recent streaming bootleg, Live in Texas, is compiled from the five-record series available on Bandcamp, recorded live on their January tour of the Lone Star State joining a studio record, two eps, a single and three full-length bootlegs . . . not bad for an independent band) and achieved chart success in France and Belgium and Radio play as far out as Australia!\n\nBut LSM's sound isn't some run-of-the-mill sound. Fusing Saxophone, Harmonicas, Maracas, and the occasional Rubboard as well as C.J.'s trusty Hohner Accordions alongside Rock and roll Guitars, Bass, and Drums, the band's Gulf Coast Rock n' Roll sound brings comparisons to the Texas Tornados, NRBQ, Los Texmaniacs, and the Grateful Dead. If you're looking for a rockin' good time, Los Swamp Monsters is here!",
+"url": "https://events.timely.fun/kw4jncf1/event/78538881/20270107200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/d49dbeb5-a211-4d3e-b587-6bbdef2eda41-1_all_56_VqyL.jpg",
+"source": "Blue Moon Saloon",
+"id": "5ccca097d5"
 },
 {
 "title": "Mid Winter Fair Rodeo",
@@ -4436,6 +4510,25 @@
 "id": "fab40f278e"
 },
 {
+"title": "Babysitting Ryan | SpinSpinSpin | Kill Larry",
+"start": "2027-01-23T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://events.timely.fun/kw4jncf1/event/78538886/20270123200000",
+"image": "",
+"source": "Blue Moon Saloon",
+"id": "e15608b37c"
+},
+{
 "title": "Harland Williams: COMZILLA Comedy Tour 2027",
 "start": "2027-01-24T18:30",
 "end": "2027-01-24T22:00",
@@ -4741,6 +4834,25 @@
 "id": "8c14f90919"
 },
 {
+"title": "Daikaiju",
+"start": "2027-02-04T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Daikaiju is a mysterious chimera of sound and imagery that was first sighted in the winter of 1999. Entities of sonic mayhem, Daikaiju takes the sound of waves crashing and shrieking atomic lizards and makes it rock in a way that instills shock and awe in all who experience their shows-a highly interactive and confrontational performance that literally draws the audience into the massive vortex of sound generated by the band. Concealed behind masks, this troupe of mystery people create a mutant style of epic, high energy instrumental rock that seamlessly incorporates a wide variety of musical styles including surf, punk, noise, metal, psychedelic and progressive rock.\n\nLike its namesake, the music of Daikaiju is a great, mysterious beast. Compelling melodies, hard-hitting riffs and shifting dynamics fuse together to create songs that dare the listener to experience the secret history of the universe-a fantastic reality of giant monsters, super humans, and extraterrestrial invasions that unfolds like the soundtrack of the greatest monster movie never made.",
+"url": "https://events.timely.fun/kw4jncf1/event/78538884/20270204200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Untitled%20design_mr2x.png",
+"source": "Blue Moon Saloon",
+"id": "b43833e557"
+},
+{
 "title": "Le Festival de Mardi Gras à Lafayette",
 "start": "2027-02-05T00:00",
 "end": null,
@@ -4976,7 +5088,7 @@
 "id": "e596731989"
 },
 {
-"title": "Jourdan Thibodeaux et les Rodailleurs",
+"title": "Dusty Miller and the Spurflowers",
 "start": "2027-02-06T21:00",
 "end": null,
 "allDay": false,
@@ -4988,8 +5100,27 @@
 "cats": [
 "music"
 ],
+"desc": "Hailing from Austin, Texas, Dusty Miller and the Spurflowers bring together the timeless twang of classic country, the soulful edge of Americana, and the grit of Southern rock. Formed in 2023, the band delivers a sound built on infectious melodies, powerful vocals, and soaring guitar riffs, blending vintage influences with a fresh, modern energy.\n\nLed by singer and guitarist Dusty Miller, alongside Barrett O'Donnell on bass, Peter Dominguez on guitar, and Lee Longfellow on drums, the group has quickly made its mark on the Austin music scene. With appearances at iconic venues like the Saxon Pub, Sagebrush, The Continental Club, and the Austin Rodeo, as well as features on Austin Artist Spotlight, Texas Radio Live, and Local Sets ATX, the Spurflowers continue to build a reputation for their high-energy live performances.\n\nRooted in country tradition but never afraid to turn up the volume, Dusty Miller and the Spurflowers deliver a little Southern soul, a little rock 'n' roll, and a whole lot of Texas spirit.",
+"url": "https://events.timely.fun/kw4jncf1/event/78538882/20270206210000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/dusty%20miller%20pic_Og7Q.jpg",
+"source": "Blue Moon Saloon",
+"id": "3ad878cdee"
+},
+{
+"title": "Jourdan Thibodeaux et les Rodailleurs",
+"start": "2027-02-06T23:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
 "desc": "Jourdan Thibodeaux et les Rôdailleurs\n\nJourdan Thibodeaux et les Rôdailleurs are keeping the heart and soul of Cajun music alive while pushing the tradition forward. Led by singer, songwriter, and fiddler Jourdan Thibodeaux, the band delivers an authentic blend of traditional Cajun sounds, original Louisiana French songwriting, and high-energy musicianship.\n\nA native Louisiana French speaker who learned the language from his grandmother, Jourdan writes songs inspired by the people, places, stories, and everyday life of Acadiana. His soulful vocals and expressive fiddle playing bring a deeply personal touch to music that celebrates the culture and traditions of South Louisiana.\n\nBacked by an extraordinary lineup of some of Acadiana's finest musicians, the Rôdailleurs combine generations of Cajun musical tradition with an adventurous, modern spirit. From lively two-steps and dancehall favorites to heartfelt ballads, their performances capture the full range of Cajun music.\n\nWith acclaimed releases including Boue, Boucane et Bouteilles and La Prière , the band has taken its music well beyond Louisiana, performing at major festivals and venues across the United States, Canada, and internationally, including New Orleans Jazz Fest and SXSW.\n\nMore than just a Cajun band, Jourdan Thibodeaux et les Rôdailleurs are ambassadors of a living culture, committed to keeping the Louisiana French language, music, and traditions thriving for generations to come.\n\nCome ready to dance, listen, and experience the real spirit of Cajun country.",
-"url": "https://events.timely.fun/kw4jncf1/event/78533785/20270206210000",
+"url": "https://events.timely.fun/kw4jncf1/event/78533785/20270206230000",
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/jourdan%20thib_yBvg.jpg",
 "source": "Blue Moon Saloon",
 "id": "7fbc475e1c"

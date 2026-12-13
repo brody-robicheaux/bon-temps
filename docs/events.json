@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T11:30:44Z",
+"updated": "2026-12-13T13:32:08Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -609,6 +609,7 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
+"hot": true,
 "id": "0a06593c7e"
 },
 {
@@ -629,6 +630,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "dbaf84abdc"
 },
 {

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T08:04:47Z",
+"updated": "2026-12-13T09:53:43Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (dance)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 65
+"count": 66
 },
 {
 "name": "Happening Next (art)",
@@ -518,6 +518,27 @@
 "image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "9141c8ae71"
+},
+{
+"title": "A Christmas Cantata",
+"start": "2026-12-13T15:00",
+"end": "2026-12-13T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Trinity Christian Methodist Episcopal Church",
+"address": "604 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"family",
+"community"
+],
+"desc": "To celebrate the holidays the Acadiana Ecumenical choir of the Gospel Music Workshop of America will present music by the late great Glen Burleigh’s Christmas Cantata. Free to the public and family friendly event.",
+"url": "https://happeningnext.com/event/a-christmas-cantata-eid3a0e7lfwgf",
+"image": "https://cdn.happeningnext.com/events1/banners/57ca94334a7c8173143888f6fc35674ce0bd5939e93c403a35f78956b50106fa-rimg-w1103-h1470-dce8e8e8-gmir?v=1792789451",
+"source": "Happening Next (music)",
+"id": "7d98a7febf"
 },
 {
 "title": "Sounds of the Season",
@@ -4916,6 +4937,27 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-1_46919B82-F60A-F0D4-CFEC2A8748728D36_4691dad2-dc20-b08b-f5f81388dab1e393.png",
 "source": "Lafayette Travel",
 "id": "883698f096"
+},
+{
+"title": "Grown & Saxy presents: BATTLE OF THE SEXES 3",
+"start": "2027-02-06T20:00",
+"end": "2027-02-06T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Brass Room",
+"address": "1301 728-8, Lafayette",
+"price": "$25",
+"free": false,
+"cats": [
+"music",
+"food",
+"arts"
+],
+"desc": "The BIGGEST Battle of the Year. Featuring Team TRUE (girls) vs Team MYKE (boys) in an all out competition of poetry, music, & comedy.\nAbout this Event\nHosted By BigMyke & True Justice. Food & Drinks Available.",
+"url": "https://happeningnext.com/event/grown-andamp-saxy-presents-battle-of-the-sexes-3-eid1ef0lam172ja",
+"image": "https://cdn.happeningnext.com/events10/banners/bae4a3714c00d0db4d939e272a5abeed069e3c1ef85440f73106fe18dfad9370-rimg-w1200-h1200-dc080808-gmir.jpg?v=1797027484",
+"source": "Happening Next (comedy)",
+"id": "e596731989"
 },
 {
 "title": "Jourdan Thibodeaux et les Rodailleurs",

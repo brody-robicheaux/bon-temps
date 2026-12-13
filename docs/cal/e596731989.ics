@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e596731989@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270206T200000
+DTEND;TZID=America/Chicago:20270206T220000
+SUMMARY:Grown & Saxy presents: BATTLE OF THE SEXES 3
+LOCATION:Brass Room\, 1301 728-8\, Lafayette
+DESCRIPTION:The BIGGEST Battle of the Year. Featuring Team TRUE (girls) vs 
+ Team MYKE (boys) in an all out competition of poetry\, music\, & comedy.\n
+ About this Event\nHosted By BigMyke & True Justice. Food & Drinks Availabl
+ e.\n\nhttps://happeningnext.com/event/grown-andamp-saxy-presents-battle-of
+ -the-sexes-3-eid1ef0lam172ja
+URL:https://happeningnext.com/event/grown-andamp-saxy-presents-battle-of-th
+ e-sexes-3-eid1ef0lam172ja
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grown & Saxy presents: BATTLE OF THE SEXES 3
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

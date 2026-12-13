@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T21:08:07Z",
+"updated": "2026-12-13T23:15:40Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 66
+"count": 68
 },
 {
 "name": "Happening Next (art)",
@@ -3683,12 +3683,16 @@
 "price": "$20",
 "free": false,
 "cats": [
-"music"
+"music",
+"family"
 ],
 "desc": "Enjoy singer-songwriter and storyteller Scott Sean White, Live, at Parish Church in Lafayette Louisiana\nAbout this Event\nSinger, Songwriter, Scott Sean White\nSaturday January 9\nTickets $20\nFree admission for children 16 and younger\nDoors open 6pm\nShowtime 7pm\nParish Church\n1400 W University (corner at W Congress St)\nLafayette Louisiana\nhttps://www.scottseanwhite.com/\nhttps://www.ourparishchurch.com/",
 "url": "https://happeningnext.com/event/scott-sean-white-live-at-parish-church-eid1ef0lajeo0sa",
 "image": "https://cdn.happeningnext.com/events8/banners/160ee77eb5e2186d8b1556d94d06e215ee94b8f5057311531ef231214709bb64-rimg-w946-h602-dc080808-gmir.jpg?v=1797159668",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "b926a818fd"
 },
 {
@@ -4529,6 +4533,25 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "fab40f278e"
+},
+{
+"title": "The Great Unknown Record Release Party",
+"start": "2027-01-23T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Warehouse 535",
+"address": "535 Garfield St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Brother Dege “The Great Unknown”\nRecord Release Party\nSaturday January 23rd. 7:00PM\nCDs and LPs Will Be Available for Sale!!\nOfficial Worldwide Release Will Be Jan 29th.\nCome early and listen to the debut of this amazing new album at concert volume, and then catch a special live performance by Santeria and The Brethren!\nSpecial guest include Mike Dean, Michael Juan Nunez, Eric Adcock, Shawn Carter, Troy Richard, Tom Portman, and more…",
+"url": "https://happeningnext.com/event/the-great-unknown-record-release-party-eid3a0eg9f3lk",
+"image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w1200-h1855-dc080808-gmir?v=1797164986",
+"source": "Happening Next (music)",
+"id": "b5b81d903b"
 },
 {
 "title": "Babysitting Ryan | SpinSpinSpin | Kill Larry",

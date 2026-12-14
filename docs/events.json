@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:37:57Z",
+"updated": "2026-12-14T21:21:38Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 1
+"ok": false,
+"count": 1,
+"note": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -1546,7 +1547,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",

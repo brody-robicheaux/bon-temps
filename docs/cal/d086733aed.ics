@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d086733aed@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270211T190000
+DTEND;TZID=America/Chicago:20270211T203000
+SUMMARY:David Jolly (K*ll Tony) at Rally Cap Brewing (Baton Rouge)
+LOCATION:Club 337\, Hilton-Lafayette\, 1521 W Pinhook Rd\, Lafayette
+DESCRIPTION:David Jolly (K*ll Tony)\nThursday February 11th\, 2027 - 7:00PM
+ \nRally Cap Brewing (Baton Rouge) 11212 Pennywood Ave\, Baton Rouge\, LA\n
+ Lafayette Comedy presents comedian David Jolly (as seen on K*ll Tony) on T
+ hursday\, Feb. 11th\, 2027 at Rally Cap Brewing.\nShow time: 7:00PM | Door
+ s: 6:00PM | Ages 18+\nDavid Jolly is an American stand-up comedian known f
+ or his raw\, fearless humor and magnetic stage presence. Hailing from Flor
+ ida\, Jolly has become a rising star in the national comedy scene\, captiv
+ ating audiences with his unfiltered storytelling and sharp wit. Jolly gain
+ ed widespread recognition through his appearances on the popular “K*ll T
+ ony” podcast\, where his bold comedic style and authentic personality re
+ sonated with fans. He has since performed at major comedy venues across th
+ e country\, including the Pittsburgh Improv. Beyond the stage\, Jolly is o
+ pen about his personal journey\, including his commitment to sobriety\, wh
+ ich he discusses candidly in interviews and on social media. He often refe
+ rs to himself as “America’s Favorite Uncle\,” a persona that reflect
+ s his warm\, relatable approach to comedy. Jolly maintains an active prese
+ nce on Instagram (@mrdjolly)\, where he shares tour updates\, behind-the-s
+ cenes content\, and engages with his growing fanbase.\nUnless otherwise st
+ ated\, please consider all of our shows as “adult subject matter.”\nNo
+  refunds will be issued unless the show is canceled or rescheduled.\nRally
+  Cap Brewing has a large selection of beer\, cider\, and more\, plus non-a
+ lcoholic options. They also have an amazing pizza kitchen serving custom-m
+ ade pizzas\, calzones\, sandwiches\, and more!\nCome eat\, drink\, and lau
+ gh!\n\nhttps://happeningnext.com/event/david-jolly-kll-tony-at-rally-cap-b
+ rewing-baton-rouge-eid3a0e6vcgd8
+URL:https://happeningnext.com/event/david-jolly-kll-tony-at-rally-cap-brewi
+ ng-baton-rouge-eid3a0e6vcgd8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:David Jolly (K*ll Tony) at Rally Cap Brewing (Baton Rouge)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

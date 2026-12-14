@@ -21,15 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eb9b66f85b@bontemps
+UID:8883d1a567@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261214
-SUMMARY:Domingão Braziliana ft. DJ RV
-LOCATION:Sala\, 425 Jefferson St\, Lafayette
-DESCRIPTION:https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-e
- id3a0ed4r94s
-URL:https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-eid3a0ed4
- r94s
+DTSTART;TZID=America/Chicago:20270211T180000
+DTEND;TZID=America/Chicago:20270211T200000
+SUMMARY:Ragin' Cajuns Women's Basketball vs Troy
+LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15454&sport_id=10
+URL:https://ragincajuns.com/calendar.aspx?game_id=15454&sport_id=10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ragin' Cajuns Women's Basketball vs Troy
+TRIGGER:-PT1H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

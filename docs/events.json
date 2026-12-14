@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T05:59:24Z",
+"updated": "2026-12-14T08:29:09Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -19,22 +19,22 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 30
+"count": 26
 },
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 7
+"count": 6
 },
 {
 "name": "Downtown Lafayette",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Hideaway on Lee",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 68
+"count": 62
 },
 {
 "name": "Happening Next (art)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Happening Next (health wellness)",
@@ -104,12 +104,12 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Lafayette city government",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 15
+"count": 16
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 26
+"count": 25
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 11
+"count": 10
 }
 ],
 "events": [
@@ -188,328 +188,6 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "59f28890ec"
-},
-{
-"title": "Domingão Braziliana ft. DJ RV",
-"start": "2026-12-06T00:00",
-"end": "2026-12-13T00:00",
-"allDay": true,
-"ongoing": true,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/domingão-braziliana-ft-dj-rv-eid3a0ed4r94s",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80YmY3OGZiNTg1NDU5NTUwODFlMTU3MzE4NjI2ODY3YzkxOGU4ZTE1MTU4NDI3OGU3OTI2YWJlMTdlN2IyMzgyLXJpbWctdzEyMDAtaDYyOC1kYzM4MjgyOC1nbWlyP3Y9MTc5NTY5MTUyOA.avif",
-"source": "Happening Next (music)",
-"id": "eb9b66f85b"
-},
-{
-"title": "USATF National Jr. XC Championship!",
-"start": "2026-12-09T00:00",
-"end": "2026-12-13T00:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "Lafayette is hosting the USATF Jr. Cross Country National Championships Dec. 9-13! Want to be a part of our Cajun hospitality? Volunteers are needed for a variety of shifts. Sign here! https://evergreen.humanitru.com/web/campaigns/moncus-park~junior-olympics-volunteer?tab_7521=",
-"url": "https://happeningnext.com/event/usatf-national-jr-xc-championship-eid3a0eexhc28",
-"image": "https://cdn.happeningnext.com/events6/banners/19cb303ae3b51d6418a9b95e34660477065ac894331fcd43e377f069fba8936a-rimg-w680-h339-dca8c8f8-gmir?v=1796553316",
-"source": "Happening Next (festivals)",
-"hot": true,
-"id": "91545678ec"
-},
-{
-"title": "UNE CHANSON DE NOËL AU LAC BIJOU",
-"start": "2026-12-11T00:00",
-"end": "2026-12-13T00:00",
-"allDay": true,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/une-chanson-de-noËl-au-lac-bijou-eid3a0e2uu3um",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9kYWUzOTk5MmU1ODIwMTYzMGMwMDA3OGYxMGVlNmJhODAwOTVkZWEzNjU2ZTYwNmVhMDY1MjEwMWIwZjVjZTgyLXJpbWctdzEwNzktaDg4MC1kY2Q4ZThmOC1nbWlyP3Y9MTc4ODkwMjQzNA.avif",
-"source": "Happening Next (comedy)",
-"hot": true,
-"id": "b497d1b76a"
-},
-{
-"title": "Live at Sala: Northside Eric (opening) + First Class",
-"start": "2026-12-12T20:00",
-"end": "2026-12-13T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nLive at Sala: Northside Eric opens, then First Class, featuring Sharona Thomas on vocals: soul, R&B and blues, from Aretha and Whitney to Chaka Khan and Anita Baker.\nEvent details\n• When: Saturday, December 12, 2026 · 8 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nA big-voice Saturday night. Northside Eric opens, then First Class delivers soulful classics with power and infectious energy. Dance, sing along and soak it in.\nAbout the artists\nFirst Class, featuring Sharona Thomas\n\"First Class\" featuring Sharona Thomas on vocals is a dynamic and soulful group whose powerful performance and infectious energy uplift any room, rendering Soul, R&B, and Blues covering such artists as Aretha Franklin, Whitney Houston, Chaka Khan and Anita Baker, just to name a few.\nBora pra Sala!\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-northside-eric-opening-first-class-eid3a0eexhb3n",
-"image": "https://cdn.happeningnext.com/events5/banners/fc5ab2169039b5c238babe28c1d08ea17effce887896b7aa51cf1a13dcaaecb1-rimg-w960-h502-dc382828-gmir?v=1796553309",
-"source": "Happening Next (music)",
-"id": "29a4de1607"
-},
-{
-"title": "2026 USA Boxing National Championships",
-"start": "2026-12-13T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
-"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
-"image": "",
-"source": "Lafayette Travel",
-"id": "18f2bf4a56"
-},
-{
-"title": "Christmas at The Bayou Christmas Concert",
-"start": "2026-12-13T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "The Bayou Church",
-"address": "2234 Kaliste Saloom Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and celebrate the birth of Jesus throughout December. Christmas Concert Friday, December 13 | 7:00pm Saturday, December 14 | 3:00pm, 5:00pm Sunday, December 15 | 1:00pm, 3:00pm, 5:00pm Sunday, December 15 | 5:00pm | Online (Facebook or YouTube) Reserve Your Tickets We invite you and all of Acadiana to experience the sounds of the season at our annual Christmas concert. This festive event has something for the whole family to enjoy. We will transport you to a Christmas wonderland as we set the tone for this joyful season through music, community, and fun surprises for all ages. Our pastor will share a brief message about the hope that was born on Christmas for all to receive. There is no childcare as we encourage you to enjoy the concert as a family. Please join us for this family-friendly event! To ensure the best experience for all, we're asking you to reserve a FREE ticket for everyone in your family who will be attending. We will not be offering normal Sunday services on December 15 ... come and enjoy the concert! We will also stream the concert via our Facebook page and our YouTube channel on Sunday, December 15, at 5:00pm. Afterwards, the concert will be available to watch at your convenience online.",
-"url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2024-12-09-at-08-25-11-Christmas-at-The-Bayou-The-Bayou-Church_B607ABBE-EAF3-DDDC-CEB13DB3DDC80B2A_b60ada26-0d70-5c56-20cf01c650eb61da.png",
-"source": "Lafayette Travel",
-"id": "b2a5f02f83"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-13T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-13",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-13T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "87f8b83e87"
-},
-{
-"title": "The Champions Course 5K",
-"start": "2026-12-13T09:00",
-"end": "2026-12-13T13:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"wellness"
-],
-"desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course! Join us on Sunday, December 13, at 10 AM for the Champions Course 5K, a one-of-a-kind cross-country experience on the same course used for the 2026 USATF National Junior Olympic Cross Country Championships on December 12. Whether you’re chasing a personal best, jogging with friends, or taking a leisurely stroll beneath the oaks, everyone is welcome. You’ll get to experience the championship course for yourself and cross the same finish line as the champions! 🏅 EVENT DETAILS 📅 Sunday, December 13, 2026 ⏰ Race starts at 10 AM 📍 Moncus Park | 2913 Johnston Street, Lafayette, LA 💲 $40 registration includes race entry and an official event shirt 🔥 WARM UP WITH US! Presented by Southern Air and Shockwave Generators, our Warm-Up Zone will be the perfect place to shake off the December chill, stretch out, and cheer on fellow participants before and after the race. 👟 A FEW THINGS TO KNOW • This is a cross-country 5K on grass and trails, so plan your footwear accordingly. • Dress in layers for a December morning outdoors. • Packet pickup and race-day parking details will be shared with registered participants closer to race day. • Walkers are welcome! Go at whatever pace feels right for you. Best of all, your registration supports Moncus Park’s mission as a nonprofit conservancy, helping care for the trails, trees, and open spaces that make our Park special. Ready to run where the champions ran? Register today!",
-"url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
-"image": "https://moncuspark.org/wp-content/uploads/2026/09/Champions-Course-5K.jpg",
-"source": "Moncus Park",
-"id": "015c41e6c1"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-13T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-13",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "An Afternoon with Keith Twitchell!",
-"start": "2026-12-13T13:00",
-"end": "2026-12-13T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cavalier House Books",
-"address": "302 A Jefferson St",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "Join us at CHB Lafayette on Dec. 13 at 1 p.m. for a Reading, Q+A, and book signing with Keith Twitchell!\nKeith will discuss his latest book, The Strangest Life, which follows Ponchas, a rare pink river dolphin, getting captured and brought to the United States. His intelligence and perception far exceed the assumptions of those who confine him. Experiencing captivity with increasing clarity and despair, Ponchas begins to observe human behavior with unsettling insight—our institutions, our rituals, and our quiet justifications for domination. As he searches for a way home, his fate becomes entangled with that of George Winslow, the aquarium’s security chief, a man whose methodical, self-contained existence begins to fracture as he is drawn into a pursuit that challenges everything he believes about responsibility, freedom, and the natural order of life.\nBlending environmental fiction, myth, and quiet suspense, The Strangest Life is a colorful, challenging meditation on captivity and conscience, asking what it truly means to share a world with intelligences unlike our own—and whether understanding can arrive before it is too late.\nOrder your copy of _The Strangest Life, _and secure your seat through Bon Temps Tix! Book tickets will be available until 11:59 p.m. on Dec. 12. General admission will remain open leading up to the event. RSVP today!",
-"url": "https://www.downtownlafayette.org/event/an-afternoon-with-keith-twitchell",
-"image": "",
-"source": "Downtown Lafayette",
-"id": "a63efe94e5"
-},
-{
-"title": "Fall '26 End of Season Shows: Day 2",
-"start": "2026-12-13T13:00",
-"end": "2026-12-13T18:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Feed N Seed Lafayette",
-"address": "106 N Grant St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family"
-],
-"desc": "An all ages event!\nSCHEDULE\nRock 101 (Tues/Thurs), 1:00 PM - 2:00 PM | ROCK 101\nMichael Jackson vs Prince, 2:00 PM - 4:00 PM | PERFORMANCE PROGRAM\nLed Zeppelin, 4:00 PM - 6:00 PM | PERFORMANCE PROGRAM\n\nLOCATION\nFeed N Seed | 106 N Grant Street, Lafayette, LA 70501\nhttps://belleviehospitality.com/properties/feed-n-seed\nTICKETS AT THE DOOR\n$10 cash only cover per person at the door. Tickets are not available in advance.\nABOUT ROCK 101\nRock 101 is one of School of Rock Lafayette's top programs for kids and beginners. Students have one weekly group rehearsal where they learn to play classic rock songs that have been simplified for beginner musicians. Additionally, Rock 101 students in Lafayette have a weekly private music lesson with an instructor who helps them learn the concepts and skills behind their performance songs.\nABOUT THE PERFORMANCE PROGRAM\nThe Performance Program at School of Rock Lafayette is our hallmark music program, where tens of thousands of students enroll each year. It consists of a weekly group rehearsal where kids and teens learn by playing rock music's most iconic songs with a band composed of their peers. Students are assigned songs and parts that are tailored to them based on their age, experience and ability to learn new skills and concepts. Students then work through their parts in weekly private music lessons, refining the skills and concepts that those songs introduce. The goal of this curriculum is to prepare kids and teens for live performances. Every few months, School of Rock Lafayette Performance Program students take the stage and play at local Lafayette music venues in front of a live audience.",
-"url": "https://happeningnext.com/event/fall-26-end-of-season-shows-day-2-eid3a0ea9em56",
-"image": "https://cdn.happeningnext.com/events3/banners/ff65fb0bc46a7b4b63bd8bbc75c4de4f9f3e20c649bf281ea78031bf6db43c37-rimg-w1200-h675-dc080808-gmir?v=1794227344",
-"source": "Happening Next (music)",
-"id": "049af15028"
-},
-{
-"title": "The Nutcracker - Matinee",
-"start": "2026-12-13T14:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Heymann Performing Arts Center",
-"address": "1373 S College Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "ALL AGES NEED A TICKET\nAcadiana's Favorite Family Holiday Tradition",
-"url": "https://www.heymanncenter.com/events/2026/the-nutcracker---matinee2",
-"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=24-138-005__HeymannGraphics_250x250.png&cb=007A1AD5",
-"source": "Heymann Performing Arts Center",
-"id": "66cd54bf92"
-},
-{
-"title": "UNE CHANSON DE NOËL AU LAC BIJOU!",
-"start": "2026-12-13T14:00",
-"end": "2026-12-13T15:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Grab your tickets and the Louisiana French holiday spirit today!",
-"url": "https://www.citedesarts.org/events/une-chanson-de-noel-au-lac-bijou-2026-12-13-14-00",
-"image": "https://static.wixstatic.com/media/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg/v1/fill/w_1079,h_880,al_c,q_85/62d2c2_859eeda219ab432cb5506f85fae87fe2~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "9141c8ae71"
-},
-{
-"title": "A Christmas Cantata",
-"start": "2026-12-13T15:00",
-"end": "2026-12-13T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Trinity Christian Methodist Episcopal Church",
-"address": "604 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family",
-"community"
-],
-"desc": "To celebrate the holidays the Acadiana Ecumenical choir of the Gospel Music Workshop of America will present music by the late great Glen Burleigh’s Christmas Cantata. Free to the public and family friendly event.",
-"url": "https://happeningnext.com/event/a-christmas-cantata-eid3a0e7lfwgf",
-"image": "https://cdn.happeningnext.com/events1/banners/57ca94334a7c8173143888f6fc35674ce0bd5939e93c403a35f78956b50106fa-rimg-w1103-h1470-dce8e8e8-gmir?v=1792789451",
-"source": "Happening Next (music)",
-"id": "7d98a7febf"
-},
-{
-"title": "Sounds of the Season",
-"start": "2026-12-13T15:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Lafayette High School",
-"address": "3000 W Congress St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"family"
-],
-"desc": "Join us for our FREE Christmas concert on December 13th at 3:30pm in Lafayette High's Scotty Walker Auditorium. Santa will be making an appearance, too!\n\nWe invite you to join us in donning our best ugly sweaters to ring in the season!",
-"url": "https://happeningnext.com/event/sounds-of-the-season-eid3a0ec643v4",
-"image": "https://cdn.happeningnext.com/events2/banners/99841b079339c1a2159bebf906c4cedba37618d1426c67ad101063624d5ef149-rimg-w1200-h797-dc080808-gmir?v=1795356922",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "1888e105c5"
 },
 {
 "title": "Magical Christmas Party",
@@ -537,51 +215,6 @@
 "id": "9b656d9383"
 },
 {
-"title": "Rusty Metoyer & Zydeco Krush | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-13T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://happeningnext.com/event/rusty-metoyer-andamp-zydeco-krush-rocknbowl-de-lafayette-eid3a0ecv4dwm",
-"image": "https://cdn.happeningnext.com/events5/banners/4603726e218a3d0f0fe3b70a780c8226598f86552b4e6fbbee149b665a2138cf-rimg-w1200-h628-dce8e8d8-gmir?v=1795627832",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)",
-"Rock'n'Bowl de Lafayette"
-],
-"hot": true,
-"id": "0a06593c7e"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-13T17:30",
-"end": "2026-12-13T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "dbaf84abdc"
-},
-{
 "title": "Mayrunner | Silver Cap Baby | Elle H",
 "start": "2026-12-13T19:00",
 "end": "2026-12-14T00:00",
@@ -601,25 +234,6 @@
 "id": "213b36c084"
 },
 {
-"title": "Work Of Fiction | 309 Versus Earth",
-"start": "2026-12-13T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "❄️🌙 WE FALL DOWN TO EARTH 🌙❄️\n\nA night of heavy sounds, good people, and music that hits different. Join us at Blue Moon Saloon on December 13th for a stacked night featuring Work of Fiction, and the Debut of 309 Versus Earth!\n\nThis show is held in loving memory of Tim Chapman — forever loved by everybody, forever in our hearts. 🖤\n\n📍 215 E Convent St.\n📅 December 13, 2026\n🚪 Doors at 7 PM | Music at 8 PM\n🎟️ $10 at the door\n\nCome out, support live music, and help us make this one a night to remember. 🖤",
-"url": "https://events.timely.fun/kw4jncf1/event/78488760/20261213190000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/309%20vs%20earth%2012-13_ZdXx.jpg",
-"source": "Blue Moon Saloon",
-"id": "fb0d5cf3d8"
-},
-{
 "title": "2026 USA Boxing National Championships",
 "start": "2026-12-14T00:00",
 "end": null,
@@ -637,6 +251,29 @@
 "image": "",
 "source": "Lafayette Travel",
 "id": "15f4dce32d"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-14T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-14",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -661,6 +298,51 @@
 "id": "74ec2f600a"
 },
 {
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-14T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-14T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-14",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-14T17:30",
 "end": "2026-12-14T21:00",
@@ -678,6 +360,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "57b508369e"
 },
 {
@@ -1228,7 +911,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "aaad90ae48"
 },
 {
@@ -1853,6 +1535,7 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "f7df87cdee"
 },
 {
@@ -1891,7 +1574,6 @@
 "url": "https://happeningnext.com/event/a-drag-brunch-christmas-special-eid1ef0l9vsi2ha",
 "image": "https://cdn.happeningnext.com/events8/banners/b695c371e25b27807aeff39defefdf64a8c1806993b4a9c94f93553b1054168f-rimg-w1161-h1151-dcf8f8f8-gmir.jpg?v=1795559477",
 "source": "Happening Next (performances)",
-"hot": true,
 "id": "ceba6260d4"
 },
 {
@@ -2785,6 +2467,7 @@
 "url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
 "image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
 "source": "Happening Next (music)",
+"hot": true,
 "id": "43a1592abb"
 },
 {
@@ -4505,9 +4188,10 @@
 "desc": "Brother Dege “The Great Unknown”\nRecord Release Party\nSaturday January 23rd. 7:00PM\nCDs and LPs Will Be Available for Sale!!\nOfficial Worldwide Release Will Be Jan 29th.\nCome early and listen to the debut of this amazing new album at concert volume, and then catch a special live performance by Santeria and The Brethren!\nSpecial guest include Mike Dean, Michael Juan Nunez, Eric Adcock, Shawn Carter, Troy Richard, Tom Portman, and more…",
 "url": "https://happeningnext.com/event/the-great-unknown-record-release-party-eid3a0eg9f3lk",
 "image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w1200-h1855-dc080808-gmir?v=1797164986",
-"source": "Happening Next (performances)",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (music)"
+"Happening Next (music)",
+"Happening Next (performances)"
 ],
 "id": "b5b81d903b"
 },
@@ -4551,6 +4235,7 @@
 "Happening Next (art)",
 "Happening Next (comedy)"
 ],
+"hot": true,
 "id": "cb8f8181c6"
 },
 {
@@ -5316,6 +5001,66 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-01-33-Search-results---Dropbox_37B33602-F631-6A36-664875B239FB6CD5_37b3fc3f-f2d9-a69a-48021052d14b9454.png",
 "source": "Lafayette Travel",
 "id": "f9d93aca0a"
+},
+{
+"title": "President’s Circle Opening Reception",
+"start": "2027-02-11T18:00",
+"end": "2027-02-11T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "AcA President's Circle members are invited to a special evening to celebrate the Main Gallery exhibition opening. Meet the artists, connect with fellow arts supporters, and enjoy light bites and drinks.",
+"url": "https://acadianacenterforthearts.org/events/presidents-circle-february-2027/?occurrence=2027-02-11",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/05/GC0A8192.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "56d27fabe0"
+},
+{
+"title": "Ragin' Cajuns Women's Basketball vs Troy",
+"start": "2027-02-11T18:00",
+"end": "2027-02-11T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15454&sport_id=10",
+"image": "img/cajundome.jpg",
+"source": "Ragin' Cajuns home games",
+"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
+"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"id": "8883d1a567"
+},
+{
+"title": "David Jolly (K*ll Tony) at Rally Cap Brewing (Baton Rouge)",
+"start": "2027-02-11T19:00",
+"end": "2027-02-11T20:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "Hilton-Lafayette, 1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"civic"
+],
+"desc": "David Jolly (K*ll Tony)\nThursday February 11th, 2027 - 7:00PM\nRally Cap Brewing (Baton Rouge) 11212 Pennywood Ave, Baton Rouge, LA\nLafayette Comedy presents comedian David Jolly (as seen on K*ll Tony) on Thursday, Feb. 11th, 2027 at Rally Cap Brewing.\nShow time: 7:00PM | Doors: 6:00PM | Ages 18+\nDavid Jolly is an American stand-up comedian known for his raw, fearless humor and magnetic stage presence. Hailing from Florida, Jolly has become a rising star in the national comedy scene, captivating audiences with his unfiltered storytelling and sharp wit. Jolly gained widespread recognition through his appearances on the popular “K*ll Tony” podcast, where his bold comedic style and authentic personality resonated with fans. He has since performed at major comedy venues across the country, including the Pittsburgh Improv. Beyond the stage, Jolly is open about his personal journey, including his commitment to sobriety, which he discusses candidly in interviews and on social media. He often refers to himself as “America’s Favorite Uncle,” a persona that reflects his warm, relatable approach to comedy. Jolly maintains an active presence on Instagram (@mrdjolly), where he shares tour updates, behind-the-scenes content, and engages with his growing fanbase.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nRally Cap Brewing has a large selection of beer, cider, and more, plus non-alcoholic options. They also have an amazing pizza kitchen serving custom-made pizzas, calzones, sandwiches, and more!\nCome eat, drink, and laugh!",
+"url": "https://happeningnext.com/event/david-jolly-kll-tony-at-rally-cap-brewing-baton-rouge-eid3a0e6vcgd8",
+"image": "https://cdn.happeningnext.com/events2/banners/eb979e7f0da56c9f47d1bbe2749175b878d07e3740277da70ef5a2f4eeac7408-rimg-w1200-h675-dc180858-gmir?v=1792471595",
+"source": "Happening Next (comedy)",
+"id": "d086733aed"
 }
 ]
 }

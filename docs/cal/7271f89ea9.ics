@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7271f89ea9@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20261231T220000
+SUMMARY:NYE Celebration with The Mintlly IllBillies | The Scurvy Baratarian
+ s | Under The Black Pirate Troupe
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:THE MINTLLY ILLBILLIES\n\nHailing from Lafayette\, Louisiana\, 
+ The Mintlly Illbillies put a rowdy\, backwoods spin on familiar favorites\
+ , blending acoustic punkabilly\, bluegrass\, and roots music into a sound 
+ all their own. Taking songs from rock\, pop\, punk\, hip-hop\, and beyond\
+ , the band gives unexpected classics a lively\, down-home makeover that ke
+ eps audiences singing along and tapping their feet.\n\nWith a playful sens
+ e of humor\, plenty of personality\, and an anything-goes approach to thei
+ r setlist\, The Mintlly Illbillies bring a fresh twist to the traditional 
+ cover-band experience. Equal parts bluegrass picking\, punk-rock attitude\
+ , and good old-fashioned fun\, they're here to prove that just about any s
+ ong sounds better with a little banjo-inspired backwoods flavor.\n\nTHE SC
+ URVY BARATARIANS (NOLA)\n\nSailing out of New Orleans aboard The Octave \,
+  The Scurvy Baratarians are a crew of musical stowaways and the ghostly re
+ mnants of Jean Lafitte’s privateers\, led by the infamous pirate La Bass
+ e. Bringing tales of the high seas back to life\, this mysterious crew per
+ forms traditional sea shanties\, maritime work songs\, and pirate ballads 
+ inspired by the legends and lore of the Gulf Coast.\n\nWith haunting harmo
+ nies\, seafaring melodies\, and a theatrical presence straight out of pira
+ te folklore\, The Scurvy Baratarians transport audiences to another time\,
+  where rum flows freely and adventure awaits beyond the horizon. But bewar
+ e: among those who hear their haunting songs of the sea\, few live to tell
+  the tale.\n\nSo gather your crew\, raise your tankards\, and prepare to s
+ et sail. The Baratarians are coming ashore\, and the night belongs to the 
+ pirates!\n\n \n\nUNDER THE BLACK PIRATE TROUPE\n\nUnder the Black Pirate 
+ Troupe brings a bold blend of rock and reggae\, infused with traditional s
+ ea shanties\, raucous drinking songs\, and pirate-inspired twists on moder
+ n rock hits. With a unique mix of African\, Irish\, American\, and Spanish
+  instrumentation\, they deliver a one-of-a-kind sound perfect for Renaissa
+ nce festivals\, weddings\, divorces\, bar mitzvahs\, mutinies\, and even t
+ he occasional street brawl. Ready to turn any event into an unforgettable 
+ adventure!\n\nhttps://events.timely.fun/kw4jncf1/event/78538876/2026123120
+ 0000
+URL:https://events.timely.fun/kw4jncf1/event/78538876/20261231200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYE Celebration with The Mintlly IllBillies | The Scurvy Barata
+ rians | Under The Black Pirate Troupe
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

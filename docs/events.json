@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:00:35Z",
+"updated": "2026-12-14T16:01:26Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -292,9 +292,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-14",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "74ec2f600a"
 },
 {
@@ -420,6 +417,25 @@
 "image": "https://cdn.happeningnext.com/events9/banners/456499e5acc48a9d827391a748159812889b897111babc3c3f1d32d81a225a5f-rimg-w1200-h564-dc080808-gmir?v=1796290838",
 "source": "Happening Next (performances)",
 "id": "747705d75b"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-15T09:00",
+"end": "2026-12-15T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "0a4cbbff03"
 },
 {
 "title": "Christmas Jazz Crawl",
@@ -2450,6 +2466,25 @@
 "id": "3e20fb37d5"
 },
 {
+"title": "NYE Celebration with The Mintlly IllBillies | The Scurvy Baratarians | Under The Black Pirate Troupe",
+"start": "2026-12-31T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "THE MINTLLY ILLBILLIES\n\nHailing from Lafayette, Louisiana, The Mintlly Illbillies put a rowdy, backwoods spin on familiar favorites, blending acoustic punkabilly, bluegrass, and roots music into a sound all their own. Taking songs from rock, pop, punk, hip-hop, and beyond, the band gives unexpected classics a lively, down-home makeover that keeps audiences singing along and tapping their feet.\n\nWith a playful sense of humor, plenty of personality, and an anything-goes approach to their setlist, The Mintlly Illbillies bring a fresh twist to the traditional cover-band experience. Equal parts bluegrass picking, punk-rock attitude, and good old-fashioned fun, they're here to prove that just about any song sounds better with a little banjo-inspired backwoods flavor.\n\nTHE SCURVY BARATARIANS (NOLA)\n\nSailing out of New Orleans aboard The Octave , The Scurvy Baratarians are a crew of musical stowaways and the ghostly remnants of Jean Lafitte’s privateers, led by the infamous pirate La Basse. Bringing tales of the high seas back to life, this mysterious crew performs traditional sea shanties, maritime work songs, and pirate ballads inspired by the legends and lore of the Gulf Coast.\n\nWith haunting harmonies, seafaring melodies, and a theatrical presence straight out of pirate folklore, The Scurvy Baratarians transport audiences to another time, where rum flows freely and adventure awaits beyond the horizon. But beware: among those who hear their haunting songs of the sea, few live to tell the tale.\n\nSo gather your crew, raise your tankards, and prepare to set sail. The Baratarians are coming ashore, and the night belongs to the pirates!\n\n \n\nUNDER THE BLACK PIRATE TROUPE\n\nUnder the Black Pirate Troupe brings a bold blend of rock and reggae, infused with traditional sea shanties, raucous drinking songs, and pirate-inspired twists on modern rock hits. With a unique mix of African, Irish, American, and Spanish instrumentation, they deliver a one-of-a-kind sound perfect for Renaissance festivals, weddings, divorces, bar mitzvahs, mutinies, and even the occasional street brawl. Ready to turn any event into an unforgettable adventure!",
+"url": "https://events.timely.fun/kw4jncf1/event/78538876/20261231200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/under%20the%20scurvy%20illbilly%2012-31_plK7.png",
+"source": "Blue Moon Saloon",
+"id": "7271f89ea9"
+},
+{
 "title": "New Year's Eve Party with Geno Delafose & French Rockin' Boogie",
 "start": "2026-12-31T20:00",
 "end": "2027-01-01T00:30",
@@ -2469,25 +2504,6 @@
 "source": "Happening Next (music)",
 "hot": true,
 "id": "43a1592abb"
-},
-{
-"title": "Under the Black Pirate Troupe",
-"start": "2026-12-31T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "UNDER THE BLACK PIRATE TROUPE\n\nUnder the Black Pirate Troupe brings a bold blend of rock and reggae, infused with traditional sea shanties, raucous drinking songs, and pirate-inspired twists on modern rock hits. With a unique mix of African, Irish, American, and Spanish instrumentation, they deliver a one-of-a-kind sound perfect for Renaissance festivals, weddings, divorces, bar mitzvahs, mutinies, and even the occasional street brawl. Ready to turn any event into an unforgettable adventure!",
-"url": "https://events.timely.fun/kw4jncf1/event/78538876/20261231210000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/under%20the%20black%20pirate%20troupe%20pic_TEyn.jpg",
-"source": "Blue Moon Saloon",
-"id": "374ea96545"
 },
 {
 "title": "🎾 Cardio Tennis 🎾",

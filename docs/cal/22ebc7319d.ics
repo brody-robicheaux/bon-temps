@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:22ebc7319d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270115T120000
+DTEND;TZID=America/Chicago:20270115T130000
+SUMMARY:Guided Tour of Current Exhibitions
+LOCATION:Hilliard Art Museum\, 710 E St Mary Blvd\, Lafayette
+DESCRIPTION:Discover the Hilliard: Guided Tour of Current Exhibitions  \n\
+ nExplore what’s on view at the Hilliard Art Museum with Barbara Helvesto
+ n\, Director of Education and Public Programs. Join Barbara for an engagin
+ g guided tour through the museum’s current exhibitions\, offering an opp
+ ortunity to discover the stories\, ideas\, and creative perspectives behin
+ d the artwork.  \n\nFrom contemporary sculpture and immersive installatio
+ ns to historic photography and artistic interpretations of the past and fu
+ ture\, visitors will encounter a diverse range of artists\, materials\, an
+ d perspectives. Through conversation and close looking\, Barbara will shar
+ e insights into the exhibitions\, highlight connections between artworks\,
+  and encourage new ways of thinking about what we see.  \n\nWhether you
+ ’re a longtime museum visitor or exploring the Hilliard for the first ti
+ me\, this guided tour offers a welcoming opportunity to experience the exh
+ ibitions\, ask questions\, and connect more deeply with art.\n\nRSVP HERE\
+ n\nhttps://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/
+URL:https://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guided Tour of Current Exhibitions
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

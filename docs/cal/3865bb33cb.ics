@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3865bb33cb@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270204T170000
+DTEND;TZID=America/Chicago:20270204T200000
+SUMMARY:Museum Makers: Make Your Mark: An Introduction to Bronze Casting
+LOCATION:Hilliard Art Museum\, 710 E St Mary Blvd\, Lafayette
+DESCRIPTION:Museum Makers offers an opportunity to experience artistic proc
+ esses firsthand\, guided by artists who share their knowledge and practice
+ .  \n\nIn this edition\, artist Anne Bujold\, Assistant Professor of Scul
+ pture at UL Lafayette\, will introduce participants to the art of bronze c
+ asting. Working with prepared resin sand molds\, known as scratch blocks\,
+  you will explore sculptural form\, texture\, and surface as you create yo
+ ur own work of art in bronze. The workshop will also introduce the applica
+ tion of patina as a means of adding color and character to the finished pi
+ ece.  \n\nNo previous experience is necessary. All supplies are included.
+  Space is limited to 15 participants.  \n\nThursday\, February 4\, 2027 |
+  5–8 PM\n\n$75 members | $85 nonmembers\n\n[Registration link]\n\nhttps:
+ //hilliardartmuseum.org/event/make-your-mark-an-introduction-to-bronze-cas
+ ting/
+URL:https://hilliardartmuseum.org/event/make-your-mark-an-introduction-to-b
+ ronze-casting/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Museum Makers: Make Your Mark: An Introduction to Bronze Castin
+ g
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

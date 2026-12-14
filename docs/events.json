@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T21:21:38Z",
+"updated": "2026-12-14T23:33:57Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 1,
-"note": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
+"ok": true,
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -252,25 +251,6 @@
 "image": "",
 "source": "Lafayette Travel",
 "id": "15f4dce32d"
-},
-{
-"title": "Make Your Mark: An Introduction to Bronze Casting",
-"start": "2026-12-14T08:00",
-"end": "2026-12-14T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hilliard Art Museum",
-"address": "710 E St Mary Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Discover the art of bronze casting in this hands-on workshop with Anne Bujold, faculty member in the UL Lafayette Sculpture Area. Perfect for beginners, this workshop offers an approachable introduction to creating sculptural reliefs using a technique that transforms simple designs into lasting works of art.\n\nParticipants will learn to carve imagery and patterns into pre-made resin sand molds, known as scratch blocks, creating a design that will be cast in bronze. Once your mold is complete, it will be filled with molten bronze, bringing your carved design to life in metal. After cooling, you’ll have the opportunity to finish your piece with a patina, adding color and character to your one-of-a-kind creation.\n\nExplore the possibilities of sculptural form, texture, and surface while experiencing the magic of transforming a simple carved design into a bronze artwork you can take home!\n\nMembers: $95\n\nNon-members: $110\n\nNo previous art experience is necessary. All supplies are included. Space is extremely limited.\n\nRSVP HERE",
-"url": "https://hilliardartmuseum.org/event/make-your-mark-an-introduction-to-bronze-casting/",
-"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/12/Event-Thumbnail-Website-1.webp",
-"source": "Hilliard Art Museum",
-"id": "483deb2fdd"
 },
 {
 "title": "Artists’ Alliance",
@@ -1547,8 +1527,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -3582,7 +3561,7 @@
 "id": "8ef4f0ee3a"
 },
 {
-"title": "Guided Tour of Current Exhibitions",
+"title": "A Guided Tour of Current Exhibitions",
 "start": "2027-01-15T12:00",
 "end": "2027-01-15T13:00",
 "allDay": false,
@@ -3594,11 +3573,11 @@
 "cats": [
 "arts"
 ],
-"desc": "Discover the Hilliard: Guided Tour of Current Exhibitions  \n\nExplore what’s on view at the Hilliard Art Museum with Barbara Helveston, Director of Education and Public Programs. Join Barbara for an engaging guided tour through the museum’s current exhibitions, offering an opportunity to discover the stories, ideas, and creative perspectives behind the artwork.  \n\nFrom contemporary sculpture and immersive installations to historic photography and artistic interpretations of the past and future, visitors will encounter a diverse range of artists, materials, and perspectives. Through conversation and close looking, Barbara will share insights into the exhibitions, highlight connections between artworks, and encourage new ways of thinking about what we see.  \n\nWhether you’re a longtime museum visitor or exploring the Hilliard for the first time, this guided tour offers a welcoming opportunity to experience the exhibitions, ask questions, and connect more deeply with art.\n\nRSVP HERE",
+"desc": "Take time to experience the art on view with Barbara Helveston , the Hilliard’s Director of Education and Public Programs.\n\nThrough conversation and shared observations, explore the stories and ideas behind the museum’s current exhibitions. From contemporary sculpture and immersive installations to historic photography, discover connections across artworks and consider different perspectives.\n\nWhether you are visiting for the first time or returning to the galleries, bring your curiosity and your questions.\n\nFriday, January 15, 2027 | 12 PM – 1 PM\n\nComplimentary for members; museum admission for nonmembers.\n\nRSVP HERE",
 "url": "https://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/",
 "image": "https://hilliardartmuseum.org/wp-content/uploads/2026/12/UL-Digital-Billboards-16_9-1920-x-1080.webp",
 "source": "Hilliard Art Museum",
-"id": "22ebc7319d"
+"id": "0b8c2c61b7"
 },
 {
 "title": "Miss Louisiana Ultimate USA Scholarship Pageant",
@@ -4533,6 +4512,25 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "5df8347b7d"
+},
+{
+"title": "Museum Makers: Make Your Mark: An Introduction to Bronze Casting",
+"start": "2027-02-04T17:00",
+"end": "2027-02-04T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hilliard Art Museum",
+"address": "710 E St Mary Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Museum Makers offers an opportunity to experience artistic processes firsthand, guided by artists who share their knowledge and practice.  \n\nIn this edition, artist Anne Bujold, Assistant Professor of Sculpture at UL Lafayette, will introduce participants to the art of bronze casting. Working with prepared resin sand molds, known as scratch blocks, you will explore sculptural form, texture, and surface as you create your own work of art in bronze. The workshop will also introduce the application of patina as a means of adding color and character to the finished piece.  \n\nNo previous experience is necessary. All supplies are included. Space is limited to 15 participants.  \n\nThursday, February 4, 2027 | 5–8 PM\n\n$75 members | $85 nonmembers\n\n[Registration link]",
+"url": "https://hilliardartmuseum.org/event/make-your-mark-an-introduction-to-bronze-casting/",
+"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/12/Event-Thumbnail-Website-1.webp",
+"source": "Hilliard Art Museum",
+"id": "3865bb33cb"
 },
 {
 "title": "Roux Fest Gumbo Cookoff powered by Lagcoe",

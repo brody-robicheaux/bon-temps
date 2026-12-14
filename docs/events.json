@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T03:47:24Z",
+"updated": "2026-12-14T05:59:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -599,25 +599,6 @@
 "image": "img/submitted/006b4ad0a1aa.jpg",
 "source": "Submitted",
 "id": "213b36c084"
-},
-{
-"title": "Prends Courage",
-"start": "2026-12-13T19:00",
-"end": "2026-12-13T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/prends-courage-2-d2y56-b2z6p-zapsr-z2l57",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1756517905906-9XHVBJQCVYKXJXRU62VH/539106932_1343166764475199_1741151475017091988_n.jpg",
-"source": "Hideaway on Lee",
-"id": "b502598756"
 },
 {
 "title": "Work Of Fiction | 309 Versus Earth",

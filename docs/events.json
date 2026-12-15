@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T13:49:30Z",
+"updated": "2026-12-15T15:47:34Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 1
+"ok": false,
+"count": 1,
+"note": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -155,7 +156,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 25
+"count": 27
 },
 {
 "name": "Wonderland Performing Arts",
@@ -229,9 +230,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "0a4cbbff03"
 },
 {
@@ -379,6 +377,25 @@
 "image": "https://cdn.happeningnext.com/events1/banners/2b747a45a2c534b0c5d621fba9227f9a807846153c846ab2b8f7c61f10c19d72-rimg-w960-h540-dcd8c8b8-gmir?v=1795602000",
 "source": "Happening Next (fitness)",
 "id": "8908535b38"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-16T09:00",
+"end": "2026-12-16T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-16",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "9fd2ab5b65"
 },
 {
 "title": "Holiday Concert",
@@ -1345,7 +1362,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -3683,6 +3701,25 @@
 "id": "d94775f3dd"
 },
 {
+"title": "Acadiana Talent presents Storytellers Open Mic Night Hosted by Jason Harrington",
+"start": "2027-01-19T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "STORYTELLER’S OPEN MIC NIGHT\n\n \n\nJoin us Tuesday, January 19 at Blue Moon Saloon for a night of original songs, great stories, and good vibes!\n\nPresented by Acadiana Talent, hosted by Jason Harrington!\n\n \n\nWhether you're ready to share your songs with the crowd or just want to kick back and enjoy some live music, there's a place for you here!\n\nSIGN-UP: 6:00 PM\nMUSIC STARTS: 6:30 PM\nBAR OPENS EARLY: 5:00 PM\nHAPPY HOUR: 5–8 PM\nCOVER: Just $5!\n\n \n\nBring your guitar, bring your friends, share your stories, and come be part of the music. Or grab a drink, find a seat, and vibe with us!",
+"url": "https://events.timely.fun/kw4jncf1/event/78540459/20270119180000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/AT%20open%20mic%20final%20postable_UUGU.png",
+"source": "Blue Moon Saloon",
+"id": "0f1877f52c"
+},
+{
 "title": "Liverpool Legends",
 "start": "2027-01-20T19:30",
 "end": null,
@@ -4115,6 +4152,25 @@
 ],
 "hot": true,
 "id": "cb8f8181c6"
+},
+{
+"title": "The Link Up w/ Sadney",
+"start": "2027-01-26T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "THE LINK UP IS HERE!\n\n \n\nLafayette creatives, musicians, artists, entrepreneurs & culture-shapers — come connect, pitch yourself, collaborate, and make some magic.\n\n \n\nBlue Moon Saloon | Lafayette, LA\nJanuary 26 | 7–11 PM\n$5 Cover\n\nHosted by Sadney\n\n7 PM: Doors + Networking\n7:30 PM: 10-Minute Creative Showcase + Pitch Yourself\n9:30 PM: Open Jam / Collab / Cypher\n\n \n\nCome ready to meet new people, showcase what you do, discover new talent, and build your creative circle.\n\n \n\nWant to get the full Blue Moon experience?\nBook a room in our guest house and receive FREE ENTRY + a FREE DRINK!\n\nVisit www.BlueMoonPresents.com to learn more.",
+"url": "https://events.timely.fun/kw4jncf1/event/78540461/20270126190000",
+"image": "https://static.xx.fbcdn.net/images/emoji.php/v9/t76/1/16/1f48b.png",
+"source": "Blue Moon Saloon",
+"id": "b54a8c1dae"
 },
 {
 "title": "January OQSG Evaluator Training",

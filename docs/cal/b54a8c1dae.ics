@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b54a8c1dae@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270126T190000
+DTEND;TZID=America/Chicago:20270126T210000
+SUMMARY:The Link Up w/ Sadney
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:THE LINK UP IS HERE!\n\n \n\nLafayette creatives\, musicians\,
+  artists\, entrepreneurs & culture-shapers — come connect\, pitch yourse
+ lf\, collaborate\, and make some magic.\n\n \n\nBlue Moon Saloon | Lafaye
+ tte\, LA\nJanuary 26 | 7–11 PM\n$5 Cover\n\nHosted by Sadney\n\n7 PM: Do
+ ors + Networking\n7:30 PM: 10-Minute Creative Showcase + Pitch Yourself\n9
+ :30 PM: Open Jam / Collab / Cypher\n\n \n\nCome ready to meet new people\
+ , showcase what you do\, discover new talent\, and build your creative cir
+ cle.\n\n \n\nWant to get the full Blue Moon experience?\nBook a room in o
+ ur guest house and receive FREE ENTRY + a FREE DRINK!\n\nVisit www.BlueMoo
+ nPresents.com to learn more.\n\nhttps://events.timely.fun/kw4jncf1/event/7
+ 8540461/20270126190000
+URL:https://events.timely.fun/kw4jncf1/event/78540461/20270126190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Link Up w/ Sadney
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

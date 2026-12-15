@@ -77,7 +77,9 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 1
+  "usual": 1,
+  "since": "2026-12-15T15:47:32+00:00",
+  "why": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2
@@ -86,7 +88,7 @@
   "usual": 2
  },
  "Blue Moon Saloon": {
-  "usual": 25
+  "usual": 27
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {

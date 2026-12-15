@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0f1877f52c@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270119T180000
+DTEND;TZID=America/Chicago:20270119T200000
+SUMMARY:Acadiana Talent presents Storytellers Open Mic Night Hosted by Jaso
+ n Harrington
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:STORYTELLER’S OPEN MIC NIGHT\n\n \n\nJoin us Tuesday\, Janua
+ ry 19 at Blue Moon Saloon for a night of original songs\, great stories\, 
+ and good vibes!\n\nPresented by Acadiana Talent\, hosted by Jason Harringt
+ on!\n\n \n\nWhether you're ready to share your songs with the crowd or ju
+ st want to kick back and enjoy some live music\, there's a place for you h
+ ere!\n\nSIGN-UP: 6:00 PM\nMUSIC STARTS: 6:30 PM\nBAR OPENS EARLY: 5:00 PM\
+ nHAPPY HOUR: 5–8 PM\nCOVER: Just $5!\n\n \n\nBring your guitar\, bring 
+ your friends\, share your stories\, and come be part of the music. Or grab
+  a drink\, find a seat\, and vibe with us!\n\nhttps://events.timely.fun/kw
+ 4jncf1/event/78540459/20270119180000
+URL:https://events.timely.fun/kw4jncf1/event/78540459/20270119180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Acadiana Talent presents Storytellers Open Mic Night Hosted by 
+ Jason Harrington
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

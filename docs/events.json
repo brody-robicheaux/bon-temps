@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T05:53:34Z",
+"updated": "2026-12-15T08:02:44Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 10
+"count": 8
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 28
+"count": 27
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -44,22 +44,22 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 36
+"count": 37
 },
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "Happening Next (dance)",
@@ -69,17 +69,17 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 23
+"count": 25
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 61
+"count": 62
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 30
+"count": 31
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Happening Next (health wellness)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Happening Next (festivals)",
@@ -135,18 +135,17 @@
 {
 "name": "Submitted",
 "ok": true,
-"count": 1
+"count": 0
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 1,
-"note": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
+"ok": true,
+"count": 0
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -166,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 10
+"count": 9
 }
 ],
 "events": [
@@ -191,49 +190,8 @@
 "id": "59f28890ec"
 },
 {
-"title": "Magical Christmas Party",
-"start": "2026-12-13T17:00",
-"end": "2026-12-14T17:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts",
-"theater",
-"family"
-],
-"desc": "This year, our 'Magical Christmas Party' brings the the spirit of the holidays to life, filling your holiday with wonder and timeless magic. Enjoy a delightful buffet as little ones capture picture-perfect moments with Santa, thanks to our professional photographer! Join Mrs. Claus for enchanting tales and carols, create masterpieces in the craft room, and warm up at our festive hot cocoa bar. The event takes place from 5:30 to 7:30 pm.\nPricing:\n✨ Kids 11 & under: $28\n✨ Adults: $38\n✨ Children 3 & under: Free\nReserve your table at 337-216-6507. Celebrate Christmas in true Nutcracker style at City Club!",
-"url": "https://happeningnext.com/event/magical-christmas-party-eid3a0ebh1wqi",
-"image": "https://cdn.happeningnext.com/events5/banners/d30a6f0d0edb7bb9a2abcaddb62bb4b57bb6810eed69b6ce9871277b6d44f6ef-rimg-w754-h960-dcf8d8c8-gmir?v=1794949369",
-"source": "Happening Next (food & drinks)",
-"hot": true,
-"id": "9b656d9383"
-},
-{
-"title": "2026 USA Boxing National Championships",
-"start": "2026-12-14T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "The 2026 USA Boxing National Championships will bring the nation's top Olympic-style amateur boxers to the CAJUNDOME in Lafayette from December 5–13, 2026. Athletes from the Bantam, Intermediate, Junior, Youth, and Elite divisions will compete for national titles and valuable USA Boxing rankings in one of the organization's premier annual events. The nine-day championship is expected to attract thousands of athletes, coaches, officials, and spectators from across the country, further cementing Lafayette's reputation as a premier destination for national sporting events while generating a significant economic impact for the region.",
-"url": "https://www.lafayettetravel.com/event/2026-usa-boxing-national-championships/48274/",
-"image": "",
-"source": "Lafayette Travel",
-"id": "15f4dce32d"
-},
-{
 "title": "Artists’ Alliance",
-"start": "2026-12-14T09:00",
+"start": "2026-12-15T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -245,7 +203,7 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-14",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-15",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
@@ -253,92 +211,6 @@
 ],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-14T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-14T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-14",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-14T17:30",
-"end": "2026-12-14T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "57b508369e"
-},
-{
-"title": "Pack Walks at Moncus Park",
-"start": "2026-12-14T18:00",
-"end": "2026-12-14T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"wellness",
-"family"
-],
-"desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack. Every month brings a new theme, plus plenty of chances to meet fellow dog lovers and enjoy fun surprises from Camp Bow Wow along the way! Please note that August's event has been rescheduled to 8/17! Dates: August 17, September 14, October 12, November 9, December 14 Time: 6:00–7:00 PM Location: Meet at the Large Dog Park Overlook Led by: Camp Bow Wow Sponsored by: Camp Bow Wow This Season's Themes: August, Pups & Passports: Join us for a a walk around the world as you collect stamps for your pups very own Passport! September, Autumn Harvest: A cozy fall walk to kick things off right October, Halloween Costume Contest: Dress your pup up and strut those costumes on the trail November, Turkey Trot: A feel good walk before the holiday hustle begins December, Christmas Theme: Pups can hop into oversized present boxes for a festive holiday photo Good to Know: All pups are welcome Dogs must stay leashed at all times Dogs must be up to date on vaccinations Let's keep it pup friendly with respectful pet etiquette so everyone enjoys the walk",
-"url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
-"image": "https://moncuspark.org/wp-content/uploads/2026/05/Pack-Walks-presented-by-Camp-Bow-Wow-at-Moncus-Park-2026.jpg",
-"source": "Moncus Park",
-"id": "491c3d8ef6"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -361,6 +233,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "0a4cbbff03"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-15T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-15T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-15",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Christmas Jazz Crawl",
@@ -399,6 +316,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "23aea82c64"
 },
 {
@@ -1305,7 +1223,6 @@
 "alsoOn": [
 "Heymann Performing Arts Center"
 ],
-"hot": true,
 "id": "0b7914fcdd"
 },
 {
@@ -1411,27 +1328,6 @@
 "id": "c5fa56f007"
 },
 {
-"title": "Universal Cheer Association: Louisiana Regional",
-"start": "2026-12-20T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family"
-],
-"desc": "Universal Cheerleaders Association: Louisiana Regional\nWe look forward to seeing you at this exciting Varsity Spirit event. Get ready for incredible performances that showcase skill and teamwork in a series of non-stop routines. Bring your friends and family to share in the fun and make memories to last a lifetime!\nTicket Information\nBox Office is Scheduled to Open at 7 AM on Sunday, December 20th\nTicket Prices*\nAdults (17-64): $22.75\nKids (6-16) / Military (w/ID) / Seniors (65+): $17.75\n5 & Under Free Admission",
-"url": "https://www.cajundome.com/events/detail/ucala2025-2",
-"image": "",
-"source": "Cajundome",
-"hot": true,
-"id": "97310f388e",
-"alsoOn": []
-},
-{
 "title": "Downtown Holiday Block Party",
 "start": "2026-12-20T11:00",
 "end": "2026-12-20T18:00",
@@ -1520,6 +1416,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "52eae78b15"
 },
 {
@@ -2654,6 +2551,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "a713981777"
 },
 {
@@ -2677,6 +2575,25 @@
 "Happening Next (music)"
 ],
 "id": "067d862b8c"
+},
+{
+"title": "Rusty Metoyer & Zydeco Krush",
+"start": "2027-01-03T17:00",
+"end": "2027-01-03T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
+"image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "9213fead96"
 },
 {
 "title": "Acadian Special",
@@ -3373,6 +3290,7 @@
 "url": "https://happeningnext.com/event/harlem-globetrotters-rivalry-tour-presented-by-sprite-eid3fk95ge0g2",
 "image": "https://cdn.happeningnext.com/events2/banners/50ca33b03e3c63aab9d633c4104ee1c936b99d9ef5437e3e3184e3013e0ee069-rimg-w1024-h576-dc080808-gmir.jpg?v=1790611865",
 "source": "Happening Next (performances)",
+"hot": true,
 "id": "7621025faf"
 },
 {
@@ -4516,6 +4434,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "890c7de0bf"
 },
 {
@@ -4615,6 +4534,7 @@
 "Happening Next (art)",
 "Happening Next (comedy)"
 ],
+"hot": true,
 "id": "4afbe77a5f"
 },
 {
@@ -4634,6 +4554,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -5021,6 +4942,93 @@
 "image": "https://cdn.happeningnext.com/events2/banners/eb979e7f0da56c9f47d1bbe2749175b878d07e3740277da70ef5a2f4eeac7408-rimg-w1200-h675-dc180858-gmir?v=1792471595",
 "source": "Happening Next (comedy)",
 "id": "d086733aed"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-02-12T08:30",
+"end": "2027-02-12T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0fm79",
+"image": "https://cdn.happeningnext.com/events10/banners/58da0a551425d9d128d263471baddc7abe1710c20d0eb76b0345a3415690305b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107550",
+"source": "Happening Next (fitness)",
+"id": "782dc2e36c"
+},
+{
+"title": "Candlelight: Romantic Classics",
+"start": "2027-02-12T18:00",
+"end": "2027-02-12T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Petroleum Club of Lafayette, 111 Heymann Boulevard, Lafayette, 70503, Lafayette, US",
+"address": "111 Heymann Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Petroleum Club of Lafayette is hosting this Valentine: Romantic Classics in Lafayette! Get your concert tickets today!",
+"url": "https://happeningnext.com/event/candlelight-romantic-classics-eid3a0ee7juc3",
+"image": "https://cdn.happeningnext.com/events5/banners/3ecd256966ee0c9926d91758ffdbb8992144d09e0cfd639bf8943765acc89a2d-rimg-w768-h768-dc280808-gmir?v=1796198791",
+"source": "Happening Next (concerts)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "a7c0585a5a"
+},
+{
+"title": "David Jolly (K*ll Tony) at Club 337",
+"start": "2027-02-12T19:30",
+"end": "2027-02-12T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "David Jolly (K*ll Tony)\nFriday February 12th, 2027 - 7:30PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents comedian David Jolly (as seen on K*ll Tony) on Friday, Feb. 12th, 2027 at Club 337 inside the DoubleTree Hotel.\nShow time: 7:30PM | Doors: 7:00PM | Ages 18+\nDavid Jolly is an American stand-up comedian known for his raw, fearless humor and magnetic stage presence. Hailing from Florida, Jolly has become a rising star in the national comedy scene, captivating audiences with his unfiltered storytelling and sharp wit. Jolly gained widespread recognition through his appearances on the popular “K*ll Tony” podcast, where his bold comedic style and authentic personality resonated with fans. He has since performed at major comedy venues across the country, including the Pittsburgh Improv. Beyond the stage, Jolly is open about his personal journey, including his commitment to sobriety, which he discusses candidly in interviews and on social media. He often refers to himself as “America’s Favorite Uncle,” a persona that reflects his warm, relatable approach to comedy. Jolly maintains an active presence on Instagram (@mrdjolly), where he shares tour updates, behind-the-scenes content, and engages with his growing fanbase.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
+"url": "https://happeningnext.com/event/david-jolly-kll-tony-at-club-337-eid3a0e6vcgj8",
+"image": "https://cdn.happeningnext.com/events2/banners/bf54c5d7bbe3c9c79e315ed47b0cb37a280922254bf8bc8c7509ab8b4f911462-rimg-w1200-h675-dc080808-gmir?v=1792471593",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (art)",
+"Happening Next (comedy)",
+"Happening Next (performances)"
+],
+"id": "60c414d07e"
+},
+{
+"title": "Candlelight: Tribute to Fleetwood Mac",
+"start": "2027-02-12T20:30",
+"end": "2027-02-12T21:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Petroleum Club of Lafayette, 111 Heymann Boulevard, Lafayette, 70503, Lafayette, US",
+"address": "111 Heymann Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Petroleum Club of Lafayette is hosting this Candlelight: Tribute to Fleetwood Mac in Lafayette! Get your concert tickets today!",
+"url": "https://happeningnext.com/event/candlelight-tribute-to-fleetwood-mac-eid3a0ee7pm6m",
+"image": "https://cdn.happeningnext.com/events8/banners/b72a3bb6adb5d6d137f41f61048aa76d11760a209a400fed8c2d6b54d6f04ec8-rimg-w768-h768-dc080808-gmir?v=1796202022",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (concerts)"
+],
+"id": "17bca786cd"
 }
 ]
 }

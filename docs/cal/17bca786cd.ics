@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:17bca786cd@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270212T203000
+DTEND;TZID=America/Chicago:20270212T213000
+SUMMARY:Candlelight: Tribute to Fleetwood Mac
+LOCATION:Petroleum Club of Lafayette\, 111 Heymann Boulevard\, Lafayette\, 
+ 70503\, Lafayette\, US\, 111 Heymann Blvd\, Lafayette
+DESCRIPTION:Petroleum Club of Lafayette is hosting this Candlelight: Tribut
+ e to Fleetwood Mac in Lafayette! Get your concert tickets today!\n\nhttps:
+ //happeningnext.com/event/candlelight-tribute-to-fleetwood-mac-eid3a0ee7pm
+ 6m
+URL:https://happeningnext.com/event/candlelight-tribute-to-fleetwood-mac-ei
+ d3a0ee7pm6m
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Candlelight: Tribute to Fleetwood Mac
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:60c414d07e@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270212T193000
+DTEND;TZID=America/Chicago:20270212T210000
+SUMMARY:David Jolly (K*ll Tony) at Club 337
+LOCATION:Club 337\, 1521 W Pinhook Rd\, Lafayette
+DESCRIPTION:David Jolly (K*ll Tony)\nFriday February 12th\, 2027 - 7:30PM\n
+ Club 337 1521 W Pinhook Rd\, Lafayette\, LA\nLafayette Comedy presents com
+ edian David Jolly (as seen on K*ll Tony) on Friday\, Feb. 12th\, 2027 at C
+ lub 337 inside the DoubleTree Hotel.\nShow time: 7:30PM | Doors: 7:00PM | 
+ Ages 18+\nDavid Jolly is an American stand-up comedian known for his raw\,
+  fearless humor and magnetic stage presence. Hailing from Florida\, Jolly 
+ has become a rising star in the national comedy scene\, captivating audien
+ ces with his unfiltered storytelling and sharp wit. Jolly gained widesprea
+ d recognition through his appearances on the popular “K*ll Tony” podca
+ st\, where his bold comedic style and authentic personality resonated with
+  fans. He has since performed at major comedy venues across the country\, 
+ including the Pittsburgh Improv. Beyond the stage\, Jolly is open about hi
+ s personal journey\, including his commitment to sobriety\, which he discu
+ sses candidly in interviews and on social media. He often refers to himsel
+ f as “America’s Favorite Uncle\,” a persona that reflects his warm\,
+  relatable approach to comedy. Jolly maintains an active presence on Insta
+ gram (@mrdjolly)\, where he shares tour updates\, behind-the-scenes conten
+ t\, and engages with his growing fanbase.\nUnless otherwise stated\, pleas
+ e consider all of our shows as “adult subject matter.”\nNo refunds wil
+ l be issued unless the show is canceled or rescheduled.\nClub 337 is locat
+ ed inside the Doubletree Hotel located at 1521 W Pinhook Rd\, Lafayette\, 
+ LA. (Free Parking)\nClub 337 has theater-style seating as a first-come bas
+ is | Drinks can be purchased at the bar | 2 full bars with a restaurant on
+  site.\n\nhttps://happeningnext.com/event/david-jolly-kll-tony-at-club-337
+ -eid3a0e6vcgj8
+URL:https://happeningnext.com/event/david-jolly-kll-tony-at-club-337-eid3a0
+ e6vcgj8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:David Jolly (K*ll Tony) at Club 337
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T21:21:26Z",
+"updated": "2026-12-15T23:27:37Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,12 +9,12 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 12
+"count": 14
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 7
+"count": 11
 },
 {
 "name": "Moncus Park",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 41
+"count": 40
 },
 {
 "name": "Happening Next (theatre)",
@@ -206,30 +206,8 @@
 "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-15",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-15T09:00",
-"end": "2026-12-15T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "0a4cbbff03"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -393,7 +371,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-16",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "9fd2ab5b65"
 },
 {
@@ -3095,9 +3076,8 @@
 "desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
 "url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
 "image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1796633233",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (concerts)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "6a209abac2"
@@ -3288,27 +3268,28 @@
 "id": "36142e19c0"
 },
 {
-"title": "Dog Man The Musical",
+"title": "Dog Man: The Musical",
 "start": "2027-01-12T18:00",
-"end": "2027-01-12T19:00",
+"end": "2027-01-12T19:30",
 "allDay": false,
 "ongoing": false,
 "venue": "Heymann Performing Arts Center",
 "address": "1373 S College Rd, Lafayette",
-"price": "",
-"free": false,
+"price": "Free",
+"free": true,
 "cats": [
 "music",
 "theater"
 ],
-"desc": "Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and heartwarming production following the chronicles of Dog Man, who, with the head of a dog and the body of a policeman, loves to fight crime and chew on the furniture.\nBut while trying his best to be a good boy, can he save the city from Flippy the cyborg fish and his army of Beasty Buildings? Can he catch Petey, the world’s most evil cat, who has cloned himself to exact revenge on the doggy do-gooder? And will George and Harold finish their show before lunchtime?? Find out in this epic musical adventure featuring the hilarity and heart of beloved characters from Dav Pilkey, the creator of Captain Underpants and Cat Kid Comic Club.",
-"url": "https://happeningnext.com/event/dog-man-the-musical-eid1ar5kd50eh",
-"image": "https://cdn2.happeningnext.com/thumbs/thumb6b187badad537.jpg",
-"source": "Happening Next (theatre)",
+"desc": "Presented by Performing Arts Society of Acadiana (PASA) Supported by Lafayette Project Grants and LCG's External Agencies Grants, administered by AcA Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and heartwarming production following the chronicles of Dog Man, who, with the head of a dog and the body of a policeman, loves to fight crime and chew on the furniture. But while trying his best to be a good boy, can he save the city from Flippy the cyborg fish and his army of Beasty Buildings? Can he catch Petey, the world’s most evil cat, who has cloned himself to exact revenge on the doggy do-gooder? And will George and Harold finish their show before lunchtime?? Find out in this epic musical adventure featuring the hilarity and heart of beloved characters from Dav Pilkey, the creator of Captain Underpants and Cat Kid Comic Club. Featuring an exciting book and lyrics by Kevin Del Aguila, music by Brad Alexander, and original direction and choreography by Jen Wineman. Recommended for ages 6+. Running time is 90 minutes including a 15-minute intermission",
+"url": "https://acadianacenterforthearts.org/events/dog-man-the-musical/?occurrence=2027-01-12",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/dog-man.jpeg",
+"source": "Acadiana Center for the Arts (all events)",
 "alsoOn": [
 "Happening Next (Lafayette live music)",
 "Happening Next (comedy)",
 "Happening Next (music)",
+"Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
 "id": "664e331244"
@@ -3386,11 +3367,12 @@
 "cats": [
 "music"
 ],
-"desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances! This multi- million dollar show dazzles all the senses in breathtaking style. Guaranteed to blow your mind, this global theatrical masterpiece is not to be missed! We Will Rock You is a high-energy jukebox musical featuring the iconic songs of Queen, set in a dystopian future where a powerful corporation has outlawed individuality and live music. When a group of rebellious outsiders known as the Bohemians rise up against the conformist regime of the Killer Queen, two young misfits—Galileo and Scaramouche—embark on a quest to rediscover real rock music and the freedom it represents. Packed with humor, heart, and legendary anthems like “Bohemian Rhapsody,” “We Will Rock You,” “Under Pressure,” “Another One Bites the Dust,” “We Are the Champions,” and many other Queen classics, the show celebrates self-expression, community, and the enduring power of rock ’n’ roll. Dates & Times: Thursday, 1/14/2027 7:00–9:45pm Friday, 1/15/2027 7:00–9:45pm Saturday, 1/16/2027 1:00–3:45pm 7:00–9:45pm",
+"desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances! This multi- million dollar show dazzles all the senses in breathtaking style. Guaranteed to blow your mind, this global theatrical masterpiece is not to be missed! We Will Rock You is a high-energy jukebox musical featuring the iconic songs of Queen, set in a dystopian future where a powerful corporation has outlawed individuality and live music. When a group of rebellious outsiders known as the Bohemians rise up against the conformist regime of the Killer Queen, two young misfits—Galileo and Scaramouche—embark on a quest to rediscover real rock music and the freedom it represents. Packed with humor, heart, and legendary anthems like “Bohemian Rhapsody,” “We Will Rock You,” “Under Pressure,” “Another One Bites the Dust,” “We Are the Champions,” and many other Queen classics, the show celebrates self-expression, community, and the enduring power of rock ’n’ roll. Dates & Times: Thursday, 1/14/2027 7:00–9:45pm Friday, 1/15/2027 7:00–9:45pm Saturday, 1/16/2027 1:00–3:45pm 7:00–9:45pm AcA Rental Event Disclosure As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
 "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-14",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/04/WWRY-with-Words-1-1.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
+"Acadiana Center for the Arts (all events)",
 "Happening Next (Lafayette live music)",
 "Happening Next (music)",
 "Happening Next (theatre)"
@@ -4981,25 +4963,6 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-01-33-Search-results---Dropbox_37B33602-F631-6A36-664875B239FB6CD5_37b3fc3f-f2d9-a69a-48021052d14b9454.png",
 "source": "Lafayette Travel",
 "id": "f9d93aca0a"
-},
-{
-"title": "President’s Circle Opening Reception",
-"start": "2027-02-11T18:00",
-"end": "2027-02-11T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "AcA President's Circle members are invited to a special evening to celebrate the Main Gallery exhibition opening. Meet the artists, connect with fellow arts supporters, and enjoy light bites and drinks.",
-"url": "https://acadianacenterforthearts.org/events/presidents-circle-february-2027/?occurrence=2027-02-11",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/05/GC0A8192.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "56d27fabe0"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Troy",

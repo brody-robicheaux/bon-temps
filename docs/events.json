@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T15:47:34Z",
+"updated": "2026-12-15T17:38:13Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 31
+"count": 32
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 1,
-"note": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
+"ok": true,
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -210,7 +209,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -252,7 +250,6 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
-"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -314,7 +311,6 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
-"hot": true,
 "id": "23aea82c64"
 },
 {
@@ -1362,8 +1358,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",

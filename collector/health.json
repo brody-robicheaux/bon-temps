@@ -45,7 +45,7 @@
   "usual": 64
  },
  "Happening Next (art)": {
-  "usual": 31
+  "usual": 32
  },
  "Happening Next (exhibitions)": {
   "usual": 6
@@ -77,9 +77,7 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 1,
-  "since": "2026-12-15T15:47:32+00:00",
-  "why": "RuntimeError: no event links on the events page (47957 bytes) (showing last good results)"
+  "usual": 1
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

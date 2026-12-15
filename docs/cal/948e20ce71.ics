@@ -21,11 +21,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:478cd4284a@bontemps
+UID:948e20ce71@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20270107T193000
 DTEND;TZID=America/Chicago:20270107T213000
-SUMMARY:South for Winter
+SUMMARY:South for Winter with support from Jared Crenshaw
 LOCATION:Acadiana Center for the Arts\, 101 W Vermilion St\, Lafayette
 DESCRIPTION:With a blend of dreamy acoustic duets\, foot-stomping folk and 
  bluesy murder ballads\, New Zealand-formed and Nashville-based South for W
@@ -34,13 +34,14 @@ DESCRIPTION:With a blend of dreamy acoustic duets\, foot-stomping folk and
  foot percussion\, and more into a genre-bending sound described by America
  n Songwriter as “impeccable”. Between releases\, they have toured rele
  ntlessly\, selling out shows and bringing audiences to their feet around t
- he world.\n\nhttps://acadianacenterforthearts.org/events/south-for-winter/
- ?occurrence=2027-01-07
+ he world. The show will be opened by local talent\, Jared Crenshaw.\n\nhtt
+ ps://acadianacenterforthearts.org/events/south-for-winter/?occurrence=2027
+ -01-07
 URL:https://acadianacenterforthearts.org/events/south-for-winter/?occurrenc
  e=2027-01-07
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:South for Winter
+DESCRIPTION:South for Winter with support from Jared Crenshaw
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

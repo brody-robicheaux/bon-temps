@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:660024bc26@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20261231T220000
+SUMMARY:NEW YEARS EVE at THE RUINS
+LOCATION:Lafayette\, Louisiana\, 1919 Kaliste Saloom Rd\, Lafayette
+DESCRIPTION:🎆 2026 IS COMING TO AN END\, AND WE'RE GOING OUT BIG! 🎆\n
+ NYE & MIKE JAMEZ birthday bash!\nWe're throwing ONE MASSIVE NEW YEAR'S EVE
+  BALL at The Ruins to ring in 2027\, and trust us\, this one is going to b
+ e LEGENDARY!\n🔥 THREE DJs. ONE STAGE. ONE EPIC NIGHT.\n🎧 Mike Jamez\
+ n🎧 DJ Trashy\n🎧 Super Dave\nAll under one roof\, bringing you the mu
+ sic\, energy\, and nonstop party vibes to kick off the New Year right!\nWe
+ 're talking Lafayette's ONLY true nightclub experience. The SOUND. The LIG
+ HTS. The MASSIVE LED VIDEO WALLS. The MUSIC. The ENERGY.\nThis isn't just 
+ another New Year's Eve party. This is where Lafayette comes to celebrate!\
+ n🥂 Grab your party crew\, dress to impress\, and get ready to dance you
+ r way into 2027!\nTHE RUINS NIGHTCLUB\n📍 Lafayette\, Louisiana\n🎉 ON
+ E NIGHT. THREE DJs. ONE LEGENDARY CELEBRATION.\nLET'S MAKE THIS NEW YEAR'S
+  EVE ONE FOR THE BOOKS! 🥳🔥\n#TheRuins #NewYearsEve2026 #Hello2027 #M
+ ikeJamez #DJTrashy #SuperDave #LafayetteNightlife #PopCrush\n\nhttps://hap
+ peningnext.com/event/new-years-eve-at-the-ruins-eid3a0egh6far
+URL:https://happeningnext.com/event/new-years-eve-at-the-ruins-eid3a0egh6fa
+ r
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NEW YEARS EVE at THE RUINS
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

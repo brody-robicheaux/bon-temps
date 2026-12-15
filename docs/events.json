@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T11:49:07Z",
+"updated": "2026-12-15T13:49:30Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 25
+"count": 26
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 62
+"count": 64
 },
 {
 "name": "Happening Next (art)",
@@ -2285,6 +2285,27 @@
 "id": "3e20fb37d5"
 },
 {
+"title": "NEW YEARS EVE at THE RUINS",
+"start": "2026-12-31T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Lafayette, Louisiana",
+"address": "1919 Kaliste Saloom Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"arts"
+],
+"desc": "🎆 2026 IS COMING TO AN END, AND WE'RE GOING OUT BIG! 🎆\nNYE & MIKE JAMEZ birthday bash!\nWe're throwing ONE MASSIVE NEW YEAR'S EVE BALL at The Ruins to ring in 2027, and trust us, this one is going to be LEGENDARY!\n🔥 THREE DJs. ONE STAGE. ONE EPIC NIGHT.\n🎧 Mike Jamez\n🎧 DJ Trashy\n🎧 Super Dave\nAll under one roof, bringing you the music, energy, and nonstop party vibes to kick off the New Year right!\nWe're talking Lafayette's ONLY true nightclub experience. The SOUND. The LIGHTS. The MASSIVE LED VIDEO WALLS. The MUSIC. The ENERGY.\nThis isn't just another New Year's Eve party. This is where Lafayette comes to celebrate!\n🥂 Grab your party crew, dress to impress, and get ready to dance your way into 2027!\nTHE RUINS NIGHTCLUB\n📍 Lafayette, Louisiana\n🎉 ONE NIGHT. THREE DJs. ONE LEGENDARY CELEBRATION.\nLET'S MAKE THIS NEW YEAR'S EVE ONE FOR THE BOOKS! 🥳🔥\n#TheRuins #NewYearsEve2026 #Hello2027 #MikeJamez #DJTrashy #SuperDave #LafayetteNightlife #PopCrush",
+"url": "https://happeningnext.com/event/new-years-eve-at-the-ruins-eid3a0egh6far",
+"image": "https://cdn.happeningnext.com/events1/banners/9c510584ca33f5c479151f5606664f42e3377297966fc465dcc3301f183c07ee-rimg-w1200-h1200-dc080808-gmir?v=1797296943",
+"source": "Happening Next (music)",
+"hot": true,
+"id": "660024bc26"
+},
+{
 "title": "NYE Celebration with The Mintlly IllBillies | The Scurvy Baratarians | Under The Black Pirate Troupe",
 "start": "2026-12-31T20:00",
 "end": null,
@@ -3760,7 +3781,9 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/2027-Performance-Website-Images_Jo-El.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
-"Acadiana Center for the Arts (all events)"
+"Acadiana Center for the Arts (all events)",
+"Happening Next (concerts)",
+"Happening Next (music)"
 ],
 "id": "e8af0eb07e"
 },

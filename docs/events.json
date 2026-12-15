@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T23:33:57Z",
+"updated": "2026-12-15T01:48:59Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 10
+"count": 8
 },
 {
 "name": "Happening Next (dance)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 62
+"count": 61
 },
 {
 "name": "Happening Next (art)",
@@ -276,25 +276,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-14T09:00",
-"end": "2026-12-14T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-14",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "74ec2f600a"
-},
-{
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
 "start": "2026-12-14T09:00",
 "end": "2026-12-23T17:00",
@@ -381,25 +362,6 @@
 "id": "491c3d8ef6"
 },
 {
-"title": "Elf Trivia",
-"start": "2026-12-14T18:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "La Pizzeria Lafayette",
-"address": "La Pizzeria, 3809 Ambassador Caffery Pkwy, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Come test your knowledge of Elf to win prizes and bragging rights!\nFree to play. Prizes for Top 3 teams. Up to 7 players per team.",
-"url": "https://happeningnext.com/event/elf-trivia-eid3a0e9gmukk",
-"image": "https://cdn.happeningnext.com/events7/banners/59775866c7486f49fa006f5dcc32241c6a3cb17754c101dc915ef7a66cf2d4d7-rimg-w1200-h675-dc78b8d8-gmir?v=1793873676",
-"source": "Happening Next (comedy)",
-"id": "ab69c62384"
-},
-{
 "title": "Iberia Jazz Band Noel Acadian",
 "start": "2026-12-14T18:30",
 "end": "2026-12-14T20:00",
@@ -434,7 +396,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "0a4cbbff03"
 },
 {
@@ -992,10 +957,6 @@
 "url": "https://happeningnext.com/event/luke-null-saturday-night-live-eid3a0e1u4r6v",
 "image": "https://cdn.happeningnext.com/events5/banners/f51cfaa7ca6c792b6ee66d77b0c82e941e28cbf3f64bc3927fa74341efe96054-rimg-w1200-h675-dc181818-gmir?v=1788804671",
 "source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (comedy)",
-"Happening Next (music)"
-],
 "hot": true,
 "id": "85449cfe52"
 },

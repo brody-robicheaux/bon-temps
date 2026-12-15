@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T17:38:13Z",
+"updated": "2026-12-15T19:39:21Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 1
+"count": 0
 },
 {
 "name": "Louisiana Secretary of State (elections)",
@@ -209,6 +209,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -250,6 +251,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -311,6 +313,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "23aea82c64"
 },
 {
@@ -2831,6 +2834,7 @@
 "url": "https://happeningnext.com/event/mid-winter-fair-rodeo-eid1invtd16o7v",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Mid+Winter+Fair+Rodeo&date=Fri%2C+08+Jan%2C+2027&bg=5",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "9982050bb4"
 },
 {
@@ -2968,6 +2972,7 @@
 "url": "https://happeningnext.com/event/mid-winter-fair-rodeo-at-blackham-coliseum-eid15hwhvdh2wp",
 "image": "https://cdn.happeningnext.com/events1/banners/6002d680-d19f-11f1-9547-cd6e084cb72b-rimg-w1200-h514-dce8d8c8-gmir.jpg?v=1793061786",
 "source": "Happening Next (festivals)",
+"hot": true,
 "id": "a7c57a106f"
 },
 {

@@ -21,21 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:747705d75b@bontemps
+UID:09503661c5@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261214T183000
-DTEND;TZID=America/Chicago:20261214T200000
-SUMMARY:Iberia Jazz Band Noel Acadian
-LOCATION:Acadian Village\, 303 New Hope Rd\, Lafayette
-DESCRIPTION:Iberia Jazz Band performs at Acadian Village Noel Acadian from 
- 6:30pm to 8pm. Come out for the Christmas festivities and support LARC\n\n
- https://happeningnext.com/event/iberia-jazz-band-noel-acadian-eid3a0eedetb
- 4
-URL:https://happeningnext.com/event/iberia-jazz-band-noel-acadian-eid3a0eed
- etb4
+DTSTART;TZID=America/Chicago:20270201T163000
+DTEND;TZID=America/Chicago:20270201T180000
+SUMMARY:Teen Muse: Special Effects - Theater & Film Makeup
+LOCATION:AOC Community Media (New Address)\, 209 Garfield St\, Lafayette
+DESCRIPTION:https://happeningnext.com/event/teen-muse-special-effects-theat
+ er-andamp-film-makeup-eid1ef0ladhrtwr
+URL:https://happeningnext.com/event/teen-muse-special-effects-theater-andam
+ p-film-makeup-eid1ef0ladhrtwr
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Iberia Jazz Band Noel Acadian
+DESCRIPTION:Teen Muse: Special Effects - Theater & Film Makeup
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

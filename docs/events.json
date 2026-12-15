@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T01:48:59Z",
+"updated": "2026-12-15T03:49:10Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 38
+"count": 36
 },
 {
 "name": "Happening Next (comedy)",
@@ -79,12 +79,12 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 28
+"count": 30
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 5
+"count": 6
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (fitness)",
@@ -207,10 +207,7 @@
 "desc": "This year, our 'Magical Christmas Party' brings the the spirit of the holidays to life, filling your holiday with wonder and timeless magic. Enjoy a delightful buffet as little ones capture picture-perfect moments with Santa, thanks to our professional photographer! Join Mrs. Claus for enchanting tales and carols, create masterpieces in the craft room, and warm up at our festive hot cocoa bar. The event takes place from 5:30 to 7:30 pm.\nPricing:\n✨ Kids 11 & under: $28\n✨ Adults: $38\n✨ Children 3 & under: Free\nReserve your table at 337-216-6507. Celebrate Christmas in true Nutcracker style at City Club!",
 "url": "https://happeningnext.com/event/magical-christmas-party-eid3a0ebh1wqi",
 "image": "https://cdn.happeningnext.com/events5/banners/d30a6f0d0edb7bb9a2abcaddb62bb4b57bb6810eed69b6ce9871277b6d44f6ef-rimg-w754-h960-dcf8d8c8-gmir?v=1794949369",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
+"source": "Happening Next (food & drinks)",
 "hot": true,
 "id": "9b656d9383"
 },
@@ -360,25 +357,6 @@
 "image": "https://moncuspark.org/wp-content/uploads/2026/05/Pack-Walks-presented-by-Camp-Bow-Wow-at-Moncus-Park-2026.jpg",
 "source": "Moncus Park",
 "id": "491c3d8ef6"
-},
-{
-"title": "Iberia Jazz Band Noel Acadian",
-"start": "2026-12-14T18:30",
-"end": "2026-12-14T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadian Village",
-"address": "303 New Hope Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Iberia Jazz Band performs at Acadian Village Noel Acadian from 6:30pm to 8pm. Come out for the Christmas festivities and support LARC",
-"url": "https://happeningnext.com/event/iberia-jazz-band-noel-acadian-eid3a0eedetb4",
-"image": "https://cdn.happeningnext.com/events9/banners/456499e5acc48a9d827391a748159812889b897111babc3c3f1d32d81a225a5f-rimg-w1200-h564-dc080808-gmir?v=1796290838",
-"source": "Happening Next (performances)",
-"id": "747705d75b"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -939,26 +917,6 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "f72725da5f"
-},
-{
-"title": "Luke Null (Saturday Night Live!)",
-"start": "2026-12-18T19:00",
-"end": "2026-12-18T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Club 337",
-"address": "1521 W Pinhook Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Luke Null (Saturday Night Live!)\nFriday December 18th, 2026 - 7:00PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents comedian & musician LUKE NULL (as seen on Saturday Night Live!) on Friday, Dec. 18th at 7:00PM at Club 337 inside the Doubletree Hotel.\nTickets are on sale for $36 VIP (reserved seating in the first 3 rows) or $27 general admission (plus taxes/fees).\nDoors open for 6:30PM\nLuke Null began performing comedy the moment he picked up a guitar in Chicago. During his stay in the Windy city he developed his signature musical comedy style, blending witty humor with catchy earworms. This unique approach garnered the attention of Lorne Michaels and earned him the chance to perform as a cast member on Saturday Night live. After a year in New York as a featured player on SNL, Luke moved to LA and is now a regular at the Hollywood Improv. He performs standup comedy at clubs and colleges across the country. In 2024, Luke released a live standup special entitled \"Pretty Songs, Dirty Words\" through 800 Pound Gorilla Records, now available on YouTube.\n\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
-"url": "https://happeningnext.com/event/luke-null-saturday-night-live-eid3a0e1u4r6v",
-"image": "https://cdn.happeningnext.com/events5/banners/f51cfaa7ca6c792b6ee66d77b0c82e941e28cbf3f64bc3927fa74341efe96054-rimg-w1200-h675-dc181818-gmir?v=1788804671",
-"source": "Happening Next (performances)",
-"hot": true,
-"id": "85449cfe52"
 },
 {
 "title": "Storytelling & Book Signing of \"The Cajun Nativity \"",
@@ -4452,6 +4410,30 @@
 "Happening Next (music)"
 ],
 "id": "1e93fb7fe8"
+},
+{
+"title": "Teen Muse: Special Effects - Theater & Film Makeup",
+"start": "2027-02-01T16:30",
+"end": "2027-02-01T18:00",
+"allDay": false,
+"ongoing": false,
+"venue": "AOC Community Media (New Address)",
+"address": "209 Garfield St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts",
+"theater",
+"family"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/teen-muse-special-effects-theater-andamp-film-makeup-eid1ef0ladhrtwr",
+"image": "https://cdn.happeningnext.com/events1/banners/a762a8811909d3ee5ede5129d777493e773f48e67fd1ddfd4573c747b44f8016-rimg-w1200-h675-dcc8c828-gmir.jpg?v=1797270543",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (art)"
+],
+"id": "09503661c5"
 },
 {
 "title": "Ragin' Cajuns Men's Basketball vs Louisiana Tech - Mardi Gras",

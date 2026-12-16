@@ -51,7 +51,7 @@
   "usual": 7
  },
  "Happening Next (food & drinks)": {
-  "usual": 15
+  "usual": 16
  },
  "Happening Next (health wellness)": {
   "usual": 10
@@ -60,7 +60,7 @@
   "usual": 14
  },
  "Happening Next (festivals)": {
-  "usual": 11
+  "usual": 12
  },
  "Cité des Arts": {
   "usual": 11
@@ -79,7 +79,9 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 1
+  "usual": 1,
+  "since": "2026-12-16T14:58:27+00:00",
+  "why": "RuntimeError: no event links on the events page (47901 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:01:43Z",
+"updated": "2026-12-16T14:58:28Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 15
+"count": 16
 },
 {
 "name": "Happening Next (health wellness)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Cité des Arts",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 1
+"ok": false,
+"count": 1,
+"note": "RuntimeError: no event links on the events page (47901 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -1224,7 +1225,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -2877,6 +2879,28 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "d20260e38e"
+},
+{
+"title": "King Cake Crawl Hosted by Geaux Out",
+"start": "2027-01-09T08:30",
+"end": "2027-01-09T11:00",
+"allDay": false,
+"ongoing": false,
+"venue": "801 E University Ave, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "💜💚💛 IT’S BACK! 💛💚💜\nGeaux Out’s 3rd Annual King Cake Crawl is officially here, and tickets are NOW AVAILABLE for our most popular event of the year!\nGrab your friends, hop aboard the trolley, and join us for a delicious morning of sampling king cakes around Lafayette! Discover new favorites, revisit beloved classics, and celebrate Mardi Gras season in true Louisiana style.\n🎭 2027 King Cake Crawl Dates:\n• Saturday, January 9\n• Saturday, January 16\n• Saturday, January 23\n• Saturday, January 30\n• Saturday, February 6\n⏰ 8:30 AM – 11:00 AM\n🎟️ $45 per person\n🚎 Includes your trolley ride and delicious king cake bites at EVERY stop!\nWe’re offering only ONE tour per day, and this event is a fan favorite, so don’t wait to grab your seats!\n📲 Text Lauren at (337) 349-6602 to reserve your tickets!\nCome hungry, bring your krewe, and laissez les bons temps rouler!\n#GeauxOut #KingCakeCrawl #MardiGras2027 #LafayetteLA #EatLocal #KingCakeSeason #LaissezLesBonsTempsRouler",
+"url": "https://happeningnext.com/event/king-cake-crawl-hosted-by-geaux-out-eid3a0egnhgms",
+"image": "https://cdn.happeningnext.com/events3/banners/6d23d181f926f62732d7380fa775e7db776fa722cce02a4333ecdd669d707c24-rimg-w1199-h1312-dcf8f8f8-gmir?v=1797409228",
+"source": "Happening Next (food & drinks)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"id": "1696ec9f0a"
 },
 {
 "title": "Create & Play Café",

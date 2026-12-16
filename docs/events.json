@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:56:39Z",
+"updated": "2026-12-16T20:50:49Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Happening Next (concerts)",
@@ -2519,15 +2519,12 @@
 "price": "",
 "free": false,
 "cats": [
-"arts"
+"music"
 ],
 "desc": "Come shake off the holidays at The Sidecar! Le Bal de Lafayette Playboys will play the old hits of Aldus Roger, the King of the French Accordion. Roddie Romero on accordion, Luke Huval and Blake Miller on fiddles, Drew Simon on drums, Lyle Begnaud on steel guitar, and Joe Vidrine on bass. Everybody welcome. Allons danser!",
 "url": "https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr",
 "image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h628-dcf8f8e8-gmir?v=1796766525",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "067d862b8c"
 },
 {

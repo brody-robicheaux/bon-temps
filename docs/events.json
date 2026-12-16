@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:58:28Z",
+"updated": "2026-12-16T16:50:19Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 1,
-"note": "RuntimeError: no event links on the events page (47901 bytes) (showing last good results)"
+"ok": true,
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -227,9 +226,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-16",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "9fd2ab5b65"
 },
 {
@@ -400,6 +396,25 @@
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+16+Dec%2C+2026+at+08%3A00+pm&bg=3",
 "source": "Happening Next (Lafayette live music)",
 "id": "0c96b72d47"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-17T09:00",
+"end": "2026-12-17T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-17",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "faf469ad08"
 },
 {
 "title": "Sparkle & Drip Gingerbread House Decorating",
@@ -672,28 +687,28 @@
 "id": "aaad90ae48"
 },
 {
-"title": "Christmas in the Park Presented by First Horizon Bank",
+"title": "Christmas in the Park",
 "start": "2026-12-18T18:00",
 "end": "2026-12-18T21:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Moncus Park",
 "address": "2913 Johnston St, Lafayette",
-"price": "Free",
-"free": true,
+"price": "",
+"free": false,
 "cats": [
 "music",
 "food",
 "family"
 ],
-"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
-"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
-"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
-"source": "Moncus Park",
+"desc": "🎄✨THREE NIGHTS. ONE PARK. SO MUCH HOLIDAY CHEER!✨🎄\n\nChristmas in the Park, presented by First Horizon Bank, is BACK December 18–20 from 6:00-9:00PM each night, and we’re turning Moncus Park into a holiday wonderland!\n\nGather your friends, bring the family, and get ready for a weekend filled with twinkling lights, live music, festive treats, and plenty of reasons to make a night of it. Best of all? Admission is FREE!\n\n🎅 HERE’S WHAT’S WAITING FOR YOU:\n\n✨ Twinkly lights throughout the Park\n🎶 Live music all weekend long\n🛍️ Merry Market, a Christmas market featuring local artisans\n❄️ Sneauxville, with FREE ice sledding down the hill\n🎁 Santa’s Workshop with crafts from the Children's Museum of Acadiana\n💌 Letters to Santa\n📸 Photos with Santa\n🧱 Building Block Zone for creative little builders\n🍫 S’mores, hot cocoa, mocktails, and holiday treats\n🍴 Food Truck Alley featuring more than a dozen food trucks\n🚂 Christmas Train rides\n🎪 FREE fun jumps\n🫧 Bubble Bus\n🎄 Dedicated Sensory Zone\n\n🎶 THE ENTERTAINMENT LINEUP\n\n~ Friday, December 18: The Skyliners Big Band brings the swing with an 18-piece band!\n~ Saturday, December 19: Corey Ledet & Black Magic take the stage with special guests Gracie Babineaux, Louie Michot, Mike Dopsie, and Nathan Williams.\n~ Sunday, December 20: Enjoy a Christmas movie on the big screen with the Lafayette Shrimpettes and New Natives Brass Band roaming the park!\n\n🚗 PARKING & SHUTTLE INFORMATION 🚎\nAdmission is free for everyone! On-site parking is $20, with proceeds supporting Moncus Park’s operations, maintenance, and gardens.\n\nPrefer to skip the parking fee? Free parking and shuttle service will be available at Blackham Coliseum, located at 2330 Johnston Street. Shuttles begin at 5 PM each evening and are ADA-friendly.\n\n📍 MONCUS PARK\n2913 Johnston Street, Lafayette, LA 70503\n📆 December 18, 19 & 20, 6:00-9:00PM each night\n\n🎁 A FEW THINGS TO KNOW\n• The event takes place rain or shine.\n• Wear comfortable shoes and dress in layers for an evening outdoors.\n• Leave pets at home so they can enjoy a quieter night while you enjoy the festivities.\n• Please leave your ice chests at home & support our local vendors & beer tents.\n• No tickets are required. Just bring your holiday spirit!\n\n✨ Mark your calendars, invite your crew, and get ready for three nights of holiday fun at Moncus Park!\n\n🎄 CHRISTMAS IN THE PARK IS MADE POSSIBLE BY OUR INCREDIBLE SPONSORS!🎄\n\nA huge thank-you to our Presenting Sponsor, First Horizon Bank, and all the generous sponsors who help bring this holiday tradition to life for our community.\n\nEvent & Attraction Sponsors: The Patrick Reische Gray Memorial Fund, Nube 9, Love Our Schools, William C. Schumacher Family Foundation, Doug Ashy, Whataburger, Rader Solutions, Southern Air, Shockwave Generators, FMOL Our Lady of Lourdes, Acadiana Fun Jumps, Mr. Bubbles Auto Spa, VieMed, Darnall Sikes & Frederick, Cetera, Party Central, LFT Fiber, and Cajun Carts.\n\nEntertainment Sponsor: Acadiana Bottling Company\n\nFree Shuttle Sponsor: Service Chevrolet Cadillac, with rides by Hotard Coaches\n\nMocktail Sponsor: Service Chevrolet Cadillac\n\nMedia Sponsors: Town Planner, The Current, The Acadiana Advocate, and Cumulus Media\n\nWe’re grateful to every sponsor who helps make Christmas in the Park a memorable celebration for Acadiana. Thank you for supporting Moncus Park and bringing holiday cheer to our community! ❤️",
+"url": "https://happeningnext.com/event/christmas-in-the-park-eid3a0e6dcc9w",
+"image": "https://cdn.happeningnext.com/events6/banners/198ace51b431bd996f16e5d9167f761ad617b0785ec7eb3cc412a36369aa6e45-rimg-w1200-h675-dc184888-gmir?v=1791996226",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (Lafayette live music)"
+"Moncus Park"
 ],
-"id": "d38d2bf4e6"
+"id": "9ff6b3ed61"
 },
 {
 "title": "Ballet de Noël Acadien",
@@ -1027,8 +1042,8 @@
 "ongoing": false,
 "venue": "Moncus Park",
 "address": "2913 Johnston St, Lafayette",
-"price": "Free",
-"free": true,
+"price": "",
+"free": false,
 "cats": [
 "music",
 "food",
@@ -1225,8 +1240,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -1441,8 +1455,8 @@
 "ongoing": false,
 "venue": "Moncus Park",
 "address": "2913 Johnston St, Lafayette",
-"price": "Free",
-"free": true,
+"price": "",
+"free": false,
 "cats": [
 "music",
 "food",
@@ -1898,7 +1912,6 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "c68863470c"
 },
 {
@@ -3463,7 +3476,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -4711,6 +4723,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -4730,6 +4743,7 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
+"hot": true,
 "id": "81374832e9"
 },
 {
@@ -4749,6 +4763,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "1a635b494a"
 },
 {

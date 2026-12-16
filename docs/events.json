@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:02:24Z",
+"updated": "2026-12-16T10:57:30Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -206,6 +206,7 @@
 "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-16",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
+"hot": true,
 "id": "d5773c2e0f"
 },
 {
@@ -250,6 +251,7 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)"
 ],
+"hot": true,
 "id": "87f8b83e87"
 },
 {
@@ -316,6 +318,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "df3ac7aa62"
 },
 {
@@ -337,6 +340,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "58faff33e2"
 },
 {

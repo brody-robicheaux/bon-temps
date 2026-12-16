@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8b454d22f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270117T180000
+DTEND;TZID=America/Chicago:20270117T200000
+SUMMARY:Courtside With Kovatch - 10% Giveback Night at Walk-Ons
+LOCATION:City of Carencro\, 721 W Butcher Switch Rd\, Lafayette
+DESCRIPTION:Join us at Walk-On's this Thursday\, catch the show\, order som
+ e food and drinks\, and 10% of your bill will come back to the team!\n\nht
+ tps://happeningnext.com/event/courtside-with-kovatch-10-giveback-night-at-
+ walk-ons-eid3a0egld6ug
+URL:https://happeningnext.com/event/courtside-with-kovatch-10-giveback-nigh
+ t-at-walk-ons-eid3a0egld6ug
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Courtside With Kovatch - 10% Giveback Night at Walk-Ons
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

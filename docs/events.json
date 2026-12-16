@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T23:27:37Z",
+"updated": "2026-12-16T01:22:06Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Happening Next (health wellness)",
@@ -3662,6 +3662,25 @@
 "Happening Next (performances)"
 ],
 "id": "a5ed1948da"
+},
+{
+"title": "Courtside With Kovatch - 10% Giveback Night at Walk-Ons",
+"start": "2027-01-17T18:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "City of Carencro",
+"address": "721 W Butcher Switch Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Join us at Walk-On's this Thursday, catch the show, order some food and drinks, and 10% of your bill will come back to the team!",
+"url": "https://happeningnext.com/event/courtside-with-kovatch-10-giveback-night-at-walk-ons-eid3a0egld6ug",
+"image": "https://cdn.happeningnext.com/events4/banners/9248703c6b967c368ae08502ae8acfb7e7c6488624c3f4c74b1ca69ad52fe0ed-rimg-w1200-h1200-dcf8f8f8-gmir?v=1797369640",
+"source": "Happening Next (food & drinks)",
+"id": "e8b454d22f"
 },
 {
 "title": "Restorative Yoga with Sound Bath - Alison",

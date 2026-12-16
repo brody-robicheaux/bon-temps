@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-16T04:53:18Z",
+"updated": "2026-12-16T07:02:26Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
 "ok": true,
-"count": 3
+"count": 4
 },
 {
 "name": "Acadiana Center for the Arts",
@@ -29,7 +29,7 @@
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Downtown Lafayette",
@@ -49,7 +49,7 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Happening Next (festivals)",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Lafayette city government",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 16
+"count": 18
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 27
+"count": 26
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 9
+"count": 8
 }
 ],
 "events": [
@@ -191,7 +191,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-15T09:00",
+"start": "2026-12-16T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -203,134 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-15",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-16",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-15T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-15T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-15",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-15T17:30",
-"end": "2026-12-15T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "23aea82c64"
-},
-{
-"title": "Acadiana Talent presents Storyteller's Open Mic Night hosted by Jason Harrington",
-"start": "2026-12-15T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://events.timely.fun/kw4jncf1/event/78486935/20261215180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/AT%20open%20mic%20final%20postable_UUGU.png",
-"source": "Blue Moon Saloon",
-"id": "6309d38c40"
-},
-{
-"title": "Lafayette High School Choir Holiday Concert",
-"start": "2026-12-15T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Lafayette High School",
-"address": "3000 W Congress St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join the Lafayette high school choir for an evening of traditional holiday music!",
-"url": "https://happeningnext.com/event/lafayette-high-school-choir-holiday-concert-eid3a0eff7jvs",
-"image": "https://cdn.happeningnext.com/events1/banners/0f1617234be9c077c309ecae4af1dbf5f95683611b8d1cf856af07be21d515d6-rimg-w1200-h1552-dc184818-gmir?v=1796751770",
-"source": "Happening Next (performances)",
-"id": "ca3ccf52c5"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-15T18:00",
-"end": "2026-12-15T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Tuesday from 6:00–7:00 PM for Cardio Tennis, a complimentary group tennis clinic designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to spend your Tuesday evening.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club at River Ranch tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ecta524",
-"image": "https://cdn.happeningnext.com/events1/banners/2b747a45a2c534b0c5d621fba9227f9a807846153c846ab2b8f7c61f10c19d72-rimg-w960-h540-dcd8c8b8-gmir?v=1795602000",
-"source": "Happening Next (fitness)",
-"id": "8908535b38"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -353,6 +230,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "9fd2ab5b65"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-16T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-16T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-16",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Holiday Concert",
@@ -396,6 +318,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "df3ac7aa62"
 },
 {
@@ -417,6 +340,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "58faff33e2"
 },
 {
@@ -1627,6 +1551,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "f24f44f8a9"
+},
+{
+"title": "Beads & Blessings Showcase @ Jeni’s Gifts",
+"start": "2026-12-22T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Jeni's Gifts",
+"address": "100 Huggins Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/beads-andamp-blessings-showcase-jeni’s-gifts-eid3a0egl1xvr",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lN2NkNGUxMjVjZDA0NTRkOWU4YTMyOWVlODVmNjhmYTQ4NTA4OGZjZjdjMzcxMmJiM2ZmYjhkZTlmZjEwZTM1LXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTczNTk4MDk.avif",
+"source": "Happening Next (exhibitions)",
+"id": "f08ee92970"
 },
 {
 "title": "Noël Acadien au Village",
@@ -3776,7 +3719,8 @@
 "alsoOn": [
 "Acadiana Center for the Arts (all events)",
 "Happening Next (concerts)",
-"Happening Next (music)"
+"Happening Next (music)",
+"Happening Next (performances)"
 ],
 "id": "e8af0eb07e"
 },
@@ -4084,26 +4028,6 @@
 "image": "",
 "source": "Blue Moon Saloon",
 "id": "e15608b37c"
-},
-{
-"title": "Harland Williams: COMZILLA Comedy Tour 2027",
-"start": "2027-01-24T18:30",
-"end": "2027-01-24T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Club 337",
-"address": "1521 W Pinhook Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy presents Harland Williams: COMZILLA Comedy Tour\nSunday, January 24th at 6:30PM & 8:30PM\nTickets go on sale on Friday, Aug. 14th to the general public at 8:00 AM. Mailing list subscribers get early access now (check your email)\nVIP (reserved seating in the first 3 rows) and General Admission tickets available (plus taxes/fees).\nComedian and Actor Harland Williams is known the world over for his hilarious movie roles and outlandish stand up and sketch comedy routines. From his unforgettable roles in films such as Dumb and Dumber, Something about Mary, Half Baked, Rocketman, Sorority Boys, Down Periscope and so many more.\nHarland has been described as a scene stealing actor whose unique portrayals of his characters keep them etched in the minds of filmgoers everywhere. Add to this his incredible stand up comedy routines, which have been seen on Letterman, The Tonight Show, Conan O’Brian, HBO, Comedy Central and everywhere else.\nDescribed as sharp, witty, unpredictable and original; Harland is the true master of joke telling and crowd interaction. His improvisational skills led to him winning the award for best improviser on NBC’s prime time series, ‘Thank God You Are Here’ (available on YouTube ).\nHarland Williams is the rare comic artist who has managed to master both Stand Up and Sketch comedy and combine them both masterfully into his shows. Fresh, funny and always full of the unexpected, Harland’s incredible shows are not to be missed.\n\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is inside the DoubleTree Hotel at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating on a first-come, first-served basis | Drinks can be purchased at the bar | 2 full bars and a restaurant on-site.",
-"url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0e1u4r9t",
-"image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w1200-h675-dc080808-gmir?v=1788804678",
-"source": "Happening Next (theatre)",
-"hot": true,
-"id": "cb8f8181c6"
 },
 {
 "title": "The Link Up w/ Sadney",
@@ -5061,6 +4985,107 @@
 "Happening Next (concerts)"
 ],
 "id": "17bca786cd"
+},
+{
+"title": "The Essentials of Tai Chi",
+"start": "2027-02-13T08:00",
+"end": "2027-02-13T09:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
+"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-02-13-08-00",
+"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
+"source": "Cité des Arts",
+"id": "89f3b00b8a"
+},
+{
+"title": "Create & Play Café",
+"start": "2027-02-13T10:00",
+"end": "2027-02-13T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hilliard Art Museum",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"family"
+],
+"desc": "A monthly drop-in program that transforms art education into engaging family experiences. Designed for ages 4 and up, each session features hands-on creative activities that connect directly to current exhibitions and make art concepts accessible and inspiring for young minds. Beginning September 13th, families can enjoy art-making together while local food vendors provide snacks, creating a welcoming community space where creativity flourishes and new connections are made. Children 10 and under participate free, ensuring art education remains accessible to all families in our community.\n\nAges 4 and up \n\nNo pre-registration required",
+"url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-02-13/",
+"image": "https://hilliardartmuseum.org/wp-content/uploads/2026/08/HilliardMuseum_SpringFete_April2026_298-e1786995625565.webp",
+"source": "Hilliard Art Museum",
+"id": "c0cd4d6cae"
+},
+{
+"title": "Ragin' Cajuns Women's Basketball vs Arkansas State",
+"start": "2027-02-13T13:00",
+"end": "2027-02-13T15:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15455&sport_id=10",
+"image": "img/cajundome.jpg",
+"source": "Ragin' Cajuns home games",
+"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
+"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"id": "f797912be3"
+},
+{
+"title": "Ragin' Cajuns Men's Basketball vs Southern Miss - Pre Super Bowl Party | Kid's Day",
+"start": "2027-02-13T16:00",
+"end": "2027-02-13T18:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family",
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15473&sport_id=6",
+"image": "img/cajundome.jpg",
+"source": "Ragin' Cajuns home games",
+"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
+"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"id": "975c036ad9"
+},
+{
+"title": "Raiders of the Lost Ark In Concert",
+"start": "2027-02-13T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Heymann Performing Arts Center",
+"address": "1373 S College Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "AGES 2 AND UP NEED A TICKET\nA cinematic adventure where film and live orchestra become one",
+"url": "https://www.heymanncenter.com/events/2025/raiders-of-the-lost-ark-in-concert",
+"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=ASO_42_Raiderssmall.png&cb=532f87d9",
+"source": "Heymann Performing Arts Center",
+"id": "6fdf559159"
 }
 ]
 }

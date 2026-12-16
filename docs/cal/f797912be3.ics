@@ -21,21 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6309d38c40@bontemps
+UID:f797912be3@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261215T180000
-DTEND;TZID=America/Chicago:20261215T200000
-SUMMARY:Acadiana Talent presents Storyteller's Open Mic Night hosted by Jas
- on Harrington
-LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
- ette
-DESCRIPTION:https://events.timely.fun/kw4jncf1/event/78486935/2026121518000
- 0
-URL:https://events.timely.fun/kw4jncf1/event/78486935/20261215180000
+DTSTART;TZID=America/Chicago:20270213T130000
+DTEND;TZID=America/Chicago:20270213T150000
+SUMMARY:Ragin' Cajuns Women's Basketball vs Arkansas State
+LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15455&sport_id=10
+URL:https://ragincajuns.com/calendar.aspx?game_id=15455&sport_id=10
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Acadiana Talent presents Storyteller's Open Mic Night hosted by
-  Jason Harrington
+DESCRIPTION:Ragin' Cajuns Women's Basketball vs Arkansas State
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

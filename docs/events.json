@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T01:22:06Z",
+"updated": "2026-12-16T02:50:49Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Happening Next (dance)",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 26
+"count": 24
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 64
+"count": 61
 },
 {
 "name": "Happening Next (art)",
@@ -139,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 1
+"ok": false,
+"count": 1,
+"note": "RuntimeError: no event links on the events page (47901 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -255,25 +256,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Christmas Jazz Crawl",
-"start": "2026-12-15T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rêve Coffee Lab - River Ranch",
-"address": "1042 Camellia Blvd No. 6, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join us at Rêve Coffee Lab- River Ranch on Tuesday, December 15th as Standing Wave fills the room with smooth, soulful renditions of your favorite swing tune, holiday classics and winter standards. Whether you're looking for a festive date night, a relaxing evening with friends, or a quiet spot to unwind from the holiday rush, grab a seat and soak in the sounds of the season.",
-"url": "https://happeningnext.com/event/christmas-jazz-crawl-eid3a0eff7j85",
-"image": "https://cdn.happeningnext.com/events10/banners/9bb209d1ea4c60d4a1e7a1424e5360ddf0184c8ca9445e17443243e004888840-rimg-w1200-h675-dcf8f8f8-gmir?v=1796751765",
-"source": "Happening Next (music)",
-"id": "48f970b008"
-},
-{
 "title": "Noël Acadien au Village",
 "start": "2026-12-15T17:30",
 "end": "2026-12-15T21:00",
@@ -330,10 +312,6 @@
 "url": "https://happeningnext.com/event/lafayette-high-school-choir-holiday-concert-eid3a0eff7jvs",
 "image": "https://cdn.happeningnext.com/events1/banners/0f1617234be9c077c309ecae4af1dbf5f95683611b8d1cf856af07be21d515d6-rimg-w1200-h1552-dc184818-gmir?v=1796751770",
 "source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
 "id": "ca3ccf52c5"
 },
 {
@@ -1342,7 +1320,8 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e"
+"id": "97310f388e",
+"alsoOn": []
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -3061,28 +3040,6 @@
 "id": "2758e39907"
 },
 {
-"title": "A Celebration of Music by Black Composers",
-"start": "2027-01-09T17:00",
-"end": "2027-01-09T18:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
-"url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
-"image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1796633233",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "6a209abac2"
-},
-{
 "title": "January ArtWalk",
 "start": "2027-01-09T17:00",
 "end": "2027-01-09T21:00",
@@ -4148,8 +4105,7 @@
 "image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w1200-h675-dc080808-gmir?v=1788804678",
 "source": "Happening Next (theatre)",
 "alsoOn": [
-"Happening Next (art)",
-"Happening Next (comedy)"
+"Happening Next (art)"
 ],
 "hot": true,
 "id": "cb8f8181c6"

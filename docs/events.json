@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T02:50:49Z",
+"updated": "2026-12-16T04:53:18Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 32
+"count": 29
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 1,
-"note": "RuntimeError: no event links on the events page (47901 bytes) (showing last good results)"
+"ok": true,
+"count": 1
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -991,25 +990,6 @@
 "id": "4c821ed641"
 },
 {
-"title": "Winter Color Study",
-"start": "2026-12-19T10:00",
-"end": "2026-12-19T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Johnston St, Lafayette, LA, United States",
-"address": "100 Broadmoor Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Join us for a winter color study using colored pencils. We will explore simple shapes, color blending and shading to create a winter-themed drawing. Suitable for beginners. Participants bring their own colored pencils, paper and eraser. Please note: the host is not trained to provide specialised support for students with additional needs.",
-"url": "https://happeningnext.com/event/winter-color-study-eid3a0eff7jb3",
-"image": "https://cdn.happeningnext.com/events7/banners/141f989053c8ce6a2662ff4364d7719c567b2a90254b895fe289400f149193ef-rimg-w555-h360-dcf8f8f8-gmir?v=1796751765",
-"source": "Happening Next (art)",
-"id": "9982902dae"
-},
-{
 "title": "Ragin' Cajuns Women's Basketball vs Coastal Carolina",
 "start": "2026-12-19T12:00",
 "end": "2026-12-19T14:00",
@@ -1320,8 +1300,7 @@
 "image": "",
 "source": "Cajundome",
 "hot": true,
-"id": "97310f388e",
-"alsoOn": []
+"id": "97310f388e"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -2999,6 +2978,25 @@
 "id": "b74c7ac55b"
 },
 {
+"title": "MMA SHMOKER",
+"start": "2027-01-09T12:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Shed Training Grounds",
+"address": "207 Chance St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "🐸 THE SHED MMA SHMOKER 🐸\nNo egos. No hype. Just valuable experience.\nStep into the cage, under the lights, and put your training to the test. Whether you're preparing for your first amateur fight or looking to sharpen your skills, this event is about developing competitors and growing the local MMA community.\nExperience the nerves. Embrace the pressure. Find out what you need to work on.\nLARGE MMA SPARRING GLOVES WILL BE PROVIDED.\nCOMPETITORS MUST BRING THEIR OWN MOUTHGUARD AND PROTECTIVE CUP.\nHEADGEAR IS OPTIONAL.\nALL EXPERIENCE LEVELS ARE WELCOME.\nCOMPETITORS WILL BE MATCHED ACCORDING TO WEIGHT AND EXPERIENCE.\n🤝 Respect your opponent.\n🥊 Represent your gym.\n📈 Get better.\n📅 Saturday, January 9th\n⏰ Noon Start\n💰 $30 Competitor Entry\n🎟️ $10 Spectators\n📍 The Shed Training Grounds\n207 Chance St., Lafayette, LA\nThe goal is to leave the cage a better martial artist than when you entered.\n📩 Message us to get matched up!\n337-658-8928\n#TheShedTrainingGrounds #MMAShmoker #MudFrogs #LouisianaMMA #LafayetteLA #IronSharpensIron\nDate: January 9, 2027\nTime: 12:00 PM to 4:00 PM\nLocation: 207 Chance St Lafayette",
+"url": "https://happeningnext.com/event/mma-shmoker-eid3a0egg4kma",
+"image": "https://cdn.happeningnext.com/events9/banners/c90238d350f431107da8f75d0d78aa7db600f713ce8fff3000da2c262b022194-rimg-w768-h960-dc080808-gmir?v=1797277949",
+"source": "Happening Next (art)",
+"id": "439ee70aef"
+},
+{
 "title": "Ragin' Cajuns Men's Basketball vs James Madison - Kid's Day",
 "start": "2027-01-09T15:00",
 "end": "2027-01-09T17:00",
@@ -4104,9 +4102,6 @@
 "url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0e1u4r9t",
 "image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w1200-h675-dc080808-gmir?v=1788804678",
 "source": "Happening Next (theatre)",
-"alsoOn": [
-"Happening Next (art)"
-],
 "hot": true,
 "id": "cb8f8181c6"
 },

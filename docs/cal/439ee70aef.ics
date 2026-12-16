@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:439ee70aef@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T120000
+DTEND;TZID=America/Chicago:20270109T140000
+SUMMARY:MMA SHMOKER
+LOCATION:The Shed Training Grounds\, 207 Chance St\, Lafayette
+DESCRIPTION:🐸 THE SHED MMA SHMOKER 🐸\nNo egos. No hype. Just valuable
+  experience.\nStep into the cage\, under the lights\, and put your trainin
+ g to the test. Whether you're preparing for your first amateur fight or lo
+ oking to sharpen your skills\, this event is about developing competitors 
+ and growing the local MMA community.\nExperience the nerves. Embrace the p
+ ressure. Find out what you need to work on.\nLARGE MMA SPARRING GLOVES WIL
+ L BE PROVIDED.\nCOMPETITORS MUST BRING THEIR OWN MOUTHGUARD AND PROTECTIVE
+  CUP.\nHEADGEAR IS OPTIONAL.\nALL EXPERIENCE LEVELS ARE WELCOME.\nCOMPETIT
+ ORS WILL BE MATCHED ACCORDING TO WEIGHT AND EXPERIENCE.\n🤝 Respect your
+  opponent.\n🥊 Represent your gym.\n📈 Get better.\n📅 Saturday\, Ja
+ nuary 9th\n⏰ Noon Start\n💰 $30 Competitor Entry\n🎟️ $10 Spectato
+ rs\n📍 The Shed Training Grounds\n207 Chance St.\, Lafayette\, LA\nThe g
+ oal is to leave the cage a better martial artist than when you entered.\n
+ 📩 Message us to get matched up!\n337-658-8928\n#TheShedTrainingGrounds 
+ #MMAShmoker #MudFrogs #LouisianaMMA #LafayetteLA #IronSharpensIron\nDate: 
+ January 9\, 2027\nTime: 12:00 PM to 4:00 PM\nLocation: 207 Chance St Lafay
+ ette\n\nhttps://happeningnext.com/event/mma-shmoker-eid3a0egg4kma
+URL:https://happeningnext.com/event/mma-shmoker-eid3a0egg4kma
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MMA SHMOKER
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

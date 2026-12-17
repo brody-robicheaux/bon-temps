@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:05:17Z",
+"updated": "2026-12-17T20:37:34Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 31
+"count": 32
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 17
+"count": 21
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -1869,6 +1869,7 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "c68863470c"
 },
 {
@@ -1889,6 +1890,26 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/horace%20trahan%20pic_Oxb5.jpg",
 "source": "Blue Moon Saloon",
 "id": "943cbf428d"
+},
+{
+"title": "Free Christmas Kids Art Event | Lafayette Paint Party",
+"start": "2026-12-27T15:00",
+"end": "2026-12-27T17:30",
+"allDay": false,
+"ongoing": false,
+"venue": "1014 Bertrand Dr, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"family"
+],
+"desc": "🎨 Bring the family to Lafayette Paint Party for a FREE afternoon of Christmas crafts, gifts for the kids, and photos at our selfie station! All ages are welcome, and no painting experience is needed.\n🎁 If your child would like to join the gift exchange, bring one wrapped gift under $20 per participating child.\n🍪 Families are welcome to bring unopened packages of snacks, cookies, or candy to share.\nPlease RSVP using the form below and include the number of adults and children attending so we can get the craft tables ready for your family.",
+"url": "https://happeningnext.com/event/free-christmas-kids-art-event-lafayette-paint-party-eid3a0efranss",
+"image": "https://cdn.happeningnext.com/events4/banners/81b68fcc3e14683ae9946dad6cb0f58464e333d113dbcfee9cba8f93b03a921b-rimg-w1200-h675-dce8e8e8-gmir?v=1797528502",
+"source": "Happening Next (art)",
+"id": "612a8bc8bb"
 },
 {
 "title": "Chubby Carrier & Bayou Swamp Band | Rock'n'Bowl® de Lafayette",
@@ -3197,12 +3218,16 @@
 "price": "",
 "free": false,
 "cats": [
+"family",
 "sports"
 ],
 "desc": "Information\nHave the Harlem Globetrotters finally met their match? The Washington Generals and new lineup of rivals step onto the court - hungry for a win, and out to prove it! The Harlem Globetrotters - the team that invented basketball culture - bring the Rivalry Tour to your city as part of their 2027 world tour, with a roster of stars who turn every possession into showtime, quarter after quarter. This is a new experience - you're not just watching, you're part of it. You could get pulled onto the court. Join the squad. Own the jumbotron.. Because anything can happen at a Globetrotters game. A free, all-new pre-game party kicks off the moment doors open, packed with new surprises for longtime fans and first-time families. This is Globetrotters joy - electric, and built for YOU! The rivalry is theirs. The thrill is yours. Get your tickets now.\n\nNearby Attractions Harlem Globetrotters has 238 upcoming events.\n\nNote:\nA warning to any fans with light sensitivity that strobing effects will be used during light shows within the Harlem Globetrotters game. By purchasing this ticket, you give permission to use your likeness\nSeatmap\nhttps://mapsapi.tmol.io/maps/geometry/3/event/1B006512AFDAAA20/staticImage?type=png&systemId=HOST",
 "url": "https://happeningnext.com/event/harlem-globetrotters-rivalry-tour-presented-by-sprite-eid3fk95ge0g2",
 "image": "https://cdn.happeningnext.com/events2/banners/50ca33b03e3c63aab9d633c4104ee1c936b99d9ef5437e3e3184e3013e0ee069-rimg-w1024-h576-dc080808-gmir.jpg?v=1790611865",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Cajundome"
+],
 "hot": true,
 "id": "7621025faf"
 },
@@ -3412,6 +3437,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -4659,7 +4685,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -4679,7 +4704,6 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
-"hot": true,
 "id": "81374832e9"
 },
 {
@@ -4699,7 +4723,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "1a635b494a"
 },
 {
@@ -4918,6 +4941,25 @@
 "id": "a7c0585a5a"
 },
 {
+"title": "Ragin' Cajuns Softball vs Arkansas",
+"start": "2027-02-12T18:00",
+"end": "2027-02-12T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15673&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "95443c37a9"
+},
+{
 "title": "David Jolly (K*ll Tony) at Club 337",
 "start": "2027-02-12T19:30",
 "end": "2027-02-12T21:00",
@@ -5024,6 +5066,26 @@
 "id": "f797912be3"
 },
 {
+"title": "Ragin' Cajuns Softball vs Arkansas",
+"start": "2027-02-13T14:00",
+"end": "2027-02-13T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15674&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"alsoOn": [],
+"id": "5acfac4644"
+},
+{
 "title": "Ragin' Cajuns Men's Basketball vs Southern Miss - Pre Super Bowl Party | Kid's Day",
 "start": "2027-02-13T16:00",
 "end": "2027-02-13T18:00",
@@ -5063,6 +5125,25 @@
 "image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=ASO_42_Raiderssmall.png&cb=532f87d9",
 "source": "Heymann Performing Arts Center",
 "id": "6fdf559159"
+},
+{
+"title": "Ragin' Cajuns Softball vs Tulsa",
+"start": "2027-02-14T13:00",
+"end": "2027-02-14T15:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15676&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "b4b5f173fe"
 }
 ]
 }

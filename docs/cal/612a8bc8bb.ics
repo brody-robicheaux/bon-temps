@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:612a8bc8bb@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261227T150000
+DTEND;TZID=America/Chicago:20261227T173000
+SUMMARY:Free Christmas Kids Art Event | Lafayette Paint Party
+LOCATION:1014 Bertrand Dr\, Lafayette
+DESCRIPTION:🎨 Bring the family to Lafayette Paint Party for a FREE after
+ noon of Christmas crafts\, gifts for the kids\, and photos at our selfie s
+ tation! All ages are welcome\, and no painting experience is needed.\n🎁
+  If your child would like to join the gift exchange\, bring one wrapped gi
+ ft under $20 per participating child.\n🍪 Families are welcome to bring 
+ unopened packages of snacks\, cookies\, or candy to share.\nPlease RSVP us
+ ing the form below and include the number of adults and children attending
+  so we can get the craft tables ready for your family.\n\nhttps://happenin
+ gnext.com/event/free-christmas-kids-art-event-lafayette-paint-party-eid3a0
+ efranss
+URL:https://happeningnext.com/event/free-christmas-kids-art-event-lafayette
+ -paint-party-eid3a0efranss
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Free Christmas Kids Art Event | Lafayette Paint Party
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

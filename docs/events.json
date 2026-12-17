@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T04:54:53Z",
+"updated": "2026-12-17T07:04:30Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 29
+"count": 31
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 26
+"count": 25
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 8
+"count": 7
 }
 ],
 "events": [
@@ -190,133 +190,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-16T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-16",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-16T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-16T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-16",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-16T17:30",
-"end": "2026-12-16T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "df3ac7aa62"
-},
-{
-"title": "Ragin' Cajuns Men's Basketball vs ULM - 337 Night",
-"start": "2026-12-16T19:00",
-"end": "2026-12-16T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15460&sport_id=6",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "58faff33e2"
-},
-{
-"title": "Cajun Jam led by Forest Huval",
-"start": "2026-12-16T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Cajun Jam led by Forest Huval\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
-"url": "https://events.timely.fun/kw4jncf1/event/78437893/20261216200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20FOREST%20HUVAL%2012-16_7tJo.png",
-"source": "Blue Moon Saloon",
-"id": "19ac8636af"
-},
-{
 "title": "Passaporte Sala · 3-Night Pass · Thu 17 – Sat 19",
 "start": "2026-12-17T00:00",
 "end": "2026-12-19T00:00",
@@ -334,6 +207,26 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85Mzc1YjRhYTdhMTAxYTViMWY0Y2Y4NzE0MDAwNDllNGZmMDc5NThkYzVmNTM3N2RhMzNjNDVkZWM2MWYzYTZkLXJpbWctdzk2MC1oNTAzLWRjMjgyODI4LWdtaXI_dj0xNzk3NDE0ODEz.avif",
 "source": "Happening Next (music)",
 "id": "362287cc5a"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-17T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-17",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -356,6 +249,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "faf469ad08"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-17T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-17",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-17T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-17",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Sparkle & Drip Gingerbread House Decorating",
@@ -451,6 +389,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "31f52d44f0"
 },
 {
@@ -476,6 +415,7 @@
 "Happening Next (performances)",
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "db0703545b"
 },
 {
@@ -1544,7 +1484,10 @@
 "desc": "",
 "url": "https://happeningnext.com/event/beads-andamp-blessings-showcase-jeni’s-gifts-eid3a0egl1xvr",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lN2NkNGUxMjVjZDA0NTRkOWU4YTMyOWVlODVmNjhmYTQ4NTA4OGZjZjdjMzcxMmJiM2ZmYjhkZTlmZjEwZTM1LXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTczNTk4MDk.avif",
-"source": "Happening Next (exhibitions)",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (exhibitions)"
+],
 "id": "f08ee92970"
 },
 {

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T07:04:30Z",
+"updated": "2026-12-17T15:05:17Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -94,7 +94,7 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Happening Next (fitness)",
@@ -245,9 +245,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-17",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "faf469ad08"
 },
 {
@@ -519,6 +516,25 @@
 "image": "https://cdn.happeningnext.com/events9/banners/ef1d17b06750e77215e40b9d4b096ecacf48b8b13e7c9309862a84b706ae7367-rimg-w960-h540-dcd8c8b8-gmir?v=1796107228",
 "source": "Happening Next (fitness)",
 "id": "d782343bdb"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-18T09:00",
+"end": "2026-12-18T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-18",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "9479b175ce"
 },
 {
 "title": "Noël Acadien au Village",
@@ -1231,7 +1247,6 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "52eae78b15"
 },
 {
@@ -1830,6 +1845,7 @@
 "url": "https://happeningnext.com/event/pine-leaf-boys-eid3a0egnhgju",
 "image": "https://cdn.happeningnext.com/events2/banners/5dd4bf2347a3bfd55974c66c746ea49c4939ac12cefecc3400d92aa74c4e85fd-rimg-w1200-h675-dcf8e8d8-gmir?v=1797409227",
 "source": "Happening Next (music)",
+"hot": true,
 "id": "8923cc9000"
 },
 {
@@ -2832,6 +2848,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "1696ec9f0a"
 },
 {

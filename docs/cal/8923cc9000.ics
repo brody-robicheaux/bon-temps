@@ -21,18 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05bc7975aa@bontemps
+UID:8923cc9000@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261216T190000
-DTEND;TZID=America/Chicago:20261216T210000
-SUMMARY:Trivia Night with Jay Steiner
+DTSTART;TZID=America/Chicago:20261226T200000
+DTEND;TZID=America/Chicago:20261226T220000
+SUMMARY:Pine Leaf Boys
 LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpf
- l-mfjmk
-URL:https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk
+DESCRIPTION:Come dance with the Pine Leaf Boys at Hideaway on Lee on Saturd
+ ay\, December 26. Music from 8 to 10 p.m.\n\nhttps://happeningnext.com/eve
+ nt/pine-leaf-boys-eid3a0egnhgju
+URL:https://happeningnext.com/event/pine-leaf-boys-eid3a0egnhgju
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Trivia Night with Jay Steiner
+DESCRIPTION:Pine Leaf Boys
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T02:53:57Z",
+"updated": "2026-12-17T04:54:53Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 61
+"count": 62
 },
 {
 "name": "Happening Next (art)",
@@ -255,29 +255,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Holiday Concert",
-"start": "2026-12-16T14:30",
-"end": "2026-12-16T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Blake at Lafayette",
-"address": "400 Polly Ln, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join us for live music, indulgent flavors from our chef, and excellent company. Let us fill your holidays with a joy you will feel the whole year through.\n\nMemory Care: 2:30 - 4:00 PM\nAssisted Living: 3:00 - 5:00 PM\n\nRSVP Today! Call (337) 993-8898 or e-mail lafayette@blakeseniorliving.com",
-"url": "https://happeningnext.com/event/holiday-concert-eid3a0eae2j9a",
-"image": "https://cdn.happeningnext.com/events8/banners/4863fa8e206a33b92f45754a7af2eabf69333685f242f3682e948b94591016bf-rimg-w1200-h628-dcf8f8f8-gmir?v=1794309608",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (food & drinks)",
-"Happening Next (music)"
-],
-"id": "4302497616"
-},
-{
 "title": "Noël Acadien au Village",
 "start": "2026-12-16T17:30",
 "end": "2026-12-16T21:00",
@@ -321,25 +298,6 @@
 "id": "58faff33e2"
 },
 {
-"title": "Trivia Night with Jay Steiner",
-"start": "2026-12-16T19:00",
-"end": "2026-12-16T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
-"source": "Hideaway on Lee",
-"id": "05bc7975aa"
-},
-{
 "title": "Cajun Jam led by Forest Huval",
 "start": "2026-12-16T20:00",
 "end": null,
@@ -357,6 +315,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20FOREST%20HUVAL%2012-16_7tJo.png",
 "source": "Blue Moon Saloon",
 "id": "19ac8636af"
+},
+{
+"title": "Passaporte Sala · 3-Night Pass · Thu 17 – Sat 19",
+"start": "2026-12-17T00:00",
+"end": "2026-12-19T00:00",
+"allDay": true,
+"ongoing": false,
+"venue": "Sala",
+"address": "425 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/passaporte-sala-·-3-night-pass-·-thu-17-–-sat-19-eid3a0ego9o9p",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85Mzc1YjRhYTdhMTAxYTViMWY0Y2Y4NzE0MDAwNDllNGZmMDc5NThkYzVmNTM3N2RhMzNjNDVkZWM2MWYzYTZkLXJpbWctdzk2MC1oNTAzLWRjMjgyODI4LWdtaXI_dj0xNzk3NDE0ODEz.avif",
+"source": "Happening Next (music)",
+"id": "362287cc5a"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -1270,6 +1247,25 @@
 "id": "ceba6260d4"
 },
 {
+"title": "City Club Sunday Brunch",
+"start": "2026-12-20T12:00",
+"end": "2026-12-20T15:00",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Make Sunday brunch part of your weekend routine! Join us every Sunday from 11 AM – 2 PM for a buffet featuring soup, salad, entrées, breakfast favorites, and dessert.\n$24.95 per person | $12.95 for kids\nBring the family and enjoy brunch at City Club! Call (337) 216-6507 to make your reservation.\nThis week's menu:\nGarden Salad\nFresh Fruit Bowl\nButtered Rolls\nBacon, Broccoli, and Cheese Soup\nFried Chicken\nBlackened Catfish topped with Crawfish Étouffée\nBeef Stroganoff\nParsley Boiled Potatoes\nButtered Sugar Snap Peas\nScrambled Eggs\nPancakes\nWaffles\nBacon\nAssorted Desserts",
+"url": "https://happeningnext.com/event/city-club-sunday-brunch-eid3a0egmivbf",
+"image": "https://cdn.happeningnext.com/events10/banners/d179f5c221a76f15eac28e0fa4988cb4be11790a4cdb5cafa3a272c1537a5edb-rimg-w960-h654-dcf8f8f8-gmir?v=1797400308",
+"source": "Happening Next (food & drinks)",
+"id": "53d3864c45"
+},
+{
 "title": "Bal du Dimanche -- Ray Thibodeaux & Allons Danser",
 "start": "2026-12-20T13:00",
 "end": "2026-12-20T16:00",
@@ -1739,6 +1735,25 @@
 "id": "acba5bd2a0"
 },
 {
+"title": "Christmas Eve Cookies & Hot Chocolate Fellowship",
+"start": "2026-12-24T16:00",
+"end": "2026-12-24T16:45",
+"allDay": false,
+"ongoing": false,
+"venue": "800 Rue Du Belier, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "On Christmas Eve we will have Cookies and Hot Chocolate in the Fellowship Hall from 4 until 4:45. Stop by any time after 4 and enjoy some festive music, delicious cookies, and some hot chocolate to keep you warm! Then head over to the sanctuary for the service at 5. Hope to see you there! Merry Christmas!",
+"url": "https://happeningnext.com/event/christmas-eve-cookies-andamp-hot-chocolate-fellowship-eid3a0egm7jex",
+"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Christmas+Eve+Cookies+%26+Hot+Chocolate+Fellowship&date=Thu%2C+24+Dec%2C+2026+at+04%3A00+pm&bg=4",
+"source": "Happening Next (music)",
+"id": "6da556fe58"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2026-12-25T08:30",
 "end": "2026-12-25T09:30",
@@ -1854,6 +1869,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/slackers%20pic_BeOn.png",
 "source": "Blue Moon Saloon",
 "id": "0de648970c"
+},
+{
+"title": "Pine Leaf Boys",
+"start": "2026-12-26T20:00",
+"end": "2026-12-26T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Come dance with the Pine Leaf Boys at Hideaway on Lee on Saturday, December 26. Music from 8 to 10 p.m.",
+"url": "https://happeningnext.com/event/pine-leaf-boys-eid3a0egnhgju",
+"image": "https://cdn.happeningnext.com/events2/banners/5dd4bf2347a3bfd55974c66c746ea49c4939ac12cefecc3400d92aa74c4e85fd-rimg-w1200-h675-dcf8e8d8-gmir?v=1797409227",
+"source": "Happening Next (music)",
+"id": "8923cc9000"
 },
 {
 "title": "Clay Cormier & the Highway Boys plus Mike Broussard | Rock'n'Bowl® de Lafayette",
@@ -2471,25 +2505,6 @@
 ],
 "hot": true,
 "id": "a713981777"
-},
-{
-"title": "Big Sunday French Dance!",
-"start": "2027-01-03T17:00",
-"end": "2027-01-03T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "422 Refinery St, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Come shake off the holidays at The Sidecar! Le Bal de Lafayette Playboys will play the old hits of Aldus Roger, the King of the French Accordion. Roddie Romero on accordion, Luke Huval and Blake Miller on fiddles, Drew Simon on drums, Lyle Begnaud on steel guitar, and Joe Vidrine on bass. Everybody welcome. Allons danser!",
-"url": "https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr",
-"image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h628-dcf8f8e8-gmir?v=1796766525",
-"source": "Happening Next (music)",
-"id": "067d862b8c"
 },
 {
 "title": "Rusty Metoyer & Zydeco Krush",

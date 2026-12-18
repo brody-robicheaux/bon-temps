@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T01:31:12Z",
+"updated": "2026-12-18T08:11:37Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -29,7 +29,7 @@
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 7
+"count": 8
 },
 {
 "name": "Downtown Lafayette",
@@ -39,17 +39,17 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 38
+"count": 37
 },
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 12
 },
 {
 "name": "Happening Next (performances)",
@@ -69,22 +69,22 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 23
+"count": 22
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 62
+"count": 60
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 32
+"count": 30
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 7
+"count": 5
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -114,7 +114,7 @@
 {
 "name": "Lafayette city government",
 "ok": true,
-"count": 1
+"count": 0
 },
 {
 "name": "Louisiana Secretary of State (elections)",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 25
+"count": 24
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 7
+"count": 6
 }
 ],
 "events": [
@@ -207,254 +207,6 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85Mzc1YjRhYTdhMTAxYTViMWY0Y2Y4NzE0MDAwNDllNGZmMDc5NThkYzVmNTM3N2RhMzNjNDVkZWM2MWYzYTZkLXJpbWctdzk2MC1oNTAzLWRjMjgyODI4LWdtaXI_dj0xNzk3NDE0ODEz.avif",
 "source": "Happening Next (music)",
 "id": "362287cc5a"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-17T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-17",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-17T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-17",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-17T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-17",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Sparkle & Drip Gingerbread House Decorating",
-"start": "2026-12-17T10:00",
-"end": "2026-12-17T11:00",
-"allDay": false,
-"ongoing": false,
-"venue": "4422 Ambassador Caffery Pkwy, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Get ready to bring your creativity to life at Sparkle & Drip! Join us for a fun-filled DIY experience where we'll transform cardboard gingerbread houses into festive works of art. From glitter and glam to ribbons, rhinestones, bows, and all things sweet, you'll have everything you need to create a one-of-a-kind gingerbread masterpiece!\nNo baking required — just bring your imagination and get ready to decorate, sparkle, and drip in holiday style!\nCome create, connect, and add a little extra sweetness to the season. ✨🎄\nBecause gingerbread deserves a little GLAM! 🍭",
-"url": "https://happeningnext.com/event/sparkle-andamp-drip-gingerbread-house-decorating-eid3a0ebau70g",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Sparkle+%26+Drip+Gingerbread+House+Decorating&date=Thu%2C+17+Dec%2C+2026+at+10%3A00+am&bg=4",
-"source": "Happening Next (art)",
-"id": "354f53a5cc"
-},
-{
-"title": "Book Launch, Sketches of Soul and Sanctuary with Jim Firmin",
-"start": "2026-12-17T16:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Roy House (UL Center for Louisiana Studies)",
-"address": "1204 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Join the Center for Louisiana Studies and the University of Louisiana, Lafayette College of the Arts for a book launch celebrating the release of Jim Firmin's Sketches of Soul and Sanctuary: Fifty Years of Drawings and Reflections at Christmastime. The event begins at 4 p.m., during the Center for Louisiana Studies' Holiday Open House on December 17th at the Roy House.\nJim Firmin is an architect, storyteller, and lifelong resident of south Louisiana. His new book showcases the quiet beauty of family homes, historic churches, and faraway gateways through a cherished annual tradition: hand-drawn pen-and-ink Christmas cards.\nIn Sketches of Soul and Sanctuary, Firmin compiles this lifetime of art alongside deeply personal writings. Each story connects a sketched structure to a holiday memory, honoring the people who shape our lives, from the elderly family members and friends who gave us guidance to the shy, “Unasking Child” and disadvantaged youth who need our quiet advocacy.\nFounder and still working at Firmin Architects, a foster parent, father, grandfather, great-grandfather, and a champion for children’s education from Morgan City to rural China, Firmin infuses this collection with the same spirit of sanctuary that has defined his sixty-year career and large, five-generation family.",
-"url": "https://happeningnext.com/event/book-launch-sketches-of-soul-and-sanctuary-with-jim-firmin-eid3a0eedetpt",
-"image": "https://cdn.happeningnext.com/events4/banners/c9b830922f4a1861be0c5b98d4c023569daad0f01f0158029773ed42573af027-rimg-w1200-h1500-dcf8f8f8-gmir?v=1796290839",
-"source": "Happening Next (exhibitions)",
-"id": "67df6d1d1f"
-},
-{
-"title": "Star Trek 2-Headed Giant Commander",
-"start": "2026-12-17T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Anubis Games & Hobby",
-"address": "120 Curran Ln, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Free to enter. Hand out and play commander to earn a promo.",
-"url": "https://happeningnext.com/event/star-trek-2-headed-giant-commander-eid3a0eedeu0p",
-"image": "https://cdn.happeningnext.com/events5/banners/9f3c062b407410d3fc1dba4d36df810730da80d1e28acf049d9bf8ecd007ce81-rimg-w1200-h675-dc282828-gmir?v=1796290840",
-"source": "Happening Next (exhibitions)",
-"id": "af0acc8071"
-},
-{
-"title": "Movies at Main",
-"start": "2026-12-17T17:30",
-"end": "2026-12-17T19:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Main Library",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Enjoy nostalgic movies at the Main Library. No registration required. Ages 14 and up. December 10: The Nightmare Before Christmas (PG, 1993). December 17: A Christmas Carol (PG, 2009).",
-"url": "https://lafayettela.libcal.com/event/17532849",
-"image": "",
-"source": "Lafayette Public Library",
-"id": "818299a2fa"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-17T17:30",
-"end": "2026-12-17T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "31f52d44f0"
-},
-{
-"title": "6th Annual Christmas Caroling with Wilson Savoy",
-"start": "2026-12-17T18:00",
-"end": "2026-12-17T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "EARLY and free show starting off with a group caroling then we'll invite a singer or groups of singers to sing their faves (like a live karaoke with Wilson on piano) - special guests musicians to join",
-"url": "https://happeningnext.com/event/6th-annual-christmas-caroling-with-wilson-savoy-eid3a0ec642qm",
-"image": "https://cdn.happeningnext.com/events1/banners/be1299bc456cd506eb2544b8636f61affe40cecf7db8cfd28ca2fd8358f9e707-rimg-w1200-h675-dc181808-gmir?v=1795356913",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)",
-"Hideaway on Lee"
-],
-"hot": true,
-"id": "db0703545b"
-},
-{
-"title": "Evening of Sound ~Alison",
-"start": "2026-12-17T18:00",
-"end": "2026-12-17T19:15",
-"allDay": false,
-"ongoing": false,
-"venue": "Paths to Restoration",
-"address": "107 Montrose Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Come and enjoy a journey of acoustic vibrations including singing bowls, gongs, drums, and chimes. Let your mind and body receive what is needed during this sound experience and release what is not yours to hold. We will conclude with time for reflection and community.",
-"url": "https://happeningnext.com/event/evening-of-sound-~alison-eid3a0ee7jvaj",
-"image": "https://cdn.happeningnext.com/events9/banners/76840ea66e08efde08ad93605b0bbae6dacac74299472b40aff79236f37a08da-rimg-w960-h540-dc383838-gmir?v=1796198794",
-"source": "Happening Next (music)",
-"id": "884295bb7f"
-},
-{
-"title": "Live at Sala: Kelli Jones + Gee Scott & Pocket",
-"start": "2026-12-17T19:00",
-"end": "2026-12-17T23:45",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Kelli Jones + Gee Scott & Pocket live at Sala Good Vibes, night 7 of 9 of 12 Days of Good Vibes. Doors at 7:00 PM, music until midnight. $10 Thanksgiving Special tickets through Sunday, Nov 29 · $15 online from Monday, Nov 30 (plus taxes & fees) · $20 at the door. Only 50 spots per show. Tickets: https://www.socialentertainment.net/events · Bora pra Sala!",
-"url": "https://happeningnext.com/event/live-at-sala-kelli-jones-gee-scott-andamp-pocket-eid3a0ed4r9si",
-"image": "https://cdn.happeningnext.com/events8/banners/3775bd9352ffb2c7e3845a120cc2b8ec4d7ba7997d8a363bdbd0c79a2d1186e1-rimg-w1200-h628-dc282828-gmir?v=1795691534",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "37caaf6a71"
-},
-{
-"title": "Nether Hour",
-"start": "2026-12-17T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Down in the heart of Austin, TX, where the music runs thicker than the heat, there's a band that's been making some serious noise. They call themselves Nether Hour , and they've been turning every dive bar and backroad juke joint into a full-blown musical revival. The band is a trio of unapologetic rebels, each one a powerhouse of sonic defiance. Bobby Flaco delivers gritty vocals and razor-sharp guitar riffs, while Bishop unleashes searing lead guitar and mandolin work, with Bercy laying down bass lines that slam right into your gut. Nether Hour is a relentless sonic melting pot, fusing the swampy grooves of Louisiana with Texas-sized doses of funk, blues, soul, and rock 'n' roll.",
-"url": "https://events.timely.fun/kw4jncf1/event/78505125/20261217200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/nether%20hour%20pic_K5gg.png",
-"source": "Blue Moon Saloon",
-"id": "7fb3b67b7b"
 },
 {
 "title": "Good Vibes Happy Hour ft. DJ Snuz Butt’n · Rêve Coffee Tasting",
@@ -499,6 +251,26 @@
 "id": "d782343bdb"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-18T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-18",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-18T09:00",
 "end": "2026-12-18T17:00",
@@ -521,6 +293,51 @@
 "id": "9479b175ce"
 },
 {
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-18T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-18T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-18",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-18T17:30",
 "end": "2026-12-18T21:00",
@@ -538,6 +355,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "c872373e83"
 },
 {
@@ -1366,6 +1184,29 @@
 "image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
 "source": "Moncus Park",
 "id": "cbfc6f6677"
+},
+{
+"title": "Asbury Choir Presents Messiah by G. F. Handel",
+"start": "2026-12-20T18:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "101 Live Oak Blvd, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us for an unforgettable evening of music and worship as the Asbury Choir and Orchestra present Handel’s Messiah!\nExperience the timeless beauty of this beloved musical masterpiece as we celebrate the story of Christ’s birth, God’s incredible love, and the hope of redemption found in Jesus.\nWhether Handel’s Messiah is a longtime Christmas tradition for you or you are experiencing it for the first time, we invite you to share in this beautiful evening of music, faith, and celebration.\nSunday, December 20 | 6:30 PM\nAsbury Sanctuary\nAdmission is FREE! This concert is our gift to the Acadiana community.\nInvite your family and friends and make this beautiful musical celebration part of your Christmas season. We can't wait to welcome you!",
+"url": "https://happeningnext.com/event/asbury-choir-presents-messiah-by-g-f-handel-eid3a0egtkw13",
+"image": "https://cdn.happeningnext.com/events4/banners/2b0c0a2952b8f89d2ff0f1473c49f831a646a125183e5d03046c372bf8fd0060-rimg-w730-h410-dc080808-gmir?v=1797499633",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (music)",
+"Happening Next (performances)"
+],
+"id": "d7cc3516ae"
 },
 {
 "title": "Ballet de Noël Acadien",
@@ -3237,6 +3078,25 @@
 "id": "b826009fcf"
 },
 {
+"title": "Movies at Main",
+"start": "2027-01-14T17:30",
+"end": "2027-01-14T19:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Main Library",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Enjoy nostalgic movies at the Main Library! No registration required. Ages 14 & up. January 14: Sherlock Holmes (PG-13, 2009). January 28: Sherlock Holmes: A Game of Shadows (PG-13, 2011).",
+"url": "https://lafayettela.libcal.com/event/17807750",
+"image": "",
+"source": "Lafayette Public Library",
+"id": "d013df85b8"
+},
+{
 "title": "We Will Rock You (Streva Productions)",
 "start": "2027-01-14T19:00",
 "end": "2027-01-16T21:45",
@@ -3383,6 +3243,25 @@
 "id": "f7f36ee5b0"
 },
 {
+"title": "Supercollider! an improv comedy showcase - January 15, 2027",
+"start": "2027-01-15T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Silverbacks Improv Theatre presents SuperCollider! an improv comedy showcase!\n\nThis month's SuperCollider! will be hosted by Tiffany Steward.\nWith Improv By Rainbow Riot, Marvelous Misfits, and Mawgawita Babies.",
+"url": "https://happeningnext.com/event/supercollider-an-improv-comedy-showcase-january-15-2027-eid3a0egtkwxl",
+"image": "https://cdn.happeningnext.com/events2/banners/4ad38762eef315d4e7790df605dd0749d847cdfba3fc9531907ecfa8ef980196-rimg-w1200-h676-dcd8d8f8-gmir?v=1797499639",
+"source": "Happening Next (theatre)",
+"id": "8c66172a26"
+},
+{
 "title": "The Essentials of Tai Chi",
 "start": "2027-01-16T08:00",
 "end": "2027-01-16T09:00",
@@ -3444,6 +3323,28 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "ef8432ce0f"
+},
+{
+"title": "Cameron Dupuy & the Cajun Troubadours",
+"start": "2027-01-16T20:00",
+"end": "2027-01-16T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Cameron Dupuy & the Cajun Troubadours at Hideaway on Lee. Music from 8 to 10 PM.",
+"url": "https://happeningnext.com/event/cameron-dupuy-andamp-the-cajun-troubadours-eid3a0egvxpl4",
+"image": "https://cdn.happeningnext.com/events5/banners/8277eecb14f7a07d0dd030fd7be31bf3e91b9272484a7f85fd58f2ac4b6031de-rimg-w960-h540-dc080808-gmir?v=1797528505",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "b1a8f05b99"
 },
 {
 "title": "Everstatic | Passenger Eleven | AllHopeCameDown | Kriss Russ",
@@ -5128,6 +5029,25 @@
 "image": "",
 "source": "Ragin' Cajuns home games",
 "id": "b4b5f173fe"
+},
+{
+"title": "Clue",
+"start": "2027-02-15T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Heymann Performing Arts Center",
+"address": "1373 S College Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "AGES 1 AND UP NEED A TICKET\nA mansion. A murder. A mystery.\nMurder and blackmail are on the menu when six mysterious guests assemble at Boddy Manor for a night they’ll never forget!",
+"url": "https://www.heymanncenter.com/events/2025/clue",
+"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=LAF26_VENUE_250x250_CLUE.jpg&cb=a3930776",
+"source": "Heymann Performing Arts Center",
+"id": "82c3c7dd22"
 }
 ]
 }

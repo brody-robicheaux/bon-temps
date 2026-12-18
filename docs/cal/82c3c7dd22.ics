@@ -21,20 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:af0acc8071@bontemps
+UID:82c3c7dd22@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261217T170000
-DTEND;TZID=America/Chicago:20261217T190000
-SUMMARY:Star Trek 2-Headed Giant Commander
-LOCATION:Anubis Games & Hobby\, 120 Curran Ln\, Lafayette
-DESCRIPTION:Free to enter. Hand out and play commander to earn a promo.\n\n
- https://happeningnext.com/event/star-trek-2-headed-giant-commander-eid3a0e
- edeu0p
-URL:https://happeningnext.com/event/star-trek-2-headed-giant-commander-eid3
- a0eedeu0p
+DTSTART;TZID=America/Chicago:20270215T193000
+DTEND;TZID=America/Chicago:20270215T213000
+SUMMARY:Clue
+LOCATION:Heymann Performing Arts Center\, 1373 S College Rd\, Lafayette
+DESCRIPTION:AGES 1 AND UP NEED A TICKET\nA mansion. A murder. A mystery.\nM
+ urder and blackmail are on the menu when six mysterious guests assemble at
+  Boddy Manor for a night they’ll never forget!\n\nhttps://www.heymanncen
+ ter.com/events/2025/clue
+URL:https://www.heymanncenter.com/events/2025/clue
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Star Trek 2-Headed Giant Commander
+DESCRIPTION:Clue
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

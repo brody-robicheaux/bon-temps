@@ -15,19 +15,19 @@
   "usual": 27
  },
  "Heymann Performing Arts Center": {
-  "usual": 7
+  "usual": 8
  },
  "Downtown Lafayette": {
   "usual": 3
  },
  "Hideaway on Lee": {
-  "usual": 10
+  "usual": 9
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 38
+  "usual": 37
  },
  "Happening Next (theatre)": {
-  "usual": 10
+  "usual": 12
  },
  "Happening Next (performances)": {
   "usual": 37
@@ -39,16 +39,16 @@
   "usual": 16
  },
  "Happening Next (concerts)": {
-  "usual": 23
+  "usual": 22
  },
  "Happening Next (music)": {
-  "usual": 62
+  "usual": 60
  },
  "Happening Next (art)": {
-  "usual": 32
+  "usual": 30
  },
  "Happening Next (exhibitions)": {
-  "usual": 7
+  "usual": 5
  },
  "Happening Next (food & drinks)": {
   "usual": 16
@@ -66,7 +66,9 @@
   "usual": 11
  },
  "Lafayette city government": {
-  "usual": 1
+  "usual": 1,
+  "since": "2026-12-18T08:11:36+00:00",
+  "why": "found no events (it usually has some)"
  },
  "Ragin' Cajuns home games": {
   "usual": 21
@@ -86,11 +88,11 @@
   "usual": 2
  },
  "Blue Moon Saloon": {
-  "usual": 25
+  "usual": 24
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 7
+  "usual": 6
  },
  "Louisiana Secretary of State (elections)": {
   "usual": 1,

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8c66172a26@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270115T193000
+DTEND;TZID=America/Chicago:20270115T213000
+SUMMARY:Supercollider! an improv comedy showcase - January 15\, 2027
+LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
+DESCRIPTION:Silverbacks Improv Theatre presents SuperCollider! an improv co
+ medy showcase!\n\nThis month's SuperCollider! will be hosted by Tiffany St
+ eward.\nWith Improv By Rainbow Riot\, Marvelous Misfits\, and Mawgawita Ba
+ bies.\n\nhttps://happeningnext.com/event/supercollider-an-improv-comedy-sh
+ owcase-january-15-2027-eid3a0egtkwxl
+URL:https://happeningnext.com/event/supercollider-an-improv-comedy-showcase
+ -january-15-2027-eid3a0egtkwxl
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supercollider! an improv comedy showcase - January 15\, 2027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

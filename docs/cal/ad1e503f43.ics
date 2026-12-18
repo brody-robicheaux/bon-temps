@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ad1e503f43@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T193000
+DTEND;TZID=America/Chicago:20270109T213000
+SUMMARY:Krewe of Rio Mardi Gras Ball
+LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Requi
+ red\, see Krewe for ticketing information.\nBag Policy\nAll bags and guest
+ s are subject to search. Guests are encouraged to use small handbags or cl
+ ear bags to speed up the security check-in and limit cross-contamination d
+ uring bag search. Any outside food or beverage will be confiscated at entr
+ y and guests may be denied entry or removed from the premises if found in
+  violation of the CAJUNDOME's outside food & beverage policy or prohibite
+ d item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 
+ 1\, 2025\, The CAJUNDOME & Convention Center will transition to a cashless
+  payment system for Concerts & Events. This change applies to all CAJUNDOM
+ E point of sale locations at the CAJUNDOME & Convention Center.\n\nhttps:/
+ /www.cajundome.com/events/detail/krewerio2027
+URL:https://www.cajundome.com/events/detail/krewerio2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Krewe of Rio Mardi Gras Ball
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

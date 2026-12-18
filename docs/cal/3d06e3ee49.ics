@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d06e3ee49@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261220T080000
+DTEND;TZID=America/Chicago:20261220T100000
+SUMMARY:[LiveStream@#] UCA Louisiana Regional 2026 Live Cheerleading & Danc
+ e
+LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
+DESCRIPTION:The 2026 UCA Louisiana Regional cheerleading competition is sch
+ eduled for Sunday\, December 20\, 2026\, at the CAJUNDOME Arena (Cajundome
+  & Convention Center) in Lafayette\, Louisiana.\nEvent Details & Venue Inf
+ o\n• Date: December 20\, 2026 (one-day event)\n• Location: 444 Cajundo
+ me Blvd\, Lafayette\, LA 70506\n• Schedule & Doors: Box office/doors ope
+ n at 7:00 AM (or one hour before the first performance)\; competition star
+ ts at 8:00 AM.\n\nhttps://happeningnext.com/event/livestream-uca-louisiana
+ -regional-2026-live-cheerleading-andamp-dance-eid3a0eh17tre
+URL:https://happeningnext.com/event/livestream-uca-louisiana-regional-2026-
+ live-cheerleading-andamp-dance-eid3a0eh17tre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[LiveStream@#] UCA Louisiana Regional 2026 Live Cheerleading & 
+ Dance
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

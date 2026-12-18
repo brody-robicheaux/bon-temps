@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:01:04Z",
+"updated": "2026-12-18T20:35:36Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 37
+"count": 38
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 16
+"count": 18
 },
 {
 "name": "Happening Next (concerts)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -287,9 +287,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-18",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "9479b175ce"
 },
 {
@@ -608,6 +605,25 @@
 "id": "5ae9edb9d1"
 },
 {
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-19T09:00",
+"end": "2026-12-19T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-19",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "827711f94a"
+},
+{
 "title": "Dog Man: Scavenger Hunt",
 "start": "2026-12-19T10:00",
 "end": "2026-12-19T17:00",
@@ -920,6 +936,49 @@
 "Happening Next (music)"
 ],
 "id": "c5fa56f007"
+},
+{
+"title": "Universal Cheer Association: Louisiana Regional",
+"start": "2026-12-20T08:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family"
+],
+"desc": "Universal Cheerleaders Association: Louisiana Regional\nWe look forward to seeing you at this exciting Varsity Spirit event. Get ready for incredible performances that showcase skill and teamwork in a series of non-stop routines. Bring your friends and family to share in the fun and make memories to last a lifetime!\nTicket Information\nBox Office is Scheduled to Open at 7 AM on Sunday, December 20th\nTicket Prices*\nAdults (17-64): $22.75\nKids (6-16) / Military (w/ID) / Seniors (65+): $17.75\n5 & Under Free Admission",
+"url": "https://www.cajundome.com/events/detail/ucala2025-2",
+"image": "",
+"source": "Cajundome",
+"hot": true,
+"id": "97310f388e"
+},
+{
+"title": "[LiveStream@#] UCA Louisiana Regional 2026 Live Cheerleading & Dance",
+"start": "2026-12-20T08:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "The 2026 UCA Louisiana Regional cheerleading competition is scheduled for Sunday, December 20, 2026, at the CAJUNDOME Arena (Cajundome & Convention Center) in Lafayette, Louisiana.\nEvent Details & Venue Info\n• Date: December 20, 2026 (one-day event)\n• Location: 444 Cajundome Blvd, Lafayette, LA 70506\n• Schedule & Doors: Box office/doors open at 7:00 AM (or one hour before the first performance); competition starts at 8:00 AM.",
+"url": "https://happeningnext.com/event/livestream-uca-louisiana-regional-2026-live-cheerleading-andamp-dance-eid3a0eh17tre",
+"image": "https://dyn-image.allevents.in/generate-image?v=4&title=%5BLiveStream%40%23%5D+UCA+Louisiana+Regional+2026+Live+Cheerleading+%26+Dance&date=Sun%2C+20+Dec%2C+2026+at+08%3A00+am&bg=5",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (dance)"
+],
+"hot": true,
+"id": "3d06e3ee49"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -1930,12 +1989,15 @@
 "price": "",
 "free": false,
 "cats": [
-"food"
+"arts"
 ],
 "desc": "",
 "url": "https://happeningnext.com/event/topgolf-lafayette-new-year’s-eve-2027-eid1ef0l9vq41ua",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9kNThlMWNiYjljMDFkMDljMjgwNmM5MTkyMDdmYmExZjc1NjU1YTg1ZmVlODY0OGMwYTVmYzM3OGY0NTRlMGUwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTYyNjU5NjY.avif",
-"source": "Happening Next (food & drinks)",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (food & drinks)"
+],
 "hot": true,
 "id": "7e71608d60"
 },
@@ -2825,6 +2887,26 @@
 "id": "295be47ece"
 },
 {
+"title": "Krewe of Rio Mardi Gras Ball",
+"start": "2027-01-09T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewerio2027",
+"image": "",
+"source": "Cajundome",
+"id": "ad1e503f43"
+},
+{
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
 "start": "2027-01-09T20:00",
 "end": null,
@@ -3023,16 +3105,12 @@
 "price": "",
 "free": false,
 "cats": [
-"family",
 "sports"
 ],
 "desc": "Information\nHave the Harlem Globetrotters finally met their match? The Washington Generals and new lineup of rivals step onto the court - hungry for a win, and out to prove it! The Harlem Globetrotters - the team that invented basketball culture - bring the Rivalry Tour to your city as part of their 2027 world tour, with a roster of stars who turn every possession into showtime, quarter after quarter. This is a new experience - you're not just watching, you're part of it. You could get pulled onto the court. Join the squad. Own the jumbotron.. Because anything can happen at a Globetrotters game. A free, all-new pre-game party kicks off the moment doors open, packed with new surprises for longtime fans and first-time families. This is Globetrotters joy - electric, and built for YOU! The rivalry is theirs. The thrill is yours. Get your tickets now.\n\nNearby Attractions Harlem Globetrotters has 238 upcoming events.\n\nNote:\nA warning to any fans with light sensitivity that strobing effects will be used during light shows within the Harlem Globetrotters game. By purchasing this ticket, you give permission to use your likeness\nSeatmap\nhttps://mapsapi.tmol.io/maps/geometry/3/event/1B006512AFDAAA20/staticImage?type=png&systemId=HOST",
 "url": "https://happeningnext.com/event/harlem-globetrotters-rivalry-tour-presented-by-sprite-eid3fk95ge0g2",
 "image": "https://cdn.happeningnext.com/events2/banners/50ca33b03e3c63aab9d633c4104ee1c936b99d9ef5437e3e3184e3013e0ee069-rimg-w1024-h576-dc080808-gmir.jpg?v=1790611865",
 "source": "Happening Next (performances)",
-"alsoOn": [
-"Cajundome"
-],
 "hot": true,
 "id": "7621025faf"
 },

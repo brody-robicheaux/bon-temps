@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:37:34Z",
+"updated": "2026-12-18T01:31:12Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -227,25 +227,6 @@
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-17T09:00",
-"end": "2026-12-17T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-17",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "faf469ad08"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -533,7 +514,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-18",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "9479b175ce"
 },
 {

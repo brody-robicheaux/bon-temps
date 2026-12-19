@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:382ff42b28@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261219T200000
+DTEND;TZID=America/Chicago:20261220T000000
+SUMMARY:Live at Sala: David Williams + Frederico7 Trio
+LOCATION:Sala\, 425 Jefferson St\, Lafayette
+DESCRIPTION:TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online 
+ (taxes and fees added at checkout)\, $20 at the door (card only). Sala hol
+ ds about 50 guests\, so get yours early.\nLIVE AT SALA · Ticketed show\nD
+ J Hit-N-Run\, David Williams and Frederico7 Trio close out our last Saturd
+ ay night.\nEvent details\n• When: Saturday\, December 19\, 2026 · 8 PM\
+ n• Set times: DJ Hit-N-Run from 8 PM · David Williams around 9 PM · Fr
+ ederico7 Trio around 9:30 PM\n• Where: Sala Good Vibes\, 425 Jefferson S
+ t\, Lafayette\, LA\n• Tickets: $15 online (taxes and fees added at check
+ out) · $20 at the door (card only)\n• Capacity: Sala holds about 50 gue
+ sts\, so advance tickets are the safest bet\nWhat to expect\nThe last Sáb
+ ado Night Live of the 12 Days. DJ Hit-N-Run opens the night and David Will
+ iams\, one of our special guests from the rain-out weekend\, takes the mic
+ . Then Frederico7 Trio presents "Frederico7 Trio Celebrates Jorge Ben Jor:
+  An Intimate Evening of Brazilian Soul\, Samba-Rock & Brasileirôu." Expec
+ t infectious rhythms\, soulful melodies\, and a vibrant\, joyful performan
+ ce.\nAbout the artists\nFrederico7 Trio\nBrazilian-born singer-songwriter 
+ Frederico7 brings the irresistible grooves of Jorge Ben Jor to Lafayette i
+ n an intimate celebration of Brazilian soul\, samba-rock\, and Tropicália
+ .\nJoined by bassist Alan Uribe and 'Carioca' percussionist Luiz Coutinho\
+ , Frederico7 reimagines beloved Jorge Ben classics while weaving in origin
+ al compositions from his acclaimed 2026 album\, Brasileirôu\, a musical j
+ ourney deeply connected to the spirit of Brasil's rich musical heritage.\n
+ Bora pra Sala!\n⭐ PASSAPORTE SALA · All 3 nights for $30 (Thu 17\, Fri 
+ 18 + Sat 19). Save $15 · online only · limited: https://www.socialentert
+ ainment.net/event-details/passaporte-sala-3-night-pass-thu-17-sat-19\nTick
+ ets & RSVP: https://www.socialentertainment.net/events\n\nhttps://happenin
+ gnext.com/event/live-at-sala-david-williams-frederico7-trio-eid3a0eh5x8e4
+URL:https://happeningnext.com/event/live-at-sala-david-williams-frederico7-
+ trio-eid3a0eh5x8e4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Live at Sala: David Williams + Frederico7 Trio
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

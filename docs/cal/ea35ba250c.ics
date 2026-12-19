@@ -21,18 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:635947c5d3@bontemps
+UID:ea35ba250c@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261218T200000
-DTEND;TZID=America/Chicago:20261218T220000
-SUMMARY:Bonsoir Catin
-LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:https://www.hideawayonlee.com/events/bonsoir-catin-5
-URL:https://www.hideawayonlee.com/events/bonsoir-catin-5
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bonsoir Catin
-TRIGGER:-PT1H
-END:VALARM
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Con
+ tinues
+LOCATION:RustiQue Rose Event Center\, 200 Midway Street\, Lafayette
+DESCRIPTION:https://happeningnext.com/event/woman-to-woman…heal-presents-
+ the-art-of-loving-me-the-bloom-continues-eid1ef0l97gt1ar
+URL:https://happeningnext.com/event/woman-to-woman…heal-presents-the-art-
+ of-loving-me-the-bloom-continues-eid1ef0l97gt1ar
 END:VEVENT
 END:VCALENDAR

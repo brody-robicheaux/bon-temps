@@ -21,20 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bfd51980ad@bontemps
+UID:3f94288de3@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261218T200000
-DTEND;TZID=America/Chicago:20261218T213000
-SUMMARY:Mama Jingle's Campy Christmas
-LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
-DESCRIPTION:This show is for MATURE AUDIENCES ONLY (18+)\nDoors open at 7:0
- 0 p.m. & Show time is 8:00 p.m.\n\nhttps://www.citedesarts.org/events/mama
- -jingles-campy-christmas-2026-12-18-20-00
-URL:https://www.citedesarts.org/events/mama-jingles-campy-christmas-2026-12
- -18-20-00
+DTSTART;TZID=America/Chicago:20261231T190000
+DTEND;TZID=America/Chicago:20261231T210000
+SUMMARY:New Year's Eve Early show with Julian Primeaux
+LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
+DESCRIPTION:https://www.hideawayonlee.com/events/new-years-eve-early-show-w
+ ith-julian-primeaux
+URL:https://www.hideawayonlee.com/events/new-years-eve-early-show-with-juli
+ an-primeaux
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Mama Jingle's Campy Christmas
+DESCRIPTION:New Year's Eve Early show with Julian Primeaux
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

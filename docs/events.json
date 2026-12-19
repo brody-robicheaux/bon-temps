@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T01:17:10Z",
+"updated": "2026-12-19T07:51:54Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 27
+"count": 26
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 37
+"count": 35
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 38
+"count": 36
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,17 +69,17 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 22
+"count": 20
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 60
+"count": 56
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 32
+"count": 33
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Happening Next (festivals)",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Lafayette city government",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 6
+"count": 5
 }
 ],
 "events": [
@@ -209,182 +209,6 @@
 "id": "362287cc5a"
 },
 {
-"title": "Good Vibes Happy Hour ft. DJ Snuz Butt’n · Rêve Coffee Tasting",
-"start": "2026-12-18T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/good-vibes-happy-hour-ft-dj-snuz-butt’n-·-rêve-coffee-tasting-eid3a0ed9q7kc",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZjc5ZDk4YzRiNDU0MTNjMGYwMjc3ODA2ZjIwMDcwNDg3ZDM1Yzk4MTU0M2ZlZWQ3M2ZhYjYzNzUyYjQ3YjZjOC1yaW1nLXc5NjAtaDUwMy1kYzI4MjgyOC1nbWlyP3Y9MTc5NTc2NDQyMA.avif",
-"source": "Happening Next (music)",
-"id": "3ae3966772"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-18T08:30",
-"end": "2026-12-18T09:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0atj6",
-"image": "https://cdn.happeningnext.com/events9/banners/ef1d17b06750e77215e40b9d4b096ecacf48b8b13e7c9309862a84b706ae7367-rimg-w960-h540-dcd8c8b8-gmir?v=1796107228",
-"source": "Happening Next (fitness)",
-"id": "d782343bdb"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-18T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-18",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-18T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-18T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-18",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-18T17:30",
-"end": "2026-12-18T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "c872373e83"
-},
-{
-"title": "Candlelight: Christmas Carols on Strings",
-"start": "2026-12-18T18:00",
-"end": "2026-12-18T22:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Petroleum Club of Lafayette",
-"address": "111 Heymann Boulevard, Lafayette//, Lafayette",
-"price": "$40",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "⭐ Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Lafayette. Get your tickets now to discover the music of Christmas Carols on Strings at Petroleum Club of Lafayette under the gentle glow of candlelight. This is a tribute concert experience. It is not affiliated with, endorsed by, or sponsored by the artist, their estate, or official representatives. General Info 📍 Venue: Petroleum Club of Lafayette 📅 Dates and times: select your dates/times directly in the ticket selector ⏳ Duration: 60 minutes. Doors open 60 minutes before the show. No entry once it starts. 👤 Age requirement: 8 years old or older. Anyone under the age of 16 must be accompanied by an adult ♿ Accessibility: this venue is ADA compliant ❓ View the FAQs for this event here 🪑 Seating is assigned on a first come first served basis in each zone 🕯️ If you would like to book a private concert or buy regular tickets for a large group (+30 people), click here 🎻 Check out all the Candlelight concerts in Lafayette 🎁 To treat your friends and family to a Candlelight gift card, click here Tentative Program 12 Days of Christmas Angels from the Realms of Glory Angels We Have Heard On High Away in a Manger Carol of the Bells Deck the Halls Ding Dong! Merrily on High Do You Hear What I Hear God Rest Ye Merry Gentlemen Good King Wenceslas Greensleeves (What Child Is This) Hark! The Herald Angels Sing In the Bleak Mid-Winter Joy to the World O Christmas Tree (O Tannenbaum) O Come All Ye Faithful O Holy Night O Little Town of Bethlehem Silent Night The First Noël Performers Listeso String Quartet Seating Map",
-"url": "https://happeningnext.com/event/candlelight-christmas-carols-on-strings-eid1afw9k3neaa",
-"image": "https://cdn.happeningnext.com/events3/banners/99d0f160-de85-11f1-a7be-298b5c0ef5b1-rimg-w550-h550-dc080808-gmir.jpg?v=1794480081",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (art)",
-"Happening Next (concerts)",
-"Happening Next (music)",
-"Happening Next (performances)"
-],
-"id": "aaad90ae48"
-},
-{
-"title": "Christmas in the Park",
-"start": "2026-12-18T18:00",
-"end": "2026-12-18T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"family"
-],
-"desc": "🎄✨THREE NIGHTS. ONE PARK. SO MUCH HOLIDAY CHEER!✨🎄\n\nChristmas in the Park, presented by First Horizon Bank, is BACK December 18–20 from 6:00-9:00PM each night, and we’re turning Moncus Park into a holiday wonderland!\n\nGather your friends, bring the family, and get ready for a weekend filled with twinkling lights, live music, festive treats, and plenty of reasons to make a night of it. Best of all? Admission is FREE!\n\n🎅 HERE’S WHAT’S WAITING FOR YOU:\n\n✨ Twinkly lights throughout the Park\n🎶 Live music all weekend long\n🛍️ Merry Market, a Christmas market featuring local artisans\n❄️ Sneauxville, with FREE ice sledding down the hill\n🎁 Santa’s Workshop with crafts from the Children's Museum of Acadiana\n💌 Letters to Santa\n📸 Photos with Santa\n🧱 Building Block Zone for creative little builders\n🍫 S’mores, hot cocoa, mocktails, and holiday treats\n🍴 Food Truck Alley featuring more than a dozen food trucks\n🚂 Christmas Train rides\n🎪 FREE fun jumps\n🫧 Bubble Bus\n🎄 Dedicated Sensory Zone\n\n🎶 THE ENTERTAINMENT LINEUP\n\n~ Friday, December 18: The Skyliners Big Band brings the swing with an 18-piece band!\n~ Saturday, December 19: Corey Ledet & Black Magic take the stage with special guests Gracie Babineaux, Louie Michot, Mike Dopsie, and Nathan Williams.\n~ Sunday, December 20: Enjoy a Christmas movie on the big screen with the Lafayette Shrimpettes and New Natives Brass Band roaming the park!\n\n🚗 PARKING & SHUTTLE INFORMATION 🚎\nAdmission is free for everyone! On-site parking is $20, with proceeds supporting Moncus Park’s operations, maintenance, and gardens.\n\nPrefer to skip the parking fee? Free parking and shuttle service will be available at Blackham Coliseum, located at 2330 Johnston Street. Shuttles begin at 5 PM each evening and are ADA-friendly.\n\n📍 MONCUS PARK\n2913 Johnston Street, Lafayette, LA 70503\n📆 December 18, 19 & 20, 6:00-9:00PM each night\n\n🎁 A FEW THINGS TO KNOW\n• The event takes place rain or shine.\n• Wear comfortable shoes and dress in layers for an evening outdoors.\n• Leave pets at home so they can enjoy a quieter night while you enjoy the festivities.\n• Please leave your ice chests at home & support our local vendors & beer tents.\n• No tickets are required. Just bring your holiday spirit!\n\n✨ Mark your calendars, invite your crew, and get ready for three nights of holiday fun at Moncus Park!\n\n🎄 CHRISTMAS IN THE PARK IS MADE POSSIBLE BY OUR INCREDIBLE SPONSORS!🎄\n\nA huge thank-you to our Presenting Sponsor, First Horizon Bank, and all the generous sponsors who help bring this holiday tradition to life for our community.\n\nEvent & Attraction Sponsors: The Patrick Reische Gray Memorial Fund, Nube 9, Love Our Schools, William C. Schumacher Family Foundation, Doug Ashy, Whataburger, Rader Solutions, Southern Air, Shockwave Generators, FMOL Our Lady of Lourdes, Acadiana Fun Jumps, Mr. Bubbles Auto Spa, VieMed, Darnall Sikes & Frederick, Cetera, Party Central, LFT Fiber, and Cajun Carts.\n\nEntertainment Sponsor: Acadiana Bottling Company\n\nFree Shuttle Sponsor: Service Chevrolet Cadillac, with rides by Hotard Coaches\n\nMocktail Sponsor: Service Chevrolet Cadillac\n\nMedia Sponsors: Town Planner, The Current, The Acadiana Advocate, and Cumulus Media\n\nWe’re grateful to every sponsor who helps make Christmas in the Park a memorable celebration for Acadiana. Thank you for supporting Moncus Park and bringing holiday cheer to our community! ❤️",
-"url": "https://happeningnext.com/event/christmas-in-the-park-eid3a0e6dcc9w",
-"image": "https://cdn.happeningnext.com/events6/banners/198ace51b431bd996f16e5d9167f761ad617b0785ec7eb3cc412a36369aa6e45-rimg-w1200-h675-dc184888-gmir?v=1791996226",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Moncus Park"
-],
-"id": "9ff6b3ed61"
-},
-{
 "title": "Ballet de Noël Acadien",
 "start": "2026-12-18T18:30",
 "end": "2026-12-19T20:30",
@@ -402,101 +226,6 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "f72725da5f"
-},
-{
-"title": "Storytelling & Book Signing of \"The Cajun Nativity \"",
-"start": "2026-12-18T19:00",
-"end": "2026-12-18T20:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "\"Join me for a live reading and book signing of 'The Cajun Nativity.' Immerse yourself in our regional heritage with stories of bayou culture and tradition.\" Find me at the Chapel.",
-"url": "https://happeningnext.com/event/storytelling-andamp-book-signing-of-andquotthe-cajun-nativity-andquot-eid3a0e808sol",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Storytelling+%26+Book+Signing+of+%22The+Cajun+Nativity+%22&date=Fri%2C+18+Dec%2C+2026+at+07%3A00+pm&bg=1",
-"source": "Happening Next (performances)",
-"id": "704d90ad28"
-},
-{
-"title": "Bonsoir Catin",
-"start": "2026-12-18T20:00",
-"end": "2026-12-18T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/bonsoir-catin-5",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1796498149972-3Z1QN4RGGNO5B9B38EIO/931802356_1184896664029289_7571624114108352734_n.jpg",
-"source": "Hideaway on Lee",
-"id": "635947c5d3"
-},
-{
-"title": "Live at Sala: SEAUXLEAUX ft. Louis Michot + Tasche de la Rocha",
-"start": "2026-12-18T20:00",
-"end": "2026-12-18T23:45",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "SEAUXLEAUX ft. Louis Michot + Tasche de la Rocha live at Sala Good Vibes, night 8 of 9 of 12 Days of Good Vibes. Doors at 8:00 PM, music until midnight. $10 Thanksgiving Special tickets through Sunday, Nov 29 · $15 online from Monday, Nov 30 (plus taxes & fees) · $20 at the door. Only 50 spots per show. Tickets: https://www.socialentertainment.net/events · Bora pra Sala!",
-"url": "https://happeningnext.com/event/live-at-sala-seauxleaux-ft-louis-michot-tasche-de-la-rocha-eid3a0ed9q7he",
-"image": "https://cdn.happeningnext.com/events6/banners/09ce28398584dc12c10a7716e09608676478c594d57141f9f7268f1c6644b711-rimg-w1200-h628-dc282828-gmir?v=1795764420",
-"source": "Happening Next (music)",
-"id": "5222bac50d"
-},
-{
-"title": "Mama Jingle's Campy Christmas",
-"start": "2026-12-18T20:00",
-"end": "2026-12-18T21:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "This show is for MATURE AUDIENCES ONLY (18+)\nDoors open at 7:00 p.m. & Show time is 8:00 p.m.",
-"url": "https://www.citedesarts.org/events/mama-jingles-campy-christmas-2026-12-18-20-00",
-"image": "https://static.wixstatic.com/media/62d2c2_21dd2721dd93443c9f08da4eda138169~mv2.jpg/v1/fill/w_5100,h_5100,al_c,q_90/62d2c2_21dd2721dd93443c9f08da4eda138169~mv2.jpg",
-"source": "Cité des Arts",
-"id": "bfd51980ad"
-},
-{
-"title": "Mas Donkey",
-"start": "2026-12-18T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Mas Donkey\n\nStraight out of Lafayette, Louisiana, Mas Donkey brings a fresh dose of funk with a sound built for good times, deep grooves, and moving the dance floor. Blending funk, soul, rock, R&B, and a healthy dose of musical unpredictability, Mas Donkey delivers a style that is equal parts funky, playful, and undeniably original.\n\nWith a growing catalog of original music, Mas Donkey has developed a sound that moves effortlessly between infectious rhythms, soulful melodies, catchy hooks, and offbeat musical creativity. Tracks like 'Fresh Bowl of Funk,' 'GURL,' and 'Baby, Put Yo Phone Down' showcase an artist who isn't afraid to have fun, experiment with sounds, and keep listeners guessing.\n\nRooted in the musical spirit of Acadiana but drawing from a much wider world of funk and groove, Mas Donkey brings personality and originality to every performance.\n\nIf you like your music funky, your grooves deep, and your live shows full of surprises, Mas Donkey is ready to funkify your night!",
-"url": "https://events.timely.fun/kw4jncf1/event/78517091/20261218200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/mas-donkey-live_usxM.JPG",
-"source": "Blue Moon Saloon",
-"id": "1d010083b5"
 },
 {
 "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
@@ -580,6 +309,26 @@
 "id": "5ae9edb9d1"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-19T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-19",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-19T09:00",
 "end": "2026-12-19T17:00",
@@ -600,6 +349,51 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "827711f94a"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-19T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"hot": true,
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-19T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-19",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Dog Man: Scavenger Hunt",
@@ -641,6 +435,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "f3f04fc572"
 },
 {
@@ -705,6 +500,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "5651f18d4c"
 },
 {
@@ -1690,6 +1486,9 @@
 "url": "https://happeningnext.com/event/pine-leaf-boys-eid3a0egnhgju",
 "image": "https://cdn.happeningnext.com/events2/banners/5dd4bf2347a3bfd55974c66c746ea49c4939ac12cefecc3400d92aa74c4e85fd-rimg-w1200-h675-dcf8e8d8-gmir?v=1797409227",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Hideaway on Lee"
+],
 "hot": true,
 "id": "8923cc9000"
 },
@@ -2002,6 +1801,7 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/63b083427d414.image_B823053B-9A44-0A9B-A9E7E9E3EA148C51_b82f9df3-02e7-ef6b-95ef2130e3d02d27.jpg",
 "source": "Lafayette Travel",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (food & drinks)"
 ],
 "hot": true,
@@ -2027,6 +1827,26 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "3e20fb37d5"
+},
+{
+"title": "New Year's Eve Early show with Julian Primeaux",
+"start": "2026-12-31T19:00",
+"end": "2026-12-31T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/new-years-eve-early-show-with-julian-primeaux",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1797649480752-NYLVIOC4IBKCUUASGYWW/972103675_2105343593450325_7366284502397287049_n.jpg",
+"source": "Hideaway on Lee",
+"hot": true,
+"id": "3f94288de3"
 },
 {
 "title": "NEW YEARS EVE at THE RUINS",
@@ -2684,6 +2504,25 @@
 "id": "a7c57a106f"
 },
 {
+"title": "Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Continues",
+"start": "2027-01-09T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "RustiQue Rose Event Center",
+"address": "200 Midway Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/woman-to-woman…heal-presents-the-art-of-loving-me-the-bloom-continues-eid1ef0l97gt1ar",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ZWM1ZWY3NTYxMjRjZTMyY2Q3Y2VjZWU5N2I3MWM1ZTQ3OWJmOWE1YWNmNGI1YjAwN2EwMzJmYjY1ODYzNDcwLXJpbWctdzEwODAtaDExODQtZGNmOGU4ZTgtZ21pci5qcGc_dj0xNzkzNzgzMDU1.avif",
+"source": "Happening Next (art)",
+"id": "ea35ba250c"
+},
+{
 "title": "The Essentials of Tai Chi",
 "start": "2027-01-09T08:00",
 "end": "2027-01-09T09:00",
@@ -3091,12 +2930,16 @@
 "price": "",
 "free": false,
 "cats": [
+"family",
 "sports"
 ],
 "desc": "Information\nHave the Harlem Globetrotters finally met their match? The Washington Generals and new lineup of rivals step onto the court - hungry for a win, and out to prove it! The Harlem Globetrotters - the team that invented basketball culture - bring the Rivalry Tour to your city as part of their 2027 world tour, with a roster of stars who turn every possession into showtime, quarter after quarter. This is a new experience - you're not just watching, you're part of it. You could get pulled onto the court. Join the squad. Own the jumbotron.. Because anything can happen at a Globetrotters game. A free, all-new pre-game party kicks off the moment doors open, packed with new surprises for longtime fans and first-time families. This is Globetrotters joy - electric, and built for YOU! The rivalry is theirs. The thrill is yours. Get your tickets now.\n\nNearby Attractions Harlem Globetrotters has 238 upcoming events.\n\nNote:\nA warning to any fans with light sensitivity that strobing effects will be used during light shows within the Harlem Globetrotters game. By purchasing this ticket, you give permission to use your likeness\nSeatmap\nhttps://mapsapi.tmol.io/maps/geometry/3/event/1B006512AFDAAA20/staticImage?type=png&systemId=HOST",
 "url": "https://happeningnext.com/event/harlem-globetrotters-rivalry-tour-presented-by-sprite-eid3fk95ge0g2",
 "image": "https://cdn.happeningnext.com/events2/banners/50ca33b03e3c63aab9d633c4104ee1c936b99d9ef5437e3e3184e3013e0ee069-rimg-w1024-h576-dc080808-gmir.jpg?v=1790611865",
 "source": "Happening Next (performances)",
+"alsoOn": [
+"Cajundome"
+],
 "hot": true,
 "id": "7621025faf"
 },

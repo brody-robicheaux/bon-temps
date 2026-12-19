@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T18:23:46Z",
+"updated": "2026-12-19T23:03:48Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 36
+"count": 35
 },
 {
 "name": "Happening Next (theatre)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 3
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -658,27 +658,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "a65b31e064"
-},
-{
-"title": "Live at Sala: David Williams + Frederico7 Trio",
-"start": "2026-12-19T20:00",
-"end": "2026-12-20T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nDJ Hit-N-Run, David Williams and Frederico7 Trio close out our last Saturday night.\nEvent details\n• When: Saturday, December 19, 2026 · 8 PM\n• Set times: DJ Hit-N-Run from 8 PM · David Williams around 9 PM · Frederico7 Trio around 9:30 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nThe last Sábado Night Live of the 12 Days. DJ Hit-N-Run opens the night and David Williams, one of our special guests from the rain-out weekend, takes the mic. Then Frederico7 Trio presents \"Frederico7 Trio Celebrates Jorge Ben Jor: An Intimate Evening of Brazilian Soul, Samba-Rock & Brasileirôu.\" Expect infectious rhythms, soulful melodies, and a vibrant, joyful performance.\nAbout the artists\nFrederico7 Trio\nBrazilian-born singer-songwriter Frederico7 brings the irresistible grooves of Jorge Ben Jor to Lafayette in an intimate celebration of Brazilian soul, samba-rock, and Tropicália.\nJoined by bassist Alan Uribe and 'Carioca' percussionist Luiz Coutinho, Frederico7 reimagines beloved Jorge Ben classics while weaving in original compositions from his acclaimed 2026 album, Brasileirôu, a musical journey deeply connected to the spirit of Brasil's rich musical heritage.\nBora pra Sala!\n⭐ PASSAPORTE SALA · All 3 nights for $30 (Thu 17, Fri 18 + Sat 19). Save $15 · online only · limited: https://www.socialentertainment.net/event-details/passaporte-sala-3-night-pass-thu-17-sat-19\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-david-williams-frederico7-trio-eid3a0eh5x8e4",
-"image": "https://cdn.happeningnext.com/events10/banners/f1cfa0c816378ca7489f126ffb599f63659098c0e5a5ea840f7815d834ddeec4-rimg-w960-h503-dc382828-gmir?v=1797667344",
-"source": "Happening Next (Lafayette live music)",
-"id": "382ff42b28"
 },
 {
 "title": "Mama Jingle's Campy Christmas",
@@ -744,7 +724,6 @@
 "url": "https://www.cajundome.com/events/detail/ucala2025-2",
 "image": "",
 "source": "Cajundome",
-"hot": true,
 "id": "97310f388e"
 },
 {
@@ -1525,7 +1504,6 @@
 "alsoOn": [
 "Hideaway on Lee"
 ],
-"hot": true,
 "id": "8923cc9000"
 },
 {
@@ -1549,7 +1527,6 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "c68863470c"
 },
 {
@@ -3000,7 +2977,6 @@
 "alsoOn": [
 "Cajundome"
 ],
-"hot": true,
 "id": "7621025faf"
 },
 {
@@ -3171,6 +3147,26 @@
 "id": "6244b000aa"
 },
 {
+"title": "Krewe de Wideload Mardi Gras Ball",
+"start": "2027-01-15T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe de Wideload Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewewideload2027",
+"image": "",
+"source": "Cajundome",
+"id": "72848b80e3"
+},
+{
 "title": "Bon Amis- Tacky Prom",
 "start": "2027-01-15T19:30",
 "end": "2027-01-15T23:30",
@@ -3251,7 +3247,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "0847fd4427"
 },
 {

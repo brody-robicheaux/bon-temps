@@ -21,17 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f3f04fc572@bontemps
+UID:a8fbb80ac8@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261219T120000
-DTEND;TZID=America/Chicago:20261219T140000
-SUMMARY:Ragin' Cajuns Women's Basketball vs Coastal Carolina
+DTSTART;TZID=America/Chicago:20270217T190000
+DTEND;TZID=America/Chicago:20270217T210000
+SUMMARY:Ragin' Cajuns Men's Basketball vs Arkansas State - Senior Day
 LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
-DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15442&sport_id=10
-URL:https://ragincajuns.com/calendar.aspx?game_id=15442&sport_id=10
+DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15474&sport_id=6
+URL:https://ragincajuns.com/calendar.aspx?game_id=15474&sport_id=6
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ragin' Cajuns Women's Basketball vs Coastal Carolina
+DESCRIPTION:Ragin' Cajuns Men's Basketball vs Arkansas State - Senior Day
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

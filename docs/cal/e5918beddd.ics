@@ -21,20 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5ae9edb9d1@bontemps
+UID:e5918beddd@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261219T080000
-DTEND;TZID=America/Chicago:20261219T090000
-SUMMARY:The Essentials of Tai Chi
-LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
-DESCRIPTION:Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.\
- n\nhttps://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-19
- -08-00
-URL:https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-19
- -08-00
+DTSTART;TZID=America/Chicago:20270119T173000
+DTEND;TZID=America/Chicago:20270119T193000
+SUMMARY:Family Movie
+LOCATION:South Regional Library
+DESCRIPTION:Fun movies fit for the whole family! Join us as we watch Super 
+ Mario Bros. (2023\, PG)\n\nhttps://lafayettela.libcal.com/event/17913037
+URL:https://lafayettela.libcal.com/event/17913037
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:The Essentials of Tai Chi
+DESCRIPTION:Family Movie
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

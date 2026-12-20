@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T04:55:56Z",
+"updated": "2026-12-20T12:05:51Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 14
+"count": 12
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -19,17 +19,17 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 7
+"count": 5
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 26
+"count": 25
 },
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Downtown Lafayette",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 35
+"count": 32
 },
 {
 "name": "Happening Next (theatre)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 33
+"count": 31
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -104,12 +104,12 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 12
+"count": 10
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 10
+"count": 8
 },
 {
 "name": "Lafayette city government",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 21
+"count": 20
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -150,12 +150,12 @@
 {
 "name": "Lafayette Public Library",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 23
+"count": 22
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 5
+"count": 4
 }
 ],
 "events": [
@@ -190,361 +190,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Ballet de Noël Acadien",
-"start": "2026-12-18T18:30",
-"end": "2026-12-19T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"theater"
-],
-"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
-"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "f72725da5f"
-},
-{
-"title": "Lafayette Farmers & Artisans Market",
-"start": "2026-12-19T08:00",
-"end": "2026-12-19T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
-"url": "https://moncuspark.org/calendar-events/farmersmarket/",
-"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
-"source": "Moncus Park",
-"id": "e7adf71e82"
-},
-{
-"title": "The Essentials of Tai Chi",
-"start": "2026-12-19T08:00",
-"end": "2026-12-19T09:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
-"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-19-08-00",
-"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "5ae9edb9d1"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-19T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-19",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-19T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"hot": true,
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-19T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-19",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Dog Man: Scavenger Hunt",
-"start": "2026-12-19T10:00",
-"end": "2026-12-19T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Children's Museum of Acadiana",
-"address": "201 E Congress St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"family"
-],
-"desc": "Join us at the Children's Museum for a Dog Man Scavenger Hunt! Grab a slip, find the hidden Dog Man characters, and complete the hunt to enter a raffle for free tickets to Dog Man: The Musical!\nDog Man: The Musical takes over the Heymann Center on January 12 at 6 PM! Grab tickets now for the ultimate Christmas gift for kids (and your inner child).",
-"url": "https://happeningnext.com/event/dog-man-scavenger-hunt-eid3a0efcp3ds",
-"image": "https://cdn.happeningnext.com/events10/banners/764db86af92d0c3fa66f36796ba57a2f9afd4ba10863bfb469484464cee11e23-rimg-w820-h360-dc080808-gmir?v=1796719986",
-"source": "Happening Next (Lafayette live music)",
-"id": "4c821ed641"
-},
-{
-"title": "Ragin' Cajuns Women's Basketball vs Coastal Carolina",
-"start": "2026-12-19T12:00",
-"end": "2026-12-19T14:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15442&sport_id=10",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "f3f04fc572"
-},
-{
-"title": "S.T.A.R.S. (Siblings Talk About Real Stuff)",
-"start": "2026-12-19T14:00",
-"end": "2026-12-19T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "TheraCare Music Therapy of Lafayette",
-"address": "1424 St John St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"community"
-],
-"desc": "🌟 S.T.A.R.S. – Siblings Talk About Real Stuff 🌟\n💛Join us for our monthly S.T.A.R.S. meeting as we dive into FUN Through music, games, art, and conversation, siblings will explore the power of gratitude in a fun and supportive space designed just for them. 💬🎨🎶\n\n📅 Date: November 21st\n🕑 Time: 2:00 – 3:00 PM\n📍 TheraCare Music Therapy Center\nThis free event is open to siblings ages 5–17 of individuals with disabilities. Don’t miss out — come share, connect, and celebrate gratitude together! 💖",
-"url": "https://happeningnext.com/event/stars-siblings-talk-about-real-stuff-eid3a0ecbdvtj",
-"image": "https://cdn.happeningnext.com/events4/banners/2f71c34c2f3f976504a726fe9f103b390d863709dcd24634e9ad50eade296e32-rimg-w742-h960-dce88858-gmir?v=1795427333",
-"source": "Happening Next (art)",
-"id": "6fa7ae7509"
-},
-{
-"title": "Ragin' Cajuns Men's Basketball vs Marshall - Christmas In The Dome | Kid's Day",
-"start": "2026-12-19T15:00",
-"end": "2026-12-19T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family",
-"sports"
-],
-"desc": "",
-"url": "https://ragincajuns.com/calendar.aspx?game_id=15461&sport_id=6",
-"image": "img/cajundome.jpg",
-"source": "Ragin' Cajuns home games",
-"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
-"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
-"hot": true,
-"id": "5651f18d4c"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-19T17:30",
-"end": "2026-12-19T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"id": "c4eae472eb"
-},
-{
-"title": "Christmas in the Park Presented by First Horizon Bank",
-"start": "2026-12-19T18:00",
-"end": "2026-12-19T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"family"
-],
-"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
-"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
-"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
-"source": "Moncus Park",
-"id": "c281a5f5bb"
-},
-{
-"title": "Crystal Christmas - Holiday Singing with Crystal Harp",
-"start": "2026-12-19T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Crystal Christmas: An Immersive Holiday Sound Experience\nSaturday, December 19, 2026 | 6:00–7:00 PM\nLARC’s Acadian Village Chapel | Lafayette, Louisiana\nhttps://acadianvillage.org/\nCelebrate the beauty and wonder of the Christmas season through an enchanting hour of music, featuring the luminous sounds of crystal singing bowls, harp, and the singing Mermaid Voices of Susan Grain, Lori Henderson and Cindy Dressill.\nCrystal Christmas weaves the Mermaid voices together with seasonal melodies, layered soundscapes, delicate harp melodies, and the ethereal resonance of crystal bowls and crystal harp. This angelic crystallizing music is meant to uplift you in to pausing, breathing and reconnecting with the wonder of the Season.\nJoin us inside the beautiful Acadian Village Chapel dripping with twinkling lights!Crystal Christmas is a performance happening within the Chapel at Acadian Village.\nAll donations go to LARC’s mission to help individuals with intellectual and developmental disabilities reach their goals of self-sufficiency, quality of life and self-worth.\n✨ Saturday, December 19\n✨ 6:00–7:00 PM\n✨ LARC’s Acadian Village Chapel\nhttps://acadianvillage.thundertix.com/events/273507\nWe look forward to sharing this musical evening with you!",
-"url": "https://happeningnext.com/event/crystal-christmas-holiday-singing-with-crystal-harp-eid3a0ebra69l",
-"image": "https://cdn.happeningnext.com/events10/banners/51e32980f3309d880b482fc310abdbcc4b5ef2d857f2ed633da9bc89bdc9aa83-rimg-w1200-h1600-dcf8f8f8-gmir?v=1795101015",
-"source": "Happening Next (Lafayette live music)",
-"id": "7e81f90333"
-},
-{
-"title": "Ballet de Noël Acadien",
-"start": "2026-12-19T18:30",
-"end": "2026-12-19T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"theater"
-],
-"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
-"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "21fa9074a3"
-},
-{
-"title": "The Creole Nutcracker",
-"start": "2026-12-19T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Heymann Performing Arts Center",
-"address": "1373 S College Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "AGES 2 AND UP NEED A TICKET\nThe Creole Nutcracker puts a Louisiana twist on the 19th Century fairytale and immerses the audience in the captivating world that is unique to Louisiana.",
-"url": "https://www.heymanncenter.com/events/2026/the-creole-nutcracker2",
-"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=Creole_Nutcracker_2024_250x250p.png&cb=E99C9820",
-"source": "Heymann Performing Arts Center",
-"id": "0b7914fcdd"
-},
-{
-"title": "Sean Patton (Peacock, FX's English Teacher, Late Night with Jimmy Fallon)",
-"start": "2026-12-19T19:30",
-"end": "2026-12-19T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Club 337",
-"address": "1521 W Pinhook Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Saturday December 19th, 2026 - 7:30PM\nClub 337 1521 W Pinhook Rd, Lafayette, LA\nLafayette Comedy presents comedian SEAN PATTON (as seen on Peacock, FX's English Teacher, Late Night with Jimmy Fallon) at Club 337 on Saturday, December 19 at 7:30 p.m.\nTickets are on sale for $30 VIP, $25 General Admission (plus taxes/fees)\nDoors at 7:00 p.m.\nAGES 18+\nSean Patton is a comedian based in New York, by way of New Orleans.\nHe began doing stand-up in the Crescent City and has since performed in comedy clubs and festivals across the world, including The Melbourne International Comedy Festival (2011, 2018), The Glasgow Comedy Fest (2016), the Dublin Comedy Fest (2017), and The Edinburgh Fringe (2017, 2019). Other festival appearances include SXSW (2016, 2017, 2018, 2022), The Moontower Comedy Festival (2012, 2013, 2014, 2019), Just for Laughs Chicago (2013), Just for Laughs Toronto (2013), and Just for Laughs Montreal (2008, 2010, 2012, 2016, 2018). He's performed on Comedy Central’s Live at Gotham (2009), Late Night with Jimmy Fallon (2010), Conan (2011, 2013), and Comedy Central’s The Half Hour (2013). More recently, He's been on @midnight (2014, 2015), The Meltdown with Jonah and Kumail (2015), This Is Not Happening (2015, 2017, 2019), Showtime's Live from SXSW (2017), TruTV's Comedy Knockout (2016, 2017, 2018), and This Week at the Comedy Cellar (2018, 2019, 2020).\nIn 2019, he released his second album, Scuttlebutt, on Helium Records. His next album, King Scorpio, was released on Christmas Eve 2021 and as a special on YouTube in August 2022. His special Number One streamed on Peacock from 2022 to 2024 and is currently available on 800lb Gorilla’s YouTube page.\nAs for acting, He's appeared on IFC'S Maron, TruTV's Those Who Can't, and both seasons of FX’s English Teacher. He more recently appeared in season 5 of HBO’s Hacks.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
-"url": "https://happeningnext.com/event/sean-patton-peacock-fxs-english-teacher-late-night-with-jimmy-fallon-eid3a0dr2bj75",
-"image": "https://cdn.happeningnext.com/events8/banners/7336f0c2f02841bcede52f64d0939fbc3c25d64068cddfe5ccf5d74cfd6a9f8e-rimg-w1200-h675-dc080808-gmir?v=1787262237",
-"source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (festivals)"
-],
-"hot": true,
-"id": "4e2b9f1889"
-},
-{
-"title": "Horace Trahan",
-"start": "2026-12-19T20:00",
-"end": "2026-12-19T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"arts",
-"theater"
-],
-"desc": "Horace Trahan, the maker of the hit single, “That Butt Thing,” in 1999, is a world renowned Cajun and Zydeco artist, respected for his ability to pull the hell out of an accordion and belt out vocals that will give you chills. Having over-stepped boundaries and bypassed the stereotypes of naysayers, this native of Ossun, Louisiana, has made a huge and highly anticipated comeback on the music scene!\nAt the age of fifteen, Horace wanted to learn to play the accordion. His father brought him to Felix Richard, a strong accordionist and first cousin who lived in Cankton, LA. Horace was a natural and booked his first gig within six months of learning to play.\nHorace was very comfortable in a musical setting, as he had purchased his first guitar at the age of twelve and had also begun playing the saxophone in the fifth grade. It was when he combined his angelic-pitched voice with the skills he honed on a Crown single row accordion, which the musical magic began. Horace was sixteen years old when he began singing Cajun music in French and in English. Not long after making his mark on bass drum in the marching band at Carencro High School and graduating, Horace hit the road and began touring with D.L. Menard. The road schedules would take the talented eighteen year-old musician to New York, Boston, Chicago, Canada, France, California, and the summer Olympics in Atlanta.\nTwo years later, in 1996, Horace and D.L. Menard recorded a CD on Swallow Records. During this time, at the age of twenty, Horace also released his first CD entitled, Ossun Blues, for the same label.\nHorace’s music took root quickly, and he formed a band called, “The Ossun Express.” The band consisted of an accordion, fiddle, guitar, bass, drums, and sometimes a triangle. This version of “The Ossun Express” never recorded, but played many local venues and festivals, making a name for the group. In the year 2000, Horace revamped his band with all new members, and they were called, “The New Ossun Express.” It was at this time that Horace recorded his second album entitled, Get On Board, on the Zydeco Hound label. In 2001 they followed up with his third and final album on the same label, entitled, Reach Out and Touch a Hand, which was later renamed by its new owner, Fred Charlie, as That Butt Thing, for the title track of the same name. These golden, classic recordings are currently a part of ‘la crème de la crème,’ under the ownership of Floyd Soileu’s Flat Town Music Company.\nHaving thoroughly learned the business of owning the music you write and create, Horace’s self-released albums, Keep Walking, (August 2010); his Christmas In Every Way EP, (December 2011); All The Way, (August 2012), and most recently, Until The End (December 2017), are extremely successful records registered under his own record label and publishing company, The Redemptive Process. Horace also recorded By Special Request, a grand slam of a cover album, released on Maison de Soul Records in November of 2013.\nIn April of 2012, Horace Trahan was called to collaborate with the Canadian, electro hip-hop band, Radio Radio, on two tracks for their third album entitled, Havre de Grace. The first song, “Y’en a qui connais,” appears as track number four (4) on the CD, and features Horace Trahan as the creator of the track’s title and the chorus, as well as performing accordion and vocals. The second song, “One Day/ Liberez-moi,” features Horace, as the writer and singer of the chorus. “One Day/ Liberez-moi,” was released as a download bonus on their label, Bonsound, later that year. Havre de Grace won ‘best hip-hop album’ at the ADISQ 2012 Awards and the East-Coast Music Awards 2012.\nHorace’s most recent project is the completion of a documentary entitled, Cajun and Creole: Black and White, produced by his wife, Chantelle Trahan, in 2013. The film features Horace, a Louisiana Cajun, and his father-in-law, Rodney Bernard, a Louisiana Creole, and the ties that bind them musically, geographically, culturally…",
-"url": "https://www.hideawayonlee.com/events/horace-trahan-4-xg3ds-y2xrl-n5scz-lh2r7-b9gp8-dkdxz-wm2kd-m373j-89ffj-8h3j4-bplxx-hfl6e-8k8gf-8klhw-gd9l5-5bhcx-be7l2-8tjtf",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1661657988610-7W0WMG5PVUGO9JN5FIJ7/299559843_3130398437220624_1203581314919374758_n.jpg",
-"source": "Hideaway on Lee",
-"alsoOn": [
-"Happening Next (Lafayette live music)",
-"Happening Next (art)",
-"Happening Next (festivals)"
-],
-"id": "a65b31e064"
-},
-{
 "title": "Live at Sala: David Williams + Frederico7 Trio",
 "start": "2026-12-19T20:00",
 "end": "2026-12-20T00:00",
@@ -562,49 +207,11 @@
 "desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nDJ Hit-N-Run, David Williams and Frederico7 Trio close out our last Saturday night.\nEvent details\n• When: Saturday, December 19, 2026 · 8 PM\n• Set times: DJ Hit-N-Run from 8 PM · David Williams around 9 PM · Frederico7 Trio around 9:30 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nThe last Sábado Night Live of the 12 Days. DJ Hit-N-Run opens the night and David Williams, one of our special guests from the rain-out weekend, takes the mic. Then Frederico7 Trio presents \"Frederico7 Trio Celebrates Jorge Ben Jor: An Intimate Evening of Brazilian Soul, Samba-Rock & Brasileirôu.\" Expect infectious rhythms, soulful melodies, and a vibrant, joyful performance.\nAbout the artists\nFrederico7 Trio\nBrazilian-born singer-songwriter Frederico7 brings the irresistible grooves of Jorge Ben Jor to Lafayette in an intimate celebration of Brazilian soul, samba-rock, and Tropicália.\nJoined by bassist Alan Uribe and 'Carioca' percussionist Luiz Coutinho, Frederico7 reimagines beloved Jorge Ben classics while weaving in original compositions from his acclaimed 2026 album, Brasileirôu, a musical journey deeply connected to the spirit of Brasil's rich musical heritage.\nBora pra Sala!\n⭐ PASSAPORTE SALA · All 3 nights for $30 (Thu 17, Fri 18 + Sat 19). Save $15 · online only · limited: https://www.socialentertainment.net/event-details/passaporte-sala-3-night-pass-thu-17-sat-19\nTickets & RSVP: https://www.socialentertainment.net/events",
 "url": "https://happeningnext.com/event/live-at-sala-david-williams-frederico7-trio-eid3a0eh5x8e4",
 "image": "https://cdn.happeningnext.com/events10/banners/f1cfa0c816378ca7489f126ffb599f63659098c0e5a5ea840f7815d834ddeec4-rimg-w960-h503-dc382828-gmir?v=1797667344",
-"source": "Happening Next (music)",
-"id": "382ff42b28"
-},
-{
-"title": "Mama Jingle's Campy Christmas",
-"start": "2026-12-19T20:00",
-"end": "2026-12-19T21:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "This show is for MATURE AUDIENCES ONLY (18+)\nDoors open at 7:00 p.m. & Show time is 8:00 p.m.",
-"url": "https://www.citedesarts.org/events/mama-jingles-campy-christmas-2026-12-19-20-00",
-"image": "https://static.wixstatic.com/media/62d2c2_21dd2721dd93443c9f08da4eda138169~mv2.jpg/v1/fill/w_5100,h_5100,al_c,q_90/62d2c2_21dd2721dd93443c9f08da4eda138169~mv2.jpg",
-"source": "Cité des Arts",
-"id": "fb843dfd83"
-},
-{
-"title": "Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special",
-"start": "2026-12-19T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎄🤠 THE 5TH ANNUAL HOLIDAY HONKY TONK! 🤠🎄\nIt's becoming a Blue Moon holiday tradition! Join us Saturday, December 19th for Michael Scott Boudreaux's 5th Annual Holiday Honky Tonk Special featuring the Michael Scott Boudreaux Band (MSB) and a whole crew of special guests!\nWe're bringing the honky-tonk spirit, holiday cheer, and some serious musical talent together for one unforgettable night!\n🌟 FEATURING SPECIAL GUESTS:\n🎸 Joe Bryson\n🎸 Konner James\n🎸 Jared Crenshaw\n🎸 Gage Myers\n🎸 Gray Walker\n🎸 Jacky Lynx\n📅 Saturday, December 19th\n🎶 SHOWTIME: 8 PM\n🎟️ COVER: $15\nFive years strong and still making it a holiday tradition! Round up your friends, put on your dancing boots, and come celebrate the season the honky-tonk way!\nMerry Christmas, y'all! We'll see you under the moon! 🌙🎅",
-"url": "https://happeningnext.com/event/michael-scott-boudreauxs-5th-annual-holiday-honky-tonk-special-eid3a0eederk2",
-"image": "https://cdn.happeningnext.com/events1/banners/9eb4ca2a16c84f6f1641d56afcf3577a232db0e689a94350fe05a61182ad4ab4-rimg-w768-h960-dc681818-gmir?v=1796290830",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Blue Moon Saloon"
+"Happening Next (music)"
 ],
-"id": "c5fa56f007"
+"id": "382ff42b28"
 },
 {
 "title": "Universal Cheer Association: Louisiana Regional",
@@ -649,6 +256,25 @@
 "id": "3d06e3ee49"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-20T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-20",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-20T09:00",
 "end": "2026-12-20T17:00",
@@ -669,6 +295,50 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "0315950e1c"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-20T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-20",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "87f8b83e87"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-20T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-20",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Downtown Holiday Block Party",
@@ -824,6 +494,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "796ae41d15"
 },
 {
@@ -870,6 +541,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "51e55e521f"
 },
 {
@@ -981,6 +653,7 @@
 "Happening Next (Lafayette live music)",
 "Happening Next (music)"
 ],
+"hot": true,
 "id": "a3d7d11d8b"
 },
 {
@@ -2837,6 +2510,7 @@
 "Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
+"hot": true,
 "id": "664e331244"
 },
 {
@@ -3333,6 +3007,26 @@
 "id": "d94775f3dd"
 },
 {
+"title": "Family Movie",
+"start": "2027-01-19T17:30",
+"end": "2027-01-19T19:30",
+"allDay": false,
+"ongoing": false,
+"venue": "South Regional Library",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"family"
+],
+"desc": "Fun movies fit for the whole family! Join us as we watch Super Mario Bros. (2023, PG)",
+"url": "https://lafayettela.libcal.com/event/17913037",
+"image": "",
+"source": "Lafayette Public Library",
+"id": "e5918beddd"
+},
+{
 "title": "Acadiana Talent presents Storytellers Open Mic Night Hosted by Jason Harrington",
 "start": "2027-01-19T18:00",
 "end": null,
@@ -3656,6 +3350,9 @@
 "url": "https://happeningnext.com/event/painting-classes-lafayette-ceramic-plates-andamp-bowls-eid1ef0l9i8q6wa",
 "image": "https://cdn.happeningnext.com/events2/banners/7b3694538cac03e8f3d83abf866449d5e37b4ad617e3af73f8c2fc4f2d9dd422-rimg-w1200-h600-dc080808-gmir.jpg?v=1794573072",
 "source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (food & drinks)"
+],
 "id": "09b19323c4"
 },
 {
@@ -3719,25 +3416,6 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "fab40f278e"
-},
-{
-"title": "Painting Classes Lafayette at Holiday Inn",
-"start": "2027-01-23T18:00",
-"end": "2027-01-23T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Holiday Inn & Suites Lafayette North by IHG, 2219 NW Evangeline Thruway, Lafayette, 70501, Lafayette, US",
-"address": "2219 NW Frontage Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Paint a ceramic plate or bowl with step-by-step guidance, Turkish apple tea, and sweets at Holiday Inn in Lafayette. Get your tickets now!",
-"url": "https://happeningnext.com/event/painting-classes-lafayette-at-holiday-inn-eid3a0eh33v8p",
-"image": "https://cdn.happeningnext.com/events7/banners/f896fb4cdfac5982e0fb9b9a3ec6d3d28adbe52f1bd943265455f6dfa13aacd7-rimg-w1086-h1086-dcd8c8b8-gmir?v=1797622596",
-"source": "Happening Next (food & drinks)",
-"id": "a32eb7b196"
 },
 {
 "title": "The Great Unknown Record Release Party",
@@ -4917,6 +4595,27 @@
 "image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=LAF26_VENUE_250x250_CLUE.jpg&cb=a3930776",
 "source": "Heymann Performing Arts Center",
 "id": "82c3c7dd22"
+},
+{
+"title": "Ragin' Cajuns Men's Basketball vs Arkansas State - Senior Day",
+"start": "2027-02-17T19:00",
+"end": "2027-02-17T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15474&sport_id=6",
+"image": "img/cajundome.jpg",
+"source": "Ragin' Cajuns home games",
+"imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
+"imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"id": "a8fbb80ac8"
 }
 ]
 }

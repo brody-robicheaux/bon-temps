@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:05:51Z",
+"updated": "2026-12-20T17:18:07Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 52
+"count": 51
 },
 {
 "name": "Happening Next (art)",
@@ -140,12 +140,12 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -214,25 +214,6 @@
 "id": "382ff42b28"
 },
 {
-"title": "Universal Cheer Association: Louisiana Regional",
-"start": "2026-12-20T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"family"
-],
-"desc": "Universal Cheerleaders Association: Louisiana Regional\nWe look forward to seeing you at this exciting Varsity Spirit event. Get ready for incredible performances that showcase skill and teamwork in a series of non-stop routines. Bring your friends and family to share in the fun and make memories to last a lifetime!\nTicket Information\nBox Office is Scheduled to Open at 7 AM on Sunday, December 20th\nTicket Prices*\nAdults (17-64): $22.75\nKids (6-16) / Military (w/ID) / Seniors (65+): $17.75\n5 & Under Free Admission",
-"url": "https://www.cajundome.com/events/detail/ucala2025-2",
-"image": "",
-"source": "Cajundome",
-"id": "97310f388e"
-},
-{
 "title": "[LiveStream@#] UCA Louisiana Regional 2026 Live Cheerleading & Dance",
 "start": "2026-12-20T08:00",
 "end": null,
@@ -291,9 +272,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-20",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "0315950e1c"
 },
 {
@@ -674,6 +652,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
 "source": "Blue Moon Saloon",
 "id": "8d3b342bc3"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-21T09:00",
+"end": "2026-12-21T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "682b46131b"
 },
 {
 "title": "Noël Acadien au Village",
@@ -2076,6 +2073,25 @@
 "id": "556b7c96a1"
 },
 {
+"title": "Julian Primeaux",
+"start": "2027-01-08T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Southern Rock",
+"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
+"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "fa639acef6"
+},
+{
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
 "start": "2027-01-08T23:59",
 "end": "2027-01-09T01:59",
@@ -3435,7 +3451,6 @@
 "image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w1200-h1855-dc080808-gmir?v=1797164986",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (music)",
 "Happening Next (performances)"
 ],
 "id": "b5b81d903b"

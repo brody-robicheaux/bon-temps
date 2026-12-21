@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5bbefd08e6@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270108T180000
+DTEND;TZID=America/Chicago:20270108T200000
+SUMMARY:Cypress Street Studios featuring Belle Grove
+LOCATION:AOC Community Media\, 101 Jefferson Street\, Lafayette
+DESCRIPTION:CSS is an immersive training event where volunteers learn the a
+ rt of live show production\, focusing on camera operation and directing.\n
+ About this Event\nThreshold is an immersive training event where volunteer
+ s learn the art of live show production\, focusing on camera operation\, a
+ udio management\, and promotional photography.\nArrival time: 6 pm\nTraini
+ ng: 6 - 7 pm\nLIVE Show: 7 - 8 pm\n\nhttps://happeningnext.com/event/cypre
+ ss-street-studios-featuring-belle-grove-eid1ef0landj0xa
+URL:https://happeningnext.com/event/cypress-street-studios-featuring-belle-
+ grove-eid1ef0landj0xa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cypress Street Studios featuring Belle Grove
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

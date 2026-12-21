@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T21:35:32Z",
+"updated": "2026-12-21T01:16:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 32
+"count": 26
 },
 {
 "name": "Happening Next (theatre)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 20
+"count": 18
 },
 {
 "name": "Happening Next (music)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 31
+"count": 32
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Cité des Arts",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -207,10 +207,7 @@
 "desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nDJ Hit-N-Run, David Williams and Frederico7 Trio close out our last Saturday night.\nEvent details\n• When: Saturday, December 19, 2026 · 8 PM\n• Set times: DJ Hit-N-Run from 8 PM · David Williams around 9 PM · Frederico7 Trio around 9:30 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nThe last Sábado Night Live of the 12 Days. DJ Hit-N-Run opens the night and David Williams, one of our special guests from the rain-out weekend, takes the mic. Then Frederico7 Trio presents \"Frederico7 Trio Celebrates Jorge Ben Jor: An Intimate Evening of Brazilian Soul, Samba-Rock & Brasileirôu.\" Expect infectious rhythms, soulful melodies, and a vibrant, joyful performance.\nAbout the artists\nFrederico7 Trio\nBrazilian-born singer-songwriter Frederico7 brings the irresistible grooves of Jorge Ben Jor to Lafayette in an intimate celebration of Brazilian soul, samba-rock, and Tropicália.\nJoined by bassist Alan Uribe and 'Carioca' percussionist Luiz Coutinho, Frederico7 reimagines beloved Jorge Ben classics while weaving in original compositions from his acclaimed 2026 album, Brasileirôu, a musical journey deeply connected to the spirit of Brasil's rich musical heritage.\nBora pra Sala!\n⭐ PASSAPORTE SALA · All 3 nights for $30 (Thu 17, Fri 18 + Sat 19). Save $15 · online only · limited: https://www.socialentertainment.net/event-details/passaporte-sala-3-night-pass-thu-17-sat-19\nTickets & RSVP: https://www.socialentertainment.net/events",
 "url": "https://happeningnext.com/event/live-at-sala-david-williams-frederico7-trio-eid3a0eh5x8e4",
 "image": "https://cdn.happeningnext.com/events10/banners/f1cfa0c816378ca7489f126ffb599f63659098c0e5a5ea840f7815d834ddeec4-rimg-w960-h503-dc382828-gmir?v=1797667344",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "382ff42b28"
 },
 {
@@ -254,25 +251,6 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-20T09:00",
-"end": "2026-12-20T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-20",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "0315950e1c"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -418,13 +396,11 @@
 "desc": "Bayou Vermilion District & Vermilionville host the Bal du Dimanche (Sunday Dance) EVERY WEEK (may be pre-empted by private events). This live music series is held in Vermilionville’s Performance Center and rustic dancehall from 1-4 p.m. Admission is $12 and includes a self-guided tour of the Vermilionville Living History Museum.\nCome early and grab lunch at Vermilionville’s restaurant, La Cuisine de Maman. The restaurant is open every Sunday from 11 a.m.-2 p.m. and features authentic Cajun and Creole cuisine. On Sundays, the restaurant features an all-you-can-eat Sunday buffet. Le Bal du Dimanche is broadcast live on KRVS Public Media 1-3 PM.\nSunday, December 20: Ray Thibodeaux & Allons Danser\nAdmission to the Live Concert Series is included in your Bayou Vermilion District & Vermilionville membership. To purchase or renew your membership online, visit this link:\nhttps://bayouvermiliondistrict.org/membership\">https://bayouvermiliondistrict.org/membership\nAll proceeds from this event go towards helping the Bayou Vermilion District and Vermilionville fulfill their local, environmental and cultural missions.",
 "url": "https://happeningnext.com/event/bal-du-dimanche-ray-thibodeaux-andamp-allons-danser-eid3a0ea1rcwg",
 "image": "https://cdn.happeningnext.com/events1/banners/60fdf4afcaae4a71cda02a526c6c76b416e7e934f4236c2dd7af8d40f21e42ba-rimg-w881-h564-dc282828-gmir?v=1794149076",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (dance)",
 "Happening Next (food & drinks)",
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "hot": true,
 "id": "52eae78b15"
@@ -445,10 +421,7 @@
 "desc": "Two historic Louisiana cathedrals and a Christmas story unlike any we've told before. ⛪️\nJoin Nova Luminae Choral Ensemble at the Cathedral of St. John the Evangelist in Lafayette for WINTER LIGHT: A Cathedral Christmas, part of our 2026 Christmas Concert Series! 🌟\nFollowing the Nativity story through some of the most beautiful sacred choral music written across the centuries, this special program brings the story of Christmas to life within the walls of one of Louisiana's historic cathedrals.\n\"A light still shines in the darkness.\" 🌟\nIn the final days before Christmas, we invite you and your loved ones to gather with us at the Cathedral of St. John the Evangelist to share in the peace and wonder of the season, away from the holiday rush.\n🩷 LAFAYETTE\nSunday, December 20, 2026 | 3:00 PM\nCathedral of St. John the Evangelist\n914 St. John Street\nLafayette, LA 70501\n✨ Free and open to the public!\nWe hope you'll join us and share in the light this music brings as we journey toward Christmas. ⛪️",
 "url": "https://happeningnext.com/event/winter-light-a-cathedral-christmas-lafayette-eid3a0e6hla6k",
 "image": "https://cdn.happeningnext.com/events5/banners/73bcb058a1a3876941f973404975438f633ca690a10a393fa86222a8e01dec8b-rimg-w1200-h675-dcb83868-gmir?v=1792115400",
-"source": "Happening Next (concerts)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "c245d51c14"
 },
 {
@@ -467,10 +440,9 @@
 "desc": "Zydeco Sunday!",
 "url": "https://happeningnext.com/event/geno-delafose-andamp-french-rockin-boogie-rocknbowl-de-lafayette-eid3a0eb1gtsj",
 "image": "https://cdn.happeningnext.com/events2/banners/4e700d54b82a2318b01485b86592f106df246f6f1568d0f0165b25e813e5cfcc-rimg-w1200-h628-dc780818-gmir?v=1794663513",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)"
+"Happening Next (music)"
 ],
 "hot": true,
 "id": "796ae41d15"
@@ -492,10 +464,8 @@
 "desc": "🎶 30 YEARS OF MUSIC. ONE INCREDIBLE CELEBRATION.\nJoin us at The Brass Room as we celebrate Greg Gordon & Dikki Carrier and three decades of music, friendship, and Louisiana entertainment!\nFrom the infectious rhythms of Zydeco to the soulful sounds of R&B, we’re bringing together an incredible lineup of musicians for a Sunday evening filled with live music, dancing, food, and great company.\nFEATURING LIVE PERFORMANCES BY:\n🎵 Chubby Carrier\n🎵 Face to Face R&B Band\n🎵 Dikki Du Zydeco Krewe\n🎵 The Greg Gordon Project\n📅 SUNDAY, DECEMBER 20, 2026\n📍 The Brass Room | Lafayette, LA\n🚪 Doors Open: 5 PM\n🎶 Live Music: 6 PM – Until\n🍽️ Complimentary Food Will Be Served\n🎟️ Admission: TBA\nThirty years is a milestone worth celebrating. Bring your friends, put on your dancing shoes, and join us for an unforgettable evening celebrating the music and musicians that make South Louisiana so special.\nMark your calendars, invite your friends, and spread the word!\nLET’S CELEBRATE 30 YEARS!\n#30YearsOfMusic #TheBrassRoom #GregGordon #DikkiCarrier #LouisianaMusic",
 "url": "https://happeningnext.com/event/greg-gordon-andamp-dikki-carrier-30th-anniversary-celebration-at-the-brass-room-eid3a0ee7jtjh",
 "image": "https://cdn.happeningnext.com/events9/banners/38390e7b8d431b2a2f23f5e6c446aa2c3a77fc071be16959d2d8044598bea20d-rimg-w960-h502-dc080808-gmir?v=1796198787",
-"source": "Happening Next (Lafayette live music)",
+"source": "Happening Next (dance)",
 "alsoOn": [
-"Happening Next (dance)",
-"Happening Next (festivals)",
 "Happening Next (music)"
 ],
 "hot": true,
@@ -628,7 +598,6 @@
 "image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1789927430139-KXL1Q4LI6ZVNS9LO7WG8/805924360_1692821042843101_6953230594546101094_n.jpg",
 "source": "Hideaway on Lee",
 "alsoOn": [
-"Happening Next (Lafayette live music)",
 "Happening Next (music)"
 ],
 "hot": true,
@@ -669,7 +638,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "682b46131b"
 },
 {
@@ -1998,6 +1970,26 @@
 "id": "516943f6d4"
 },
 {
+"title": "Cypress Street Studios featuring Belle Grove",
+"start": "2027-01-08T18:00",
+"end": "2027-01-08T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "AOC Community Media",
+"address": "101 Jefferson Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts",
+"community"
+],
+"desc": "CSS is an immersive training event where volunteers learn the art of live show production, focusing on camera operation and directing.\nAbout this Event\nThreshold is an immersive training event where volunteers learn the art of live show production, focusing on camera operation, audio management, and promotional photography.\nArrival time: 6 pm\nTraining: 6 - 7 pm\nLIVE Show: 7 - 8 pm",
+"url": "https://happeningnext.com/event/cypress-street-studios-featuring-belle-grove-eid1ef0landj0xa",
+"image": "https://cdn.happeningnext.com/events8/banners/b21e24a7665b812980372fcba2c28424af5363db89c3c67ad37aa0fe7d137781-rimg-w1037-h1230-dc486848-gmir.png?v=1797033908",
+"source": "Happening Next (art)",
+"id": "5bbefd08e6"
+},
+{
 "title": "Bikini Truck Stop , Grey Areas Ghost Prism & Soul Giant",
 "start": "2027-01-08T18:30",
 "end": null,
@@ -2071,6 +2063,25 @@
 "Happening Next (performances)"
 ],
 "id": "556b7c96a1"
+},
+{
+"title": "Julian Primeaux",
+"start": "2027-01-08T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Southern Rock",
+"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
+"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "fa639acef6"
 },
 {
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
@@ -3430,10 +3441,7 @@
 "desc": "Brother Dege “The Great Unknown”\nRecord Release Party\nSaturday January 23rd. 7:00PM\nCDs and LPs Will Be Available for Sale!!\nOfficial Worldwide Release Will Be Jan 29th.\nCome early and listen to the debut of this amazing new album at concert volume, and then catch a special live performance by Santeria and The Brethren!\nSpecial guest include Mike Dean, Michael Juan Nunez, Eric Adcock, Shawn Carter, Troy Richard, Tom Portman, and more…",
 "url": "https://happeningnext.com/event/the-great-unknown-record-release-party-eid3a0eg9f3lk",
 "image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w1200-h1855-dc080808-gmir?v=1797164986",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (performances)"
-],
+"source": "Happening Next (performances)",
 "id": "b5b81d903b"
 },
 {

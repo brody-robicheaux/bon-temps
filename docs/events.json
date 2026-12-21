@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:50:58Z",
+"updated": "2026-12-21T19:55:31Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -18,8 +18,9 @@
 },
 {
 "name": "Moncus Park",
-"ok": true,
-"count": 4
+"ok": false,
+"count": 2,
+"note": "TimeoutError: The read operation timed out (showing last good results)"
 },
 {
 "name": "Lafayette Travel",
@@ -44,7 +45,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 26
+"count": 25
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +55,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 26
+"count": 25
 },
 {
 "name": "Happening Next (comedy)",
@@ -145,7 +146,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -268,9 +269,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "682b46131b"
 },
 {
@@ -375,6 +373,25 @@
 "Happening Next (exhibitions)"
 ],
 "id": "f08ee92970"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-22T09:00",
+"end": "2026-12-22T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "4d71f0c5f1"
 },
 {
 "title": "Noël Acadien au Village",
@@ -659,7 +676,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "f4ebb824a6"
+"id": "f4ebb824a6",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -719,6 +737,7 @@
 "alsoOn": [
 "Hideaway on Lee"
 ],
+"hot": true,
 "id": "8923cc9000"
 },
 {
@@ -742,7 +761,6 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "c68863470c"
 },
 {
@@ -1220,7 +1238,8 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "640ad61fd0"
+"id": "640ad61fd0",
+"alsoOn": []
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -1338,10 +1357,6 @@
 "url": "https://www.hideawayonlee.com/events/chere-elise-after-festival-party-shth5",
 "image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1789928699466-A8TRZNU3HMHPWA2961FM/810182326_1614032410119160_3713631351196025040_n.jpg",
 "source": "Hideaway on Lee",
-"alsoOn": [
-"Happening Next (Lafayette live music)",
-"Happening Next (performances)"
-],
 "id": "20e2c8a3c9"
 },
 {
@@ -1734,26 +1749,8 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "556b7c96a1"
-},
-{
-"title": "Julian Primeaux",
-"start": "2027-01-08T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Southern Rock",
-"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
-"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "fa639acef6"
 },
 {
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
@@ -2233,6 +2230,7 @@
 "alsoOn": [
 "Cajundome"
 ],
+"hot": true,
 "id": "7621025faf"
 },
 {

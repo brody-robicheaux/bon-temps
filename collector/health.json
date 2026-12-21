@@ -9,7 +9,9 @@
   "usual": 11
  },
  "Moncus Park": {
-  "usual": 4
+  "usual": 4,
+  "since": "2026-12-21T19:55:30+00:00",
+  "why": "TimeoutError: The read operation timed out (showing last good results)"
  },
  "Lafayette Travel": {
   "usual": 25
@@ -24,13 +26,13 @@
   "usual": 8
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 26
+  "usual": 25
  },
  "Happening Next (theatre)": {
   "usual": 9
  },
  "Happening Next (performances)": {
-  "usual": 26
+  "usual": 25
  },
  "Happening Next (comedy)": {
   "usual": 8
@@ -82,7 +84,7 @@
   "usual": 3
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 3
+  "usual": 2
  },
  "Lafayette Public Library": {
   "usual": 4

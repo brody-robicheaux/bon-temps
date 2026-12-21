@@ -21,20 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ceba6260d4@bontemps
+UID:5dbde0e439@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261220T120000
-DTEND;TZID=America/Chicago:20261220T143000
-SUMMARY:A Drag Brunch Christmas Special
-LOCATION:Artmosphere\, 902 Johnston Street\, Lafayette
-DESCRIPTION:Step into the Xmas Spirit with “Happy Fucking Holidays” A D
- rag Brunch Special!\n\nhttps://happeningnext.com/event/a-drag-brunch-chris
- tmas-special-eid1ef0l9vsi2ha
-URL:https://happeningnext.com/event/a-drag-brunch-christmas-special-eid1ef0
- l9vsi2ha
+DTSTART;TZID=America/Chicago:20261221T090000
+DTEND;TZID=America/Chicago:20261223T170000
+SUMMARY:Sebastian Lodrige: Burden | Artificial & Natural
+LOCATION:Acadiana Center for the Arts
+DESCRIPTION:https://acadianacenterforthearts.org/sebastian-lodrige/?occurre
+ nce=2026-12-21
+URL:https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026
+ -12-21
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:A Drag Brunch Christmas Special
+DESCRIPTION:Sebastian Lodrige: Burden | Artificial & Natural
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

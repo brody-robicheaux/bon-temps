@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T01:16:24Z",
+"updated": "2026-12-21T08:50:58Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,7 +19,7 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 5
+"count": 4
 },
 {
 "name": "Lafayette Travel",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -49,12 +49,12 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 32
+"count": 26
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 15
+"count": 12
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 51
+"count": 42
 },
 {
 "name": "Happening Next (art)",
@@ -89,12 +89,12 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 16
+"count": 12
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (fitness)",
@@ -150,12 +150,12 @@
 {
 "name": "Lafayette Public Library",
 "ok": true,
-"count": 3
+"count": 4
 },
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 22
+"count": 20
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,10 +165,30 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 4
+"count": 3
 }
 ],
 "events": [
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-10-10T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-10-10",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts (all events)",
+"hot": true,
+"id": "87f8b83e87"
+},
 {
 "title": "Miracle on Jefferson St",
 "start": "2026-11-21T16:30",
@@ -188,375 +208,6 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "59f28890ec"
-},
-{
-"title": "Live at Sala: David Williams + Frederico7 Trio",
-"start": "2026-12-19T20:00",
-"end": "2026-12-20T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater",
-"wellness"
-],
-"desc": "TICKETS: $15 ONLINE · $20 AT THE DOOR (CARD ONLY)\n$15 online (taxes and fees added at checkout), $20 at the door (card only). Sala holds about 50 guests, so get yours early.\nLIVE AT SALA · Ticketed show\nDJ Hit-N-Run, David Williams and Frederico7 Trio close out our last Saturday night.\nEvent details\n• When: Saturday, December 19, 2026 · 8 PM\n• Set times: DJ Hit-N-Run from 8 PM · David Williams around 9 PM · Frederico7 Trio around 9:30 PM\n• Where: Sala Good Vibes, 425 Jefferson St, Lafayette, LA\n• Tickets: $15 online (taxes and fees added at checkout) · $20 at the door (card only)\n• Capacity: Sala holds about 50 guests, so advance tickets are the safest bet\nWhat to expect\nThe last Sábado Night Live of the 12 Days. DJ Hit-N-Run opens the night and David Williams, one of our special guests from the rain-out weekend, takes the mic. Then Frederico7 Trio presents \"Frederico7 Trio Celebrates Jorge Ben Jor: An Intimate Evening of Brazilian Soul, Samba-Rock & Brasileirôu.\" Expect infectious rhythms, soulful melodies, and a vibrant, joyful performance.\nAbout the artists\nFrederico7 Trio\nBrazilian-born singer-songwriter Frederico7 brings the irresistible grooves of Jorge Ben Jor to Lafayette in an intimate celebration of Brazilian soul, samba-rock, and Tropicália.\nJoined by bassist Alan Uribe and 'Carioca' percussionist Luiz Coutinho, Frederico7 reimagines beloved Jorge Ben classics while weaving in original compositions from his acclaimed 2026 album, Brasileirôu, a musical journey deeply connected to the spirit of Brasil's rich musical heritage.\nBora pra Sala!\n⭐ PASSAPORTE SALA · All 3 nights for $30 (Thu 17, Fri 18 + Sat 19). Save $15 · online only · limited: https://www.socialentertainment.net/event-details/passaporte-sala-3-night-pass-thu-17-sat-19\nTickets & RSVP: https://www.socialentertainment.net/events",
-"url": "https://happeningnext.com/event/live-at-sala-david-williams-frederico7-trio-eid3a0eh5x8e4",
-"image": "https://cdn.happeningnext.com/events10/banners/f1cfa0c816378ca7489f126ffb599f63659098c0e5a5ea840f7815d834ddeec4-rimg-w960-h503-dc382828-gmir?v=1797667344",
-"source": "Happening Next (music)",
-"id": "382ff42b28"
-},
-{
-"title": "[LiveStream@#] UCA Louisiana Regional 2026 Live Cheerleading & Dance",
-"start": "2026-12-20T08:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "The 2026 UCA Louisiana Regional cheerleading competition is scheduled for Sunday, December 20, 2026, at the CAJUNDOME Arena (Cajundome & Convention Center) in Lafayette, Louisiana.\nEvent Details & Venue Info\n• Date: December 20, 2026 (one-day event)\n• Location: 444 Cajundome Blvd, Lafayette, LA 70506\n• Schedule & Doors: Box office/doors open at 7:00 AM (or one hour before the first performance); competition starts at 8:00 AM.",
-"url": "https://happeningnext.com/event/livestream-uca-louisiana-regional-2026-live-cheerleading-andamp-dance-eid3a0eh17tre",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=%5BLiveStream%40%23%5D+UCA+Louisiana+Regional+2026+Live+Cheerleading+%26+Dance&date=Sun%2C+20+Dec%2C+2026+at+08%3A00+am&bg=5",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (dance)"
-],
-"hot": true,
-"id": "3d06e3ee49"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-20T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-20",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-20T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-20",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "87f8b83e87"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-20T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-20",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Downtown Holiday Block Party",
-"start": "2026-12-20T11:00",
-"end": "2026-12-20T18:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Sala",
-"address": "425 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"arts"
-],
-"desc": "The Day 12 finale on the 400 block of Jefferson St: DJ RV at 11 AM, Saints vs. Buccaneers on a giant outdoor screen at noon, the Braziliana Chef’s Challenge at 2 PM (Team South Louisiana vs. Team Brasil, $5 tasting plates, you vote), awards at 3:30 PM and the Braziliana House Band at 4 PM. Free · RSVP at https://www.socialentertainment.net/events (only 50 spots). Part of 12 Days of Good Vibes at Sala Good Vibes. Bora pra Sala!",
-"url": "https://happeningnext.com/event/downtown-holiday-block-party-eid3a0ed4rb5g",
-"image": "https://cdn.happeningnext.com/events3/banners/4d12c755df0505ffd4965ebaed09c17f06193018d3de9800792f22a656774c93-rimg-w1200-h628-dc382828-gmir?v=1795691562",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
-"hot": true,
-"id": "f7df87cdee"
-},
-{
-"title": "IMANI TEMPLE 1st CHRISTMAS MARKET",
-"start": "2026-12-20T11:00",
-"end": "2026-12-20T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Harambee Event Center",
-"address": "211 East Willow Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"community"
-],
-"desc": "Hello friends & family!\nImani Temple #49 will have their 1st Christmas Market happening on Sunday Dec 20 from 11am to 6pm at Harambee Event Center.\nThere will be plenty of family fun!\nKids Christmas corner! Music!\nFood!\nAnd of course plenty of shopping!\nWe are currently accepting vendors at this time.\nFood trucks are welcomed to sign up as well!\nIf you are interested in signing up, please contact me.All info is in the flyer.\nThere is a QR code to fill out registration form.\nPlease do not make any money transactions without contacting us first.",
-"url": "https://happeningnext.com/event/imani-temple-1st-christmas-market-eid3a0ed9q74f",
-"image": "https://cdn.happeningnext.com/events7/banners/fd4ae8832747d6d2c6852d07f6538e409a394fe7c19e2445c2e422dc74c007e6-rimg-w444-h960-dcf8f8f8-gmir?v=1795764419",
-"source": "Happening Next (food & drinks)",
-"id": "c394ea736d"
-},
-{
-"title": "A Drag Brunch Christmas Special",
-"start": "2026-12-20T12:00",
-"end": "2026-12-20T14:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Artmosphere",
-"address": "902 Johnston Street, Lafayette",
-"price": "$10",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "Step into the Xmas Spirit with “Happy Fucking Holidays” A Drag Brunch Special!",
-"url": "https://happeningnext.com/event/a-drag-brunch-christmas-special-eid1ef0l9vsi2ha",
-"image": "https://cdn.happeningnext.com/events8/banners/b695c371e25b27807aeff39defefdf64a8c1806993b4a9c94f93553b1054168f-rimg-w1161-h1151-dcf8f8f8-gmir.jpg?v=1795559477",
-"source": "Happening Next (performances)",
-"id": "ceba6260d4"
-},
-{
-"title": "City Club Sunday Brunch",
-"start": "2026-12-20T12:00",
-"end": "2026-12-20T15:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "Make Sunday brunch part of your weekend routine! Join us every Sunday from 11 AM – 2 PM for a buffet featuring soup, salad, entrées, breakfast favorites, and dessert.\n$24.95 per person | $12.95 for kids\nBring the family and enjoy brunch at City Club! Call (337) 216-6507 to make your reservation.\nThis week's menu:\nGarden Salad\nFresh Fruit Bowl\nButtered Rolls\nBacon, Broccoli, and Cheese Soup\nFried Chicken\nBlackened Catfish topped with Crawfish Étouffée\nBeef Stroganoff\nParsley Boiled Potatoes\nButtered Sugar Snap Peas\nScrambled Eggs\nPancakes\nWaffles\nBacon\nAssorted Desserts",
-"url": "https://happeningnext.com/event/city-club-sunday-brunch-eid3a0egmivbf",
-"image": "https://cdn.happeningnext.com/events10/banners/d179f5c221a76f15eac28e0fa4988cb4be11790a4cdb5cafa3a272c1537a5edb-rimg-w960-h654-dcf8f8f8-gmir?v=1797400308",
-"source": "Happening Next (food & drinks)",
-"id": "53d3864c45"
-},
-{
-"title": "Bal du Dimanche -- Ray Thibodeaux & Allons Danser",
-"start": "2026-12-20T13:00",
-"end": "2026-12-20T16:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"arts"
-],
-"desc": "Bayou Vermilion District & Vermilionville host the Bal du Dimanche (Sunday Dance) EVERY WEEK (may be pre-empted by private events). This live music series is held in Vermilionville’s Performance Center and rustic dancehall from 1-4 p.m. Admission is $12 and includes a self-guided tour of the Vermilionville Living History Museum.\nCome early and grab lunch at Vermilionville’s restaurant, La Cuisine de Maman. The restaurant is open every Sunday from 11 a.m.-2 p.m. and features authentic Cajun and Creole cuisine. On Sundays, the restaurant features an all-you-can-eat Sunday buffet. Le Bal du Dimanche is broadcast live on KRVS Public Media 1-3 PM.\nSunday, December 20: Ray Thibodeaux & Allons Danser\nAdmission to the Live Concert Series is included in your Bayou Vermilion District & Vermilionville membership. To purchase or renew your membership online, visit this link:\nhttps://bayouvermiliondistrict.org/membership\">https://bayouvermiliondistrict.org/membership\nAll proceeds from this event go towards helping the Bayou Vermilion District and Vermilionville fulfill their local, environmental and cultural missions.",
-"url": "https://happeningnext.com/event/bal-du-dimanche-ray-thibodeaux-andamp-allons-danser-eid3a0ea1rcwg",
-"image": "https://cdn.happeningnext.com/events1/banners/60fdf4afcaae4a71cda02a526c6c76b416e7e934f4236c2dd7af8d40f21e42ba-rimg-w881-h564-dc282828-gmir?v=1794149076",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (dance)",
-"Happening Next (food & drinks)",
-"Happening Next (music)"
-],
-"hot": true,
-"id": "52eae78b15"
-},
-{
-"title": "Winter Light: A Cathedral Christmas | Lafayette",
-"start": "2026-12-20T15:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cathedral of St. John the Evangelist",
-"address": "914 St John St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Two historic Louisiana cathedrals and a Christmas story unlike any we've told before. ⛪️\nJoin Nova Luminae Choral Ensemble at the Cathedral of St. John the Evangelist in Lafayette for WINTER LIGHT: A Cathedral Christmas, part of our 2026 Christmas Concert Series! 🌟\nFollowing the Nativity story through some of the most beautiful sacred choral music written across the centuries, this special program brings the story of Christmas to life within the walls of one of Louisiana's historic cathedrals.\n\"A light still shines in the darkness.\" 🌟\nIn the final days before Christmas, we invite you and your loved ones to gather with us at the Cathedral of St. John the Evangelist to share in the peace and wonder of the season, away from the holiday rush.\n🩷 LAFAYETTE\nSunday, December 20, 2026 | 3:00 PM\nCathedral of St. John the Evangelist\n914 St. John Street\nLafayette, LA 70501\n✨ Free and open to the public!\nWe hope you'll join us and share in the light this music brings as we journey toward Christmas. ⛪️",
-"url": "https://happeningnext.com/event/winter-light-a-cathedral-christmas-lafayette-eid3a0e6hla6k",
-"image": "https://cdn.happeningnext.com/events5/banners/73bcb058a1a3876941f973404975438f633ca690a10a393fa86222a8e01dec8b-rimg-w1200-h675-dcb83868-gmir?v=1792115400",
-"source": "Happening Next (music)",
-"id": "c245d51c14"
-},
-{
-"title": "Geno Delafose & French Rockin' Boogie | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-20T17:00",
-"end": "2026-12-21T00:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://happeningnext.com/event/geno-delafose-andamp-french-rockin-boogie-rocknbowl-de-lafayette-eid3a0eb1gtsj",
-"image": "https://cdn.happeningnext.com/events2/banners/4e700d54b82a2318b01485b86592f106df246f6f1568d0f0165b25e813e5cfcc-rimg-w1200-h628-dc780818-gmir?v=1794663513",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"hot": true,
-"id": "796ae41d15"
-},
-{
-"title": "Greg Gordon & Dikki Carrier | 30th Anniversary Celebration at The Brass Room",
-"start": "2026-12-20T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "The Brass Room",
-"address": "1302 Surrey St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "🎶 30 YEARS OF MUSIC. ONE INCREDIBLE CELEBRATION.\nJoin us at The Brass Room as we celebrate Greg Gordon & Dikki Carrier and three decades of music, friendship, and Louisiana entertainment!\nFrom the infectious rhythms of Zydeco to the soulful sounds of R&B, we’re bringing together an incredible lineup of musicians for a Sunday evening filled with live music, dancing, food, and great company.\nFEATURING LIVE PERFORMANCES BY:\n🎵 Chubby Carrier\n🎵 Face to Face R&B Band\n🎵 Dikki Du Zydeco Krewe\n🎵 The Greg Gordon Project\n📅 SUNDAY, DECEMBER 20, 2026\n📍 The Brass Room | Lafayette, LA\n🚪 Doors Open: 5 PM\n🎶 Live Music: 6 PM – Until\n🍽️ Complimentary Food Will Be Served\n🎟️ Admission: TBA\nThirty years is a milestone worth celebrating. Bring your friends, put on your dancing shoes, and join us for an unforgettable evening celebrating the music and musicians that make South Louisiana so special.\nMark your calendars, invite your friends, and spread the word!\nLET’S CELEBRATE 30 YEARS!\n#30YearsOfMusic #TheBrassRoom #GregGordon #DikkiCarrier #LouisianaMusic",
-"url": "https://happeningnext.com/event/greg-gordon-andamp-dikki-carrier-30th-anniversary-celebration-at-the-brass-room-eid3a0ee7jtjh",
-"image": "https://cdn.happeningnext.com/events9/banners/38390e7b8d431b2a2f23f5e6c446aa2c3a77fc071be16959d2d8044598bea20d-rimg-w960-h502-dc080808-gmir?v=1796198787",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"hot": true,
-"id": "1cd3831d34"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-20T17:30",
-"end": "2026-12-20T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "51e55e521f"
-},
-{
-"title": "Chili Dog Christmas with Fried Honey & friends and Amis Du Teche",
-"start": "2026-12-20T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon",
-"address": "215 E Convent St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🌭🎄 CHRISTMAS IS GETTING A LITTLE COUNTRY AT THE BLUE MOON! 🎄🌭\nJoin us December 20th for Chili Dog Xmas — a night of fried honey, good friends, and country Christmas tunes!\n🎶 6PM — Fried Honey & Friends\n🎶 8PM — Amis du Teche\nGrab your friends, bring your Christmas spirit, and come celebrate with us. It's gonna be a holly jolly honky-tonk kind of night! 🤠🎅\n📍 Blue Moon Saloon\n📅 December 20\n⏰ Music starts at 6PM",
-"url": "https://happeningnext.com/event/chili-dog-christmas-with-fried-honey-andamp-friends-and-amis-du-teche-eid3a0eedesx9",
-"image": "https://cdn.happeningnext.com/events1/banners/e8cff1daa4cfd09883ed03beab03b65b43e7599d0ea60d7f175874d4ec4ee796-rimg-w1200-h1552-dcf8f8e8-gmir?v=1796290835",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Blue Moon Saloon"
-],
-"id": "cbe09e9a8d"
-},
-{
-"title": "Christmas in the Park Presented by First Horizon Bank",
-"start": "2026-12-20T18:00",
-"end": "2026-12-20T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food",
-"family"
-],
-"desc": "Christmas in the Park Presented by First Horizon Bank December 18–21, 2026 | Moncus Park | Lafayette, Louisiana Lafayette's favorite holiday tradition returns to Moncus Park this December. Christmas in the Park draws thousands of guests each year for four nights of free admission, holiday light displays, live music, kids activities, a local artisans market, snow experiences, food trucks, festive treats, and so much more. Last year's event welcomed a record 23,000+ guests. Full details and the 2026 lineup coming soon. Free admission. All ages welcome. moncuspark.org/christmas",
-"url": "https://moncuspark.org/calendar-events/christmas-in-the-park-presented-by-first-horizon-bank/",
-"image": "https://moncuspark.org/wp-content/uploads/2025/01/Christmas-Graphics-5-e1779391529613.png",
-"source": "Moncus Park",
-"id": "cbfc6f6677"
-},
-{
-"title": "Asbury Choir Presents Messiah by G. F. Handel",
-"start": "2026-12-20T18:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "101 Live Oak Blvd, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Join us for an unforgettable evening of music and worship as the Asbury Choir and Orchestra present Handel’s Messiah!\nExperience the timeless beauty of this beloved musical masterpiece as we celebrate the story of Christ’s birth, God’s incredible love, and the hope of redemption found in Jesus.\nWhether Handel’s Messiah is a longtime Christmas tradition for you or you are experiencing it for the first time, we invite you to share in this beautiful evening of music, faith, and celebration.\nSunday, December 20 | 6:30 PM\nAsbury Sanctuary\nAdmission is FREE! This concert is our gift to the Acadiana community.\nInvite your family and friends and make this beautiful musical celebration part of your Christmas season. We can't wait to welcome you!",
-"url": "https://happeningnext.com/event/asbury-choir-presents-messiah-by-g-f-handel-eid3a0egtkw13",
-"image": "https://cdn.happeningnext.com/events4/banners/2b0c0a2952b8f89d2ff0f1473c49f831a646a125183e5d03046c372bf8fd0060-rimg-w730-h410-dc080808-gmir?v=1797499633",
-"source": "Happening Next (theatre)",
-"alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)"
-],
-"id": "d7cc3516ae"
 },
 {
 "title": "Ballet de Noël Acadien",
@@ -581,46 +232,24 @@
 "id": "59e2310c6f"
 },
 {
-"title": "Filles et Pères (Daughters and Fathers)",
-"start": "2026-12-20T19:00",
-"end": "2026-12-20T21:00",
+"title": "Artists’ Alliance",
+"start": "2026-12-21T09:00",
+"end": "2027-01-09T17:00",
 "allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
 "cats": [
-"music"
+"arts"
 ],
 "desc": "",
-"url": "https://www.hideawayonlee.com/events/hmjgx5qjxfphg61r6y1vh3hvlg8aht-p6cxm",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1789927430139-KXL1Q4LI6ZVNS9LO7WG8/805924360_1692821042843101_6953230594546101094_n.jpg",
-"source": "Hideaway on Lee",
-"alsoOn": [
-"Happening Next (music)"
-],
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-21",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
 "hot": true,
-"id": "a3d7d11d8b"
-},
-{
-"title": "Amis Du Teche",
-"start": "2026-12-20T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Amis du Teche\n\nRooted in the rich musical traditions of South Louisiana, Amis du Teche celebrates the sounds, culture, and heritage of Acadiana through the timeless spirit of Cajun music. Drawing inspiration from the communities along the Teche, the band embraces the melodies, rhythms, and storytelling that have made Louisiana music such a treasured part of the region's identity.\n\nWith a love for traditional sounds and the lively spirit of a good Louisiana dancehall, Amis du Teche brings music made for two-stepping, waltzing, and gathering with friends. Their music honors the generations of musicians who came before them while keeping the Cajun tradition alive for new audiences.\n\nWhether you're a lifelong Cajun music fan or simply looking for an authentic taste of South Louisiana, Amis du Teche brings the kind of music that makes you want to stay for one more dance.\n\nCome celebrate the music, culture, and spirit of Acadiana with Amis du Teche!",
-"url": "https://events.timely.fun/kw4jncf1/event/78517097/20261220200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Amis%20Du%20Teche%205-29_6K0w.png",
-"source": "Blue Moon Saloon",
-"id": "8d3b342bc3"
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -645,6 +274,47 @@
 "id": "682b46131b"
 },
 {
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-21T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-21",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"id": "5dbde0e439"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-21T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-21",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-21T17:30",
 "end": "2026-12-21T21:00",
@@ -662,6 +332,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "79ed8db446"
 },
 {
@@ -1071,6 +742,7 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "c68863470c"
 },
 {
@@ -3054,6 +2726,25 @@
 "id": "0f1877f52c"
 },
 {
+"title": "Zydeco & Cajun Dancing with Fleurish Forever",
+"start": "2027-01-20T17:30",
+"end": "2027-01-20T18:30",
+"allDay": false,
+"ongoing": false,
+"venue": "South Regional Library",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join Moriah Hargrave for a fun evening of dancing the Louisiana way. Discover new dances, grow your confidence, and celebrate Louisiana culture with an encouraging community.\n\nRegistration is recommended; walk-ins accommodated if room is available. Ages 18 & up.",
+"url": "https://lafayettela.libcal.com/event/17895433",
+"image": "",
+"source": "Lafayette Public Library",
+"id": "606e8a0b98"
+},
+{
 "title": "Liverpool Legends",
 "start": "2027-01-20T19:30",
 "end": null,
@@ -3424,25 +3115,6 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "fab40f278e"
-},
-{
-"title": "The Great Unknown Record Release Party",
-"start": "2027-01-23T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Warehouse 535",
-"address": "535 Garfield St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Brother Dege “The Great Unknown”\nRecord Release Party\nSaturday January 23rd. 7:00PM\nCDs and LPs Will Be Available for Sale!!\nOfficial Worldwide Release Will Be Jan 29th.\nCome early and listen to the debut of this amazing new album at concert volume, and then catch a special live performance by Santeria and The Brethren!\nSpecial guest include Mike Dean, Michael Juan Nunez, Eric Adcock, Shawn Carter, Troy Richard, Tom Portman, and more…",
-"url": "https://happeningnext.com/event/the-great-unknown-record-release-party-eid3a0eg9f3lk",
-"image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w1200-h1855-dc080808-gmir?v=1797164986",
-"source": "Happening Next (performances)",
-"id": "b5b81d903b"
 },
 {
 "title": "Babysitting Ryan | SpinSpinSpin | Kill Larry",

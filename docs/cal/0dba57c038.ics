@@ -21,19 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:682b46131b@bontemps
+UID:0dba57c038@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261221T090000
-DTEND;TZID=America/Chicago:20261221T170000
-SUMMARY:Kate Gordon: Tender Terrain
-LOCATION:Acadiana Center for the Arts
-DESCRIPTION:https://acadianacenterforthearts.org/kate-gordon/?occurrence=20
- 26-12-21
-URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kate Gordon: Tender Terrain
-TRIGGER:-PT1H
-END:VALARM
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AUDITIONS - PAS D’NOUVELLES DU TOUT
+LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
+DESCRIPTION:https://happeningnext.com/event/auditions-pas-d’nouvelles-du-
+ tout-eid3a0ehdtevi
+URL:https://happeningnext.com/event/auditions-pas-d’nouvelles-du-tout-eid
+ 3a0ehdtevi
 END:VEVENT
 END:VCALENDAR

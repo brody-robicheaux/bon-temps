@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T19:55:31Z",
+"updated": "2026-12-22T02:09:02Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -18,9 +18,8 @@
 },
 {
 "name": "Moncus Park",
-"ok": false,
-"count": 2,
-"note": "TimeoutError: The read operation timed out (showing last good results)"
+"ok": true,
+"count": 4
 },
 {
 "name": "Lafayette Travel",
@@ -50,7 +49,7 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Happening Next (performances)",
@@ -60,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 8
+"count": 10
 },
 {
 "name": "Happening Next (dance)",
@@ -90,12 +89,12 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 12
+"count": 13
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (fitness)",
@@ -140,8 +139,9 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 3,
+"note": "RuntimeError: no event links on the events page (47724 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -251,25 +251,6 @@
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-21T09:00",
-"end": "2026-12-21T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "682b46131b"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -390,7 +371,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "4d71f0c5f1"
 },
 {
@@ -676,8 +660,7 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "f4ebb824a6",
-"alsoOn": []
+"id": "f4ebb824a6"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -761,6 +744,7 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "c68863470c"
 },
 {
@@ -823,6 +807,7 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
+"hot": true,
 "id": "ca5d635c8b"
 },
 {
@@ -1238,8 +1223,7 @@
 "url": "https://moncuspark.org/calendar-events/farmersmarket/",
 "image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
 "source": "Moncus Park",
-"id": "640ad61fd0",
-"alsoOn": []
+"id": "640ad61fd0"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -1774,6 +1758,28 @@
 "id": "a7c57a106f"
 },
 {
+"title": "AUDITIONS - PAS D’NOUVELLES DU TOUT",
+"start": "2027-01-09T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/auditions-pas-d’nouvelles-du-tout-eid3a0ehdtevi",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yZDM3YzExMjg0MjZkMzM3NDFiNGNiOTMyNjc1NGIxMzRmNTU0ZDM3YjM2MGZjNDJmYmE0ZmQxODcwMGJiMTc0LXJpbWctdzEyMDAtaDcxMC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Nzc4NTI0NA.avif",
+"source": "Happening Next (theatre)",
+"alsoOn": [
+"Happening Next (comedy)"
+],
+"id": "0dba57c038"
+},
+{
 "title": "Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Continues",
 "start": "2027-01-09T00:00",
 "end": null,
@@ -1999,7 +2005,8 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43"
+"id": "ad1e503f43",
+"alsoOn": []
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2341,6 +2348,25 @@
 "id": "8ef4f0ee3a"
 },
 {
+"title": "Lunch & Learn: Understanding Louisiana Medicaid Waivers",
+"start": "2027-01-15T11:00",
+"end": "2027-01-15T13:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Lafayette LA, Lafayette, LA",
+"address": "1318 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Join us for Hub City Lunch & Learn!\nUnderstanding Louisiana Medicaid Waivers\nTrying to figure out what support is available for yourself, a loved one, or someone you serve? Join Hub City Connect for a free Lunch & Learn hosted by Leading Home Care of Lafayette and Louisiana Department of Health. We’ll cover Louisiana Medicaid waivers and related long-term care programs, how to get started, and where to turn for help with the application process.\nHear from Jill Rathbun and Lesley Deshotels with the Louisiana Department of Health and Tara Lowery and Farah Cormier with Leading Home Care of Louisiana.\n-Friday, January 15, 2027 |\n11:00 AM–1:00 PM\n-Leading Home Care – Lafayette\nSt. Pierre’s Center for the Arts\n206 La Rue France, Lafayette, LA\nFree to attend. RSVP required.\ntinyurl.com/HubCityLunch⁠￼\nKnow a caregiver, family member, or healthcare professional who could use this information? Share this with them!",
+"url": "https://happeningnext.com/event/lunch-andamp-learn-understanding-louisiana-medicaid-waivers-eid3a0eg9fdrj",
+"image": "https://cdn.happeningnext.com/events4/banners/5af129a5a6833329b17c1985cea6a3fe3cd40d9182eab6dc82cbb00a645e4054-rimg-w619-h960-dcf8f8f8-gmir?v=1797797391",
+"source": "Happening Next (health wellness)",
+"id": "8fd95cbc88"
+},
+{
 "title": "A Guided Tour of Current Exhibitions",
 "start": "2027-01-15T12:00",
 "end": "2027-01-15T13:00",
@@ -2418,7 +2444,8 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3"
+"id": "72848b80e3",
+"alsoOn": []
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -2501,6 +2528,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -2987,6 +3015,25 @@
 "id": "8900bf6597"
 },
 {
+"title": "King Cake Crawl - Hosted by Geaux Out",
+"start": "2027-01-23T08:30",
+"end": "2027-01-23T11:00",
+"allDay": false,
+"ongoing": false,
+"venue": "801 E University Ave, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "💜💚💛 IT’S BACK! 💛💚💜\nGeaux Out’s 3rd Annual King Cake Crawl is officially here, and tickets are NOW AVAILABLE for our most popular event of the year!\nGrab your friends, hop aboard the trolley, and join us for a delicious morning of sampling king cakes around Lafayette! Discover new favorites, revisit beloved classics, and celebrate Mardi Gras season in true Louisiana style.\n🎭 2027 King Cake Crawl Dates:\n• Saturday, January 9\n• Saturday, January 16\n• Saturday, January 23\n• Saturday, January 30\n• Saturday, February 6\n⏰ 8:30 AM – 11:00 AM\n🎟️ $45 per person\n🚎 Includes your trolley ride and delicious king cake bites at EVERY stop!\nWe’re offering only ONE tour per day, and this event is a fan favorite, so don’t wait to grab your seats!\n📲 Text Lauren at (337) 349-6602 to reserve your tickets!\nCome hungry, bring your krewe, and laissez les bons temps rouler!\n#GeauxOut #KingCakeCrawl #MardiGras2027 #LafayetteLA #EatLocal #KingCakeSeason #LaissezLesBonsTempsRouler",
+"url": "https://happeningnext.com/event/king-cake-crawl-hosted-by-geaux-out-eid3a0ehgmesj",
+"image": "https://cdn.happeningnext.com/events1/banners/f297769a9d2f9d85a2d3bb63ebfd21ef318d2a54cf8c9eec6e6aece7b5163724-rimg-w877-h960-dcf8f8f8-gmir?v=1797797403",
+"source": "Happening Next (food & drinks)",
+"id": "a97d35a057"
+},
+{
 "title": "Mardi Gras Sip & Thrift",
 "start": "2027-01-23T10:00",
 "end": "2027-01-23T17:00",
@@ -3132,6 +3179,25 @@
 "image": "",
 "source": "Blue Moon Saloon",
 "id": "e15608b37c"
+},
+{
+"title": "Harland Williams: COMZILLA Comedy Tour 2027",
+"start": "2027-01-24T20:30",
+"end": "2027-01-24T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "Hilton-Lafayette, 1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy presents Harland Williams: COMZILLA Comedy Tour\nSunday, January 24th at 6:30PM & 8:30PM\nTickets go on sale on Friday, Aug. 14th to the general public at 8:00 AM. Mailing list subscribers get early access now (check your email)\nVIP (reserved seating in the first 3 rows) and General Admission tickets available (plus taxes/fees).\nComedian and Actor Harland Williams is known the world over for his hilarious movie roles and outlandish stand up and sketch comedy routines. From his unforgettable roles in films such as Dumb and Dumber, Something about Mary, Half Baked, Rocketman, Sorority Boys, Down Periscope and so many more.\nHarland has been described as a scene stealing actor whose unique portrayals of his characters keep them etched in the minds of filmgoers everywhere. Add to this his incredible stand up comedy routines, which have been seen on Letterman, The Tonight Show, Conan O’Brian, HBO, Comedy Central and everywhere else.\nDescribed as sharp, witty, unpredictable and original; Harland is the true master of joke telling and crowd interaction. His improvisational skills led to him winning the award for best improviser on NBC’s prime time series, ‘Thank God You Are Here’ (available on YouTube ).\nHarland Williams is the rare comic artist who has managed to master both Stand Up and Sketch comedy and combine them both masterfully into his shows. Fresh, funny and always full of the unexpected, Harland’s incredible shows are not to be missed.\n\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is inside the DoubleTree Hotel at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating on a first-come, first-served basis | Drinks can be purchased at the bar | 2 full bars and a restaurant on-site.",
+"url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0egffwgk",
+"image": "https://cdn.happeningnext.com/events2/banners/0381c7d080826883d22d3deab9c75e6a8ed16ca5447a11e77a7bd5a1488532bf-rimg-w960-h540-dc080808-gmir?v=1797890909",
+"source": "Happening Next (comedy)",
+"id": "cb8f8181c6"
 },
 {
 "title": "The Link Up w/ Sadney",

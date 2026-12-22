@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8fd95cbc88@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270115T110000
+DTEND;TZID=America/Chicago:20270115T130000
+SUMMARY:Lunch & Learn: Understanding Louisiana Medicaid Waivers
+LOCATION:Lafayette LA\, Lafayette\, LA\, 1318 Camellia Blvd\, Lafayette
+DESCRIPTION:Join us for Hub City Lunch & Learn!\nUnderstanding Louisiana Me
+ dicaid Waivers\nTrying to figure out what support is available for yoursel
+ f\, a loved one\, or someone you serve? Join Hub City Connect for a free L
+ unch & Learn hosted by Leading Home Care of Lafayette and Louisiana Depart
+ ment of Health. We’ll cover Louisiana Medicaid waivers and related long-
+ term care programs\, how to get started\, and where to turn for help with 
+ the application process.\nHear from Jill Rathbun and Lesley Deshotels with
+  the Louisiana Department of Health and Tara Lowery and Farah Cormier with
+  Leading Home Care of Louisiana.\n-Friday\, January 15\, 2027 |\n11:00 AM
+ –1:00 PM\n-Leading Home Care – Lafayette\nSt. Pierre’s Center for th
+ e Arts\n206 La Rue France\, Lafayette\, LA\nFree to attend. RSVP required.
+ \ntinyurl.com/HubCityLunch⁠￼\nKnow a caregiver\, family member\, or he
+ althcare professional who could use this information? Share this with them
+ !\n\nhttps://happeningnext.com/event/lunch-andamp-learn-understanding-loui
+ siana-medicaid-waivers-eid3a0eg9fdrj
+URL:https://happeningnext.com/event/lunch-andamp-learn-understanding-louisi
+ ana-medicaid-waivers-eid3a0eg9fdrj
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch & Learn: Understanding Louisiana Medicaid Waivers
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

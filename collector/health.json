@@ -3,13 +3,13 @@
   "usual": 4
  },
  "Acadiana Center for the Arts": {
-  "usual": 12
+  "usual": 10
  },
  "Acadiana Center for the Arts (all events)": {
-  "usual": 11
+  "usual": 10
  },
  "Moncus Park": {
-  "usual": 4
+  "usual": 3
  },
  "Lafayette Travel": {
   "usual": 25
@@ -24,7 +24,7 @@
   "usual": 8
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 25
+  "usual": 26
  },
  "Happening Next (theatre)": {
   "usual": 10
@@ -42,7 +42,7 @@
   "usual": 18
  },
  "Happening Next (music)": {
-  "usual": 42
+  "usual": 44
  },
  "Happening Next (art)": {
   "usual": 32
@@ -57,10 +57,10 @@
   "usual": 12
  },
  "Happening Next (fitness)": {
-  "usual": 12
+  "usual": 13
  },
  "Happening Next (festivals)": {
-  "usual": 9
+  "usual": 10
  },
  "Cité des Arts": {
   "usual": 8
@@ -71,7 +71,7 @@
   "why": "found no events (it usually has some)"
  },
  "Ragin' Cajuns home games": {
-  "usual": 20
+  "usual": 23
  },
  "Submitted": {
   "usual": 1,
@@ -79,12 +79,10 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 3,
-  "since": "2026-12-22T02:09:00+00:00",
-  "why": "RuntimeError: no event links on the events page (47724 bytes) (showing last good results)"
+  "usual": 3
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 2
+  "usual": 3
  },
  "Lafayette Public Library": {
   "usual": 4
@@ -94,7 +92,7 @@
  },
  "Wonderland Performing Arts": {},
  "Bon Temps": {
-  "usual": 3
+  "usual": 2
  },
  "Louisiana Secretary of State (elections)": {
   "usual": 1,

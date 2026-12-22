@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:253bd8c063@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270125T190000
+DTEND;TZID=America/Chicago:20270125T210000
+SUMMARY:🎶 The Brass Room presents: The Greg Gordon Project
+LOCATION:The Brass Room\, 1302 Surrey St\, Lafayette
+DESCRIPTION:🎺 Monday nights hit a little differently at The Brass Room.\
+ n🥁 Join The Greg Gordon Project for an evening of infectious grooves\, 
+ soulful improvisation\, musical chemistry and unapologetically funky live 
+ music.\nCome grab a drink\, settle in and start your year on the good foot
+ .\n📅 Monday\, January 25\, 2027\n⏰ 7–10 PM\n📍 The Brass Room\n13
+ 01 Surrey Street | Lafayette\, LA\n#TheGregGordonProject #TheBrassRoom #EX
+ Perience #LiveMusic #LafayetteLA #SupportLiveMusic\n\nhttps://happeningnex
+ t.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ehgmcil
+URL:https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon
+ -project-eid3a0ehgmcil
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎶 The Brass Room presents: The Greg Gordon Project
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

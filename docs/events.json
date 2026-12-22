@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T02:09:02Z",
+"updated": "2026-12-22T08:51:39Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,17 +9,17 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 12
+"count": 10
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Lafayette Travel",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 25
+"count": 26
 },
 {
 "name": "Happening Next (theatre)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 42
+"count": 44
 },
 {
 "name": "Happening Next (art)",
@@ -99,12 +99,12 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 12
+"count": 13
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Cité des Arts",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 20
+"count": 23
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -139,14 +139,13 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 3,
-"note": "RuntimeError: no event links on the events page (47724 bytes) (showing last good results)"
+"ok": true,
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -166,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 3
+"count": 2
 }
 ],
 "events": [
@@ -211,129 +210,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Ballet de Noël Acadien",
-"start": "2026-12-20T18:30",
-"end": "2026-12-21T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"theater"
-],
-"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
-"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "59e2310c6f"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-21T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-21",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-21T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-21",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"id": "5dbde0e439"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-21T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-21",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-21T17:30",
-"end": "2026-12-21T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "79ed8db446"
-},
-{
-"title": "Ballet de Noël Acadien",
-"start": "2026-12-21T18:30",
-"end": "2026-12-21T20:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"theater"
-],
-"desc": "Ballet de Noël Acadien, Bluebirds Ballet Company's Cajun-inspired Christmas ballet, is sure to warm your heart and leave you ready to celebrate Christmas in Acadiana! Join Marie-Claire as her dreams of a Louisiana White Christmas come true! Community Event Disclosure: As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
-"url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/Ballet-Noel.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "f24f44f8a9"
-},
-{
 "title": "Beads & Blessings Showcase @ Jeni’s Gifts",
 "start": "2026-12-22T00:00",
 "end": null,
@@ -354,6 +230,26 @@
 "Happening Next (exhibitions)"
 ],
 "id": "f08ee92970"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-22T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-22",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -378,6 +274,47 @@
 "id": "4d71f0c5f1"
 },
 {
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-22T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-22",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"id": "cc1958f35b"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-22T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-22",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
+},
+{
 "title": "Noël Acadien au Village",
 "start": "2026-12-22T17:30",
 "end": "2026-12-22T21:00",
@@ -395,6 +332,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "80d47c3a49"
 },
 {
@@ -1737,6 +1675,25 @@
 "id": "556b7c96a1"
 },
 {
+"title": "Julian Primeaux",
+"start": "2027-01-08T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Southern Rock",
+"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
+"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "fa639acef6"
+},
+{
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
 "start": "2027-01-08T23:59",
 "end": "2027-01-09T01:59",
@@ -2005,8 +1962,7 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43",
-"alsoOn": []
+"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2444,8 +2400,7 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3",
-"alsoOn": []
+"id": "72848b80e3"
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -3031,6 +2986,9 @@
 "url": "https://happeningnext.com/event/king-cake-crawl-hosted-by-geaux-out-eid3a0ehgmesj",
 "image": "https://cdn.happeningnext.com/events1/banners/f297769a9d2f9d85a2d3bb63ebfd21ef318d2a54cf8c9eec6e6aece7b5163724-rimg-w877-h960-dcf8f8f8-gmir?v=1797797403",
 "source": "Happening Next (food & drinks)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
 "id": "a97d35a057"
 },
 {
@@ -3198,6 +3156,29 @@
 "image": "https://cdn.happeningnext.com/events2/banners/0381c7d080826883d22d3deab9c75e6a8ed16ca5447a11e77a7bd5a1488532bf-rimg-w960-h540-dc080808-gmir?v=1797890909",
 "source": "Happening Next (comedy)",
 "id": "cb8f8181c6"
+},
+{
+"title": "🎶 The Brass Room presents: The Greg Gordon Project",
+"start": "2027-01-25T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "The Brass Room",
+"address": "1302 Surrey St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"theater"
+],
+"desc": "🎺 Monday nights hit a little differently at The Brass Room.\n🥁 Join The Greg Gordon Project for an evening of infectious grooves, soulful improvisation, musical chemistry and unapologetically funky live music.\nCome grab a drink, settle in and start your year on the good foot.\n📅 Monday, January 25, 2027\n⏰ 7–10 PM\n📍 The Brass Room\n1301 Surrey Street | Lafayette, LA\n#TheGregGordonProject #TheBrassRoom #EXPerience #LiveMusic #LafayetteLA #SupportLiveMusic",
+"url": "https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ehgmcil",
+"image": "https://cdn.happeningnext.com/events9/banners/c52366462ef0f5c66de350a242fd2c5a52f786bd9c12fada5a69ba7289de244a-rimg-w1200-h628-dc080808-gmir?v=1797797393",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "253bd8c063"
 },
 {
 "title": "The Link Up w/ Sadney",
@@ -4356,6 +4337,102 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "a8fbb80ac8"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-02-19T08:30",
+"end": "2027-02-19T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0fr25",
+"image": "https://cdn.happeningnext.com/events2/banners/2ae96b684dcc4412a06a30eda05012013baad29447747093f72f78693949f64f-rimg-w1200-h675-dcd8c8b8-gmir?v=1796107557",
+"source": "Happening Next (fitness)",
+"id": "10f5ddf259"
+},
+{
+"title": "Ragin' Cajuns Softball vs Oklahoma",
+"start": "2027-02-19T15:30",
+"end": "2027-02-19T17:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15677&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "24f53e6b23"
+},
+{
+"title": "Ragin' Cajuns Baseball vs Missouri State",
+"start": "2027-02-19T18:00",
+"end": "2027-02-19T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15588&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "c4e285dbfe"
+},
+{
+"title": "Ragin' Cajuns Softball vs Southeastern",
+"start": "2027-02-19T18:00",
+"end": "2027-02-19T20:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15678&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "db99dcb148"
+},
+{
+"title": "Skye Isaac: Cinema Serenade",
+"start": "2027-02-19T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "801 Mudd Ave, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"arts"
+],
+"desc": "Expect an enchanting evening of unforgettable songs from the silver screen when Skye Isaac performs beloved classics and contemporary favorites from iconic movie soundtracks.\nJoin Skye, a Lafayette native whose talent has sparked national attention, and a special guest or two when she celebrates the music that has brought some of cinema's most memorable moments to life. Who doesn't love Prince's \"Purple Rain\" or Celine Dion's \"My Hear Will Go On?\"",
+"url": "https://happeningnext.com/event/skye-isaac-cinema-serenade-eid3a0e7ulhvw",
+"image": "https://cdn.happeningnext.com/events3/banners/d3ce9219d302b0276649271a84c9474f9f7541b7af00efe426f9177f192ae49c-rimg-w820-h360-dc080808-gmir?v=1792857406",
+"source": "Happening Next (music)",
+"id": "265e83f853"
 }
 ]
 }

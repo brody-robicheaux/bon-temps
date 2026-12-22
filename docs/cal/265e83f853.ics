@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:265e83f853@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270219T193000
+DTEND;TZID=America/Chicago:20270219T213000
+SUMMARY:Skye Isaac: Cinema Serenade
+LOCATION:801 Mudd Ave\, Lafayette
+DESCRIPTION:Expect an enchanting evening of unforgettable songs from the si
+ lver screen when Skye Isaac performs beloved classics and contemporary fav
+ orites from iconic movie soundtracks.\nJoin Skye\, a Lafayette native whos
+ e talent has sparked national attention\, and a special guest or two when 
+ she celebrates the music that has brought some of cinema's most memorable 
+ moments to life. Who doesn't love Prince's "Purple Rain" or Celine Dion's 
+ "My Hear Will Go On?"\n\nhttps://happeningnext.com/event/skye-isaac-cinema
+ -serenade-eid3a0e7ulhvw
+URL:https://happeningnext.com/event/skye-isaac-cinema-serenade-eid3a0e7ulhv
+ w
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Skye Isaac: Cinema Serenade
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

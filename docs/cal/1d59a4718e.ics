@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1d59a4718e@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T183000
+DTEND;TZID=America/Chicago:20270109T210000
+SUMMARY:"Wing" In The New Year Fundraiser
+LOCATION:Cité des Arts\, 109 Vine St\, Lafayette
+DESCRIPTION:A fun fundraiser benefitting Cité des Arts! The more you give 
+ the hotter it gets for Executive Director Daniel Ladmirault!\n\nhttps://ww
+ w.citedesarts.org/events/wing-in-the-new-year-fundraiser
+URL:https://www.citedesarts.org/events/wing-in-the-new-year-fundraiser
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:"Wing" In The New Year Fundraiser
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

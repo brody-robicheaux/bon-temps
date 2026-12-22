@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T08:51:39Z",
+"updated": "2026-12-22T17:34:48Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 8
+"count": 10
 },
 {
 "name": "Lafayette city government",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -268,9 +268,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "4d71f0c5f1"
 },
 {
@@ -375,6 +372,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/collaboratory%2012-22_2qC5.png",
 "source": "Blue Moon Saloon",
 "id": "af3b17e52a"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-23T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "aa7c426f45"
 },
 {
 "title": "Ageless Healthcare 18th Annual Christmas Bash",
@@ -1675,25 +1691,6 @@
 "id": "556b7c96a1"
 },
 {
-"title": "Julian Primeaux",
-"start": "2027-01-08T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Southern Rock",
-"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
-"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "fa639acef6"
-},
-{
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
 "start": "2027-01-08T23:59",
 "end": "2027-01-09T01:59",
@@ -1919,6 +1916,25 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "3d65e22fb5"
+},
+{
+"title": "\"Wing\" In The New Year Fundraiser",
+"start": "2027-01-09T18:30",
+"end": "2027-01-09T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"community"
+],
+"desc": "A fun fundraiser benefitting Cité des Arts! The more you give the hotter it gets for Executive Director Daniel Ladmirault!",
+"url": "https://www.citedesarts.org/events/wing-in-the-new-year-fundraiser",
+"image": "https://static.wixstatic.com/media/62d2c2_99dd7014e495431baa0bc8e99b138888~mv2.png/v1/fill/w_1080,h_1350,al_c/62d2c2_99dd7014e495431baa0bc8e99b138888~mv2.png",
+"source": "Cité des Arts",
+"id": "1d59a4718e"
 },
 {
 "title": "3rd Annual Lovers or Friends Social Event: 50 Shades of Red",
@@ -2422,9 +2438,9 @@
 "id": "f7f36ee5b0"
 },
 {
-"title": "Supercollider! an improv comedy showcase - January 15, 2027",
+"title": "Supercollider",
 "start": "2027-01-15T19:30",
-"end": null,
+"end": "2027-01-15T21:30",
 "allDay": false,
 "ongoing": false,
 "venue": "Cité des Arts",
@@ -2434,15 +2450,16 @@
 "cats": [
 "theater"
 ],
-"desc": "Silverbacks Improv Theatre presents SuperCollider! an improv comedy showcase!\n\nThis month's SuperCollider! will be hosted by Tiffany Steward.\nWith Improv By Rainbow Riot, Marvelous Misfits, and Mawgawita Babies.",
-"url": "https://happeningnext.com/event/supercollider-an-improv-comedy-showcase-january-15-2027-eid3a0egtkwxl",
-"image": "https://cdn.happeningnext.com/events2/banners/4ad38762eef315d4e7790df605dd0749d847cdfba3fc9531907ecfa8ef980196-rimg-w1200-h676-dcd8d8f8-gmir?v=1797499639",
-"source": "Happening Next (theatre)",
+"desc": "Start your New Year with Silverbacks Improv's long running Supercollider!",
+"url": "https://www.citedesarts.org/events/supercollider-11",
+"image": "https://static.wixstatic.com/media/62d2c2_8c010a35ea234fd0aff5ea8cf0357545~mv2.jpg/v1/fill/w_1640,h_924,al_c,q_85/62d2c2_8c010a35ea234fd0aff5ea8cf0357545~mv2.jpg",
+"source": "Cité des Arts",
 "alsoOn": [
 "Happening Next (art)",
-"Happening Next (comedy)"
+"Happening Next (comedy)",
+"Happening Next (theatre)"
 ],
-"id": "8c66172a26"
+"id": "e31b37bd57"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -2989,6 +3006,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "a97d35a057"
 },
 {

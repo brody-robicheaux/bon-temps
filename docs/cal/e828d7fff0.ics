@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e828d7fff0@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270103T150000
+DTEND;TZID=America/Chicago:20270103T180000
+SUMMARY:Paint Your Pet
+LOCATION:1014 Bertrand Dr\, Lafayette
+DESCRIPTION:🐾🎨 Paint Your Pet!\nTurn your favorite pet into a one-of-
+ a-kind painting with guided instruction—no experience needed.\n📅 Sund
+ ay\, January 3\n⏰ 3:00–6:00 PM\n📍 1014 Bertrand Dr.\, Lafayette\n
+ 💵 $55 per seat\nReserve your seat and submit your pet picture at lafaye
+ ttepaintparty.com. We can't wait to paint your best friend with you!\n\nht
+ tps://happeningnext.com/event/paint-your-pet-eid3a0ehm291p
+URL:https://happeningnext.com/event/paint-your-pet-eid3a0ehm291p
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paint Your Pet
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

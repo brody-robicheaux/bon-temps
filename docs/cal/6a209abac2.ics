@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6a209abac2@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T170000
+DTEND;TZID=America/Chicago:20270109T183000
+SUMMARY:A Celebration of Music by Black Composers
+LOCATION:Acadiana Center for the Arts\, 101 W Vermilion St\, Lafayette
+DESCRIPTION:Join us in a celebration of the rich and diverse contributions 
+ of Black composers to our musical heritage. The concert features solo and 
+ chamber works by composers historically underrepresented in the classical 
+ music repertoire\, alongside beloved jazz selections.\nPerformed by LAMTA 
+ members and local musicians\, this performance offers our community an opp
+ ortunity to discover new works\, enjoy familiar favorites\, and experience
+  a broader and more inclusive musical tradition.\nAdmission is free. All a
+ re welcome!\n\nhttps://happeningnext.com/event/a-celebration-of-music-by-b
+ lack-composers-eid3a0ef86445
+URL:https://happeningnext.com/event/a-celebration-of-music-by-black-compose
+ rs-eid3a0ef86445
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:A Celebration of Music by Black Composers
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

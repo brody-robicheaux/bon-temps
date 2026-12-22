@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:34:48Z",
+"updated": "2026-12-22T23:04:43Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 26
+"count": 27
 },
 {
 "name": "Happening Next (theatre)",
@@ -69,17 +69,17 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 18
+"count": 19
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 44
+"count": 45
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 32
+"count": 34
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 3
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -761,7 +761,6 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
-"hot": true,
 "id": "ca5d635c8b"
 },
 {
@@ -1347,6 +1346,25 @@
 "id": "a713981777"
 },
 {
+"title": "Paint Your Pet",
+"start": "2027-01-03T15:00",
+"end": "2027-01-03T18:00",
+"allDay": false,
+"ongoing": false,
+"venue": "1014 Bertrand Dr, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "🐾🎨 Paint Your Pet!\nTurn your favorite pet into a one-of-a-kind painting with guided instruction—no experience needed.\n📅 Sunday, January 3\n⏰ 3:00–6:00 PM\n📍 1014 Bertrand Dr., Lafayette\n💵 $55 per seat\nReserve your seat and submit your pet picture at lafayettepaintparty.com. We can't wait to paint your best friend with you!",
+"url": "https://happeningnext.com/event/paint-your-pet-eid3a0ehm291p",
+"image": "https://cdn.happeningnext.com/events7/banners/751c74f9484acd13991c59e63774645887e3bb475054545187a6b6ad2d01110e-rimg-w1200-h1552-dc281848-gmir?v=1797890926",
+"source": "Happening Next (art)",
+"id": "e828d7fff0"
+},
+{
 "title": "Rusty Metoyer & Zydeco Krush",
 "start": "2027-01-03T17:00",
 "end": "2027-01-03T20:00",
@@ -1791,7 +1809,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "1696ec9f0a"
 },
 {
@@ -1897,6 +1914,29 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/MG-4_9EC54678-D29E-C676-901C3E3833CF026A_9ec7576c-b17e-db9b-7a6f59ffb2a8f10e.png",
 "source": "Lafayette Travel",
 "id": "2758e39907"
+},
+{
+"title": "A Celebration of Music by Black Composers",
+"start": "2027-01-09T17:00",
+"end": "2027-01-09T18:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us in a celebration of the rich and diverse contributions of Black composers to our musical heritage. The concert features solo and chamber works by composers historically underrepresented in the classical music repertoire, alongside beloved jazz selections.\nPerformed by LAMTA members and local musicians, this performance offers our community an opportunity to discover new works, enjoy familiar favorites, and experience a broader and more inclusive musical tradition.\nAdmission is free. All are welcome!",
+"url": "https://happeningnext.com/event/a-celebration-of-music-by-black-composers-eid3a0ef86445",
+"image": "https://cdn.happeningnext.com/events1/banners/c0ee28952ec5b5b76f272709277008149b423092766b661c22da6166e71a82c1-rimg-w1080-h1080-dcf8f8f8-gmir?v=1797971053",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (concerts)",
+"Happening Next (music)"
+],
+"id": "6a209abac2"
 },
 {
 "title": "January ArtWalk",
@@ -2041,6 +2081,25 @@
 "Happening Next (performances)"
 ],
 "id": "b926a818fd"
+},
+{
+"title": "UDA - Louisiana Dance Challenge",
+"start": "2027-01-10T08:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"family"
+],
+"desc": "UDA - Louisiana Dance Challenge\nThe UDA Louisiana Regional brings dance teams together for an exciting day of competition. Teams from across the region will take the floor to showcase their skills, school spirit and dedication as they compete for a chance to advance on the road to Nationals.\nWe look forward to seeing you at this exciting Varsity Spirit event. Get ready for incredible performances that showcase skill and teamwork in a series of non-stop routines. Bring your friends and family to share in the fun and make memories to last a lifetime!\nTicket Information\nBox Office is Scheduled to Open by 7 AM on Sunday, January 10th\nTicket Prices*\nAdults (17-64): $22.75\nKids (6-16): $17.75",
+"url": "https://www.cajundome.com/events/detail/udala2027",
+"image": "",
+"source": "Cajundome",
+"id": "04650feb8f"
 },
 {
 "title": "Trouble Down Teche",
@@ -3173,6 +3232,10 @@
 "url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0egffwgk",
 "image": "https://cdn.happeningnext.com/events2/banners/0381c7d080826883d22d3deab9c75e6a8ed16ca5447a11e77a7bd5a1488532bf-rimg-w960-h540-dc080808-gmir?v=1797890909",
 "source": "Happening Next (comedy)",
+"alsoOn": [
+"Happening Next (art)"
+],
+"hot": true,
 "id": "cb8f8181c6"
 },
 {
@@ -3478,6 +3541,7 @@
 "alsoOn": [
 "Happening Next (art)"
 ],
+"hot": true,
 "id": "09503661c5"
 },
 {

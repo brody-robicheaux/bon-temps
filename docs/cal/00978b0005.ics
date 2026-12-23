@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc1958f35b@bontemps
+UID:00978b0005@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261222T090000
+DTSTART;TZID=America/Chicago:20261223T090000
 DTEND;TZID=America/Chicago:20261223T170000
 SUMMARY:Sebastian Lodrige: Burden | Artificial & Natural
 LOCATION:Acadiana Center for the Arts
 DESCRIPTION:https://acadianacenterforthearts.org/sebastian-lodrige/?occurre
- nce=2026-12-22
+ nce=2026-12-23
 URL:https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026
- -12-22
+ -12-23
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Sebastian Lodrige: Burden | Artificial & Natural

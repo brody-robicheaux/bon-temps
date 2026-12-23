@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T05:57:24Z",
+"updated": "2026-12-23T13:42:02Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 27
+"count": 28
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 25
+"count": 27
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,17 +69,17 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 19
+"count": 20
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 45
+"count": 49
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 34
+"count": 33
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -104,12 +104,12 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Lafayette city government",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 23
+"count": 25
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 4,
-"note": "RuntimeError: no event links on the events page (47928 bytes) (showing last good results)"
+"ok": true,
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -166,7 +165,7 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 2
+"count": 1
 }
 ],
 "events": [
@@ -211,27 +210,8 @@
 "id": "59f28890ec"
 },
 {
-"title": "Beads & Blessings Showcase @ Jeni’s Gifts",
-"start": "2026-12-22T00:00",
-"end": null,
-"allDay": true,
-"ongoing": false,
-"venue": "Jeni's Gifts",
-"address": "100 Huggins Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/beads-andamp-blessings-showcase-jeni’s-gifts-eid3a0egl1xvr",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lN2NkNGUxMjVjZDA0NTRkOWU4YTMyOWVlODVmNjhmYTQ4NTA4OGZjZjdjMzcxMmJiM2ZmYjhkZTlmZjEwZTM1LXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTczNTk4MDk.avif",
-"source": "Happening Next (art)",
-"id": "f08ee92970"
-},
-{
 "title": "Artists’ Alliance",
-"start": "2026-12-22T09:00",
+"start": "2026-12-23T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -243,92 +223,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-22",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-23",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-22T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-22",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"id": "cc1958f35b"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-22T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-22",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-22T17:30",
-"end": "2026-12-22T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "80d47c3a49"
-},
-{
-"title": "The Collaboratory Open Jam Night",
-"start": "2026-12-22T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "THE COLLABORATORY OPEN JAM\n\nJoin us Tuesday, December 22 at the Blue Moon Saloon for a night of live music, good vibes, and community!\n\n \n\nHappy Hour: 5–8 PM\nSign-Ups: 8 PM\nJam Starts: 8:30 PM\nNO COVER — FREE ENTRY!\n\n \n\nBring your instrument, your voice, or just your good vibes! Whether you're ready to jump on stage or just hang out and enjoy the music, everyone's welcome.\n\n \n\nNeed somewhere to sleep? We've got you covered! Book a room with us and enjoy FREE entry + a FREE drink! Get the full Blue Moon Saloon experience all in one place.\n\nVisit www.BlueMoonSaloon.com to learn more and book your stay!",
-"url": "https://events.timely.fun/kw4jncf1/event/78517111/20261222200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/collaboratory%2012-22_2qC5.png",
-"source": "Blue Moon Saloon",
-"id": "af3b17e52a"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -351,6 +250,47 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "aa7c426f45"
+},
+{
+"title": "Sebastian Lodrige: Burden | Artificial & Natural",
+"start": "2026-12-23T09:00",
+"end": "2026-12-23T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
+"source": "Acadiana Center for the Arts",
+"id": "00978b0005"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-23T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-23",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Ageless Healthcare 18th Annual Christmas Bash",
@@ -394,6 +334,7 @@
 "url": "https://acadianvillage.org/noel-acadien-au-village/",
 "image": "",
 "source": "Bon Temps",
+"hot": true,
 "id": "f572729198"
 },
 {
@@ -880,6 +821,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20ADELINE%20MILLER%2012-30_ChX7.png",
 "source": "Blue Moon Saloon",
 "id": "b9d61d99ca"
+},
+{
+"title": "Gloria's Open Jam",
+"start": "2026-12-30T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "106 Merchants Blvd, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "It's once again time for Gloria's monthly Open Jam!\n\nJoin us Wednesday, December 30th, from 8:00PM-11:00PM.\n\nWe have everything you need, just bring your talent and an instrument!",
+"url": "https://happeningnext.com/event/glorias-open-jam-eid3a0ehnkh7n",
+"image": "https://cdn.happeningnext.com/events1/banners/2eee2fb8431440f156c929eae2b46f4e2f21fc40d4f4041c88e9e05a1e305170-rimg-w960-h504-dcd8e8f8-gmir?v=1797912665",
+"source": "Happening Next (music)",
+"id": "a36e65ab1d"
 },
 {
 "title": "OPEN MIC STONER ROCK JAM",
@@ -1975,8 +1935,7 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43",
-"alsoOn": []
+"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2015,6 +1974,25 @@
 "image": "https://cdn.happeningnext.com/events6/banners/0cafebbe050384f856924c3fe24c85045ec99a9feecd281e870586e7208d9bac-rimg-w1000-h1500-dcf8f8f8-gmir?v=1795844944",
 "source": "Happening Next (music)",
 "id": "d6c19e9a12"
+},
+{
+"title": "Ask for Ashley | Rock'n'Bowl® de Lafayette",
+"start": "2027-01-09T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Let's rock!",
+"url": "https://happeningnext.com/event/ask-for-ashley-rocknbowl-de-lafayette-eid3a0ehprgm0",
+"image": "https://cdn.happeningnext.com/events10/banners/55b23bee2816476b0b0f13ffd827cda97864eb4be453e936a0bde3085ff06c15-rimg-w1200-h628-dc180828-gmir?v=1797933154",
+"source": "Happening Next (music)",
+"id": "a9773a2149"
 },
 {
 "title": "Scott Sean White, Live, at Parish Church",
@@ -2057,8 +2035,7 @@
 "url": "https://www.cajundome.com/events/detail/udala2027",
 "image": "",
 "source": "Cajundome",
-"id": "04650feb8f",
-"alsoOn": []
+"id": "04650feb8f"
 },
 {
 "title": "Trouble Down Teche",
@@ -2184,7 +2161,6 @@
 "Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
-"hot": true,
 "id": "664e331244"
 },
 {
@@ -2434,8 +2410,7 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3",
-"alsoOn": []
+"id": "72848b80e3"
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -4495,6 +4470,108 @@
 "image": "https://cdn.happeningnext.com/events3/banners/d3ce9219d302b0276649271a84c9474f9f7541b7af00efe426f9177f192ae49c-rimg-w820-h360-dc080808-gmir?v=1792857406",
 "source": "Happening Next (music)",
 "id": "265e83f853"
+},
+{
+"title": "The Essentials of Tai Chi",
+"start": "2027-02-20T08:00",
+"end": "2027-02-20T09:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Cité des Arts",
+"address": "109 Vine St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
+"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2027-02-20-08-00",
+"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
+"source": "Cité des Arts",
+"id": "b7a88020c9"
+},
+{
+"title": "Ragin' Cajuns Softball vs Oklahoma",
+"start": "2027-02-20T13:30",
+"end": "2027-02-20T15:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15679&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "1c1569afea"
+},
+{
+"title": "Ragin' Cajuns Baseball vs Missouri State",
+"start": "2027-02-20T14:00",
+"end": "2027-02-20T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15589&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "fb24c75b2c"
+},
+{
+"title": "Candlelight: The Lord of the Rings",
+"start": "2027-02-20T16:30",
+"end": "2027-02-21T00:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Petroleum Club of Lafayette",
+"address": "111 Heymann Boulevard, Lafayette//, Lafayette",
+"price": "$47",
+"free": false,
+"cats": [
+"music",
+"arts",
+"family"
+],
+"desc": "🗡️ The Fellowship lives on through the music from The Lord of the Rings trilogy . Celebrate the 25th anniversary of The Lord of the Rings like never before with Candlelight: The Lord of the Rings in Lafayette. This exclusive tribute concert, performed by a talented string quartet, will bring the unforgettable music from the films to life. Join us for a night that celebrates the music behind the heroic journey of The Lord of the Rings trilogy. Get your tickets today! General Info 📍 Venue: Petroleum Club of Lafayette 📅 Dates and times: select your dates/times directly in the ticket selector ⏳ Duration: 60 minutes (doors open 60 mins prior to the start time and late entry is not permitted) 👤 Age requirement: 8 years old or older. Anyone under the age of 16 must be accompanied by an adult ♿ Accessibility: the venue is ADA compliant ❓ View the FAQs for this event here 🪑 Seating is assigned on a first come first served basis in each zone 🕯️ If you would like to book a private concert or buy regular tickets for a large group (+30 people), click here 🎻 Check out all the Candlelight concerts in Lafayette 🎁 To treat your friends and family to a Candlelight gift card, click here 🏰 There’s no strict dress code, but guests are encouraged to embrace the spirit of Middle-earth— Dress as your favorite character or let the magic of the films inspire your look Program - Top hits from The Lord of the Rings trilogy The Lord of the Rings: The Fellowship of the Ring Prologue: One Ring to Rule Them All Concerning Hobbits Amon Hen The Breaking of the Fellowship (feat. \"In Dreams\") The Lord of the Rings: The Two Towers Foundations of Stone The Riders of Rohan Evenstar Gollum's Song The Lord of the Rings: The Return of the King Minas Tirith The Ride of the Rohirrim The Return of the King Into the West The Grey Havens Setlist and Music sheets approved by Howard Shore (Official Composer of LOTR) Performers String Quartet Seating Map   Stream The Lord of the Rings now on HBO Max © New Line Productions, Inc. All rights reserved. THE LORD OF THE RINGS: THE FELLOWSHIP OF THE RING, THE LORD OF THE RINGS: THE TWO TOWERS, THE LORD OF THE RINGS: THE RETURN OF THE KING and the names of the characters, items, events and places therein are ™ of Middle-earth Enterprises, LLC under license to New Line Productions, Inc.",
+"url": "https://happeningnext.com/event/candlelight-the-lord-of-the-rings-eid1afwab7mrmg",
+"image": "https://cdn.happeningnext.com/events6/banners/4cbf4a40-f846-11f1-a550-a5112d2de0b4-rimg-w550-h550-dc484838-gmir.jpg?v=1797312183",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (Lafayette live music)",
+"Happening Next (concerts)",
+"Happening Next (music)"
+],
+"id": "d34326a978"
+},
+{
+"title": "Tom Bretton",
+"start": "2027-02-20T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "TOM BRETON is an award-winning blues rock artist who has toured the US, Canada, and Australia . He released his debut single in October 2023 and in early 2024, he won a California Music Video Award for Best Rock Video AND a Europe Music Video Award for Best Lyrics. Tom recently performed live on FOX 7 and has just released a new song “Austin’s Weird”.\n\nTom Breton's journey began In the spring of 2021 when he turned a shuttle bus into a mobile stage. That summer he played 80 outdoor shows, 53 of which were part of a national tour completed in 25 days. This crazy idea resulted in National Television appearances (CBC National and Global News) and it later gave him another idea.\n\nUpon the completion of the Carol Tour (the name of the bus) Tom finished writing his debut album and started recording the songs INSIDE the bus. The results were so unbelievably good to him that just to be sure it wasn’t his personal bias, he sent his first song to his 'No-BS' mixing engineer, Darryll McFadyen. McFadyen gave the thumbs up on the first song and Breton went back to the bus to record an entire album. Tom released his debut single 'Come Down' in October 2023 and his highly anticipated debut album is expected to drop later in 2024.\n\nTom has also previously worked with Juno-nominee ( The Glorious Sons ) John-Angus MacDonald of The Trews and has shared the stage with international acts such as Pop Evil, The Blue Stones, and Sloan.",
+"url": "https://events.timely.fun/kw4jncf1/event/78538885/20270220200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/tom%20bretton%20pic_IDM3.JPG",
+"source": "Blue Moon Saloon",
+"id": "b422c05f65"
 }
 ]
 }

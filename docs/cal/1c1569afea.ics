@@ -21,15 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f08ee92970@bontemps
+UID:1c1569afea@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Beads & Blessings Showcase @ Jeni’s Gifts
-LOCATION:Jeni's Gifts\, 100 Huggins Rd\, Lafayette
-DESCRIPTION:https://happeningnext.com/event/beads-andamp-blessings-showcase
- -jeni’s-gifts-eid3a0egl1xvr
-URL:https://happeningnext.com/event/beads-andamp-blessings-showcase-jeni’
- s-gifts-eid3a0egl1xvr
+DTSTART;TZID=America/Chicago:20270220T133000
+DTEND;TZID=America/Chicago:20270220T153000
+SUMMARY:Ragin' Cajuns Softball vs Oklahoma
+LOCATION:Yvette Girouard Field at Lamson Park
+DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15679&sport_id=8
+URL:https://ragincajuns.com/calendar.aspx?game_id=15679&sport_id=8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ragin' Cajuns Softball vs Oklahoma
+TRIGGER:-PT1H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

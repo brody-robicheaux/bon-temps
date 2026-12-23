@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a36e65ab1d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20261230T200000
+DTEND;TZID=America/Chicago:20261230T220000
+SUMMARY:Gloria's Open Jam
+LOCATION:106 Merchants Blvd\, Lafayette
+DESCRIPTION:It's once again time for Gloria's monthly Open Jam!\n\nJoin us 
+ Wednesday\, December 30th\, from 8:00PM-11:00PM.\n\nWe have everything you
+  need\, just bring your talent and an instrument!\n\nhttps://happeningnext
+ .com/event/glorias-open-jam-eid3a0ehnkh7n
+URL:https://happeningnext.com/event/glorias-open-jam-eid3a0ehnkh7n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gloria's Open Jam
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

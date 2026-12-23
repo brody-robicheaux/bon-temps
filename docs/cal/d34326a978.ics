@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d34326a978@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270220T163000
+DTEND;TZID=America/Chicago:20270221T000000
+SUMMARY:Candlelight: The Lord of the Rings
+LOCATION:Petroleum Club of Lafayette\, 111 Heymann Boulevard\, Lafayette//\
+ , Lafayette
+DESCRIPTION:🗡️ The Fellowship lives on through the music from The Lord
+  of the Rings trilogy . Celebrate the 25th anniversary of The Lord of the 
+ Rings like never before with Candlelight: The Lord of the Rings in Lafayet
+ te. This exclusive tribute concert\, performed by a talented string quarte
+ t\, will bring the unforgettable music from the films to life. Join us for
+  a night that celebrates the music behind the heroic journey of The Lord o
+ f the Rings trilogy. Get your tickets today! General Info 📍 Venue: Petr
+ oleum Club of Lafayette 📅 Dates and times: select your dates/times dire
+ ctly in the ticket selector ⏳ Duration: 60 minutes (doors open 60 mins p
+ rior to the start time and late entry is not permitted) 👤 Age requireme
+ nt: 8 years old or older. Anyone under the age of 16 must be accompanied b
+ y an adult ♿ Accessibility: the venue is ADA compliant ❓ View the FAQs
+  for this event here 🪑 Seating is assigned on a first come first served
+  basis in each zone 🕯️ If you would like to book a private concert or
+  buy regular tickets for a large group (+30 people)\, click here 🎻 Chec
+ k out all the Candlelight concerts in Lafayette 🎁 To treat your friends
+  and family to a Candlelight gift card\, click here 🏰 There’s no stri
+ ct dress code\, but guests are encouraged to embrace the spirit of Middle-
+ earth— Dress as your favorite character or let the magic of the films in
+ spire your look Program - Top hits from The Lord of the Rings trilogy The 
+ Lord of the Rings: The Fellowship of the Ring Prologue: One Ring to Rule T
+ hem All Concerning Hobbits Amon Hen The Breaking of the Fellowship (feat. 
+ "In Dreams") The Lord of the Rings: The Two Towers Foundations of Stone Th
+ e Riders of Rohan Evenstar Gollum's Song The Lord of the Rings: The Return
+  of the King Minas Tirith The Ride of the Rohirrim The Return of the King 
+ Into the West The Grey Havens Setlist and Music sheets approved by Howard 
+ Shore (Official Composer of LOTR) Performers String Quartet Seating Map  
+  Stream The Lord of the Rings now on HBO Max © New Line Productions\, Inc
+ . All rights reserved. THE LORD OF THE RINGS: THE FELLOWSHIP OF THE RING\,
+  THE LORD OF THE RINGS: THE TWO TOWERS\, THE LORD OF THE RINGS: THE RETURN
+  OF THE KING and the names of the characters\, items\, events and places t
+ herein are ™ of Middle-earth Enterprises\, LLC under license to New Line
+  Productions\, Inc.\n\nhttps://happeningnext.com/event/candlelight-the-lor
+ d-of-the-rings-eid1afwab7mrmg
+URL:https://happeningnext.com/event/candlelight-the-lord-of-the-rings-eid1a
+ fwab7mrmg
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Candlelight: The Lord of the Rings
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

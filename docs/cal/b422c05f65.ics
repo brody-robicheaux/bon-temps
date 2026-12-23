@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b422c05f65@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270220T200000
+DTEND;TZID=America/Chicago:20270220T220000
+SUMMARY:Tom Bretton
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:TOM BRETON is an award-winning blues rock artist who has toured
+  the US\, Canada\, and Australia . He released his debut single in October
+  2023 and in early 2024\, he won a California Music Video Award for Best R
+ ock Video AND a Europe Music Video Award for Best Lyrics. Tom recently per
+ formed live on FOX 7 and has just released a new song “Austin’s Weird
+ ”.\n\nTom Breton's journey began In the spring of 2021 when he turned a 
+ shuttle bus into a mobile stage. That summer he played 80 outdoor shows\, 
+ 53 of which were part of a national tour completed in 25 days. This crazy 
+ idea resulted in National Television appearances (CBC National and Global 
+ News) and it later gave him another idea.\n\nUpon the completion of the Ca
+ rol Tour (the name of the bus) Tom finished writing his debut album and st
+ arted recording the songs INSIDE the bus. The results were so unbelievably
+  good to him that just to be sure it wasn’t his personal bias\, he sent 
+ his first song to his 'No-BS' mixing engineer\, Darryll McFadyen. McFadyen
+  gave the thumbs up on the first song and Breton went back to the bus to r
+ ecord an entire album. Tom released his debut single 'Come Down' in Octobe
+ r 2023 and his highly anticipated debut album is expected to drop later in
+  2024.\n\nTom has also previously worked with Juno-nominee ( The Glorious 
+ Sons ) John-Angus MacDonald of The Trews and has shared the stage with int
+ ernational acts such as Pop Evil\, The Blue Stones\, and Sloan.\n\nhttps:/
+ /events.timely.fun/kw4jncf1/event/78538885/20270220200000
+URL:https://events.timely.fun/kw4jncf1/event/78538885/20270220200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tom Bretton
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

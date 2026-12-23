@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:42:02Z",
+"updated": "2026-12-23T20:03:23Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -246,9 +246,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "aa7c426f45"
 },
 {
@@ -418,6 +415,25 @@
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+23+Dec%2C+2026+at+08%3A00+pm&bg=2",
 "source": "Happening Next (music)",
 "id": "acba5bd2a0"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-24T09:00",
+"end": "2026-12-24T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "5000d8719a"
 },
 {
 "title": "Christmas Eve Cookies & Hot Chocolate Fellowship",
@@ -1627,25 +1643,6 @@
 ],
 "hot": true,
 "id": "556b7c96a1"
-},
-{
-"title": "Julian Primeaux",
-"start": "2027-01-08T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Southern Rock",
-"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
-"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "fa639acef6"
 },
 {
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",

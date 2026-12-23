@@ -21,18 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fa639acef6@bontemps
+UID:5000d8719a@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270108T210000
-DTEND;TZID=America/Chicago:20270108T230000
-SUMMARY:Julian Primeaux
-LOCATION:Rock'n'Bowl® de Lafayette\, 905 Jefferson St\, Lafayette
-DESCRIPTION:Southern Rock\n\nhttps://www.rocknbowl.com/events/julian-primea
- ux-1-8-27
-URL:https://www.rocknbowl.com/events/julian-primeaux-1-8-27
+DTSTART;TZID=America/Chicago:20261224T090000
+DTEND;TZID=America/Chicago:20261224T170000
+SUMMARY:Kate Gordon: Tender Terrain
+LOCATION:Acadiana Center for the Arts
+DESCRIPTION:https://acadianacenterforthearts.org/kate-gordon/?occurrence=20
+ 26-12-24
+URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Julian Primeaux
+DESCRIPTION:Kate Gordon: Tender Terrain
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:cb8f8181c6@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270124T203000
-DTEND;TZID=America/Chicago:20270124T220000
+DTSTART;TZID=America/Chicago:20270124T183000
+DTEND;TZID=America/Chicago:20270124T200000
 SUMMARY:Harland Williams: COMZILLA Comedy Tour 2027
 LOCATION:Club 337\, Hilton-Lafayette\, 1521 W Pinhook Rd\, Lafayette
 DESCRIPTION:Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy p
@@ -56,9 +56,9 @@ DESCRIPTION:Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy p
  7 has theater-style seating on a first-come\, first-served basis | Drinks 
  can be purchased at the bar | 2 full bars and a restaurant on-site.\n\nhtt
  ps://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-ei
- d3a0egffwgk
+ d3a0e1u4r9t
 URL:https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2
- 027-eid3a0egffwgk
+ 027-eid3a0e1u4r9t
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Harland Williams: COMZILLA Comedy Tour 2027

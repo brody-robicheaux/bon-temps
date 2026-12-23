@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:04:43Z",
+"updated": "2026-12-23T05:57:24Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -49,7 +49,7 @@
 {
 "name": "Happening Next (theatre)",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Happening Next (performances)",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 10
+"count": 11
 },
 {
 "name": "Happening Next (dance)",
@@ -84,12 +84,12 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (health wellness)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (festivals)",
@@ -139,13 +139,14 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 4
+"ok": false,
+"count": 4,
+"note": "RuntimeError: no event links on the events page (47928 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -226,9 +227,6 @@
 "url": "https://happeningnext.com/event/beads-andamp-blessings-showcase-jeni’s-gifts-eid3a0egl1xvr",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lN2NkNGUxMjVjZDA0NTRkOWU4YTMyOWVlODVmNjhmYTQ4NTA4OGZjZjdjMzcxMmJiM2ZmYjhkZTlmZjEwZTM1LXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTczNTk4MDk.avif",
 "source": "Happening Next (art)",
-"alsoOn": [
-"Happening Next (exhibitions)"
-],
 "id": "f08ee92970"
 },
 {
@@ -250,25 +248,6 @@
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-22T09:00",
-"end": "2026-12-22T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "4d71f0c5f1"
 },
 {
 "title": "Sebastian Lodrige: Burden | Artificial & Natural",
@@ -333,28 +312,6 @@
 "id": "80d47c3a49"
 },
 {
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-22T18:00",
-"end": "2026-12-22T19:00",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Tuesday from 6:00–7:00 PM for Cardio Tennis, a complimentary group tennis clinic designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to spend your Tuesday evening.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club at River Ranch tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ecta5mw",
-"image": "https://cdn.happeningnext.com/events4/banners/d419c7c1ee0156473a3ff0f0c1a0130ee9cca00c53d8677060b1e6215716474e-rimg-w960-h540-dcd8c8b8-gmir?v=1795602008",
-"source": "Happening Next (health wellness)",
-"alsoOn": [
-"Happening Next (fitness)"
-],
-"id": "2dbefa42eb"
-},
-{
 "title": "The Collaboratory Open Jam Night",
 "start": "2026-12-22T20:00",
 "end": null,
@@ -389,7 +346,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "aa7c426f45"
 },
 {
@@ -1709,6 +1669,25 @@
 "id": "556b7c96a1"
 },
 {
+"title": "Julian Primeaux",
+"start": "2027-01-08T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Southern Rock",
+"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
+"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "fa639acef6"
+},
+{
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
 "start": "2027-01-08T23:59",
 "end": "2027-01-09T01:59",
@@ -1788,28 +1767,6 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "d20260e38e"
-},
-{
-"title": "King Cake Crawl Hosted by Geaux Out",
-"start": "2027-01-09T08:30",
-"end": "2027-01-09T11:00",
-"allDay": false,
-"ongoing": false,
-"venue": "801 E University Ave, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"food"
-],
-"desc": "💜💚💛 IT’S BACK! 💛💚💜\nGeaux Out’s 3rd Annual King Cake Crawl is officially here, and tickets are NOW AVAILABLE for our most popular event of the year!\nGrab your friends, hop aboard the trolley, and join us for a delicious morning of sampling king cakes around Lafayette! Discover new favorites, revisit beloved classics, and celebrate Mardi Gras season in true Louisiana style.\n🎭 2027 King Cake Crawl Dates:\n• Saturday, January 9\n• Saturday, January 16\n• Saturday, January 23\n• Saturday, January 30\n• Saturday, February 6\n⏰ 8:30 AM – 11:00 AM\n🎟️ $45 per person\n🚎 Includes your trolley ride and delicious king cake bites at EVERY stop!\nWe’re offering only ONE tour per day, and this event is a fan favorite, so don’t wait to grab your seats!\n📲 Text Lauren at (337) 349-6602 to reserve your tickets!\nCome hungry, bring your krewe, and laissez les bons temps rouler!\n#GeauxOut #KingCakeCrawl #MardiGras2027 #LafayetteLA #EatLocal #KingCakeSeason #LaissezLesBonsTempsRouler",
-"url": "https://happeningnext.com/event/king-cake-crawl-hosted-by-geaux-out-eid3a0egnhgms",
-"image": "https://cdn.happeningnext.com/events3/banners/6d23d181f926f62732d7380fa775e7db776fa722cce02a4333ecdd669d707c24-rimg-w1199-h1312-dcf8f8f8-gmir?v=1797409228",
-"source": "Happening Next (food & drinks)",
-"alsoOn": [
-"Happening Next (festivals)"
-],
-"id": "1696ec9f0a"
 },
 {
 "title": "Create & Play Café",
@@ -2018,7 +1975,8 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43"
+"id": "ad1e503f43",
+"alsoOn": []
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2099,7 +2057,8 @@
 "url": "https://www.cajundome.com/events/detail/udala2027",
 "image": "",
 "source": "Cajundome",
-"id": "04650feb8f"
+"id": "04650feb8f",
+"alsoOn": []
 },
 {
 "title": "Trouble Down Teche",
@@ -2475,7 +2434,8 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3"
+"id": "72848b80e3",
+"alsoOn": []
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -2582,6 +2542,25 @@
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
 "id": "ef8432ce0f"
+},
+{
+"title": "Shamanic Reiki Sound Journey ~Alison & Tanya",
+"start": "2027-01-16T17:00",
+"end": "2027-01-16T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Paths to Restoration",
+"address": "107 Montrose Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness"
+],
+"desc": "Join Tanya and Alison at Paths to Restoration for a soul-led journey using visualization, shamanic reiki and sound to access the deeper parts of yourself to gain insights, truth and healing.\n✨🌿✨🍃\nVibrations of singing bowls, vocal toning, drumming and gongs will help guide you deeper into your journey bringing you where you are meant to go and then back to remembering who you are. You are here for a reason 🌎\n✨\nNo experience necessary.\nSaturday, January 16th\n5-7pm\n$40",
+"url": "https://happeningnext.com/event/shamanic-reiki-sound-journey-~alison-andamp-tanya-eid3a0ehm29sf",
+"image": "https://cdn.happeningnext.com/events2/banners/42860f3509beddfee1dc36834907150854ffdebaecd7525b8fdadbdfa4f47d03-rimg-w960-h540-dc484848-gmir?v=1797890934",
+"source": "Happening Next (health wellness)",
+"id": "b3ab29520b"
 },
 {
 "title": "Cameron Dupuy & the Cajun Troubadours",
@@ -3217,8 +3196,8 @@
 },
 {
 "title": "Harland Williams: COMZILLA Comedy Tour 2027",
-"start": "2027-01-24T20:30",
-"end": "2027-01-24T22:00",
+"start": "2027-01-24T18:30",
+"end": "2027-01-24T20:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Club 337",
@@ -3229,11 +3208,12 @@
 "theater"
 ],
 "desc": "Harland Williams: COMZILLA Comedy Tour 2027\nLafayette Comedy presents Harland Williams: COMZILLA Comedy Tour\nSunday, January 24th at 6:30PM & 8:30PM\nTickets go on sale on Friday, Aug. 14th to the general public at 8:00 AM. Mailing list subscribers get early access now (check your email)\nVIP (reserved seating in the first 3 rows) and General Admission tickets available (plus taxes/fees).\nComedian and Actor Harland Williams is known the world over for his hilarious movie roles and outlandish stand up and sketch comedy routines. From his unforgettable roles in films such as Dumb and Dumber, Something about Mary, Half Baked, Rocketman, Sorority Boys, Down Periscope and so many more.\nHarland has been described as a scene stealing actor whose unique portrayals of his characters keep them etched in the minds of filmgoers everywhere. Add to this his incredible stand up comedy routines, which have been seen on Letterman, The Tonight Show, Conan O’Brian, HBO, Comedy Central and everywhere else.\nDescribed as sharp, witty, unpredictable and original; Harland is the true master of joke telling and crowd interaction. His improvisational skills led to him winning the award for best improviser on NBC’s prime time series, ‘Thank God You Are Here’ (available on YouTube ).\nHarland Williams is the rare comic artist who has managed to master both Stand Up and Sketch comedy and combine them both masterfully into his shows. Fresh, funny and always full of the unexpected, Harland’s incredible shows are not to be missed.\n\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nNo third-party tickets allowed (do not purchase from StubHub or other 3rd party sites)\nClub 337 is inside the DoubleTree Hotel at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating on a first-come, first-served basis | Drinks can be purchased at the bar | 2 full bars and a restaurant on-site.",
-"url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0egffwgk",
-"image": "https://cdn.happeningnext.com/events2/banners/0381c7d080826883d22d3deab9c75e6a8ed16ca5447a11e77a7bd5a1488532bf-rimg-w960-h540-dc080808-gmir?v=1797890909",
-"source": "Happening Next (comedy)",
+"url": "https://happeningnext.com/event/harland-williams-comzilla-comedy-tour-2027-eid3a0e1u4r9t",
+"image": "https://cdn.happeningnext.com/events5/banners/b82e68413f547932c0f6619397f719d9371aa47c4133bc5bddac6e800073e0d3-rimg-w960-h540-dc080808-gmir?v=1797970578",
+"source": "Happening Next (theatre)",
 "alsoOn": [
-"Happening Next (art)"
+"Happening Next (art)",
+"Happening Next (comedy)"
 ],
 "hot": true,
 "id": "cb8f8181c6"

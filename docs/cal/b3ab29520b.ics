@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b3ab29520b@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270116T170000
+DTEND;TZID=America/Chicago:20270116T190000
+SUMMARY:Shamanic Reiki Sound Journey ~Alison & Tanya
+LOCATION:Paths to Restoration\, 107 Montrose Ave\, Lafayette
+DESCRIPTION:Join Tanya and Alison at Paths to Restoration for a soul-led jo
+ urney using visualization\, shamanic reiki and sound to access the deeper 
+ parts of yourself to gain insights\, truth and healing.\n✨🌿✨🍃\nV
+ ibrations of singing bowls\, vocal toning\, drumming and gongs will help g
+ uide you deeper into your journey bringing you where you are meant to go a
+ nd then back to remembering who you are. You are here for a reason 🌎\n
+ ✨\nNo experience necessary.\nSaturday\, January 16th\n5-7pm\n$40\n\nhttp
+ s://happeningnext.com/event/shamanic-reiki-sound-journey-~alison-andamp-ta
+ nya-eid3a0ehm29sf
+URL:https://happeningnext.com/event/shamanic-reiki-sound-journey-~alison-an
+ damp-tanya-eid3a0ehm29sf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shamanic Reiki Sound Journey ~Alison & Tanya
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

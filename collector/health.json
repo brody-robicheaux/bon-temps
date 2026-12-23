@@ -27,13 +27,13 @@
   "usual": 27
  },
  "Happening Next (theatre)": {
-  "usual": 10
+  "usual": 11
  },
  "Happening Next (performances)": {
   "usual": 25
  },
  "Happening Next (comedy)": {
-  "usual": 10
+  "usual": 11
  },
  "Happening Next (dance)": {
   "usual": 12
@@ -48,16 +48,16 @@
   "usual": 34
  },
  "Happening Next (exhibitions)": {
-  "usual": 4
+  "usual": 3
  },
  "Happening Next (food & drinks)": {
-  "usual": 13
+  "usual": 12
  },
  "Happening Next (health wellness)": {
   "usual": 12
  },
  "Happening Next (fitness)": {
-  "usual": 13
+  "usual": 12
  },
  "Happening Next (festivals)": {
   "usual": 10
@@ -79,10 +79,12 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 4
+  "usual": 4,
+  "since": "2026-12-23T05:57:23+00:00",
+  "why": "RuntimeError: no event links on the events page (47928 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 2
+  "usual": 3
  },
  "Lafayette Public Library": {
   "usual": 4

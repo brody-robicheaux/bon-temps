@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T06:09:12Z",
+"updated": "2026-12-24T13:47:40Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 28
+"count": 30
 },
 {
 "name": "Happening Next (theatre)",
@@ -84,12 +84,12 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 4
+"count": 5
 },
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 12
+"count": 13
 },
 {
 "name": "Happening Next (health wellness)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -191,7 +191,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-23T09:00",
+"start": "2026-12-24T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -203,33 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-23",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-24",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-23T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-23",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -252,6 +230,28 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "5000d8719a"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-24T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-24",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Christmas Eve Cookies & Hot Chocolate Fellowship",
@@ -434,6 +434,7 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "c68863470c"
 },
 {
@@ -1463,6 +1464,25 @@
 "id": "556b7c96a1"
 },
 {
+"title": "Julian Primeaux",
+"start": "2027-01-08T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl® de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Southern Rock",
+"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
+"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
+"source": "Rock'n'Bowl de Lafayette",
+"id": "fa639acef6"
+},
+{
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
 "start": "2027-01-08T23:59",
 "end": "2027-01-09T01:59",
@@ -1542,6 +1562,29 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "d20260e38e"
+},
+{
+"title": "King Cake Crawl Hosted by Geaux Out",
+"start": "2027-01-09T08:30",
+"end": "2027-01-09T11:00",
+"allDay": false,
+"ongoing": false,
+"venue": "801 E University Ave, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "💜💚💛 IT’S BACK! 💛💚💜\nGeaux Out’s 3rd Annual King Cake Crawl is officially here, and tickets are NOW AVAILABLE for our most popular event of the year!\nGrab your friends, hop aboard the trolley, and join us for a delicious morning of sampling king cakes around Lafayette! Discover new favorites, revisit beloved classics, and celebrate Mardi Gras season in true Louisiana style.\n🎭 2027 King Cake Crawl Dates:\n• Saturday, January 9\n• Saturday, January 16\n• Saturday, January 23\n• Saturday, January 30\n• Saturday, February 6\n⏰ 8:30 AM – 11:00 AM\n🎟️ $45 per person\n🚎 Includes your trolley ride and delicious king cake bites at EVERY stop!\nWe’re offering only ONE tour per day, and this event is a fan favorite, so don’t wait to grab your seats!\n📲 Text Lauren at (337) 349-6602 to reserve your tickets!\nCome hungry, bring your krewe, and laissez les bons temps rouler!",
+"url": "https://happeningnext.com/event/king-cake-crawl-hosted-by-geaux-out-eid3a0ehuit4r",
+"image": "https://dyn-image.allevents.in/generate-image?v=4&title=King+Cake+Crawl+Hosted+by+Geaux+Out+&date=Sat%2C+09+Jan%2C+2027+at+08%3A30+am&bg=4",
+"source": "Happening Next (food & drinks)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"hot": true,
+"id": "1696ec9f0a"
 },
 {
 "title": "Create & Play Café",
@@ -2604,7 +2647,10 @@
 "desc": "",
 "url": "https://happeningnext.com/event/horace-trahan-trio-with-chas-justus-andamp-renée-reed-eid3a0ehvfa5o",
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84YTQzYjc1NGY3NDI2MTU3MDRlMTY0ODcwZDI1ZDJmODFmYjA2NmNjNzA1NmNhZmE0NWFhNTdlMmVmNWI3Y2Y1LXJpbWctdzk2MC1oNTQwLWRjMTgzODI4LWdtaXI_dj0xNzk3OTg2NjU0.avif",
-"source": "Happening Next (music)",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "0f886ef7f9"
 },
 {
@@ -3173,7 +3219,10 @@
 "desc": "Come pass a good time and listen to some good music with us and Kyle Brandon January 29th!",
 "url": "https://happeningnext.com/event/kyle-brandon-live-eid3a0ehxs1h8",
 "image": "https://cdn.happeningnext.com/events3/banners/2998ffca5acc79fa77290761c2a4cdd80c32b025c79f82af674e2622e594bcc3-rimg-w1122-h1402-dc180808-gmir?v=1798041686",
-"source": "Happening Next (music)",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "8ed279c91f"
 },
 {

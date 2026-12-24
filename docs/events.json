@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:47:40Z",
+"updated": "2026-12-24T20:03:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -226,9 +226,6 @@
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "5000d8719a"
 },
 {
@@ -290,6 +287,25 @@
 "image": "https://cdn.happeningnext.com/events6/banners/4265d30fcd93b243d85b73e32f65779b507919f23b60c14591e8a0ef0ac6ab34-rimg-w1200-h675-dcd8c8b8-gmir?v=1796107431",
 "source": "Happening Next (fitness)",
 "id": "a5746cbea0"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-25T09:00",
+"end": "2026-12-25T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-25",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts (all events)",
+"id": "27ff1fc04f"
 },
 {
 "title": "Z-ro live in concert Christmas Night at Grant Street.December 25",
@@ -1462,25 +1478,6 @@
 ],
 "hot": true,
 "id": "556b7c96a1"
-},
-{
-"title": "Julian Primeaux",
-"start": "2027-01-08T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Southern Rock",
-"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
-"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "fa639acef6"
 },
 {
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",

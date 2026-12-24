@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:03:23Z",
+"updated": "2026-12-24T00:18:58Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 28
+"count": 29
 },
 {
 "name": "Happening Next (theatre)",
@@ -230,44 +230,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-23T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "aa7c426f45"
-},
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-12-23T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts",
-"id": "00978b0005"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-23T09:00",
 "end": "2027-02-27T17:00",
@@ -432,7 +394,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "5000d8719a"
 },
 {
@@ -491,6 +456,7 @@
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Z-ro+live+in+concert+Christmas+Night+at+Grant+Street&date=Fri%2C+25+Dec%2C+2026+at+09%3A00+pm&bg=1",
 "source": "Happening Next (concerts)",
 "alsoOn": [
+"Happening Next (Lafayette live music)",
 "Happening Next (music)"
 ],
 "id": "ec09dbf18a"

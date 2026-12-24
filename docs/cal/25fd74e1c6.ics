@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:25fd74e1c6@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270221T130000
+DTEND;TZID=America/Chicago:20270221T160000
+SUMMARY:11th Annual Boutique Bridal Show 2027
+LOCATION:1913 Kaliste Saloom Rd\, Lafayette
+DESCRIPTION:Brides-to-be— mark your calendars!\nJoin us for The Boutique 
+ Bridal Show on Sunday\, February 21\, 2027 | 1–4 PM at the stunning Le P
+ avillon at Parc Lafayette.\nThis intimate\, boutique-style bridal event br
+ ings together many of Acadiana’s most talented wedding professionals in 
+ one beautiful setting.\nEnjoy a relaxed atmosphere where you can connect p
+ ersonally with vendors and gather inspiration for your big day.\nExplore e
+ verything you need for your wedding in one afternoon: Gorgeous bridal fash
+ ion & tuxedo inspiration\, stunning florals and décor ideas\, photographe
+ rs\, venues\, planners\, and DJs. From wedding cakes\, catering\, and sign
+ ature cocktails to jewelry\, accessories\, and engagement rings.\nDon't fo
+ rget about the Honeymoon! Lots of travel ideas and romantic destinations t
+ o learn about.\nEnjoy the elegant ambiance under sparkling chandeliers whi
+ le discovering creative ideas to bring your dream wedding to life. Many co
+ uples find their favorite vendors here and begin building the perfect team
+  for their celebration.\n• The first 100 brides receive a special tote b
+ ag\n• Meet nearly 50 top wedding vendors ready to help you plan your day
+ .\nTickets:\n$15 online | $20 at the door\nGet yours at: BoutiqueBridalSho
+ w.com\nBring your fiancé\, friends\, or family and spend the afternoon dr
+ eaming\, planning\, and celebrating your engagement.\nWho’s joining the 
+ fun?\n\nhttps://happeningnext.com/event/11th-annual-boutique-bridal-show-2
+ 027-eid3a0dnwh3uh
+URL:https://happeningnext.com/event/11th-annual-boutique-bridal-show-2027-e
+ id3a0dnwh3uh
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:11th Annual Boutique Bridal Show 2027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

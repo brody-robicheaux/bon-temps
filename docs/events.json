@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T00:18:58Z",
+"updated": "2026-12-24T06:09:12Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -14,7 +14,7 @@
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Moncus Park",
@@ -29,7 +29,7 @@
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 7
+"count": 6
 },
 {
 "name": "Downtown Lafayette",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 29
+"count": 28
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 27
+"count": 25
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,17 +64,17 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 20
+"count": 18
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 49
+"count": 48
 },
 {
 "name": "Happening Next (art)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 3
+"count": 4
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -104,7 +104,7 @@
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "Cité des Arts",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 25
+"count": 28
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 20
+"count": 19
 },
 {
 "name": "Wonderland Performing Arts",
@@ -165,30 +165,10 @@
 {
 "name": "Bon Temps",
 "ok": true,
-"count": 1
+"count": 0
 }
 ],
 "events": [
-{
-"title": "Sebastian Lodrige: Burden | Artificial & Natural",
-"start": "2026-10-10T09:00",
-"end": "2026-12-23T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-10-10",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/10/Asset-1-scaled.png",
-"source": "Acadiana Center for the Arts (all events)",
-"hot": true,
-"id": "87f8b83e87"
-},
 {
 "title": "Miracle on Jefferson St",
 "start": "2026-11-21T16:30",
@@ -252,133 +232,6 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Ageless Healthcare 18th Annual Christmas Bash",
-"start": "2026-12-23T11:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Martin Luther King Multipurpose Center",
-"address": "309 Cora St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"wellness"
-],
-"desc": "Christmas comes but once a year and this year it’s a party for a life time! This year we are bringing the biggest Christmas bash to the MLK center in Lafayette. Wednesday December 23rd. It’s Ageless Healthcare’s Christmas Bash! Live in concert it’s Roi Chip Anthony! And Ladies get ready to clock that tea with Kim Mccoy! And if you’re too blessed to be stressed, make sure you’re in the building with David Sylvester! Free 50 inch TVs, Recliners, Prizes throughout the day! Plus in concert JJ Caillier plus Leah Simone. Mr. Hot Topic! And the legendary Patrick Henry! And Best of all, It’s All Free to the Public. Bring your mom, dad, grandma, grandpa. DJ Bobby Caillier, Superjock, Soul Doctor! Free BBQ Dinners at Noon! From 11am to 4pm at the MLK Building! It’s Ageless Healthcare Christmas Bash! See you there!",
-"url": "https://happeningnext.com/event/ageless-healthcare-18th-annual-christmas-bash-eid3a0e6xf07q",
-"image": "https://cdn.happeningnext.com/events4/banners/8078064cda4bba833d0891ce5aa9148cd8f1dfdb32e4b815206b3ac0c53c1316-rimg-w1200-h1799-dc080808-gmir?v=1792497872",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)"
-],
-"id": "bc9822c977"
-},
-{
-"title": "Noël Acadien au Village",
-"start": "2026-12-23T17:30",
-"end": "2026-12-23T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "$10–$12",
-"free": false,
-"cats": [
-"family",
-"community"
-],
-"desc": "Lafayette's big Christmas lights festival: about half a million lights across the Acadian Village, including the lit-up chapel, plus holiday displays, live music, carnival rides, local food, photos with Santa and the Christmas Store.\n\nTickets: $10 in advance at area ShopRite stores, $11 online (plus a fee) or $12 at the gate. Kids 2 and under get in free.\n\nIt's a fundraiser for LARC, a Lafayette nonprofit that supports people with intellectual and developmental disabilities. Dates here are from LARC's 2026 announcements; check the village's website or Facebook page for weather closures.",
-"url": "https://acadianvillage.org/noel-acadien-au-village/",
-"image": "",
-"source": "Bon Temps",
-"hot": true,
-"id": "f572729198"
-},
-{
-"title": "Trivia Night with Jay Steiner",
-"start": "2026-12-23T19:00",
-"end": "2026-12-23T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk-l9k36",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
-"source": "Hideaway on Lee",
-"id": "d9c55ad1ec"
-},
-{
-"title": "Mannheim Steamroller Christmas at Heymann Performing Arts Center",
-"start": "2026-12-23T19:30",
-"end": "2026-12-23T21:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Heymann Performing Arts Center",
-"address": "1373 S. College Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "THE ULTIMATE HOLIDAY TRADITION\nMANNHEIM STEAMROLLER CHRISTMAS by Chip Davis has been America’s favorite holiday tradition for over 35 years! Grammy Award winner Chip Davis has created a show that features Mannheim Steamroller Christmas classics in the distinctive Mannheim sound. The program includes dazzling multimedia effects performed in an intimate setting. Experience the magic as the spirit of the season comes alive with the signature sound of Mannheim Steamroller.",
-"url": "https://happeningnext.com/event/mannheim-steamroller-christmas-at-heymann-performing-arts-center-eid15hwiflcn4e",
-"image": "https://cdn.happeningnext.com/events5/banners/94b3c270-e1cd-11f1-ab69-a76145f05a1c-rimg-w1200-h747-dc080808-gmir.jpg?v=1794840878",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (concerts)",
-"Happening Next (music)",
-"Heymann Performing Arts Center"
-],
-"hot": true,
-"id": "bb624d87ee"
-},
-{
-"title": "Cajun Jam led by Horace Trahan",
-"start": "2026-12-23T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Cajun Jam led by Horace Trahan\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
-"url": "https://events.timely.fun/kw4jncf1/event/78437896/20261223200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20HORACE%20TRAHAN%2012-23_5OiQ.png",
-"source": "Blue Moon Saloon",
-"id": "36c7ec9003"
-},
-{
-"title": "OPEN MIC STONER ROCK JAM",
-"start": "2026-12-23T20:00",
-"end": "2026-12-23T23:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "JOIN US FOR OUR WEEKLY OPEN JAM!\nHouse drum kit and amps provided, so bring your guitars, cymbals, and pedals, and let's jam!\n\nNo Cover!",
-"url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci8t53",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+23+Dec%2C+2026+at+08%3A00+pm&bg=2",
-"source": "Happening Next (music)",
-"id": "acba5bd2a0"
-},
-{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-24T09:00",
 "end": "2026-12-24T17:00",
@@ -439,24 +292,24 @@
 "id": "a5746cbea0"
 },
 {
-"title": "Z-ro live in concert Christmas Night at Grant Street",
+"title": "Z-ro live in concert Christmas Night at Grant Street.December 25",
 "start": "2026-12-25T21:00",
 "end": "2026-12-26T02:00",
 "allDay": false,
 "ongoing": false,
 "venue": "Grant Street Dance Hall",
-"address": "113 w grant st, Lafayette",
-"price": "$49",
+"address": "113 w grant st. Lafayette, Lafayette",
+"price": "",
 "free": false,
 "cats": [
 "music"
 ],
-"desc": "Z-ro live in concert Christmas Night at Grant Street",
-"url": "https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-street-eid1ef0l8c197er",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Z-ro+live+in+concert+Christmas+Night+at+Grant+Street&date=Fri%2C+25+Dec%2C+2026+at+09%3A00+pm&bg=1",
-"source": "Happening Next (concerts)",
+"desc": "Overview\nZ-ro live in concert Christmas Night at Grant Street",
+"url": "https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-streetdecember-25-eid1ar6qasml3",
+"image": "https://cdn2.happeningnext.com/thumbs/thumb6b2c27ca1d5a0.jpg",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (Lafayette live music)",
+"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "ec09dbf18a"
@@ -581,7 +434,6 @@
 "Happening Next (concerts)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "c68863470c"
 },
 {
@@ -2457,7 +2309,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -2736,6 +2587,25 @@
 "image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=LL_2026_250x250.jpg&cb=395ebb6f",
 "source": "Heymann Performing Arts Center",
 "id": "30d898d097"
+},
+{
+"title": "Horace Trahan Trio with Chas Justus & Renée Reed",
+"start": "2027-01-21T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/horace-trahan-trio-with-chas-justus-andamp-renée-reed-eid3a0ehvfa5o",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84YTQzYjc1NGY3NDI2MTU3MDRlMTY0ODcwZDI1ZDJmODFmYjA2NmNjNzA1NmNhZmE0NWFhNTdlMmVmNWI3Y2Y1LXJpbWctdzk2MC1oNTQwLWRjMTgzODI4LWdtaXI_dj0xNzk3OTg2NjU0.avif",
+"source": "Happening Next (music)",
+"id": "0f886ef7f9"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Louisiana Tech",
@@ -3288,6 +3158,25 @@
 "id": "7a46104209"
 },
 {
+"title": "Kyle Brandon live!",
+"start": "2027-01-29T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "3908 Moss Street",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Come pass a good time and listen to some good music with us and Kyle Brandon January 29th!",
+"url": "https://happeningnext.com/event/kyle-brandon-live-eid3a0ehxs1h8",
+"image": "https://cdn.happeningnext.com/events3/banners/2998ffca5acc79fa77290761c2a4cdd80c32b025c79f82af674e2622e594bcc3-rimg-w1122-h1402-dc180808-gmir?v=1798041686",
+"source": "Happening Next (music)",
+"id": "8ed279c91f"
+},
+{
 "title": "Yvette Landry CD Release (Valcour Records)",
 "start": "2027-01-29T20:00",
 "end": "2027-01-29T22:00",
@@ -3837,6 +3726,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -3856,6 +3746,7 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
+"hot": true,
 "id": "81374832e9"
 },
 {
@@ -3875,6 +3766,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "1a635b494a"
 },
 {
@@ -4535,6 +4427,83 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/tom%20bretton%20pic_IDM3.JPG",
 "source": "Blue Moon Saloon",
 "id": "b422c05f65"
+},
+{
+"title": "Ragin' Cajuns Softball vs Southeastern",
+"start": "2027-02-21T12:30",
+"end": "2027-02-21T14:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15680&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "d9d98d381b"
+},
+{
+"title": "11th Annual Boutique Bridal Show 2027",
+"start": "2027-02-21T13:00",
+"end": "2027-02-21T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "1913 Kaliste Saloom Rd, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"family"
+],
+"desc": "Brides-to-be— mark your calendars!\nJoin us for The Boutique Bridal Show on Sunday, February 21, 2027 | 1–4 PM at the stunning Le Pavillon at Parc Lafayette.\nThis intimate, boutique-style bridal event brings together many of Acadiana’s most talented wedding professionals in one beautiful setting.\nEnjoy a relaxed atmosphere where you can connect personally with vendors and gather inspiration for your big day.\nExplore everything you need for your wedding in one afternoon: Gorgeous bridal fashion & tuxedo inspiration, stunning florals and décor ideas, photographers, venues, planners, and DJs. From wedding cakes, catering, and signature cocktails to jewelry, accessories, and engagement rings.\nDon't forget about the Honeymoon! Lots of travel ideas and romantic destinations to learn about.\nEnjoy the elegant ambiance under sparkling chandeliers while discovering creative ideas to bring your dream wedding to life. Many couples find their favorite vendors here and begin building the perfect team for their celebration.\n• The first 100 brides receive a special tote bag\n• Meet nearly 50 top wedding vendors ready to help you plan your day.\nTickets:\n$15 online | $20 at the door\nGet yours at: BoutiqueBridalShow.com\nBring your fiancé, friends, or family and spend the afternoon dreaming, planning, and celebrating your engagement.\nWho’s joining the fun?",
+"url": "https://happeningnext.com/event/11th-annual-boutique-bridal-show-2027-eid3a0dnwh3uh",
+"image": "https://cdn.happeningnext.com/events1/banners/13e48cb82825066f2d574ed762a1099614132e87335a6f787fbc58403ba1403c-rimg-w1200-h630-dcf8f8f8-gmir?v=1786625272",
+"source": "Happening Next (exhibitions)",
+"id": "25fd74e1c6"
+},
+{
+"title": "Ragin' Cajuns Baseball vs Missouri State",
+"start": "2027-02-21T13:00",
+"end": "2027-02-21T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15590&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "90b3e58873"
+},
+{
+"title": "Ragin' Cajuns Softball vs Grambling",
+"start": "2027-02-21T15:00",
+"end": "2027-02-21T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Yvette Girouard Field at Lamson Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15681&sport_id=8",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "e77d9e13fa"
 }
 ]
 }

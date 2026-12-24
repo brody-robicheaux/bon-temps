@@ -25,16 +25,17 @@ UID:ec09dbf18a@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20261225T210000
 DTEND;TZID=America/Chicago:20261226T020000
-SUMMARY:Z-ro live in concert Christmas Night at Grant Street
-LOCATION:Grant Street Dance Hall\, 113 w grant st\, Lafayette
-DESCRIPTION:Z-ro live in concert Christmas Night at Grant Street\n\nhttps:/
- /happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-str
- eet-eid1ef0l8c197er
+SUMMARY:Z-ro live in concert Christmas Night at Grant Street.December 25
+LOCATION:Grant Street Dance Hall\, 113 w grant st. Lafayette\, Lafayette
+DESCRIPTION:Overview\nZ-ro live in concert Christmas Night at Grant Street\
+ n\nhttps://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at
+ -grant-streetdecember-25-eid1ar6qasml3
 URL:https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at
- -grant-street-eid1ef0l8c197er
+ -grant-streetdecember-25-eid1ar6qasml3
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Z-ro live in concert Christmas Night at Grant Street
+DESCRIPTION:Z-ro live in concert Christmas Night at Grant Street.December 2
+ 5
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

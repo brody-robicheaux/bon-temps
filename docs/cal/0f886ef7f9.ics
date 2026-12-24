@@ -21,20 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d9c55ad1ec@bontemps
+UID:0f886ef7f9@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261223T190000
-DTEND;TZID=America/Chicago:20261223T210000
-SUMMARY:Trivia Night with Jay Steiner
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Horace Trahan Trio with Chas Justus & Renée Reed
 LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpf
- l-mfjmk-l9k36
-URL:https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk-
- l9k36
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Trivia Night with Jay Steiner
-TRIGGER:-PT1H
-END:VALARM
+DESCRIPTION:https://happeningnext.com/event/horace-trahan-trio-with-chas-ju
+ stus-andamp-renée-reed-eid3a0ehvfa5o
+URL:https://happeningnext.com/event/horace-trahan-trio-with-chas-justus-and
+ amp-renée-reed-eid3a0ehvfa5o
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:52:54Z",
+"updated": "2026-12-25T23:59:17Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -229,25 +229,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-25T09:00",
-"end": "2026-12-25T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-25",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "27ff1fc04f"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-25T09:00",
 "end": "2027-02-27T17:00",
@@ -365,7 +346,10 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-26",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
 "id": "71861fe59e"
 },
 {
@@ -2020,6 +2004,7 @@
 "Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
+"hot": true,
 "id": "664e331244"
 },
 {
@@ -3568,7 +3553,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "890c7de0bf"
 },
 {
@@ -3668,7 +3652,6 @@
 "Happening Next (art)",
 "Happening Next (comedy)"
 ],
-"hot": true,
 "id": "4afbe77a5f"
 },
 {
@@ -3688,7 +3671,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "0915e8e81e"
 },
 {

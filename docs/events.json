@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:55:52Z",
+"updated": "2026-12-25T13:40:10Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 32
+"count": 33
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 25
+"count": 26
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,12 +69,12 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 18
+"count": 19
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 48
+"count": 50
 },
 {
 "name": "Happening Next (art)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -190,67 +190,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-24T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-24",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-24T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-24",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
-},
-{
-"title": "Christmas Eve Cookies & Hot Chocolate Fellowship",
-"start": "2026-12-24T16:00",
-"end": "2026-12-24T16:45",
-"allDay": false,
-"ongoing": false,
-"venue": "800 Rue Du Belier, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "On Christmas Eve we will have Cookies and Hot Chocolate in the Fellowship Hall from 4 until 4:45. Stop by any time after 4 and enjoy some festive music, delicious cookies, and some hot chocolate to keep you warm! Then head over to the sanctuary for the service at 5. Hope to see you there! Merry Christmas!",
-"url": "https://happeningnext.com/event/christmas-eve-cookies-andamp-hot-chocolate-fellowship-eid3a0egm7jex",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Christmas+Eve+Cookies+%26+Hot+Chocolate+Fellowship&date=Thu%2C+24+Dec%2C+2026+at+04%3A00+pm&bg=4",
-"source": "Happening Next (music)",
-"id": "6da556fe58"
-},
-{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2026-12-25T08:30",
 "end": "2026-12-25T09:30",
@@ -268,6 +207,26 @@
 "image": "https://cdn.happeningnext.com/events6/banners/4265d30fcd93b243d85b73e32f65779b507919f23b60c14591e8a0ef0ac6ab34-rimg-w1200-h675-dcd8c8b8-gmir?v=1796107431",
 "source": "Happening Next (fitness)",
 "id": "a5746cbea0"
+},
+{
+"title": "Artists’ Alliance",
+"start": "2026-12-25T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-25",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -290,6 +249,28 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "27ff1fc04f"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-25T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-25",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "Z-ro live in concert Christmas Night at Grant Street.December 25",
@@ -497,6 +478,7 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
+"hot": true,
 "id": "ca5d635c8b"
 },
 {
@@ -1464,23 +1446,23 @@
 "id": "556b7c96a1"
 },
 {
-"title": "Julian Primeaux",
+"title": "Julian Primeaux | Rock'n'Bowl® de Lafayette",
 "start": "2027-01-08T21:00",
 "end": null,
 "allDay": false,
 "ongoing": false,
-"venue": "Rock'n'Bowl® de Lafayette",
+"venue": "Rock'n'Bowl de Lafayette",
 "address": "905 Jefferson St, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "music"
 ],
-"desc": "Southern Rock",
-"url": "https://www.rocknbowl.com/events/julian-primeaux-1-8-27",
-"image": "https://static.wixstatic.com/media/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg/v1/fill/w_1682,h_841,al_c,q_85/79b74f_981bd77060b6429d99fe17e983815723~mv2.jpg",
-"source": "Rock'n'Bowl de Lafayette",
-"id": "fa639acef6"
+"desc": "What do you get when you mix rock & roll with southern blues?Julian Primeaux. Don't miss this epic night of music.",
+"url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
+"image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
+"source": "Happening Next (music)",
+"id": "82e7cd49ed"
 },
 {
 "title": "Mid Winter Fair Rodeo at Blackham Coliseum",
@@ -2330,6 +2312,10 @@
 "url": "https://happeningnext.com/event/luke-huval-band-eid3a0egu78i9",
 "image": "https://cdn.happeningnext.com/events3/banners/1119639fe1278d852a9119e9a3cba0eb97de2e77b5573f0934e65e976f857fe4-rimg-w960-h540-dc181838-gmir?v=1798112035",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)",
+"Happening Next (performances)"
+],
 "id": "39adacca6e"
 },
 {
@@ -2350,6 +2336,9 @@
 "url": "https://happeningnext.com/event/parade-route-party-band-rocknbowl-de-lafayette-eid3a0egsran9",
 "image": "https://cdn.happeningnext.com/events8/banners/50ec74105c21c8833227e554c8670a2e73fffb34661dbb08ecb28a72f1838533-rimg-w960-h503-dcf8f8f8-gmir?v=1798112014",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "151299f7a3"
 },
 {
@@ -3308,6 +3297,28 @@
 "Happening Next (dance)"
 ],
 "id": "92e8fce263"
+},
+{
+"title": "Already Gone Band - The ultimate Eagles Tribute",
+"start": "2027-01-29T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "THE RUINS NIGHTCLUB & EVENTS VENUE",
+"address": "1919 Kaliste Saloom Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🎸 THE EAGLES EXPERIENCE IS COMING TO THE RUINS!\nALREADY GONE: THE ULTIMATE EAGLES TRIBUTE\n📅 FRIDAY, JANUARY 29, 2027\nGet ready to take a trip back to the golden age of rock & roll!\nThe Ruins is bringing one of the South's premier Eagles tribute bands to Lafayette! ALREADY GONE is taking the stage for a night celebrating one of the greatest rock bands of all time!\nWith incredible musicianship, powerful lead vocals, and the unmistakable harmonies that made the Eagles legendary, Already Gone delivers an authentic live concert experience that captures the magic of the original.\n🎶 SING ALONG TO ALL THE CLASSICS:\n🔥 Hotel California\n🔥 Take It Easy\n🔥 Desperado\n🔥 Life in the Fast Lane\n🔥 Take It to the Limit\n🔥 Lyin' Eyes\n🔥 Heartache Tonight\n🔥 Peaceful Easy Feeling\n🔥 Already Gone\n...and so many more!\nWhether you grew up with the Eagles on your turntable, discovered them on the radio, or simply love great live music, this is one night you won't want to miss!\nONE NIGHT. ONE INCREDIBLE BAND. ALL THE EAGLES CLASSICS.\n📍 THE RUINS NIGHTCLUB & EVENTS VENUE\nLafayette, Louisiana\n📅 FRIDAY, JANUARY 29, 2027\n🎟️ Ticket and showtime information coming soon!\nTag your concert crew, invite your friends, and get ready to sing along!\nTHE RUINS | LAFAYETTE'S PREMIER LIVE MUSIC & ENTERTAINMENT DESTINATION.",
+"url": "https://happeningnext.com/event/already-gone-band-the-ultimate-eagles-tribute-eid3a0ei84jms",
+"image": "https://cdn.happeningnext.com/events10/banners/440c003cc4d5e0d3ee4b1a41800c34ff12898d565f5dbe727aa14fc9f6642f3b-rimg-w960-h640-dc080818-gmir?v=1798174672",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (concerts)"
+],
+"id": "49fdd0af36"
 },
 {
 "title": "The Essentials of Tai Chi",

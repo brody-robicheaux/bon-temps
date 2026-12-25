@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:49fdd0af36@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270129T210000
+DTEND;TZID=America/Chicago:20270129T230000
+SUMMARY:Already Gone Band - The ultimate Eagles Tribute
+LOCATION:THE RUINS NIGHTCLUB & EVENTS VENUE\, 1919 Kaliste Saloom Rd\, Lafa
+ yette
+DESCRIPTION:🎸 THE EAGLES EXPERIENCE IS COMING TO THE RUINS!\nALREADY GON
+ E: THE ULTIMATE EAGLES TRIBUTE\n📅 FRIDAY\, JANUARY 29\, 2027\nGet ready
+  to take a trip back to the golden age of rock & roll!\nThe Ruins is bring
+ ing one of the South's premier Eagles tribute bands to Lafayette! ALREADY 
+ GONE is taking the stage for a night celebrating one of the greatest rock 
+ bands of all time!\nWith incredible musicianship\, powerful lead vocals\, 
+ and the unmistakable harmonies that made the Eagles legendary\, Already Go
+ ne delivers an authentic live concert experience that captures the magic o
+ f the original.\n🎶 SING ALONG TO ALL THE CLASSICS:\n🔥 Hotel Californ
+ ia\n🔥 Take It Easy\n🔥 Desperado\n🔥 Life in the Fast Lane\n🔥 Ta
+ ke It to the Limit\n🔥 Lyin' Eyes\n🔥 Heartache Tonight\n🔥 Peaceful
+  Easy Feeling\n🔥 Already Gone\n...and so many more!\nWhether you grew u
+ p with the Eagles on your turntable\, discovered them on the radio\, or si
+ mply love great live music\, this is one night you won't want to miss!\nON
+ E NIGHT. ONE INCREDIBLE BAND. ALL THE EAGLES CLASSICS.\n📍 THE RUINS NIG
+ HTCLUB & EVENTS VENUE\nLafayette\, Louisiana\n📅 FRIDAY\, JANUARY 29\, 2
+ 027\n🎟️ Ticket and showtime information coming soon!\nTag your concer
+ t crew\, invite your friends\, and get ready to sing along!\nTHE RUINS | L
+ AFAYETTE'S PREMIER LIVE MUSIC & ENTERTAINMENT DESTINATION.\n\nhttps://happ
+ eningnext.com/event/already-gone-band-the-ultimate-eagles-tribute-eid3a0ei
+ 84jms
+URL:https://happeningnext.com/event/already-gone-band-the-ultimate-eagles-t
+ ribute-eid3a0ei84jms
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Already Gone Band - The ultimate Eagles Tribute
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

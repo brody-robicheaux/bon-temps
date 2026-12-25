@@ -21,18 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fa639acef6@bontemps
+UID:82e7cd49ed@bontemps
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Chicago:20270108T210000
 DTEND;TZID=America/Chicago:20270108T230000
-SUMMARY:Julian Primeaux
-LOCATION:Rock'n'Bowl® de Lafayette\, 905 Jefferson St\, Lafayette
-DESCRIPTION:Southern Rock\n\nhttps://www.rocknbowl.com/events/julian-primea
- ux-1-8-27
-URL:https://www.rocknbowl.com/events/julian-primeaux-1-8-27
+SUMMARY:Julian Primeaux | Rock'n'Bowl® de Lafayette
+LOCATION:Rock'n'Bowl de Lafayette\, 905 Jefferson St\, Lafayette
+DESCRIPTION:What do you get when you mix rock & roll with southern blues?Ju
+ lian Primeaux. Don't miss this epic night of music.\n\nhttps://happeningne
+ xt.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072
+URL:https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-
+ eid3a0egtl072
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Julian Primeaux
+DESCRIPTION:Julian Primeaux | Rock'n'Bowl® de Lafayette
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

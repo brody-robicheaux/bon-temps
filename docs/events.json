@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T00:12:42Z",
+"updated": "2026-12-25T05:55:52Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 30
+"count": 32
 },
 {
 "name": "Happening Next (theatre)",
@@ -2314,6 +2314,45 @@
 "id": "e31b37bd57"
 },
 {
+"title": "Luke Huval Band",
+"start": "2027-01-15T20:00",
+"end": "2027-01-15T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "For as long as his fingers could move, Luke Huval has always had his hands busy with an instrument or two. Growing up in a deeply rooted Cajun family, he has been immersed in the music and the language. His passion for the music of the past and ideas of the future make for both a fun, groovin’ time that you won’t want to miss!",
+"url": "https://happeningnext.com/event/luke-huval-band-eid3a0egu78i9",
+"image": "https://cdn.happeningnext.com/events3/banners/1119639fe1278d852a9119e9a3cba0eb97de2e77b5573f0934e65e976f857fe4-rimg-w960-h540-dc181838-gmir?v=1798112035",
+"source": "Happening Next (Lafayette live music)",
+"id": "39adacca6e"
+},
+{
+"title": "Parade Route Party Band | Rock'n'Bowl® de Lafayette",
+"start": "2027-01-15T21:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"community"
+],
+"desc": "It's Mardi Gras time so let's dance to all of your favorite hits with the Parade Route Party Band!",
+"url": "https://happeningnext.com/event/parade-route-party-band-rocknbowl-de-lafayette-eid3a0egsran9",
+"image": "https://cdn.happeningnext.com/events8/banners/50ec74105c21c8833227e554c8670a2e73fffb34661dbb08ecb28a72f1838533-rimg-w960-h503-dcf8f8f8-gmir?v=1798112014",
+"source": "Happening Next (Lafayette live music)",
+"id": "151299f7a3"
+},
+{
 "title": "The Essentials of Tai Chi",
 "start": "2027-01-16T08:00",
 "end": "2027-01-16T09:00",
@@ -2352,6 +2391,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -3460,7 +3500,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "8c14f90919"
 },
 {
@@ -3775,7 +3814,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -3795,7 +3833,6 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
-"hot": true,
 "id": "81374832e9"
 },
 {
@@ -3815,7 +3852,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "1a635b494a"
 },
 {

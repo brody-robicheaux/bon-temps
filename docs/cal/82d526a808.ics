@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:82d526a808@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270213T083000
+DTEND;TZID=America/Chicago:20270213T103000
+SUMMARY:Lenten Day of Reflection: Praying with Our Lady - Mariology
+LOCATION:1408 Carmel Dr\, Lafayette
+DESCRIPTION:Begin your Lenten journey with a morning of prayer\, spiritual 
+ renewal\, and reflection!\nThe Diocese of Lafayette’s Office of Catechet
+ ics invites you to Praying with Our Lady: A Lenten Day of Reflection\, fea
+ turing nationally known Catholic speaker\, author\, and video producer Gab
+ riel Castillo\, creator of the popular YouTube channel Gabby After Dark an
+ d a three-time guest on Matt Fradd’s Pints with Aquinas podcast.\nSaturd
+ ay\, February 13\, 2027\n8:30 a.m. – Noon\nLocation:\nImmaculata Center\
+ n1408 Carmel Drive\nLafayette\, LA 70501\nSchedule:\n8:30 a.m. – Holy Ma
+ ss celebrated by Bishop Douglas Deshotel in the Immaculata Chapel\n9:30 a.
+ m. – Introduction of Gabriel Castillo\, followed by three presentations:
+ \n• The Love and Influence of Mary\, Our Mother\n• The Urgency of Ment
+ al Prayer\n• The Power of the Rosary\nThis special Lenten gathering is o
+ pen to catechists\, teachers\, and all interested lay faithful seeking to 
+ deepen their prayer lives\, strengthen their devotion to our Blessed Mothe
+ r\, and grow closer to Christ.\nRegistration fee: $20\nCatholic school tea
+ chers: Three ongoing formation hours approved by the Office of Catholic Sc
+ hools.\nRegistration is limited to 150 participants and will close once ca
+ pacity is reached. Early registration is encouraged.\nRegister today:\nhtt
+ ps://secure.qgiv.com/for/offocat/event/ldorcastillo02132027/\n\nhttps://ha
+ ppeningnext.com/event/lenten-day-of-reflection-praying-with-our-lady-mario
+ logy-eid3a0egroquq
+URL:https://happeningnext.com/event/lenten-day-of-reflection-praying-with-o
+ ur-lady-mariology-eid3a0egroquq
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lenten Day of Reflection: Praying with Our Lady - Mariology
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

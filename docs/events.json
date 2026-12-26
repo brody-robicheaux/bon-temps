@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T23:59:17Z",
+"updated": "2026-12-26T05:48:18Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 33
+"count": 34
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,12 +54,12 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 26
+"count": 27
 },
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (dance)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 33
+"count": 34
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 13
+"count": 14
 },
 {
 "name": "Happening Next (health wellness)",
@@ -1728,12 +1728,17 @@
 "price": "",
 "free": false,
 "cats": [
+"arts",
 "community"
 ],
 "desc": "A fun fundraiser benefitting Cité des Arts! The more you give the hotter it gets for Executive Director Daniel Ladmirault!",
 "url": "https://www.citedesarts.org/events/wing-in-the-new-year-fundraiser",
 "image": "https://static.wixstatic.com/media/62d2c2_99dd7014e495431baa0bc8e99b138888~mv2.png/v1/fill/w_1080,h_1350,al_c/62d2c2_99dd7014e495431baa0bc8e99b138888~mv2.png",
 "source": "Cité des Arts",
+"alsoOn": [
+"Happening Next (comedy)",
+"Happening Next (food & drinks)"
+],
 "id": "1d59a4718e"
 },
 {
@@ -2891,6 +2896,28 @@
 "Happening Next (performances)"
 ],
 "id": "7e2a6c7da8"
+},
+{
+"title": "Gais Do-Do & Femmes d’Enfer",
+"start": "2027-01-23T00:00",
+"end": null,
+"allDay": true,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/gais-do-do-andamp-femmes-d’enfer-eid3a0ei78lap",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy82ZmRlNWU2Zjc4ODY0NDExNWI1Yjg2YzQ2MjMxOTI0Y2M5MzBmNGQ0N2FkODVkNDFkYjg5YjEwYzdlM2I1M2Y0LXJpbWctdzEyMDAtaDY3NS1kYzI4MzgzOC1nbWlyP3Y9MTc5ODE1ODUxMw.avif",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (performances)"
+],
+"id": "bc7ab12f9b"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -4165,6 +4192,25 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "89f3b00b8a"
+},
+{
+"title": "Lenten Day of Reflection: Praying with Our Lady - Mariology",
+"start": "2027-02-13T08:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "1408 Carmel Dr, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Begin your Lenten journey with a morning of prayer, spiritual renewal, and reflection!\nThe Diocese of Lafayette’s Office of Catechetics invites you to Praying with Our Lady: A Lenten Day of Reflection, featuring nationally known Catholic speaker, author, and video producer Gabriel Castillo, creator of the popular YouTube channel Gabby After Dark and a three-time guest on Matt Fradd’s Pints with Aquinas podcast.\nSaturday, February 13, 2027\n8:30 a.m. – Noon\nLocation:\nImmaculata Center\n1408 Carmel Drive\nLafayette, LA 70501\nSchedule:\n8:30 a.m. – Holy Mass celebrated by Bishop Douglas Deshotel in the Immaculata Chapel\n9:30 a.m. – Introduction of Gabriel Castillo, followed by three presentations:\n• The Love and Influence of Mary, Our Mother\n• The Urgency of Mental Prayer\n• The Power of the Rosary\nThis special Lenten gathering is open to catechists, teachers, and all interested lay faithful seeking to deepen their prayer lives, strengthen their devotion to our Blessed Mother, and grow closer to Christ.\nRegistration fee: $20\nCatholic school teachers: Three ongoing formation hours approved by the Office of Catholic Schools.\nRegistration is limited to 150 participants and will close once capacity is reached. Early registration is encouraged.\nRegister today:\nhttps://secure.qgiv.com/for/offocat/event/ldorcastillo02132027/",
+"url": "https://happeningnext.com/event/lenten-day-of-reflection-praying-with-our-lady-mariology-eid3a0egroquq",
+"image": "https://cdn.happeningnext.com/events4/banners/e81c128d976c0e0e83919af3bc481ee95beca4e863089b7da807339e062bcac6-rimg-w960-h960-dc181828-gmir?v=1798091708",
+"source": "Happening Next (art)",
+"id": "82d526a808"
 },
 {
 "title": "Create & Play Café",

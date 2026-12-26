@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T18:52:53Z",
+"updated": "2026-12-26T23:43:42Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -14,7 +14,7 @@
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 9
+"count": 7
 },
 {
 "name": "Moncus Park",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 3
 },
 {
 "name": "Lafayette Public Library",
@@ -290,25 +290,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-26T09:00",
-"end": "2026-12-26T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-26",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "71861fe59e"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-26T09:00",
 "end": "2027-02-27T17:00",
@@ -325,9 +306,6 @@
 "url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-26",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
 "source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
 "id": "e607e2d6a3"
 },
 {
@@ -431,7 +409,7 @@
 "desc": "",
 "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-27",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
 "id": "ce7ee43a49"
 },
 {
@@ -475,7 +453,6 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
-"hot": true,
 "id": "ca5d635c8b"
 },
 {
@@ -1459,6 +1436,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1626,6 +1606,7 @@
 "url": "https://happeningnext.com/event/nola-disney-pin-trading-pop-up-eid3a0eicc77c",
 "image": "https://cdn.happeningnext.com/events2/banners/707d682ff96e6ca3a120783653a83b02b0d5e1f0005f9f9e12725dd1206f0455-rimg-w1200-h1553-dcf8f8f8-gmir?v=1798279289",
 "source": "Happening Next (exhibitions)",
+"hot": true,
 "id": "17beabede8"
 },
 {
@@ -1752,6 +1733,7 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -2402,7 +2384,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "0847fd4427"
 },
 {
@@ -3555,6 +3536,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "8c14f90919"
 },
 {
@@ -3711,6 +3693,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -3866,6 +3849,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -3885,6 +3869,7 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
+"hot": true,
 "id": "81374832e9"
 },
 {
@@ -3904,6 +3889,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "1a635b494a"
 },
 {

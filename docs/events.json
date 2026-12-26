@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T05:48:18Z",
+"updated": "2026-12-26T12:58:03Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 19
+"count": 18
 },
 {
 "name": "Happening Next (music)",
@@ -84,7 +84,7 @@
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 5
+"count": 6
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (festivals)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -188,67 +188,6 @@
 "image": "",
 "source": "Downtown Lafayette",
 "id": "59f28890ec"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2026-12-25T08:30",
-"end": "2026-12-25T09:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0d3tx",
-"image": "https://cdn.happeningnext.com/events6/banners/4265d30fcd93b243d85b73e32f65779b507919f23b60c14591e8a0ef0ac6ab34-rimg-w1200-h675-dcd8c8b8-gmir?v=1796107431",
-"source": "Happening Next (fitness)",
-"id": "a5746cbea0"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2026-12-25T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-25",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-25T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-25",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"alsoOn": [
-"Acadiana Center for the Arts (all events)"
-],
-"id": "e607e2d6a3"
 },
 {
 "title": "Z-ro live in concert Christmas Night at Grant Street.December 25",
@@ -331,6 +270,26 @@
 "id": "24cfdaf9df"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-26T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-26",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-26T09:00",
 "end": "2026-12-26T17:00",
@@ -351,6 +310,28 @@
 "Acadiana Center for the Arts (all events)"
 ],
 "id": "71861fe59e"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-26T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-26",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)"
+],
+"id": "e607e2d6a3"
 },
 {
 "title": "The Slackers",
@@ -1462,9 +1443,6 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
-"alsoOn": [
-"Rock'n'Bowl de Lafayette"
-],
 "id": "82e7cd49ed"
 },
 {
@@ -1614,6 +1592,25 @@
 "Happening Next (performances)"
 ],
 "id": "b74c7ac55b"
+},
+{
+"title": "Nola Disney Pin Trading Pop-Up",
+"start": "2027-01-09T11:00",
+"end": "2027-01-09T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Pizza Village - Moss St",
+"address": "1935 Moss St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "We’re excited to announce our first Nola Pin Pop-up in Lafayette, Louisiana on January 9th at Pizza Village on Moss Street from 11-2p.\n\nGet your traders ready for an exciting time!",
+"url": "https://happeningnext.com/event/nola-disney-pin-trading-pop-up-eid3a0eicc77c",
+"image": "https://cdn.happeningnext.com/events2/banners/707d682ff96e6ca3a120783653a83b02b0d5e1f0005f9f9e12725dd1206f0455-rimg-w1200-h1553-dcf8f8f8-gmir?v=1798279289",
+"source": "Happening Next (exhibitions)",
+"id": "17beabede8"
 },
 {
 "title": "MMA SHMOKER",

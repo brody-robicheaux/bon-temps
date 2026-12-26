@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:17beabede8@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T110000
+DTEND;TZID=America/Chicago:20270109T140000
+SUMMARY:Nola Disney Pin Trading Pop-Up
+LOCATION:Pizza Village - Moss St\, 1935 Moss St\, Lafayette
+DESCRIPTION:We’re excited to announce our first Nola Pin Pop-up in Lafaye
+ tte\, Louisiana on January 9th at Pizza Village on Moss Street from 11-2p.
+ \n\nGet your traders ready for an exciting time!\n\nhttps://happeningnext.
+ com/event/nola-disney-pin-trading-pop-up-eid3a0eicc77c
+URL:https://happeningnext.com/event/nola-disney-pin-trading-pop-up-eid3a0ei
+ cc77c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nola Disney Pin Trading Pop-Up
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

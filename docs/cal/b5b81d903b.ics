@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b5b81d903b@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270123T190000
+DTEND;TZID=America/Chicago:20270123T210000
+SUMMARY:The Great Unknown Record Release Party
+LOCATION:Warehouse 535\, 535 Garfield St\, Lafayette
+DESCRIPTION:Brother Dege “The Great Unknown”\nRecord Release Party\nSat
+ urday January 23rd. 7:00PM\nCDs and LPs Will Be Available for Sale!!\nOffi
+ cial Worldwide Release Will Be Jan 29th.\nCome early and listen to the deb
+ ut of this amazing new album at concert volume\, and then catch a special 
+ live performance by Santeria and The Brethren!\nSpecial guest include Mike
+  Dean\, Michael Juan Nunez\, Eric Adcock\, Shawn Carter\, Troy Richard\, T
+ om Portman\, and more…\n\nhttps://happeningnext.com/event/the-great-unkn
+ own-record-release-party-eid3a0eg9f3lk
+URL:https://happeningnext.com/event/the-great-unknown-record-release-party-
+ eid3a0eg9f3lk
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Great Unknown Record Release Party
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T13:08:53Z",
+"updated": "2026-12-27T18:54:05Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 6
+"count": 10
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 17
+"count": 18
 },
 {
 "name": "Happening Next (music)",
@@ -1001,6 +1001,25 @@
 "id": "628b2ee34e"
 },
 {
+"title": "Trivia Night with Jay Steiner",
+"start": "2027-01-06T19:00",
+"end": "2027-01-06T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ldd9w",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
+"source": "Hideaway on Lee",
+"id": "e1ca5826f1"
+},
+{
 "title": "Cajun Jam led by Adeline Miller",
 "start": "2027-01-06T20:00",
 "end": null,
@@ -1039,6 +1058,25 @@
 "source": "Happening Next (festivals)",
 "hot": true,
 "id": "654eed0197"
+},
+{
+"title": "Nouveau String Band",
+"start": "2027-01-07T19:00",
+"end": "2027-01-07T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/nouveau-string-band-4-9hpj6-8ktz8-dzbxl-6x6hr-yd459-ylka6-3mf97-d5e2p-9rsm3-ft957-fwkj4-jblr4-jnrnh-2cte4-ryekc-hnz4m-zl7x4-xbdj5-9cdxd-5bbp7-zgsww-lpa3t-xd3gs-h9k73-hskk9-ldxab-yrclc",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1674421066512-IBHHTWNOANJO7RV4VR9O/318084926_3218628638397603_8174122633813339770_n.jpg",
+"source": "Hideaway on Lee",
+"id": "db409530ab"
 },
 {
 "title": "Ragin' Cajuns Men's Basketball vs Old Dominion",
@@ -1080,6 +1118,7 @@
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
 "Acadiana Center for the Arts (all events)",
+"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "948e20ce71"
@@ -1234,6 +1273,25 @@
 ],
 "hot": true,
 "id": "74c4c11936"
+},
+{
+"title": "Jimmy Breaux & Friends",
+"start": "2027-01-08T20:00",
+"end": "2027-01-08T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/jimmy-breaux-friends-1",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1798397221044-LJJNJFPC2YAA8I0KYBNZ/941123398_1241652331518456_6016002664419015592_n.jpg",
+"source": "Hideaway on Lee",
+"id": "4a7944a5ac"
 },
 {
 "title": "Candlelight: Coldplay vs. Imagine Dragons",
@@ -1642,6 +1700,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/al%20the%20wizard%20post%201-9_xmIe.png",
 "source": "Blue Moon Saloon",
 "id": "320c62a501"
+},
+{
+"title": "C4 Avec Steve Riley",
+"start": "2027-01-09T20:00",
+"end": "2027-01-09T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "",
+"url": "https://www.hideawayonlee.com/events/c4-avec-steve-riley-l4skz",
+"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1786843733632-R2JYMI2ZV3NHANEC3Q8T/772586188_1765091134526058_8512019450402617157_n.jpg",
+"source": "Hideaway on Lee",
+"id": "ed7722aa5b"
 },
 {
 "title": "Silvercapbaby, Shirley, Hack Sabbath",

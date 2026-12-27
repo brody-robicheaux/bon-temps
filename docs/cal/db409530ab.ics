@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db409530ab@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270107T190000
+DTEND;TZID=America/Chicago:20270107T210000
+SUMMARY:Nouveau String Band
+LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
+DESCRIPTION:https://www.hideawayonlee.com/events/nouveau-string-band-4-9hpj
+ 6-8ktz8-dzbxl-6x6hr-yd459-ylka6-3mf97-d5e2p-9rsm3-ft957-fwkj4-jblr4-jnrnh-
+ 2cte4-ryekc-hnz4m-zl7x4-xbdj5-9cdxd-5bbp7-zgsww-lpa3t-xd3gs-h9k73-hskk9-ld
+ xab-yrclc
+URL:https://www.hideawayonlee.com/events/nouveau-string-band-4-9hpj6-8ktz8-
+ dzbxl-6x6hr-yd459-ylka6-3mf97-d5e2p-9rsm3-ft957-fwkj4-jblr4-jnrnh-2cte4-ry
+ ekc-hnz4m-zl7x4-xbdj5-9cdxd-5bbp7-zgsww-lpa3t-xd3gs-h9k73-hskk9-ldxab-yrcl
+ c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouveau String Band
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

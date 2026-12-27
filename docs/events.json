@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T23:43:42Z",
+"updated": "2026-12-27T05:39:27Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Happening Next (music)",
@@ -207,7 +207,6 @@
 "image": "https://cdn2.happeningnext.com/thumbs/thumb6b2c27ca1d5a0.jpg",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (music)"
 ],
 "id": "ec09dbf18a"
@@ -368,7 +367,6 @@
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Clay+Cormier+%26+the+Highway+Boys+plus+Mike+Broussard+%7C+Rock%27n%27Bowl+de+Lafayette&date=Sat%2C+26+Dec%2C+2026+at+09%3A00+pm&bg=1",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)",
 "Happening Next (performances)"
 ],
 "hot": true,
@@ -4172,6 +4170,25 @@
 "Happening Next (concerts)"
 ],
 "id": "17bca786cd"
+},
+{
+"title": "Wizard Gang Ent. & Klick Tyte Ent. 20 Year Reunion Concert",
+"start": "2027-02-12T21:00",
+"end": "2027-02-13T00:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Artmosphere",
+"address": "902 Johnston St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "We’re Taking It Back To Where Our Music Journey Began Come Out Enjoy Some Great Music and Positive Vibes!\n\nLive Performances By:\nJay Da Wizard\nMoney On Da Scene\nTha Question\nLive DJ Before & After!\nAges: 18+\nCover: $10 At The Door",
+"url": "https://happeningnext.com/event/wizard-gang-ent-andamp-klick-tyte-ent-20-year-reunion-concert-eid3a0eh0ir28",
+"image": "https://cdn.happeningnext.com/events5/banners/a44633eb7ff9898b492e084ee2f84cd93793fdbd11e4636286fcfe9b3393dff8-rimg-w768-h960-dcf8f8f8-gmir?v=1798343766",
+"source": "Happening Next (concerts)",
+"id": "c58639ded7"
 },
 {
 "title": "The Essentials of Tai Chi",

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c58639ded7@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270212T210000
+DTEND;TZID=America/Chicago:20270213T000000
+SUMMARY:Wizard Gang Ent. & Klick Tyte Ent. 20 Year Reunion Concert
+LOCATION:Artmosphere\, 902 Johnston St\, Lafayette
+DESCRIPTION:We’re Taking It Back To Where Our Music Journey Began Come Ou
+ t Enjoy Some Great Music and Positive Vibes!\n\nLive Performances By:\nJay
+  Da Wizard\nMoney On Da Scene\nTha Question\nLive DJ Before & After!\nAges
+ : 18+\nCover: $10 At The Door\n\nhttps://happeningnext.com/event/wizard-ga
+ ng-ent-andamp-klick-tyte-ent-20-year-reunion-concert-eid3a0eh0ir28
+URL:https://happeningnext.com/event/wizard-gang-ent-andamp-klick-tyte-ent-2
+ 0-year-reunion-concert-eid3a0eh0ir28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wizard Gang Ent. & Klick Tyte Ent. 20 Year Reunion Concert
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:39:27Z",
+"updated": "2026-12-27T13:08:53Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,7 +19,7 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Lafayette Travel",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 7
+"count": 6
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -109,7 +109,7 @@
 {
 "name": "Cité des Arts",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Lafayette city government",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 19
+"count": 17
 },
 {
 "name": "Wonderland Performing Arts",
@@ -190,87 +190,8 @@
 "id": "59f28890ec"
 },
 {
-"title": "Z-ro live in concert Christmas Night at Grant Street.December 25",
-"start": "2026-12-25T21:00",
-"end": "2026-12-26T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Grant Street Dance Hall",
-"address": "113 w grant st. Lafayette, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Overview\nZ-ro live in concert Christmas Night at Grant Street",
-"url": "https://happeningnext.com/event/z-ro-live-in-concert-christmas-night-at-grant-streetdecember-25-eid1ar6qasml3",
-"image": "https://cdn2.happeningnext.com/thumbs/thumb6b2c27ca1d5a0.jpg",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
-"id": "ec09dbf18a"
-},
-{
-"title": "Lafayette CHRISTMAS STORY🎄🎁",
-"start": "2026-12-25T21:30",
-"end": "2026-12-26T02:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Club truth",
-"address": "114 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "Let's Keep them Bells Ringing 🔔🔔🔔",
-"url": "https://happeningnext.com/event/lafayette-christmas-story-eid27punbnrmf1",
-"image": "https://cdn.happeningnext.com/events7/banners/3ee38790-e2db-11f1-8329-5bf444c7bcd8-rimg-w1080-h1350-dc080808-gmir.png?v=1794956670",
-"source": "Happening Next (performances)",
-"id": "31868a1c42"
-},
-{
-"title": "Lafayette Farmers & Artisans Market",
-"start": "2026-12-26T08:00",
-"end": "2026-12-26T12:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Moncus Park",
-"address": "2913 Johnston Street, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"community"
-],
-"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
-"url": "https://moncuspark.org/calendar-events/farmersmarket/",
-"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
-"source": "Moncus Park",
-"id": "f4ebb824a6"
-},
-{
-"title": "The Essentials of Tai Chi",
-"start": "2026-12-26T08:00",
-"end": "2026-12-26T09:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Cité des Arts",
-"address": "109 Vine St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"wellness"
-],
-"desc": "Classes are every Saturday morning from 8:00 a.m. to 9:00 a.m.",
-"url": "https://www.citedesarts.org/events/the-essentials-of-tai-chi-2026-12-26-08-00",
-"image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
-"source": "Cité des Arts",
-"id": "24cfdaf9df"
-},
-{
 "title": "Artists’ Alliance",
-"start": "2026-12-26T09:00",
+"start": "2026-12-27T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -282,114 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-26",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-27",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-26T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-26",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
-},
-{
-"title": "The Slackers",
-"start": "2026-12-26T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎸 THE SLACKERS ARE BACK AT THE BLUE MOON! 🎸\n\nOur favorite Lafayette cover band, The Slackers , are making their return to the Blue Moon Saloon on Saturday, December 26th!\n\nCome spend the night singing along, dancing, and enjoying some great live music with us. Bring your friends, grab a drink, and let's keep the holiday party going! 🍻\n\n📅 Saturday, December 26th\n📍 Blue Moon Saloon\n\nSee y'all on the dance floor! 🤘",
-"url": "https://events.timely.fun/kw4jncf1/event/78530341/20261226190000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/slackers%20pic_BeOn.png",
-"source": "Blue Moon Saloon",
-"id": "0de648970c"
-},
-{
-"title": "Pine Leaf Boys",
-"start": "2026-12-26T20:00",
-"end": "2026-12-26T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Come dance with the Pine Leaf Boys at Hideaway on Lee on Saturday, December 26. Music from 8 to 10 p.m.",
-"url": "https://happeningnext.com/event/pine-leaf-boys-eid3a0egnhgju",
-"image": "https://cdn.happeningnext.com/events2/banners/5dd4bf2347a3bfd55974c66c746ea49c4939ac12cefecc3400d92aa74c4e85fd-rimg-w1200-h675-dcf8e8d8-gmir?v=1797409227",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Hideaway on Lee"
-],
-"hot": true,
-"id": "8923cc9000"
-},
-{
-"title": "Clay Cormier & the Highway Boys plus Mike Broussard | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-26T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "It's country music night at Rock'n'Bowl® de Lafayette with 2 powerhouse performers. Purchase your tickets now!",
-"url": "https://happeningnext.com/event/clay-cormier-andamp-the-highway-boys-plus-mike-broussard-rocknbowl-de-lafayette-eid3a0ebbh09p",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=Clay+Cormier+%26+the+Highway+Boys+plus+Mike+Broussard+%7C+Rock%27n%27Bowl+de+Lafayette&date=Sat%2C+26+Dec%2C+2026+at+09%3A00+pm&bg=1",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (performances)"
-],
-"hot": true,
-"id": "c68863470c"
-},
-{
-"title": "Horace Trahan and the Ossun Express",
-"start": "2026-12-26T22:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Horace Trahan, the maker of the hit single, “That Butt Thing,” in 1999, is a world renowned Cajun and Zydeco artist, respected for his ability to pull the hell out of an accordion and belt out vocals that will give you chills. Having over-stepped boundaries and bypassed the stereotypes of naysayers, this native of Ossun, Louisiana, has made a huge and highly anticipated comeback on the music scene!",
-"url": "https://events.timely.fun/kw4jncf1/event/78533755/20261226220000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/horace%20trahan%20pic_Oxb5.jpg",
-"source": "Blue Moon Saloon",
-"id": "943cbf428d"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -409,6 +227,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "ce7ee43a49"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-27T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-27",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "Free Christmas Kids Art Event | Lafayette Paint Party",
@@ -451,6 +288,7 @@
 "Happening Next (music)",
 "Rock'n'Bowl de Lafayette"
 ],
+"hot": true,
 "id": "ca5d635c8b"
 },
 {
@@ -485,10 +323,16 @@
 "cats": [
 "music"
 ],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/forest-huval-4-r9xbg-ajgar-5cstb-3x93z-6c428-yejy7-jrmc2-4m4fw-6l58k-wjwxj-ch275-d8j74",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1705449288273-SMDYMZ3JIZZUED93ZPGK/417756670_876852487773298_3622251623947512531_n.jpg",
-"source": "Hideaway on Lee",
+"desc": "Live Cajun music with Forest Huval at Hideaway on Lee.",
+"url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
+"image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc082818-gmir?v=1798344342",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)",
+"Happening Next (performances)",
+"Hideaway on Lee"
+],
+"hot": true,
 "id": "f48b9dac2c"
 },
 {
@@ -552,6 +396,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "5205e3c8e7"
 },
 {
@@ -1234,7 +1079,8 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/2027-Performance-Website-Images_South-for-Winter.jpg",
 "source": "Acadiana Center for the Arts",
 "alsoOn": [
-"Acadiana Center for the Arts (all events)"
+"Acadiana Center for the Arts (all events)",
+"Happening Next (music)"
 ],
 "id": "948e20ce71"
 },
@@ -2002,7 +1848,6 @@
 "Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
-"hot": true,
 "id": "664e331244"
 },
 {
@@ -3573,6 +3418,7 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "890c7de0bf"
 },
 {
@@ -3672,6 +3518,7 @@
 "Happening Next (art)",
 "Happening Next (comedy)"
 ],
+"hot": true,
 "id": "4afbe77a5f"
 },
 {
@@ -4187,7 +4034,10 @@
 "desc": "We’re Taking It Back To Where Our Music Journey Began Come Out Enjoy Some Great Music and Positive Vibes!\n\nLive Performances By:\nJay Da Wizard\nMoney On Da Scene\nTha Question\nLive DJ Before & After!\nAges: 18+\nCover: $10 At The Door",
 "url": "https://happeningnext.com/event/wizard-gang-ent-andamp-klick-tyte-ent-20-year-reunion-concert-eid3a0eh0ir28",
 "image": "https://cdn.happeningnext.com/events5/banners/a44633eb7ff9898b492e084ee2f84cd93793fdbd11e4636286fcfe9b3393dff8-rimg-w768-h960-dcf8f8f8-gmir?v=1798343766",
-"source": "Happening Next (concerts)",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (concerts)"
+],
 "id": "c58639ded7"
 },
 {
@@ -4663,6 +4513,25 @@
 "image": "",
 "source": "Ragin' Cajuns home games",
 "id": "e77d9e13fa"
+},
+{
+"title": "February OQSG Evaluator Training",
+"start": "2027-02-24T08:00",
+"end": "2027-02-24T14:00",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Boulevard, Lafayette",
+"price": "$758",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/february-oqsg-evaluator-training-eid1ef0la0lteer",
+"image": "https://cdn.happeningnext.com/events9/banners/ee05006d3ef4677e6669314deb9625cf20e80ef6d3a2864205377d9725f3c03f-rimg-w800-h576-dcf8f8f8-gmir.jpg?v=1795819566",
+"source": "Happening Next (performances)",
+"id": "787a3c799c"
 }
 ]
 }

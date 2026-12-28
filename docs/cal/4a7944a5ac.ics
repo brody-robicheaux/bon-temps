@@ -27,8 +27,10 @@ DTSTART;TZID=America/Chicago:20270108T200000
 DTEND;TZID=America/Chicago:20270108T220000
 SUMMARY:Jimmy Breaux & Friends
 LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:https://www.hideawayonlee.com/events/jimmy-breaux-friends-1
-URL:https://www.hideawayonlee.com/events/jimmy-breaux-friends-1
+DESCRIPTION:Jimmy Breaux & Friends\n\nhttps://happeningnext.com/event/jimmy
+ -breaux-andamp-friends-eid3a0eiijpi1
+URL:https://happeningnext.com/event/jimmy-breaux-andamp-friends-eid3a0eiijp
+ i1
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jimmy Breaux & Friends

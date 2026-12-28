@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:53:38Z",
+"updated": "2026-12-28T06:17:17Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 11
+"count": 10
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 35
+"count": 34
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 27
+"count": 28
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,7 +69,7 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 18
+"count": 19
 },
 {
 "name": "Happening Next (music)",
@@ -79,7 +79,7 @@
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 34
+"count": 33
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 3
+"count": 1
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 17
+"count": 16
 },
 {
 "name": "Wonderland Performing Arts",
@@ -210,25 +210,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-27T09:00",
-"end": "2026-12-27T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-27",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "ce7ee43a49"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-27T09:00",
 "end": "2027-02-27T17:00",
@@ -248,92 +229,23 @@
 "id": "e607e2d6a3"
 },
 {
-"title": "Free Christmas Kids Art Event | Lafayette Paint Party",
-"start": "2026-12-27T15:00",
-"end": "2026-12-27T17:30",
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-28T09:00",
+"end": "2026-12-28T17:00",
 "allDay": false,
 "ongoing": false,
-"venue": "1014 Bertrand Dr, Lafayette",
+"venue": "Acadiana Center for the Arts",
 "address": "",
-"price": "",
-"free": false,
+"price": "Free",
+"free": true,
 "cats": [
-"arts",
-"family"
+"arts"
 ],
-"desc": "🎨 Bring the family to Lafayette Paint Party for a FREE afternoon of Christmas crafts, gifts for the kids, and photos at our selfie station! All ages are welcome, and no painting experience is needed.\n🎁 If your child would like to join the gift exchange, bring one wrapped gift under $20 per participating child.\n🍪 Families are welcome to bring unopened packages of snacks, cookies, or candy to share.\nPlease RSVP using the form below and include the number of adults and children attending so we can get the craft tables ready for your family.",
-"url": "https://happeningnext.com/event/free-christmas-kids-art-event-lafayette-paint-party-eid3a0efranss",
-"image": "https://cdn.happeningnext.com/events4/banners/81b68fcc3e14683ae9946dad6cb0f58464e333d113dbcfee9cba8f93b03a921b-rimg-w1200-h675-dce8e8e8-gmir?v=1797528502",
-"source": "Happening Next (art)",
-"id": "612a8bc8bb"
-},
-{
-"title": "Chubby Carrier & Bayou Swamp Band | Rock'n'Bowl® de Lafayette",
-"start": "2026-12-27T17:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Zydeco Sunday!",
-"url": "https://happeningnext.com/event/chubby-carrier-andamp-bayou-swamp-band-rocknbowl-de-lafayette-eid3a0ec65q1q",
-"image": "https://cdn.happeningnext.com/events4/banners/09a0cdca2200ff12c3760f7f688858e271b7c1efaca52cff14a4dd5c2719445c-rimg-w1200-h628-dc3878b8-gmir?v=1795357636",
-"source": "Happening Next (performances)",
-"alsoOn": [
-"Happening Next (music)",
-"Rock'n'Bowl de Lafayette"
-],
-"hot": true,
-"id": "ca5d635c8b"
-},
-{
-"title": "BAG O' BANDS 3000",
-"start": "2026-12-27T18:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🔥 BAG O’ BANDS 3000 🔥\nA MID-90s SCENE REVIVAL IS COMING!\n\nThe bands are back, the memories are real, and Lafayette Rock City is ready to turn it up! 🤘\n\nOn December 27th, 2026 , October Groundfly returns to Lafayette Rock City for a reunion show GALORE at Blue Moon Saloon!\n\nWe're bringing together a killer lineup of familiar faces, old-school sounds, and local music history:\n\n🎸 OCTOBER GROUNDFLY\n🍒 HEK-ATOMIC CHERRIES\n🎶 RARE AVIS\n🔥 SLOBOT\n⚡ SURVIVING COPIES (formerly Dirt Franklin)\n🤘 GRAND NATHANIEL\n\nThis is more than a show. It's a reunion, a celebration of the mid-90s Lafayette music scene, and a chance to see some familiar names share the stage again!\n\n📅 Sunday, December 27, 2026\n📍 Blue Moon Saloon\n🎟️ Come be part of the reunion!\n\nCall up your old bandmates, round up your crew, and get ready to relive a little Lafayette rock history.\n\nBAG O’ BANDS 3000 — ONLY AT BLUE MOON SALOON! 🌙🤘",
-"url": "https://events.timely.fun/kw4jncf1/event/78517105/20261227180000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/BAG%20O%20BANDS%203000_7rCG.jpg",
-"source": "Blue Moon Saloon",
-"id": "8b9e9099ce"
-},
-{
-"title": "Forest Huval",
-"start": "2026-12-27T19:00",
-"end": "2026-12-27T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Live Cajun music with Forest Huval at Hideaway on Lee.",
-"url": "https://happeningnext.com/event/forest-huval-eid3a0eekk1m3",
-"image": "https://cdn.happeningnext.com/events1/banners/96bbe7f5f8ec8d8c3e201311051c4ecc8fa7297757f115f863aea0e5de3234b7-rimg-w1200-h675-dc082818-gmir?v=1798344342",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)",
-"Happening Next (performances)",
-"Hideaway on Lee"
-],
-"hot": true,
-"id": "f48b9dac2c"
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-28",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "38b864bc49"
 },
 {
 "title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
@@ -650,6 +562,7 @@
 "url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
 "image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
 "source": "Happening Next (music)",
+"alsoOn": [],
 "hot": true,
 "id": "43a1592abb"
 },
@@ -1271,7 +1184,6 @@
 "Happening Next (comedy)",
 "Happening Next (performances)"
 ],
-"hot": true,
 "id": "74c4c11936"
 },
 {
@@ -1287,10 +1199,13 @@
 "cats": [
 "music"
 ],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/jimmy-breaux-friends-1",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1798397221044-LJJNJFPC2YAA8I0KYBNZ/941123398_1241652331518456_6016002664419015592_n.jpg",
-"source": "Hideaway on Lee",
+"desc": "Jimmy Breaux & Friends",
+"url": "https://happeningnext.com/event/jimmy-breaux-andamp-friends-eid3a0eiijpi1",
+"image": "https://cdn.happeningnext.com/events8/banners/4bab74648618c0ca2232a8eb555e8eb51b128802016e150a73f8339550930022-rimg-w960-h540-dc080808-gmir?v=1798416405",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Hideaway on Lee"
+],
 "id": "4a7944a5ac"
 },
 {
@@ -1338,9 +1253,6 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
-"alsoOn": [
-"Rock'n'Bowl de Lafayette"
-],
 "id": "82e7cd49ed"
 },
 {
@@ -3021,6 +2933,10 @@
 "url": "https://happeningnext.com/event/the-great-unknown-record-release-party-eid3a0eg9f3lk",
 "image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w621-h960-dc080808-gmir?v=1798401709",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)",
+"Happening Next (performances)"
+],
 "id": "b5b81d903b"
 },
 {
@@ -4629,6 +4545,30 @@
 "image": "https://cdn.happeningnext.com/events9/banners/ee05006d3ef4677e6669314deb9625cf20e80ef6d3a2864205377d9725f3c03f-rimg-w800-h576-dcf8f8f8-gmir.jpg?v=1795819566",
 "source": "Happening Next (performances)",
 "id": "787a3c799c"
+},
+{
+"title": "Voices of the Archipelago",
+"start": "2027-02-25T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Ducrest/Gilfry Auditorium at Angelle Hall",
+"address": "Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"community"
+],
+"desc": "Guest clinician Karl Melegrito leads a lecture recital on choral traditions of the Philippines with choral performances by our three choirs",
+"url": "https://happeningnext.com/event/voices-of-the-archipelago-eid3a0e0jx2hk",
+"image": "https://cdn.happeningnext.com/events8/banners/68413dfbbd2d83818de05f9c582bacd7a4c58e90fb4fff034566e644faace761-rimg-w1200-h1553-dcf8f8f8-gmir?v=1786926602",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (concerts)",
+"Happening Next (music)"
+],
+"id": "edaf3fb794"
 }
 ]
 }

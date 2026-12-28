@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:17:17Z",
+"updated": "2026-12-28T16:41:21Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 34
+"count": 35
 },
 {
 "name": "Happening Next (theatre)",
@@ -59,7 +59,7 @@
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 12
+"count": 14
 },
 {
 "name": "Happening Next (dance)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -191,7 +191,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-27T09:00",
+"start": "2026-12-28T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -203,30 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-27",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-28",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-27T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-27",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -246,6 +227,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "38b864bc49"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-28T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-28",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
@@ -329,6 +329,25 @@
 "image": "https://cdn.happeningnext.com/events1/banners/2aa93609920b1517039fbed6a96562176a242da6a2170f41fda712832fe43abe-rimg-w1200-h675-dcd8c8b8-gmir?v=1795602021",
 "source": "Happening Next (fitness)",
 "id": "f5e6410fe0"
+},
+{
+"title": "Trivia Nerds (read description)",
+"start": "2026-12-30T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Broaddus Burgers",
+"address": "610 E Kaliste Saloom Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Come play our new game, where each round will have a different theme! (not like Disney, Seinfeld, etc.)\nThis week's categories TBD.\nLast time the categories were as follows, to give you an example:\n1. Telephone: each question will be directly related to the previous answer. Here's an easy example:\nQ: Who was the first president of the US? A: Washington\nQ: Legend has it, the person in the previous question chopped down what kind of tree? A: Cherry\n2. Hidden Theme: 9 random/general knowledge questions, and the 10th will ask what the 9 answers have in common.\n3. Over/Under: We'll give a clue and a number, and you tell us if the real number is over or under that number.\nFree to play. Prizes for Top 3 teams. Up to 7 players per team.",
+"url": "https://happeningnext.com/event/trivia-nerds-read-description-eid3a0eihua9w",
+"image": "https://cdn.happeningnext.com/events10/banners/be1bb1d79ba72b5aa05d7fe8ead634df8277c646389803c582b9cd4d0a7b12c4-rimg-w960-h540-dc583898-gmir?v=1798401698",
+"source": "Happening Next (comedy)",
+"id": "a18ab919c4"
 },
 {
 "title": "Trivia Night with Jay Steiner",
@@ -479,6 +498,7 @@
 "source": "Ragin' Cajuns home games",
 "imageCredit": "Photo: TheLionHasSeen, CC BY-SA 4.0, via Wikimedia Commons",
 "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cajundome_June_2023.jpg",
+"hot": true,
 "id": "3e20fb37d5"
 },
 {
@@ -1204,6 +1224,7 @@
 "image": "https://cdn.happeningnext.com/events8/banners/4bab74648618c0ca2232a8eb555e8eb51b128802016e150a73f8339550930022-rimg-w960-h540-dc080808-gmir?v=1798416405",
 "source": "Happening Next (performances)",
 "alsoOn": [
+"Happening Next (comedy)",
 "Hideaway on Lee"
 ],
 "id": "4a7944a5ac"
@@ -1253,6 +1274,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1291,7 +1315,7 @@
 ],
 "desc": "",
 "url": "https://happeningnext.com/event/auditions-pas-d’nouvelles-du-tout-eid3a0ehdtevi",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yZDM3YzExMjg0MjZkMzM3NDFiNGNiOTMyNjc1NGIxMzRmNTU0ZDM3YjM2MGZjNDJmYmE0ZmQxODcwMGJiMTc0LXJpbWctdzEyMDAtaDcxMC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Nzc4NTI0NA.avif",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yZDM3YzExMjg0MjZkMzM3NDFiNGNiOTMyNjc1NGIxMzRmNTU0ZDM3YjM2MGZjNDJmYmE0ZmQxODcwMGJiMTc0LXJpbWctdzk2MC1oNTY4LWRjZjhmOGU4LWdtaXI_dj0xNzk4NDAxNjk5.avif",
 "source": "Happening Next (theatre)",
 "alsoOn": [
 "Happening Next (comedy)"
@@ -2981,6 +3005,25 @@
 ],
 "hot": true,
 "id": "cb8f8181c6"
+},
+{
+"title": "Cajun Swing with Ethan Moody, Luke Huval & Cathryn Hanks",
+"start": "2027-01-24T19:00",
+"end": "2027-01-24T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Join us for Cajun Swing with Ethan Moody, Luke Huval and Cathryn Hanks at Hideaway on Lee on Sunday, January 24, from 7–9 PM.\nPhotos by David Simpson.",
+"url": "https://happeningnext.com/event/cajun-swing-with-ethan-moody-luke-huval-andamp-cathryn-hanks-eid3a0eijonou",
+"image": "https://cdn.happeningnext.com/events4/banners/cbf643669ab6253ab0cdb567d597bb1826d8b42cd7bf0c0c6b1ce3e07dd3b760-rimg-w960-h540-dc182838-gmir?v=1798439182",
+"source": "Happening Next (Lafayette live music)",
+"id": "9f2f19c88f"
 },
 {
 "title": "🎶 The Brass Room presents: The Greg Gordon Project",

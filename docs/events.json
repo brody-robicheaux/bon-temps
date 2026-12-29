@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:41:21Z",
+"updated": "2026-12-29T01:56:28Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -24,7 +24,7 @@
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 25
+"count": 27
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 28
+"count": 30
 },
 {
 "name": "Happening Next (comedy)",
@@ -69,17 +69,17 @@
 {
 "name": "Happening Next (concerts)",
 "ok": true,
-"count": 19
+"count": 20
 },
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 50
+"count": 51
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 33
+"count": 35
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -139,13 +139,14 @@
 },
 {
 "name": "Cajundome",
-"ok": true,
-"count": 4
+"ok": false,
+"count": 4,
+"note": "RuntimeError: no event links on the events page (47797 bytes) (showing last good results)"
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Lafayette Public Library",
@@ -210,25 +211,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-28T09:00",
-"end": "2026-12-28T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "38b864bc49"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-28T09:00",
 "end": "2027-02-27T17:00",
@@ -248,6 +230,28 @@
 "id": "e607e2d6a3"
 },
 {
+"title": "Noel Acadian au Village",
+"start": "2026-12-28T17:30",
+"end": "2026-12-28T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "LARC's Acadian Village",
+"address": "200 Greenleaf Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"family",
+"community"
+],
+"desc": "Noël Acadien Au Village. Acadian Village, Lafayette. 5:30-9 p.m. Advance tickets are $10 at area ShopRite locations; online tickets are $11 + a fee; and tickets at the front gate are $12. This is for everyone, except those 2 years and under. This festival fundraiser features half a million lights, displays, food, entertainment, and holiday shopping. 337-981-2364 or AcadianVillage.org. LARC’s Acadian Village hosts its 23-night Christmas festival fundraiser annually in December to benefit LARC, a local 501c(3) non-profit organization benefiting persons with intellectual and developmental disabilities. Noel Acadien au Village features half a million lights, including the fully lit Chapel, NEW ANIMATIONS, lighted holiday displays, live entertainment, carnival rides, local cuisine, photos with Santa, holiday shopping in the Christmas Store, and much more! All proceeds directly benefit LARC’s Acadian Village and the residential, vocational, and community supports and services at LARC.",
+"url": "https://www.lafayettetravel.com/event/noel-acadian-au-village/45923/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/chapel20_0e12d8f0-5056-b3a8-49cf31e2f4a8b5c3.jpg",
+"source": "Lafayette Travel",
+"hot": true,
+"id": "5b8dd05498"
+},
+{
 "title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
 "start": "2026-12-28T19:00",
 "end": null,
@@ -264,11 +268,27 @@
 "desc": "Christmas is in the rearview mirror, New Year’s Eve is around the corner, and there’s still plenty of music left to be played in 2026!\nJoin The Greg Gordon Project for an evening of soul, funk, R&B, and exceptional musicianship at The Brass Room in Lafayette, Louisiana.\nRooted in the rich musical traditions of South Louisiana, The Greg Gordon Project brings together talented musicians, infectious grooves, soulful vocals, and the spontaneity that makes live music such an incredible experience.\n📅 MONDAY, DECEMBER 28, 2026\n⏰ 7 PM – 10 PM\n📍 The Brass Room\n1301 Surrey Street\nLafayette, LA 70501\nGather your friends, extend your holiday celebrations, and close out December with some of Lafayette’s finest musicians.\nWe’ll see you at The Brass Room!\n#TheGregGordonProject #TheBrassRoom #LiveMusic #LafayetteLA #LouisianaMusic",
 "url": "https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ee7jvjd",
 "image": "https://cdn.happeningnext.com/events6/banners/fae2789725200fd2aafedcfafa15319578b82eae87be8ad9b7ab50d3188eafbc-rimg-w1200-h628-dcf8e8d8-gmir?v=1796198795",
-"source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
+"source": "Happening Next (music)",
 "id": "4a9b74d45a"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-29T09:00",
+"end": "2026-12-29T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-29",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "fa60a9d5fb"
 },
 {
 "title": "Fiber Arts & Coffee",
@@ -288,6 +308,27 @@
 "image": "https://cdn.happeningnext.com/events6/banners/59c0a1f728938636c208e48c5a4f41f3abff802be0f56b7598d212d4059a0699-rimg-w709-h960-dc080808-gmir?v=1796819932",
 "source": "Happening Next (art)",
 "id": "3ec72a9e43"
+},
+{
+"title": "Noel Acadian au Village",
+"start": "2026-12-29T17:30",
+"end": "2026-12-29T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "LARC's Acadian Village",
+"address": "200 Greenleaf Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"family",
+"community"
+],
+"desc": "Noël Acadien Au Village. Acadian Village, Lafayette. 5:30-9 p.m. Advance tickets are $10 at area ShopRite locations; online tickets are $11 + a fee; and tickets at the front gate are $12. This is for everyone, except those 2 years and under. This festival fundraiser features half a million lights, displays, food, entertainment, and holiday shopping. 337-981-2364 or AcadianVillage.org. LARC’s Acadian Village hosts its 23-night Christmas festival fundraiser annually in December to benefit LARC, a local 501c(3) non-profit organization benefiting persons with intellectual and developmental disabilities. Noel Acadien au Village features half a million lights, including the fully lit Chapel, NEW ANIMATIONS, lighted holiday displays, live entertainment, carnival rides, local cuisine, photos with Santa, holiday shopping in the Christmas Store, and much more! All proceeds directly benefit LARC’s Acadian Village and the residential, vocational, and community supports and services at LARC.",
+"url": "https://www.lafayettetravel.com/event/noel-acadian-au-village/45923/",
+"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/chapel20_0e12d8f0-5056-b3a8-49cf31e2f4a8b5c3.jpg",
+"source": "Lafayette Travel",
+"id": "8ff34c4dda"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Dillard",
@@ -781,6 +822,10 @@
 "url": "https://www.hideawayonlee.com/events/chere-elise-after-festival-party-shth5",
 "image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1789928699466-A8TRZNU3HMHPWA2961FM/810182326_1614032410119160_3713631351196025040_n.jpg",
 "source": "Hideaway on Lee",
+"alsoOn": [
+"Happening Next (Lafayette live music)",
+"Happening Next (performances)"
+],
 "id": "20e2c8a3c9"
 },
 {
@@ -1274,9 +1319,6 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
-"alsoOn": [
-"Rock'n'Bowl de Lafayette"
-],
 "id": "82e7cd49ed"
 },
 {
@@ -1318,6 +1360,7 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yZDM3YzExMjg0MjZkMzM3NDFiNGNiOTMyNjc1NGIxMzRmNTU0ZDM3YjM2MGZjNDJmYmE0ZmQxODcwMGJiMTc0LXJpbWctdzk2MC1oNTY4LWRjZjhmOGU4LWdtaXI_dj0xNzk4NDAxNjk5.avif",
 "source": "Happening Next (theatre)",
 "alsoOn": [
+"Happening Next (art)",
 "Happening Next (comedy)"
 ],
 "id": "0dba57c038"
@@ -1571,7 +1614,6 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -1616,7 +1658,8 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43"
+"id": "ad1e503f43",
+"alsoOn": []
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -1735,7 +1778,8 @@
 "url": "https://www.cajundome.com/events/detail/udala2027",
 "image": "",
 "source": "Cajundome",
-"id": "04650feb8f"
+"id": "04650feb8f",
+"alsoOn": []
 },
 {
 "title": "Trouble Down Teche",
@@ -2111,7 +2155,8 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3"
+"id": "72848b80e3",
+"alsoOn": []
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -2442,6 +2487,25 @@
 "image": "https://cdn.happeningnext.com/events2/banners/259c81275688f03848e1a49241218fe170f7d9eea6ec7a3bb83cce3824ee83cb-rimg-w1200-h675-dc484848-gmir?v=1796984426",
 "source": "Happening Next (health wellness)",
 "id": "d94775f3dd"
+},
+{
+"title": "ABK Acadiana - Guy “Micah” Patout",
+"start": "2027-01-18T18:00",
+"end": "2027-01-18T19:30",
+"allDay": false,
+"ongoing": false,
+"venue": "Cavalier House Books - Lafayette",
+"address": "302 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts"
+],
+"desc": "Join us on January 18th to hear from Micah Patout, who will be presenting “Inside the Atchafalaya Basin: Ecology, Fisheries, and Changing Landscapes”.\n\nGuy “Micah” Patout is an Iberia Parish native, environmental scientist, wildlife artist, and Marine Extension Agent with Louisiana Sea Grant and the LSU AgCenter. His background includes wetland ecology, coastal restoration, conservation, and agriculture. Through his professional work and artwork, he shares his appreciation for Louisiana’s wetlands, fisheries, and wildlife.\nIMPORTANT UPDATE:\nPlease reserve your free ticket for headcount purposes only. This will help us give our hosts an accurate attendance estimate so they can plan and prepare the space accordingly. Your reservation is simply a way for us to get a headcount and ensure everything is properly set up.\nTickets: https://basinkeeper.networkforgood.com/events/107965-abk-acadiana\nThank you for your help and consideration. We look forward to seeing you!",
+"url": "https://happeningnext.com/event/abk-acadiana-guy-micah-patout-eid3a0eihubej",
+"image": "https://cdn.happeningnext.com/events3/banners/046fc16101346ebadc504cafce3d0d10ad0cde4539c71eca9348568bb643725d-rimg-w960-h540-dc384828-gmir?v=1798401710",
+"source": "Happening Next (art)",
+"id": "dc94d2faee"
 },
 {
 "title": "Family Movie",
@@ -2958,6 +3022,7 @@
 "image": "https://cdn.happeningnext.com/events6/banners/6c362331da2b06dc7151432cedecd10a3d708c6fc7c976e2d625227b3c7d52cb-rimg-w621-h960-dc080808-gmir?v=1798401709",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
+"Happening Next (concerts)",
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
@@ -3023,6 +3088,10 @@
 "url": "https://happeningnext.com/event/cajun-swing-with-ethan-moody-luke-huval-andamp-cathryn-hanks-eid3a0eijonou",
 "image": "https://cdn.happeningnext.com/events4/banners/cbf643669ab6253ab0cdb567d597bb1826d8b42cd7bf0c0c6b1ce3e07dd3b760-rimg-w960-h540-dc182838-gmir?v=1798439182",
 "source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (music)",
+"Happening Next (performances)"
+],
 "id": "9f2f19c88f"
 },
 {
@@ -3435,7 +3504,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "8c14f90919"
 },
 {

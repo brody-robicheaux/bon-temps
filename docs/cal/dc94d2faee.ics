@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dc94d2faee@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270118T180000
+DTEND;TZID=America/Chicago:20270118T193000
+SUMMARY:ABK Acadiana - Guy “Micah” Patout
+LOCATION:Cavalier House Books - Lafayette\, 302 Jefferson St\, Lafayette
+DESCRIPTION:Join us on January 18th to hear from Micah Patout\, who will be
+  presenting “Inside the Atchafalaya Basin: Ecology\, Fisheries\, and Cha
+ nging Landscapes”.\n\nGuy “Micah” Patout is an Iberia Parish native\
+ , environmental scientist\, wildlife artist\, and Marine Extension Agent w
+ ith Louisiana Sea Grant and the LSU AgCenter. His background includes wetl
+ and ecology\, coastal restoration\, conservation\, and agriculture. Throug
+ h his professional work and artwork\, he shares his appreciation for Louis
+ iana’s wetlands\, fisheries\, and wildlife.\nIMPORTANT UPDATE:\nPlease r
+ eserve your free ticket for headcount purposes only. This will help us giv
+ e our hosts an accurate attendance estimate so they can plan and prepare t
+ he space accordingly. Your reservation is simply a way for us to get a hea
+ dcount and ensure everything is properly set up.\nTickets: https://basinke
+ eper.networkforgood.com/events/107965-abk-acadiana\nThank you for your hel
+ p and consideration. We look forward to seeing you!\n\nhttps://happeningne
+ xt.com/event/abk-acadiana-guy-micah-patout-eid3a0eihubej
+URL:https://happeningnext.com/event/abk-acadiana-guy-micah-patout-eid3a0eih
+ ubej
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABK Acadiana - Guy “Micah” Patout
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

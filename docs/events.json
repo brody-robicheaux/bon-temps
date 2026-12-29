@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:59:47Z",
+"updated": "2026-12-29T23:36:20Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,7 +74,7 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 52
+"count": 54
 },
 {
 "name": "Happening Next (art)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -894,7 +894,8 @@
 "image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
 "source": "Rock'n'Bowl de Lafayette",
 "alsoOn": [
-"Happening Next (Lafayette live music)"
+"Happening Next (Lafayette live music)",
+"Happening Next (music)"
 ],
 "id": "9213fead96"
 },
@@ -1302,6 +1303,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1597,7 +1601,6 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -1746,22 +1749,44 @@
 },
 {
 "title": "UDA - Louisiana Dance Challenge",
-"start": "2027-01-10T08:00",
-"end": null,
+"start": "2027-01-10T00:00",
+"end": "2027-01-10T09:00",
 "allDay": false,
 "ongoing": false,
-"venue": "Cajundome",
+"venue": "Lafayette Cajundome",
 "address": "444 Cajundome Blvd, Lafayette",
 "price": "",
 "free": false,
 "cats": [
 "family"
 ],
-"desc": "UDA - Louisiana Dance Challenge\nThe UDA Louisiana Regional brings dance teams together for an exciting day of competition. Teams from across the region will take the floor to showcase their skills, school spirit and dedication as they compete for a chance to advance on the road to Nationals.\nWe look forward to seeing you at this exciting Varsity Spirit event. Get ready for incredible performances that showcase skill and teamwork in a series of non-stop routines. Bring your friends and family to share in the fun and make memories to last a lifetime!\nTicket Information\nBox Office is Scheduled to Open by 7 AM on Sunday, January 10th\nTicket Prices*\nAdults (17-64): $22.75\nKids (6-16): $17.75",
-"url": "https://www.cajundome.com/events/detail/udala2027",
-"image": "",
-"source": "Cajundome",
+"desc": "Information\nThe UDA Louisiana Regional brings dance teams together for an exciting day of competition. Teams from across the region will take the floor to showcase their skills, school spirit and dedication as they compete for a chance to advance on the road to Nationals. Children 5 and under are free.\n\nNote:\nThe UDA Louisiana Regional brings dance teams together for an exciting day of competition. Teams from across the region will take the floor to showcase their skills, school spirit and dedication as they compete for a chance to advance on the road to Nationals. Children 5 and under are free.",
+"url": "https://happeningnext.com/event/uda-louisiana-dance-challenge-eid3fk8kowde7",
+"image": "https://cdn.happeningnext.com/events1/banners/7f942ba4162039742dbb833d47b9f183cb0002a7648d345629353399a0948fd4-rimg-w1024-h576-dcf89878-gmir.jpg?v=1798545365",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Cajundome"
+],
 "id": "04650feb8f"
+},
+{
+"title": "Geno Delafose & French Rockin' Boogie | Rock'n'Bowl® de Lafayette",
+"start": "2027-01-10T17:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Zydeco Sunday!",
+"url": "https://happeningnext.com/event/geno-delafose-andamp-french-rockin-boogie-rocknbowl-de-lafayette-eid3a0eitcd2c",
+"image": "https://cdn.happeningnext.com/events10/banners/4a4e7157cead8b3bb7bff9b3f1357147c384789aee6fab1537db0dd39912716c-rimg-w960-h503-dc081808-gmir?v=1798551967",
+"source": "Happening Next (music)",
+"id": "2ecf6e1617"
 },
 {
 "title": "Trouble Down Teche",
@@ -2246,6 +2271,7 @@
 "url": "https://happeningnext.com/event/the-black-out-starring-c-loc-eid1ef0lbmv5l2r",
 "image": "https://cdn.happeningnext.com/events1/banners/2357e34eed968d3e4581d956fb1eea075455ab5196a6a214ce057d6e386075e0-rimg-w1080-h1440-dc080808-gmir.jpg?v=1798543986",
 "source": "Happening Next (performances)",
+"hot": true,
 "id": "768ac96ea3"
 },
 {
@@ -3527,7 +3553,6 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
-"hot": true,
 "id": "8c14f90919"
 },
 {

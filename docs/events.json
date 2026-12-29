@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:30:18Z",
+"updated": "2026-12-29T17:59:47Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 35
+"count": 36
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 31
+"count": 34
 },
 {
 "name": "Happening Next (comedy)",
@@ -145,7 +145,7 @@
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Lafayette Public Library",
@@ -620,7 +620,10 @@
 "desc": "KICKING OFF First Friday 2027 with a bang with on New Years Day in Capricorn Season !!!\nWe kicking off an hour early with early performances Door opening at 6pm as we will be burning the Black pot and good luck Black Eyed peas for the New Year !!!\nMany special guest Artist dropping in all night !!!\nGet your sections at (337)251-5686\nDJ BIG SAM/ DJ MIXOLOGY/ DJ JAMMING JAMAL, DJ SPIDER/ DJ BABY BOY all in the building !!!",
 "url": "https://happeningnext.com/event/new-years-day-first-friday-live-eid3a0eiq7gb5",
 "image": "https://cdn.happeningnext.com/events8/banners/56e89027e03228dd9e186ad14757077a17827465f8cb7c85743cd8da4a22b2a8-rimg-w1145-h1374-dcf8f8f8-gmir?v=1798523387",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "b3780efa2f"
 },
 {
@@ -890,6 +893,9 @@
 "url": "https://www.rocknbowl.com/events/rusty-metoyer-zydeco-krush-1-3-27",
 "image": "https://static.wixstatic.com/media/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg/v1/fill/w_638,h_409,al_c,q_80/ddf1fb_baa6309f10604b6e9a34dacd12d3d16f~mv2.jpg",
 "source": "Rock'n'Bowl de Lafayette",
+"alsoOn": [
+"Happening Next (Lafayette live music)"
+],
 "id": "9213fead96"
 },
 {
@@ -1296,9 +1302,6 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
-"alsoOn": [
-"Rock'n'Bowl de Lafayette"
-],
 "id": "82e7cd49ed"
 },
 {
@@ -1594,6 +1597,7 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -1884,6 +1888,7 @@
 "Happening Next (theatre)",
 "Heymann Performing Arts Center"
 ],
+"hot": true,
 "id": "664e331244"
 },
 {
@@ -2223,6 +2228,25 @@
 "Happening Next (music)"
 ],
 "id": "151299f7a3"
+},
+{
+"title": "The Black Out : Starring C-Loc",
+"start": "2027-01-15T23:00",
+"end": "2027-01-16T01:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Grant St",
+"address": "113 W Grant st, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "Kicking off MLK Weekend with The Black Out : Starring C-Loc",
+"url": "https://happeningnext.com/event/the-black-out-starring-c-loc-eid1ef0lbmv5l2r",
+"image": "https://cdn.happeningnext.com/events1/banners/2357e34eed968d3e4581d956fb1eea075455ab5196a6a214ce057d6e386075e0-rimg-w1080-h1440-dc080808-gmir.jpg?v=1798543986",
+"source": "Happening Next (performances)",
+"id": "768ac96ea3"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -3105,12 +3129,15 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"arts"
 ],
 "desc": "Please join us at on Tuesday, January 26th at 7 PM for our second recital, featuring works by Maslanka, Syler, Heiden, Joplin, Gershwin, and more!",
 "url": "https://happeningnext.com/event/recital-slcc-devalcourt-building-eid3a0eiq7hue",
 "image": "https://cdn.happeningnext.com/events10/banners/228f2295e52dc3ac85defd2e39fda995540b2e93726edd9c05e6b37d4ca8aaae-rimg-w1200-h893-dc080818-gmir?v=1798523398",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "33b5473b8f"
 },
 {
@@ -3500,6 +3527,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "8c14f90919"
 },
 {
@@ -3538,7 +3566,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "890c7de0bf"
 },
 {
@@ -3638,7 +3665,6 @@
 "Happening Next (art)",
 "Happening Next (comedy)"
 ],
-"hot": true,
 "id": "4afbe77a5f"
 },
 {

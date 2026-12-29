@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33b5473b8f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270126T190000
+DTEND;TZID=America/Chicago:20270126T210000
+SUMMARY:Recital @ SLCC - Devalcourt Building
+LOCATION:320 Devalcourt St\, Lafayette
+DESCRIPTION:Please join us at on Tuesday\, January 26th at 7 PM for our sec
+ ond recital\, featuring works by Maslanka\, Syler\, Heiden\, Joplin\, Gers
+ hwin\, and more!\n\nhttps://happeningnext.com/event/recital-slcc-devalcour
+ t-building-eid3a0eiq7hue
+URL:https://happeningnext.com/event/recital-slcc-devalcourt-building-eid3a0
+ eiq7hue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recital @ SLCC - Devalcourt Building
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

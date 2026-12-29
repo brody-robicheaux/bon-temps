@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T01:56:28Z",
+"updated": "2026-12-29T09:30:18Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -19,12 +19,12 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Lafayette Travel",
 "ok": true,
-"count": 27
+"count": 26
 },
 {
 "name": "Heymann Performing Arts Center",
@@ -54,12 +54,12 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 30
+"count": 31
 },
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Happening Next (dance)",
@@ -74,17 +74,17 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 51
+"count": 52
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 35
+"count": 36
 },
 {
 "name": "Happening Next (exhibitions)",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Happening Next (food & drinks)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (festivals)",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 28
+"count": 29
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -139,14 +139,13 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 4,
-"note": "RuntimeError: no event links on the events page (47797 bytes) (showing last good results)"
+"ok": true,
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -192,7 +191,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-28T09:00",
+"start": "2026-12-29T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -204,72 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-28",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-29",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-28T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-28",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
-},
-{
-"title": "Noel Acadian au Village",
-"start": "2026-12-28T17:30",
-"end": "2026-12-28T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "LARC's Acadian Village",
-"address": "200 Greenleaf Dr, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"food",
-"family",
-"community"
-],
-"desc": "Noël Acadien Au Village. Acadian Village, Lafayette. 5:30-9 p.m. Advance tickets are $10 at area ShopRite locations; online tickets are $11 + a fee; and tickets at the front gate are $12. This is for everyone, except those 2 years and under. This festival fundraiser features half a million lights, displays, food, entertainment, and holiday shopping. 337-981-2364 or AcadianVillage.org. LARC’s Acadian Village hosts its 23-night Christmas festival fundraiser annually in December to benefit LARC, a local 501c(3) non-profit organization benefiting persons with intellectual and developmental disabilities. Noel Acadien au Village features half a million lights, including the fully lit Chapel, NEW ANIMATIONS, lighted holiday displays, live entertainment, carnival rides, local cuisine, photos with Santa, holiday shopping in the Christmas Store, and much more! All proceeds directly benefit LARC’s Acadian Village and the residential, vocational, and community supports and services at LARC.",
-"url": "https://www.lafayettetravel.com/event/noel-acadian-au-village/45923/",
-"image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/chapel20_0e12d8f0-5056-b3a8-49cf31e2f4a8b5c3.jpg",
-"source": "Lafayette Travel",
-"hot": true,
-"id": "5b8dd05498"
-},
-{
-"title": "🥁 THE BRASS ROOM PRESENTS: THE GREG GORDON PROJECT",
-"start": "2026-12-28T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "The Brass Room",
-"address": "1302 Surrey St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"theater"
-],
-"desc": "Christmas is in the rearview mirror, New Year’s Eve is around the corner, and there’s still plenty of music left to be played in 2026!\nJoin The Greg Gordon Project for an evening of soul, funk, R&B, and exceptional musicianship at The Brass Room in Lafayette, Louisiana.\nRooted in the rich musical traditions of South Louisiana, The Greg Gordon Project brings together talented musicians, infectious grooves, soulful vocals, and the spontaneity that makes live music such an incredible experience.\n📅 MONDAY, DECEMBER 28, 2026\n⏰ 7 PM – 10 PM\n📍 The Brass Room\n1301 Surrey Street\nLafayette, LA 70501\nGather your friends, extend your holiday celebrations, and close out December with some of Lafayette’s finest musicians.\nWe’ll see you at The Brass Room!\n#TheGregGordonProject #TheBrassRoom #LiveMusic #LafayetteLA #LouisianaMusic",
-"url": "https://happeningnext.com/event/the-brass-room-presents-the-greg-gordon-project-eid3a0ee7jvjd",
-"image": "https://cdn.happeningnext.com/events6/banners/fae2789725200fd2aafedcfafa15319578b82eae87be8ad9b7ab50d3188eafbc-rimg-w1200-h628-dcf8e8d8-gmir?v=1796198795",
-"source": "Happening Next (music)",
-"id": "4a9b74d45a"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -289,6 +227,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "fa60a9d5fb"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-29T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-29",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "Fiber Arts & Coffee",
@@ -328,6 +285,7 @@
 "url": "https://www.lafayettetravel.com/event/noel-acadian-au-village/45923/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/chapel20_0e12d8f0-5056-b3a8-49cf31e2f4a8b5c3.jpg",
 "source": "Lafayette Travel",
+"hot": true,
 "id": "8ff34c4dda"
 },
 {
@@ -645,6 +603,25 @@
 "image": "https://cdn.happeningnext.com/events8/banners/cbf3def2dde7b70903c6c1fd057dbf70c6bbe3c77a1137caf883f54cb072ec2b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107482",
 "source": "Happening Next (fitness)",
 "id": "f8b9b659eb"
+},
+{
+"title": "NEW YEARS DAY FIRST FRIDAY LIVE",
+"start": "2027-01-01T18:00",
+"end": "2027-01-02T02:00",
+"allDay": false,
+"ongoing": false,
+"venue": "The Brass Room 1301 Surrey St Lafayette La",
+"address": "1301 Surrey St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "KICKING OFF First Friday 2027 with a bang with on New Years Day in Capricorn Season !!!\nWe kicking off an hour early with early performances Door opening at 6pm as we will be burning the Black pot and good luck Black Eyed peas for the New Year !!!\nMany special guest Artist dropping in all night !!!\nGet your sections at (337)251-5686\nDJ BIG SAM/ DJ MIXOLOGY/ DJ JAMMING JAMAL, DJ SPIDER/ DJ BABY BOY all in the building !!!",
+"url": "https://happeningnext.com/event/new-years-day-first-friday-live-eid3a0eiq7gb5",
+"image": "https://cdn.happeningnext.com/events8/banners/56e89027e03228dd9e186ad14757077a17827465f8cb7c85743cd8da4a22b2a8-rimg-w1145-h1374-dcf8f8f8-gmir?v=1798523387",
+"source": "Happening Next (music)",
+"id": "b3780efa2f"
 },
 {
 "title": "Cedric Watson & Bijou Creole",
@@ -1319,6 +1296,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1658,8 +1638,7 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43",
-"alsoOn": []
+"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -1778,8 +1757,7 @@
 "url": "https://www.cajundome.com/events/detail/udala2027",
 "image": "",
 "source": "Cajundome",
-"id": "04650feb8f",
-"alsoOn": []
+"id": "04650feb8f"
 },
 {
 "title": "Trouble Down Teche",
@@ -2155,8 +2133,7 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3",
-"alsoOn": []
+"id": "72848b80e3"
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -3116,6 +3093,25 @@
 "Happening Next (music)"
 ],
 "id": "253bd8c063"
+},
+{
+"title": "Recital @ SLCC - Devalcourt Building",
+"start": "2027-01-26T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "320 Devalcourt St, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Please join us at on Tuesday, January 26th at 7 PM for our second recital, featuring works by Maslanka, Syler, Heiden, Joplin, Gershwin, and more!",
+"url": "https://happeningnext.com/event/recital-slcc-devalcourt-building-eid3a0eiq7hue",
+"image": "https://cdn.happeningnext.com/events10/banners/228f2295e52dc3ac85defd2e39fda995540b2e93726edd9c05e6b37d4ca8aaae-rimg-w1200-h893-dc080818-gmir?v=1798523398",
+"source": "Happening Next (music)",
+"id": "33b5473b8f"
 },
 {
 "title": "The Link Up w/ Sadney",
@@ -4680,6 +4676,89 @@
 "Happening Next (music)"
 ],
 "id": "edaf3fb794"
+},
+{
+"title": "🎾 Cardio Tennis 🎾",
+"start": "2027-02-26T08:30",
+"end": "2027-02-26T09:30",
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
+"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0ft8w",
+"image": "https://cdn.happeningnext.com/events3/banners/f1ba20c09bc2bc81fb4fdda1063f48767daf27c5957eb93d922ade3d636b3461-rimg-w960-h540-dcd8c8b8-gmir?v=1796107560",
+"source": "Happening Next (fitness)",
+"id": "da19781535"
+},
+{
+"title": "Lafayette Original Crafting,Curated Artisans & Open Air Fair",
+"start": "2027-02-26T09:00",
+"end": "2027-02-28T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Parc International",
+"address": "200 Garfield Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts",
+"community"
+],
+"desc": "",
+"url": "https://happeningnext.com/event/lafayette-original-craftingcurated-artisans-andamp-open-air-fair-eid1ef0lbfoon8r",
+"image": "https://cdn.happeningnext.com/events3/banners/371f8f62e431721772624b9fcc6dc7a4311dadd2bd8362eb1d49fabfef2c5932-rimg-w1200-h675-dcf8f8e8-gmir.jpg?v=1798081385",
+"source": "Happening Next (art)",
+"alsoOn": [
+"Happening Next (exhibitions)"
+],
+"id": "1e6057a3e6"
+},
+{
+"title": "Ragin' Cajuns Baseball vs North Dakota State",
+"start": "2027-02-26T18:00",
+"end": "2027-02-26T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15592&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "a1f3f992cb"
+},
+{
+"title": "Janet McNamara (This American Life, Don't Tell Comedy, America's Got Talent)",
+"start": "2027-02-26T19:30",
+"end": "2027-02-26T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Club 337",
+"address": "1521 W Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "Lafayette Comedy presents comedian Janet McNamara (as seen on This American Life, Don't Tell Comedy, America's Got Talent) on Friday, Feb. 26th, 2027 at Club 337 inside the DoubleTree Hotel.\nShow time: 7:30PM (Doors open by 7:00PM)\nAges 18+\nJanet McNamara is a Boston-bred comedian now based in New York City, where she recently became a regular at The Comedy Cellar following the viral success of her debut special, Not Smart Enough. Her special was also just featured on Vulture’s 2026 “9 New Comedy Specials You Should Definitely Watch” List. Most recently, Janet was featured in the THIS AMERICAN LIFE segment \"Diagnose Me, Maybe?\" and was listed in Vulture's \"Comedians You Should and Will Know in 2026.\"\nAfter spending 15 years balancing stand-up with a career in accounting in her hometown of Summerville, MA, Janet has emerged as one of comedy’s most distinctive voices—pairing razor-sharp joke writing with an unbothered, plainspoken delivery that sneaks up on you and then levels the room.\nPraised by Maria Bamford as “a fantastic comic with an amazing delivery and enviable timing of very unique material,” Janet has also had her stand-up shared by Amy Schumer and Bill Burr, further cementing her reputation as a comic’s comic with mainstream heat. Her offbeat perspective has been featured on \"Don't Tell Comedy” “America’s Got Talent” and, “American Idol” (yes, really). Janet has opened for Maria Bamford, Gary Gulman, Jessica Kirson, and Eugene Mirman, and has performed at festivals including the Women in Comedy Festival, Asheville Comedy Festival, Rogue Island Comedy Festival, Boston Comedy Festival, Big Sky Comedy Festival, and Hampton Beach Comedy Festival.\nHer debut comedy album, Not Smart Enough, is available now on PGF Records.\nUnless otherwise stated, please consider all of our shows as “adult subject matter.”\nNo refunds will be issued unless the show is canceled or rescheduled.\nClub 337 is located inside the Doubletree Hotel located at 1521 W Pinhook Rd, Lafayette, LA. (Free Parking)\nClub 337 has theater-style seating as a first-come basis | Drinks can be purchased at the bar | 2 full bars with a restaurant on site.",
+"url": "https://happeningnext.com/event/janet-mcnamara-this-american-life-dont-tell-comedy-americas-got-talent-eid3a0e671uw4",
+"image": "https://cdn.happeningnext.com/events8/banners/ca3e03262594a50e9862749536e7dea29b8bbbb4fc95c07866ac4d132bff1ecf-rimg-w1200-h675-dc080808-gmir?v=1791825767",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (comedy)"
+],
+"id": "e29eba7932"
 }
 ]
 }

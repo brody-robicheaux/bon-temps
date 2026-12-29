@@ -9,10 +9,10 @@
   "usual": 7
  },
  "Moncus Park": {
-  "usual": 2
+  "usual": 1
  },
  "Lafayette Travel": {
-  "usual": 27
+  "usual": 26
  },
  "Heymann Performing Arts Center": {
   "usual": 6
@@ -30,10 +30,10 @@
   "usual": 11
  },
  "Happening Next (performances)": {
-  "usual": 30
+  "usual": 31
  },
  "Happening Next (comedy)": {
-  "usual": 14
+  "usual": 15
  },
  "Happening Next (dance)": {
   "usual": 11
@@ -42,13 +42,13 @@
   "usual": 20
  },
  "Happening Next (music)": {
-  "usual": 51
+  "usual": 52
  },
  "Happening Next (art)": {
-  "usual": 35
+  "usual": 36
  },
  "Happening Next (exhibitions)": {
-  "usual": 6
+  "usual": 7
  },
  "Happening Next (food & drinks)": {
   "usual": 14
@@ -57,7 +57,7 @@
   "usual": 12
  },
  "Happening Next (fitness)": {
-  "usual": 11
+  "usual": 12
  },
  "Happening Next (festivals)": {
   "usual": 10
@@ -71,7 +71,7 @@
   "why": "found no events (it usually has some)"
  },
  "Ragin' Cajuns home games": {
-  "usual": 28
+  "usual": 29
  },
  "Submitted": {
   "usual": 1,
@@ -79,12 +79,10 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 4,
-  "since": "2026-12-29T01:56:27+00:00",
-  "why": "RuntimeError: no event links on the events page (47797 bytes) (showing last good results)"
+  "usual": 4
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 1
+  "usual": 2
  },
  "Lafayette Public Library": {
   "usual": 4

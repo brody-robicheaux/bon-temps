@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b3780efa2f@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270101T180000
+DTEND;TZID=America/Chicago:20270102T020000
+SUMMARY:NEW YEARS DAY FIRST FRIDAY LIVE
+LOCATION:The Brass Room 1301 Surrey St Lafayette La\, 1301 Surrey St\, Lafa
+ yette
+DESCRIPTION:KICKING OFF First Friday 2027 with a bang with on New Years Day
+  in Capricorn Season !!!\nWe kicking off an hour early with early performa
+ nces Door opening at 6pm as we will be burning the Black pot and good luck
+  Black Eyed peas for the New Year !!!\nMany special guest Artist dropping 
+ in all night !!!\nGet your sections at (337)251-5686\nDJ BIG SAM/ DJ MIXOL
+ OGY/ DJ JAMMING JAMAL\, DJ SPIDER/ DJ BABY BOY all in the building !!!\n\n
+ https://happeningnext.com/event/new-years-day-first-friday-live-eid3a0eiq7
+ gb5
+URL:https://happeningnext.com/event/new-years-day-first-friday-live-eid3a0e
+ iq7gb5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NEW YEARS DAY FIRST FRIDAY LIVE
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

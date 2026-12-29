@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e29eba7932@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270226T193000
+DTEND;TZID=America/Chicago:20270226T210000
+SUMMARY:Janet McNamara (This American Life\, Don't Tell Comedy\, America's 
+ Got Talent)
+LOCATION:Club 337\, 1521 W Pinhook Rd\, Lafayette
+DESCRIPTION:Lafayette Comedy presents comedian Janet McNamara (as seen on T
+ his American Life\, Don't Tell Comedy\, America's Got Talent) on Friday\, 
+ Feb. 26th\, 2027 at Club 337 inside the DoubleTree Hotel.\nShow time: 7:30
+ PM (Doors open by 7:00PM)\nAges 18+\nJanet McNamara is a Boston-bred comed
+ ian now based in New York City\, where she recently became a regular at Th
+ e Comedy Cellar following the viral success of her debut special\, Not Sma
+ rt Enough. Her special was also just featured on Vulture’s 2026 “9 New
+  Comedy Specials You Should Definitely Watch” List. Most recently\, Jane
+ t was featured in the THIS AMERICAN LIFE segment "Diagnose Me\, Maybe?" an
+ d was listed in Vulture's "Comedians You Should and Will Know in 2026."\nA
+ fter spending 15 years balancing stand-up with a career in accounting in h
+ er hometown of Summerville\, MA\, Janet has emerged as one of comedy’s m
+ ost distinctive voices—pairing razor-sharp joke writing with an unbother
+ ed\, plainspoken delivery that sneaks up on you and then levels the room.\
+ nPraised by Maria Bamford as “a fantastic comic with an amazing delivery
+  and enviable timing of very unique material\,” Janet has also had her s
+ tand-up shared by Amy Schumer and Bill Burr\, further cementing her reputa
+ tion as a comic’s comic with mainstream heat. Her offbeat perspective ha
+ s been featured on "Don't Tell Comedy” “America’s Got Talent” and\
+ , “American Idol” (yes\, really). Janet has opened for Maria Bamford\,
+  Gary Gulman\, Jessica Kirson\, and Eugene Mirman\, and has performed at f
+ estivals including the Women in Comedy Festival\, Asheville Comedy Festiva
+ l\, Rogue Island Comedy Festival\, Boston Comedy Festival\, Big Sky Comedy
+  Festival\, and Hampton Beach Comedy Festival.\nHer debut comedy album\, N
+ ot Smart Enough\, is available now on PGF Records.\nUnless otherwise state
+ d\, please consider all of our shows as “adult subject matter.”\nNo re
+ funds will be issued unless the show is canceled or rescheduled.\nClub 337
+  is located inside the Doubletree Hotel located at 1521 W Pinhook Rd\, Laf
+ ayette\, LA. (Free Parking)\nClub 337 has theater-style seating as a first
+ -come basis | Drinks can be purchased at the bar | 2 full bars with a rest
+ aurant on site.\n\nhttps://happeningnext.com/event/janet-mcnamara-this-ame
+ rican-life-dont-tell-comedy-americas-got-talent-eid3a0e671uw4
+URL:https://happeningnext.com/event/janet-mcnamara-this-american-life-dont-
+ tell-comedy-americas-got-talent-eid3a0e671uw4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janet McNamara (This American Life\, Don't Tell Comedy\, Americ
+ a's Got Talent)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

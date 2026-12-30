@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T06:13:26Z",
+"updated": "2026-12-30T14:15:27Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -139,9 +139,8 @@
 },
 {
 "name": "Cajundome",
-"ok": false,
-"count": 4,
-"note": "RuntimeError: no event links on the events page (47683 bytes) (showing last good results)"
+"ok": true,
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -192,7 +191,7 @@
 },
 {
 "title": "Artists’ Alliance",
-"start": "2026-12-29T09:00",
+"start": "2026-12-30T09:00",
 "end": "2027-01-09T17:00",
 "allDay": false,
 "ongoing": true,
@@ -204,30 +203,11 @@
 "arts"
 ],
 "desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-29",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-30",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-29T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-29",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
 },
 {
 "title": "Kate Gordon: Tender Terrain",
@@ -247,6 +227,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "64909f5046"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-30T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-30",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "Trivia Nerds (read description)",
@@ -1564,8 +1563,7 @@
 "url": "https://www.cajundome.com/events/detail/krewerio2027",
 "image": "",
 "source": "Cajundome",
-"id": "ad1e503f43",
-"alsoOn": []
+"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2088,8 +2086,7 @@
 "url": "https://www.cajundome.com/events/detail/krewewideload2027",
 "image": "",
 "source": "Cajundome",
-"id": "72848b80e3",
-"alsoOn": []
+"id": "72848b80e3"
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -2280,6 +2277,26 @@
 "image": "https://cdn.happeningnext.com/events2/banners/42860f3509beddfee1dc36834907150854ffdebaecd7525b8fdadbdfa4f47d03-rimg-w960-h540-dc484848-gmir?v=1797890934",
 "source": "Happening Next (health wellness)",
 "id": "b3ab29520b"
+},
+{
+"title": "Krewe of Olympus Mardi Gras Ball",
+"start": "2027-01-16T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Olympus Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/kreweolympus2027",
+"image": "",
+"source": "Cajundome",
+"id": "e787781e2c"
 },
 {
 "title": "Cameron Dupuy & the Cajun Troubadours",

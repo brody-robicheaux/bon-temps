@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:15:27Z",
+"updated": "2026-12-30T20:53:35Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 5
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -1392,7 +1392,6 @@
 "url": "https://happeningnext.com/event/nola-disney-pin-trading-pop-up-eid3a0eicc77c",
 "image": "https://cdn.happeningnext.com/events2/banners/707d682ff96e6ca3a120783653a83b02b0d5e1f0005f9f9e12725dd1206f0455-rimg-w1200-h1553-dcf8f8f8-gmir?v=1798279289",
 "source": "Happening Next (exhibitions)",
-"hot": true,
 "id": "17beabede8"
 },
 {
@@ -1519,6 +1518,7 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
+"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -2277,26 +2277,6 @@
 "image": "https://cdn.happeningnext.com/events2/banners/42860f3509beddfee1dc36834907150854ffdebaecd7525b8fdadbdfa4f47d03-rimg-w960-h540-dc484848-gmir?v=1797890934",
 "source": "Happening Next (health wellness)",
 "id": "b3ab29520b"
-},
-{
-"title": "Krewe of Olympus Mardi Gras Ball",
-"start": "2027-01-16T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Krewe of Olympus Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
-"url": "https://www.cajundome.com/events/detail/kreweolympus2027",
-"image": "",
-"source": "Cajundome",
-"id": "e787781e2c"
 },
 {
 "title": "Cameron Dupuy & the Cajun Troubadours",
@@ -3496,6 +3476,7 @@
 "alsoOn": [
 "Happening Next (festivals)"
 ],
+"hot": true,
 "id": "8c14f90919"
 },
 {
@@ -3652,7 +3633,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "0915e8e81e"
 },
 {
@@ -3808,7 +3788,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "474bb8ba20"
 },
 {
@@ -3828,7 +3807,6 @@
 "url": "https://happeningnext.com/event/mardi-gras-sipandampshop-pop-up-eid3a0efcp4ik",
 "image": "https://cdn.happeningnext.com/events7/banners/bb061689a289301bc2399c0695a3bf2d88cdf9e9ac6030fe848ad2436b2bef1d-rimg-w1200-h1189-dcf8f8f8-gmir?v=1796720003",
 "source": "Happening Next (food & drinks)",
-"hot": true,
 "id": "81374832e9"
 },
 {
@@ -3848,7 +3826,6 @@
 "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
-"hot": true,
 "id": "1a635b494a"
 },
 {

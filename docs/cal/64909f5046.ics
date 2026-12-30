@@ -21,17 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5205e3c8e7@bontemps
+UID:64909f5046@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261229T180000
-DTEND;TZID=America/Chicago:20261229T200000
-SUMMARY:Ragin' Cajuns Women's Basketball vs Dillard
-LOCATION:Cajundome\, 444 Cajundome Blvd\, Lafayette
-DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15523&sport_id=10
-URL:https://ragincajuns.com/calendar.aspx?game_id=15523&sport_id=10
+DTSTART;TZID=America/Chicago:20261230T090000
+DTEND;TZID=America/Chicago:20261230T170000
+SUMMARY:Kate Gordon: Tender Terrain
+LOCATION:Acadiana Center for the Arts
+DESCRIPTION:https://acadianacenterforthearts.org/kate-gordon/?occurrence=20
+ 26-12-30
+URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-30
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ragin' Cajuns Women's Basketball vs Dillard
+DESCRIPTION:Kate Gordon: Tender Terrain
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

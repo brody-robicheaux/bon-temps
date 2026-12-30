@@ -21,18 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fa60a9d5fb@bontemps
+UID:c4c67b2679@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261229T090000
-DTEND;TZID=America/Chicago:20261229T170000
-SUMMARY:Kate Gordon: Tender Terrain
-LOCATION:Acadiana Center for the Arts
-DESCRIPTION:https://acadianacenterforthearts.org/kate-gordon/?occurrence=20
- 26-12-29
-URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-29
+DTSTART;TZID=America/Chicago:20270227T140000
+DTEND;TZID=America/Chicago:20270228T160000
+SUMMARY:Grease - School Edition at Heymann Performing Arts Center
+LOCATION:Heymann Performing Arts Center\, 1373 S. College Rd\, Lafayette
+DESCRIPTION:https://happeningnext.com/event/grease-school-edition-at-heyman
+ n-performing-arts-center-eid15hwixgakv0
+URL:https://happeningnext.com/event/grease-school-edition-at-heymann-perfor
+ ming-arts-center-eid15hwixgakv0
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kate Gordon: Tender Terrain
+DESCRIPTION:Grease - School Edition at Heymann Performing Arts Center
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

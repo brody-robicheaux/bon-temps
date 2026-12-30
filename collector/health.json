@@ -3,19 +3,19 @@
   "usual": 4
  },
  "Acadiana Center for the Arts": {
-  "usual": 9
+  "usual": 8
  },
  "Acadiana Center for the Arts (all events)": {
-  "usual": 7
+  "usual": 6
  },
  "Moncus Park": {
   "usual": 1
  },
  "Lafayette Travel": {
-  "usual": 26
+  "usual": 25
  },
  "Heymann Performing Arts Center": {
-  "usual": 6
+  "usual": 7
  },
  "Downtown Lafayette": {
   "usual": 3
@@ -24,25 +24,25 @@
   "usual": 10
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 36
+  "usual": 38
  },
  "Happening Next (theatre)": {
-  "usual": 11
+  "usual": 13
  },
  "Happening Next (performances)": {
-  "usual": 34
+  "usual": 38
  },
  "Happening Next (comedy)": {
   "usual": 15
  },
  "Happening Next (dance)": {
-  "usual": 12
+  "usual": 11
  },
  "Happening Next (concerts)": {
   "usual": 20
  },
  "Happening Next (music)": {
-  "usual": 54
+  "usual": 56
  },
  "Happening Next (art)": {
   "usual": 36
@@ -54,16 +54,16 @@
   "usual": 14
  },
  "Happening Next (health wellness)": {
-  "usual": 12
+  "usual": 11
  },
  "Happening Next (fitness)": {
-  "usual": 12
+  "usual": 11
  },
  "Happening Next (festivals)": {
   "usual": 10
  },
  "Cité des Arts": {
-  "usual": 10
+  "usual": 11
  },
  "Lafayette city government": {
   "usual": 1,
@@ -79,7 +79,9 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 4
+  "usual": 4,
+  "since": "2026-12-30T06:13:25+00:00",
+  "why": "RuntimeError: no event links on the events page (47683 bytes) (showing last good results)"
  },
  "Rock'n'Bowl de Lafayette": {
   "usual": 2

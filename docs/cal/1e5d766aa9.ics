@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1e5d766aa9@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270228T150000
+DTEND;TZID=America/Chicago:20270228T170000
+SUMMARY:Piano Plus: The Richard Goula Chamber Music Competition
+LOCATION:Acadiana Center for the Arts\, 101 W Vermilion St\, Lafayette
+DESCRIPTION:Celebrating the power of collaboration and the next generation 
+ of chamber music\, the inaugural Piano Plus Competition brings together em
+ erging musicians from around the world for a dynamic showcase of artistry\
+ , virtuosity\, and musical connection. Dedicated to piano-inclusive chambe
+ r ensembles\, this unique international competition highlights the extraor
+ dinary balance\, communication\, and creative leadership that great chambe
+ r music demands. rising artists have the opportunity to share their talent
+ s\, forge meaningful musical partnerships\, and take an exciting step forw
+ ard in their professional careers. With support from the Thistlewood Found
+ ation PRESENTED BY Dr. Ronnie DaigleDr. Patricia CranDr. Jay Culotta\n\nht
+ tps://acadianacenterforthearts.org/events/piano-plus-competition/?occurren
+ ce=2027-02-28
+URL:https://acadianacenterforthearts.org/events/piano-plus-competition/?occ
+ urrence=2027-02-28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Piano Plus: The Richard Goula Chamber Music Competition
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

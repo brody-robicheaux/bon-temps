@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a4f3c9600d@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270228T130000
+DTEND;TZID=America/Chicago:20270228T153000
+SUMMARY:Bourbon & Bow Ties Grooms Showcase
+LOCATION:The Linden\, 530 West Pinhook Rd\, Lafayette
+DESCRIPTION:Grooms\, this Showcase is for you!! Your Bride is complimentary
+ . A welcoming Signature Cocktail\, A first dance lesson\, Tete-A-Tete with
+  A-List Vendors (specifically for the Groom)\, A Grooms Cake drawing\, and
+  for you and your Bride\, a chance to win a $2500. Feature in Weddings you
+ r Style Magazine. Tickets available on EventBrite.\n\nhttps://happeningnex
+ t.com/event/bourbon-andamp-bow-ties-grooms-showcase-eid3a0eevcwjl
+URL:https://happeningnext.com/event/bourbon-andamp-bow-ties-grooms-showcase
+ -eid3a0eevcwjl
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bourbon & Bow Ties Grooms Showcase
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

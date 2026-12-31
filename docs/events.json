@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T02:38:49Z",
+"updated": "2026-12-31T12:17:16Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,12 +9,12 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
 "ok": true,
-"count": 6
+"count": 7
 },
 {
 "name": "Moncus Park",
@@ -29,7 +29,7 @@
 {
 "name": "Heymann Performing Arts Center",
 "ok": true,
-"count": 7
+"count": 8
 },
 {
 "name": "Downtown Lafayette",
@@ -39,12 +39,12 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 38
+"count": 39
 },
 {
 "name": "Happening Next (theatre)",
@@ -54,12 +54,12 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 38
+"count": 41
 },
 {
 "name": "Happening Next (comedy)",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Happening Next (dance)",
@@ -74,12 +74,12 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 59
+"count": 60
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 37
+"count": 39
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 29
+"count": 30
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -140,12 +140,12 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 2
+"count": 4
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 18
+"count": 17
 },
 {
 "name": "Wonderland Performing Arts",
@@ -190,121 +190,6 @@
 "id": "59f28890ec"
 },
 {
-"title": "Artists’ Alliance",
-"start": "2026-12-30T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-30",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2026-12-30T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-30",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
-},
-{
-"title": "Trivia Nerds (read description)",
-"start": "2026-12-30T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Broaddus Burgers",
-"address": "610 E Kaliste Saloom Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"theater"
-],
-"desc": "Come play our new game, where each round will have a different theme! (not like Disney, Seinfeld, etc.)\nThis week's categories TBD.\nLast time the categories were as follows, to give you an example:\n1. Telephone: each question will be directly related to the previous answer. Here's an easy example:\nQ: Who was the first president of the US? A: Washington\nQ: Legend has it, the person in the previous question chopped down what kind of tree? A: Cherry\n2. Hidden Theme: 9 random/general knowledge questions, and the 10th will ask what the 9 answers have in common.\n3. Over/Under: We'll give a clue and a number, and you tell us if the real number is over or under that number.\nFree to play. Prizes for Top 3 teams. Up to 7 players per team.",
-"url": "https://happeningnext.com/event/trivia-nerds-read-description-eid3a0eihua9w",
-"image": "https://cdn.happeningnext.com/events10/banners/be1bb1d79ba72b5aa05d7fe8ead634df8277c646389803c582b9cd4d0a7b12c4-rimg-w960-h540-dc583898-gmir?v=1798401698",
-"source": "Happening Next (comedy)",
-"id": "a18ab919c4"
-},
-{
-"title": "Trivia Night with Jay Steiner",
-"start": "2026-12-30T19:00",
-"end": "2026-12-30T21:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "",
-"url": "https://www.hideawayonlee.com/events/xe75yzxtxzfmkl4-y83kt-ckpfl-mfjmk-l9k36-f83ex",
-"image": "https://images.squarespace-cdn.com/content/v1/5e5959c0bfd4157aee22bd55/1610159750942-LGVZ4UC44SZR3RB2VVO8/136058381_2722098468050625_7279102965653302622_o.jpg",
-"source": "Hideaway on Lee",
-"id": "b244040364"
-},
-{
-"title": "Cajun Jam led by Adeline Miller",
-"start": "2026-12-30T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Cajun Jam led by Adeline Miller\n\n \n\n• Happy Hour ALL NIGHT starts at 5 PM • $3 Crown • $3 Jameson • $4 local beers • $5 double wells • Music kicks off at 8 PM Bring your instrument and join the fun!\n\n \n\nComing to the show? If you book a room at Blue Moon Saloon the night of the gig, you get free entry + a free drink. Stay where the show is  https://shr.pn/BookNow",
-"url": "https://events.timely.fun/kw4jncf1/event/78437899/20261230200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/Cajun%20Jam%20ADELINE%20MILLER%2012-30_ChX7.png",
-"source": "Blue Moon Saloon",
-"id": "b9d61d99ca"
-},
-{
-"title": "OPEN MIC STONER ROCK JAM",
-"start": "2026-12-30T20:00",
-"end": "2026-12-30T23:00",
-"allDay": false,
-"ongoing": false,
-"venue": "The Freetown Boom Boom Room",
-"address": "300 McKinley St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "JOIN US FOR OUR WEEKLY OPEN JAM!\nHouse drum kit and amps provided, so bring your guitars, cymbals, and pedals, and let's jam!\n\nNo Cover!",
-"url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci96ch",
-"image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+30+Dec%2C+2026+at+08%3A00+pm&bg=5",
-"source": "Happening Next (Lafayette live music)",
-"id": "3f4ffb27d8"
-},
-{
 "title": "Topgolf Lafayette - New Year’s Eve 2027",
 "start": "2026-12-31T00:00",
 "end": "2027-01-01T00:00",
@@ -328,6 +213,26 @@
 "id": "7e71608d60"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2026-12-31T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-31",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2026-12-31T09:00",
 "end": "2026-12-31T17:00",
@@ -345,6 +250,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "cf2d0cbf1c"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2026-12-31T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2026-12-31",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "New Year's Noon Carnival and Countdown",
@@ -657,9 +581,10 @@
 "desc": "Got an instrument? Bring it. Don't play? Come listen.\nEvery Saturday from 1 to 3 PM, folks circle up in our Performance Center and play Cajun music together. Some of the best musicians around lead the jam, and everybody's welcome to sit in, whether you just learned your first tune or you've been playing all your life.\nThe jam is free (park admission is separate)\nBig thanks to the Cajun French Music Association for sponsoring our jams every week.\nCome pass a good time with us!",
 "url": "https://happeningnext.com/event/cfma-cajun-jam-at-vermilionville-eid3a0ej1dd7v",
 "image": "https://cdn.happeningnext.com/events2/banners/ae2669e4a403270cd6be114b658858ad70fdca73aef4477fc5712ae0f3913a1a-rimg-w960-h503-dcf8f8e8-gmir?v=1798670897",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
 "alsoOn": [
-"Happening Next (festivals)"
+"Happening Next (festivals)",
+"Happening Next (music)"
 ],
 "id": "182d5a28f0"
 },
@@ -1303,6 +1228,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1617,7 +1545,6 @@
 "Happening Next (comedy)",
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "1d59a4718e"
 },
 {
@@ -1643,6 +1570,26 @@
 "Happening Next (music)"
 ],
 "id": "295be47ece"
+},
+{
+"title": "Krewe of Rio Mardi Gras Ball",
+"start": "2027-01-09T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewerio2027",
+"image": "",
+"source": "Cajundome",
+"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2148,6 +2095,26 @@
 "id": "6244b000aa"
 },
 {
+"title": "Krewe de Wideload Mardi Gras Ball",
+"start": "2027-01-15T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe de Wideload Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewewideload2027",
+"image": "",
+"source": "Cajundome",
+"id": "72848b80e3"
+},
+{
 "title": "Bon Amis- Tacky Prom",
 "start": "2027-01-15T19:30",
 "end": "2027-01-15T23:30",
@@ -2608,7 +2575,7 @@
 ],
 "desc": "",
 "url": "https://happeningnext.com/event/horace-trahan-trio-with-chas-justus-andamp-renée-reed-eid3a0ehvfa5o",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84YTQzYjc1NGY3NDI2MTU3MDRlMTY0ODcwZDI1ZDJmODFmYjA2NmNjNzA1NmNhZmE0NWFhNTdlMmVmNWI3Y2Y1LXJpbWctdzk2MC1oNTQwLWRjMTgzODI4LWdtaXI_dj0xNzk3OTg2NjU0.avif",
+"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84YTQzYjc1NGY3NDI2MTU3MDRlMTY0ODcwZDI1ZDJmODFmYjA2NmNjNzA1NmNhZmE0NWFhNTdlMmVmNWI3Y2Y1LXJpbWctdzEyMDAtaDY3NS1kYzE4MzgyOC1nbWlyP3Y9MTc5ODY3MDg5Ng.avif",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
 "Happening Next (music)"
@@ -3217,12 +3184,15 @@
 "price": "",
 "free": false,
 "cats": [
-"music"
+"arts"
 ],
 "desc": "Colby Hebert, Luke Huval & Friends at Hideaway on Lee.\nThursday, January 28, 7–9 PM.",
 "url": "https://happeningnext.com/event/colby-hebert-luke-huval-andamp-friends-eid3a0ej1ddb0",
 "image": "https://cdn.happeningnext.com/events4/banners/5985ff54adf7a98a27c6a141ea3efb4b66779186aa68f2305d8e60a74517e8cd-rimg-w960-h540-dcf8f8e8-gmir?v=1798670902",
-"source": "Happening Next (music)",
+"source": "Happening Next (performances)",
+"alsoOn": [
+"Happening Next (music)"
+],
 "id": "24458e3232"
 },
 {
@@ -3942,9 +3912,10 @@
 "desc": "Calling All The Big Dawgs! The Big Dawg Og Richie is coming to perform the #1 hits in the country Big Dawg & Og Swag @ Vibez & Emotions",
 "url": "https://happeningnext.com/event/lundi-gras-with-og-richie-eid1ef0lbo6aeja",
 "image": "https://cdn.happeningnext.com/events8/banners/782116c94a5777ac40ca1e7769f45c73d81fea1869271e0950b0da5508771d9c-rimg-w1200-h1783-dc080808-gmir.jpg?v=1798646643",
-"source": "Happening Next (music)",
+"source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (festivals)"
+"Happening Next (festivals)",
+"Happening Next (music)"
 ],
 "id": "563e41192b"
 },
@@ -4974,6 +4945,90 @@
 "Happening Next (music)"
 ],
 "id": "77dddde17f"
+},
+{
+"title": "Bourbon & Bow Ties Grooms Showcase",
+"start": "2027-02-28T13:00",
+"end": "2027-02-28T15:30",
+"allDay": false,
+"ongoing": false,
+"venue": "The Linden",
+"address": "530 West Pinhook Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Grooms, this Showcase is for you!! Your Bride is complimentary. A welcoming Signature Cocktail, A first dance lesson, Tete-A-Tete with A-List Vendors (specifically for the Groom), A Grooms Cake drawing, and for you and your Bride, a chance to win a $2500. Feature in Weddings your Style Magazine. Tickets available on EventBrite.",
+"url": "https://happeningnext.com/event/bourbon-andamp-bow-ties-grooms-showcase-eid3a0eevcwjl",
+"image": "https://cdn.happeningnext.com/events4/banners/e09f4ecfb65614b00a35e00b8c892a0ec5e1585fec729e65c5125e40cbb42c76-rimg-w960-h1965-dc182848-gmir?v=1796508155",
+"source": "Happening Next (art)",
+"id": "a4f3c9600d"
+},
+{
+"title": "Ragin' Cajuns Baseball vs North Dakota State",
+"start": "2027-02-28T13:00",
+"end": "2027-02-28T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15594&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "9af721b880"
+},
+{
+"title": "Grease - February 28, 2027",
+"start": "2027-02-28T14:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Heymann Performing Arts Center",
+"address": "1373 S College Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"theater"
+],
+"desc": "ALL AGES NEED A TICKET\nCYT Lafayette proudly presents GREASE - The fun-loving Burger Palace Boys, and the sassy Pink Ladies, bring the sights, sounds, and spirit of the 1950s to life in this iconic, high-energy musical.",
+"url": "https://www.heymanncenter.com/events/2027/grease---february-28-2027",
+"image": "https://cdn.saffire.com/images.ashx?t=ig&rid=HeymannCenter&i=image1.png&cb=9d59f482",
+"source": "Heymann Performing Arts Center",
+"id": "0ff6196c26"
+},
+{
+"title": "Piano Plus: The Richard Goula Chamber Music Competition",
+"start": "2027-02-28T15:00",
+"end": "2027-02-28T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "101 W Vermilion St, Lafayette",
+"price": "$30",
+"free": false,
+"cats": [
+"music",
+"civic"
+],
+"desc": "Celebrating the power of collaboration and the next generation of chamber music, the inaugural Piano Plus Competition brings together emerging musicians from around the world for a dynamic showcase of artistry, virtuosity, and musical connection. Dedicated to piano-inclusive chamber ensembles, this unique international competition highlights the extraordinary balance, communication, and creative leadership that great chamber music demands. rising artists have the opportunity to share their talents, forge meaningful musical partnerships, and take an exciting step forward in their professional careers. With support from the Thistlewood Foundation PRESENTED BY Dr. Ronnie DaigleDr. Patricia CranDr. Jay Culotta",
+"url": "https://acadianacenterforthearts.org/events/piano-plus-competition/?occurrence=2027-02-28",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/2027-Performance-Website-Images_PIano-Plus.jpg",
+"source": "Acadiana Center for the Arts",
+"alsoOn": [
+"Acadiana Center for the Arts (all events)",
+"Happening Next (Lafayette live music)",
+"Happening Next (art)",
+"Happening Next (music)",
+"Happening Next (performances)"
+],
+"id": "1e5d766aa9"
 }
 ]
 }

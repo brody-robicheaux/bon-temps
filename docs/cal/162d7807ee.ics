@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:162d7807ee@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270103T130000
+DTEND;TZID=America/Chicago:20270103T160000
+SUMMARY:B Cam & The Zydeco Young Bucks
+LOCATION:Vermilionville\, 300 Fisher Rd\, Lafayette
+DESCRIPTION:First Sunday of the New Year calls for DANCING!\n\nCome spend y
+ our Sunday afternoon with us! Join us from 1 PM – 4 PM for an afternoon 
+ of dancing\, fun\, and good company!\n\n🎟️ Admission: $12 per person\
+ n❤️ Members: FREE!\n\nGrab your friends and come dance with us! We can
+ 't wait to see everyone!\n\nhttps://happeningnext.com/event/b-cam-andamp-t
+ he-zydeco-young-bucks-eid3a0ej1dd4w
+URL:https://happeningnext.com/event/b-cam-andamp-the-zydeco-young-bucks-eid
+ 3a0ej1dd4w
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:B Cam & The Zydeco Young Bucks
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

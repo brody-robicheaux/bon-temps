@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:182d5a28f0@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270102T130000
+DTEND;TZID=America/Chicago:20270102T150000
+SUMMARY:CFMA Cajun Jam at Vermilionville
+LOCATION:Vermilionville\, 300 Fisher Rd\, Lafayette
+DESCRIPTION:Got an instrument? Bring it. Don't play? Come listen.\nEvery Sa
+ turday from 1 to 3 PM\, folks circle up in our Performance Center and play
+  Cajun music together. Some of the best musicians around lead the jam\, an
+ d everybody's welcome to sit in\, whether you just learned your first tune
+  or you've been playing all your life.\nThe jam is free (park admission is
+  separate)\nBig thanks to the Cajun French Music Association for sponsorin
+ g our jams every week.\nCome pass a good time with us!\n\nhttps://happenin
+ gnext.com/event/cfma-cajun-jam-at-vermilionville-eid3a0ej1dd7v
+URL:https://happeningnext.com/event/cfma-cajun-jam-at-vermilionville-eid3a0
+ ej1dd7v
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFMA Cajun Jam at Vermilionville
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

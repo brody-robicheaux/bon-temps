@@ -21,20 +21,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a36e65ab1d@bontemps
+UID:563e41192b@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20261230T200000
-DTEND;TZID=America/Chicago:20261230T220000
-SUMMARY:Gloria's Open Jam
-LOCATION:106 Merchants Blvd\, Lafayette
-DESCRIPTION:It's once again time for Gloria's monthly Open Jam!\n\nJoin us 
- Wednesday\, December 30th\, from 8:00PM-11:00PM.\n\nWe have everything you
-  need\, just bring your talent and an instrument!\n\nhttps://happeningnext
- .com/event/glorias-open-jam-eid3a0ehnkh7n
-URL:https://happeningnext.com/event/glorias-open-jam-eid3a0ehnkh7n
+DTSTART;TZID=America/Chicago:20270208T170000
+DTEND;TZID=America/Chicago:20270209T020000
+SUMMARY:Lundi Gras With OG Richie
+LOCATION:Vibez And Emotions\, 1000 Avenue\, Lafayette
+DESCRIPTION:Calling All The Big Dawgs! The Big Dawg Og Richie is coming to 
+ perform the #1 hits in the country Big Dawg & Og Swag @ Vibez & Emotions\n
+ \nhttps://happeningnext.com/event/lundi-gras-with-og-richie-eid1ef0lbo6aej
+ a
+URL:https://happeningnext.com/event/lundi-gras-with-og-richie-eid1ef0lbo6ae
+ ja
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gloria's Open Jam
+DESCRIPTION:Lundi Gras With OG Richie
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

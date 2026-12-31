@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:978f5761b8@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270108T200000
+DTEND;TZID=America/Chicago:20270108T220000
+SUMMARY:The Slackers
+LOCATION:Blue Moon Saloon and Guest House\, 215 East Convent Street\, Lafay
+ ette
+DESCRIPTION:🎸 Less working\, more slacking! The Slackers are taking over
+  the Blue Moon Saloon! 🌙\n\nJoin us Friday\, January 8\, as Lafayette's
+  own The Slackers bring the party to the Moon! Get ready for a night of yo
+ ur favorite covers\, familiar hits\, sing-alongs\, and plenty of reasons t
+ o hit the dance floor.\n\nShake off the workweek\, round up your friends\,
+  grab a cold drink\, and let the good times roll. There's no better way to
+  spend a Friday night than supporting local musicians and making memories 
+ at the Moon!\n\n📅 Friday\, January 8\, 2027\n📍 Blue Moon Saloon | La
+ fayette\, LA\n\n🌙 Why call it a night when you can stay the night?\n\nB
+ ook a stay at our Guest House and get the full Blue Moon experience with F
+ REE entry to the Saloon + a FREE drink from the bar!\n\nVisit our website 
+ to learn more and book your stay.\n\nCome for the music. Stay for the expe
+ rience.\n\nhttps://events.timely.fun/kw4jncf1/event/78550657/2027010820000
+ 0
+URL:https://events.timely.fun/kw4jncf1/event/78550657/20270108200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Slackers
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

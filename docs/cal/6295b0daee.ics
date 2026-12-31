@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6295b0daee@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270128T110000
+DTEND;TZID=America/Chicago:20270128T130000
+SUMMARY:Health Forum with Dr. Hines
+LOCATION:City Club at River Ranch\, 1100 Camellia Blvd\, Lafayette
+DESCRIPTION:HEALTH FORUM WITH DR. HINES\nThe Foundations of Longevity: How 
+ to Build Health That Lasts\n📅 Thursday\, January 28\, 2027\n⏰ 11:00 A
+ M – 1:00 PM\n📍 City Club\nLive well. Feel better. Build health that l
+ asts.\nStart 2027 with a fresh perspective on your health and well-being! 
+ Join us for an engaging and informative Health Forum featuring Dr. Derrick
+  Hines\, DPT\, owner and founder of Acadiana Pain & Performance Rehab.\nDi
+ scover what truly drives long-term health\, vitality and longevity through
+  a practical\, realistic and sustainable approach. Whether you're beginnin
+ g your wellness journey or looking to elevate your current routine\, this 
+ event will help you cut through the noise and focus on what matters most.\
+ nWhat You'll Discover:\n▪️ The foundations of lasting health and longe
+ vity\n▪️ How to improve energy\, strength\, resilience and recovery\n
+ ▪️ The importance of sleep\, nutrition\, movement and stress managemen
+ t\n▪️ When and how to personalize your nutrition\n▪️ The role of s
+ upplements\, peptides and advanced therapies\, including their potential b
+ enefits and limitations\n▪️ Practical strategies to take your next ste
+ p toward better health\nMeet Our Guest Speaker\nDr. Derrick Hines is a Lou
+ isiana native\, Doctor of Physical Therapy\, founder of Acadiana Pain & Pe
+ rformance Rehab and host of the Pain and Performance Podcast. With over a 
+ decade of clinical experience and more than 10\,000 patients helped\, he i
+ s passionate about translating cutting-edge science into practical\, evide
+ nce-based strategies for healing\, health and longevity.\nEvent Pricing:\n
+ • Members: $35++\n• Non-Members: $45++\n🥗 Includes a healthy lunch 
+ and a City Club water bottle.\nMembers and non-members are welcome!\nMake 
+ 2027 the year you invest in your greatest asset — your health. Leave fee
+ ling informed\, empowered and inspired to build a healthier future\, one h
+ abit at a time.\nReserve your spot and join us for an afternoon of wellnes
+ s\, education and connection!\n#CityClub #HealthForum #Longevity #Wellness
+ 2027 #HealthyLiving #InvestInYourHealth #LiveWell\n\nhttps://happeningnext
+ .com/event/health-forum-with-dr-hines-eid3a0eix0pc2
+URL:https://happeningnext.com/event/health-forum-with-dr-hines-eid3a0eix0pc
+ 2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Health Forum with Dr. Hines
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

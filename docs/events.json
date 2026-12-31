@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T20:53:35Z",
+"updated": "2026-12-31T02:38:49Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 11
+"count": 13
 },
 {
 "name": "Happening Next (concerts)",
@@ -74,12 +74,12 @@
 {
 "name": "Happening Next (music)",
 "ok": true,
-"count": 56
+"count": 59
 },
 {
 "name": "Happening Next (art)",
 "ok": true,
-"count": 36
+"count": 37
 },
 {
 "name": "Happening Next (exhibitions)",
@@ -89,22 +89,22 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (festivals)",
 "ok": true,
-"count": 10
+"count": 12
 },
 {
 "name": "Cité des Arts",
@@ -140,12 +140,12 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 4
+"count": 2
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 2
+"count": 1
 },
 {
 "name": "Lafayette Public Library",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 16
+"count": 18
 },
 {
 "name": "Wonderland Performing Arts",
@@ -208,25 +208,6 @@
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-30T09:00",
-"end": "2026-12-30T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-30",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "64909f5046"
 },
 {
 "title": "Valcour Records | 20 Years",
@@ -305,25 +286,6 @@
 "id": "b9d61d99ca"
 },
 {
-"title": "Gloria's Open Jam",
-"start": "2026-12-30T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "106 Merchants Blvd, Lafayette",
-"address": "",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "It's once again time for Gloria's monthly Open Jam!\n\nJoin us Wednesday, December 30th, from 8:00PM-11:00PM.\n\nWe have everything you need, just bring your talent and an instrument!",
-"url": "https://happeningnext.com/event/glorias-open-jam-eid3a0ehnkh7n",
-"image": "https://cdn.happeningnext.com/events1/banners/2eee2fb8431440f156c929eae2b46f4e2f21fc40d4f4041c88e9e05a1e305170-rimg-w960-h504-dcd8e8f8-gmir?v=1797912665",
-"source": "Happening Next (music)",
-"id": "a36e65ab1d"
-},
-{
 "title": "OPEN MIC STONER ROCK JAM",
 "start": "2026-12-30T20:00",
 "end": "2026-12-30T23:00",
@@ -340,9 +302,6 @@
 "url": "https://happeningnext.com/event/open-mic-stoner-rock-jam-eid3a0eci96ch",
 "image": "https://dyn-image.allevents.in/generate-image?v=4&title=OPEN+MIC+STONER+ROCK+JAM&date=Wed%2C+30+Dec%2C+2026+at+08%3A00+pm&bg=5",
 "source": "Happening Next (Lafayette live music)",
-"alsoOn": [
-"Happening Next (music)"
-],
 "id": "3f4ffb27d8"
 },
 {
@@ -367,6 +326,25 @@
 ],
 "hot": true,
 "id": "7e71608d60"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2026-12-31T09:00",
+"end": "2026-12-31T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-31",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "cf2d0cbf1c"
 },
 {
 "title": "New Year's Noon Carnival and Countdown",
@@ -567,6 +545,25 @@
 "id": "21fdb3f71e"
 },
 {
+"title": "New Years Day Celebration with DJ Saint",
+"start": "2027-01-01T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🎉 New Year, Good Vibes & a FREE Show at the Moon! 🌙\n\nThe party doesn’t stop at midnight on New Year’s Eve! Keep the celebration going and kick off 2027 with us at the Blue Moon Saloon on Friday, January 1st!\n\nDJ Saint will be spinning all your favorite tracks, bringing the energy and keeping the dance floor moving all night long. Grab your crew, hit the dance floor, and make your first Friday of the year one to remember!\n\n🎧 DJ Saint | 9–11 PM\n📅 Friday, January 1st\n🎟️ FREE ENTRY\n📍 Blue Moon Saloon | Lafayette, LA\n\nNo cover, just good music, good people, and good vibes!\n\nLet's start 2027 under the Blue Moon! 💙",
+"url": "https://events.timely.fun/kw4jncf1/event/78550656/20270101200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/DJ%20Saint%201-1_NX7l.png",
+"source": "Blue Moon Saloon",
+"id": "e50c1d513b"
+},
+{
 "title": "Bag of Donuts | Rock'n'Bowl® de Lafayette",
 "start": "2027-01-01T21:00",
 "end": null,
@@ -643,6 +640,28 @@
 "image": "https://cdn.happeningnext.com/events7/banners/d2e9056cdd995f91451bb7ac488ce8f0c807a90febeb66fd42453fc13346a0a2-rimg-w1199-h1312-dcf8f8f8-gmir?v=1796984449",
 "source": "Happening Next (health wellness)",
 "id": "b9b8cbc65d"
+},
+{
+"title": "CFMA Cajun Jam at Vermilionville",
+"start": "2027-01-02T13:00",
+"end": "2027-01-02T15:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Vermilionville",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Got an instrument? Bring it. Don't play? Come listen.\nEvery Saturday from 1 to 3 PM, folks circle up in our Performance Center and play Cajun music together. Some of the best musicians around lead the jam, and everybody's welcome to sit in, whether you just learned your first tune or you've been playing all your life.\nThe jam is free (park admission is separate)\nBig thanks to the Cajun French Music Association for sponsoring our jams every week.\nCome pass a good time with us!",
+"url": "https://happeningnext.com/event/cfma-cajun-jam-at-vermilionville-eid3a0ej1dd7v",
+"image": "https://cdn.happeningnext.com/events2/banners/ae2669e4a403270cd6be114b658858ad70fdca73aef4477fc5712ae0f3913a1a-rimg-w960-h503-dcf8f8e8-gmir?v=1798670897",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"id": "182d5a28f0"
 },
 {
 "title": "Ragin' Cajuns Women's Basketball vs Georgia State",
@@ -776,6 +795,28 @@
 "id": "a713981777"
 },
 {
+"title": "B Cam & The Zydeco Young Bucks",
+"start": "2027-01-03T13:00",
+"end": "2027-01-03T16:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Vermilionville",
+"address": "300 Fisher Rd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "First Sunday of the New Year calls for DANCING!\n\nCome spend your Sunday afternoon with us! Join us from 1 PM – 4 PM for an afternoon of dancing, fun, and good company!\n\n🎟️ Admission: $12 per person\n❤️ Members: FREE!\n\nGrab your friends and come dance with us! We can't wait to see everyone!",
+"url": "https://happeningnext.com/event/b-cam-andamp-the-zydeco-young-bucks-eid3a0ej1dd4w",
+"image": "https://cdn.happeningnext.com/events5/banners/3f07b736c298b6e4ee039819fafc17479e62e4a5cee605b09821d15c38db12c9-rimg-w1200-h675-dcd85828-gmir?v=1798670896",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "162d7807ee"
+},
+{
 "title": "Paint Your Pet",
 "start": "2027-01-03T15:00",
 "end": "2027-01-03T18:00",
@@ -793,6 +834,28 @@
 "image": "https://cdn.happeningnext.com/events7/banners/751c74f9484acd13991c59e63774645887e3bb475054545187a6b6ad2d01110e-rimg-w1200-h1552-dc281848-gmir?v=1797890926",
 "source": "Happening Next (art)",
 "id": "e828d7fff0"
+},
+{
+"title": "Big Sunday French Dance!",
+"start": "2027-01-03T16:00",
+"end": "2027-01-03T19:00",
+"allDay": false,
+"ongoing": false,
+"venue": "422 Refinery St, Lafayette",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Come shake off the holidays at The Sidecar! Le Bal de Lafayette Playboys will play the old hits of Aldus Roger, the King of the French Accordion. Roddie Romero on accordion, Luke Huval and Travis Matte on fiddles, Drew Simon on drums, Lyle Begnaud on steel guitar, and Jo Vidrine on bass. Allons danser!\nWe'll be serving Jambalaya.\nDoors at 4pm/ music 5pm\nPlease note this event is ages 18+ only.",
+"url": "https://happeningnext.com/event/big-sunday-french-dance-eid3a0efgaxrr",
+"image": "https://cdn.happeningnext.com/events4/banners/4cb06dbeda114ec601b3a73d26f92b8db35b7e4ac6d4d72833757d42fbf2594e-rimg-w1200-h632-dc08a8c8-gmir?v=1798655762",
+"source": "Happening Next (dance)",
+"alsoOn": [
+"Happening Next (music)"
+],
+"id": "067d862b8c"
 },
 {
 "title": "Rusty Metoyer & Zydeco Krush",
@@ -1177,6 +1240,25 @@
 "id": "4a7944a5ac"
 },
 {
+"title": "The Slackers",
+"start": "2027-01-08T20:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Blue Moon Saloon and Guest House",
+"address": "215 East Convent Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "🎸 Less working, more slacking! The Slackers are taking over the Blue Moon Saloon! 🌙\n\nJoin us Friday, January 8, as Lafayette's own The Slackers bring the party to the Moon! Get ready for a night of your favorite covers, familiar hits, sing-alongs, and plenty of reasons to hit the dance floor.\n\nShake off the workweek, round up your friends, grab a cold drink, and let the good times roll. There's no better way to spend a Friday night than supporting local musicians and making memories at the Moon!\n\n📅 Friday, January 8, 2027\n📍 Blue Moon Saloon | Lafayette, LA\n\n🌙 Why call it a night when you can stay the night?\n\nBook a stay at our Guest House and get the full Blue Moon experience with FREE entry to the Saloon + a FREE drink from the bar!\n\nVisit our website to learn more and book your stay.\n\nCome for the music. Stay for the experience.",
+"url": "https://events.timely.fun/kw4jncf1/event/78550657/20270108200000",
+"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/slackers%20pic_BeOn.png",
+"source": "Blue Moon Saloon",
+"id": "978f5761b8"
+},
+{
 "title": "Candlelight: Coldplay vs. Imagine Dragons",
 "start": "2027-01-08T20:30",
 "end": "2027-01-08T22:30",
@@ -1221,9 +1303,6 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
-"alsoOn": [
-"Rock'n'Bowl de Lafayette"
-],
 "id": "82e7cd49ed"
 },
 {
@@ -1330,6 +1409,26 @@
 ],
 "hot": true,
 "id": "1696ec9f0a"
+},
+{
+"title": "Bright & Freestyle Watercolor for Beginners",
+"start": "2027-01-09T10:00",
+"end": "2027-01-09T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Lafayette",
+"address": "111 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"arts",
+"community"
+],
+"desc": "Kick off the new year with a relaxed, beginner-friendly watercolour class. You'll create a bright, freestyle painting of your own chosen design while learning the basics: washes, colour mixing, brush control, and simple composition. Step-by-step guidance in a small group makes it easy to follow along. Perfect for complete beginners or anyone wanting to build confidence. Just bring your own watercolour supplies - the host will share sample designs to inspire you.",
+"url": "https://happeningnext.com/event/bright-andamp-freestyle-watercolor-for-beginners-eid3a0ej1dd1x",
+"image": "https://cdn.happeningnext.com/events4/banners/f55beadf66837a5699b24d0e923aabd8f411c081075e09267bfa0d92d68185fe-rimg-w800-h800-dc181818-gmir?v=1798670895",
+"source": "Happening Next (art)",
+"id": "4477053b85"
 },
 {
 "title": "Create & Play Café",
@@ -1544,26 +1643,6 @@
 "Happening Next (music)"
 ],
 "id": "295be47ece"
-},
-{
-"title": "Krewe of Rio Mardi Gras Ball",
-"start": "2027-01-09T19:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
-"url": "https://www.cajundome.com/events/detail/krewerio2027",
-"image": "",
-"source": "Cajundome",
-"id": "ad1e503f43"
 },
 {
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
@@ -2067,26 +2146,6 @@
 "image": "https://cdn.happeningnext.com/events7/banners/adfc7054e14c306a18a3102159623774a6d0be66ac9dcf78ba9b826cbb9d4ec4-rimg-w640-h960-dcf8e8d8-gmir?v=1795481059",
 "source": "Happening Next (dance)",
 "id": "6244b000aa"
-},
-{
-"title": "Krewe de Wideload Mardi Gras Ball",
-"start": "2027-01-15T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Krewe de Wideload Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
-"url": "https://www.cajundome.com/events/detail/krewewideload2027",
-"image": "",
-"source": "Cajundome",
-"id": "72848b80e3"
 },
 {
 "title": "Bon Amis- Tacky Prom",
@@ -3128,6 +3187,45 @@
 "id": "80fc22dbb3"
 },
 {
+"title": "Health Forum with Dr. Hines",
+"start": "2027-01-28T11:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "City Club at River Ranch",
+"address": "1100 Camellia Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"wellness",
+"civic"
+],
+"desc": "HEALTH FORUM WITH DR. HINES\nThe Foundations of Longevity: How to Build Health That Lasts\n📅 Thursday, January 28, 2027\n⏰ 11:00 AM – 1:00 PM\n📍 City Club\nLive well. Feel better. Build health that lasts.\nStart 2027 with a fresh perspective on your health and well-being! Join us for an engaging and informative Health Forum featuring Dr. Derrick Hines, DPT, owner and founder of Acadiana Pain & Performance Rehab.\nDiscover what truly drives long-term health, vitality and longevity through a practical, realistic and sustainable approach. Whether you're beginning your wellness journey or looking to elevate your current routine, this event will help you cut through the noise and focus on what matters most.\nWhat You'll Discover:\n▪️ The foundations of lasting health and longevity\n▪️ How to improve energy, strength, resilience and recovery\n▪️ The importance of sleep, nutrition, movement and stress management\n▪️ When and how to personalize your nutrition\n▪️ The role of supplements, peptides and advanced therapies, including their potential benefits and limitations\n▪️ Practical strategies to take your next step toward better health\nMeet Our Guest Speaker\nDr. Derrick Hines is a Louisiana native, Doctor of Physical Therapy, founder of Acadiana Pain & Performance Rehab and host of the Pain and Performance Podcast. With over a decade of clinical experience and more than 10,000 patients helped, he is passionate about translating cutting-edge science into practical, evidence-based strategies for healing, health and longevity.\nEvent Pricing:\n• Members: $35++\n• Non-Members: $45++\n🥗 Includes a healthy lunch and a City Club water bottle.\nMembers and non-members are welcome!\nMake 2027 the year you invest in your greatest asset — your health. Leave feeling informed, empowered and inspired to build a healthier future, one habit at a time.\nReserve your spot and join us for an afternoon of wellness, education and connection!\n#CityClub #HealthForum #Longevity #Wellness2027 #HealthyLiving #InvestInYourHealth #LiveWell",
+"url": "https://happeningnext.com/event/health-forum-with-dr-hines-eid3a0eix0pc2",
+"image": "https://cdn.happeningnext.com/events1/banners/74e458277527e8e7ede8636da5bde1c311c828de476ae527b5bab760590afca1-rimg-w1200-h675-dcf8e8e8-gmir?v=1798636686",
+"source": "Happening Next (health wellness)",
+"id": "6295b0daee"
+},
+{
+"title": "Colby Hebert, Luke Huval & Friends",
+"start": "2027-01-28T19:00",
+"end": "2027-01-28T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Hideaway on Lee",
+"address": "407 Lee Ave, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Colby Hebert, Luke Huval & Friends at Hideaway on Lee.\nThursday, January 28, 7–9 PM.",
+"url": "https://happeningnext.com/event/colby-hebert-luke-huval-andamp-friends-eid3a0ej1ddb0",
+"image": "https://cdn.happeningnext.com/events4/banners/5985ff54adf7a98a27c6a141ea3efb4b66779186aa68f2305d8e60a74517e8cd-rimg-w960-h540-dcf8f8e8-gmir?v=1798670902",
+"source": "Happening Next (music)",
+"id": "24458e3232"
+},
+{
 "title": "🎾 Cardio Tennis 🎾",
 "start": "2027-01-29T08:30",
 "end": "2027-01-29T09:30",
@@ -3827,6 +3925,28 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/Screenshot-2025-03-06-at-09-05-05-Search-results---Dropbox_37D345F0-EB6C-F864-98F5F7FDFA3DC62E_37d44e88-b796-46cd-8db3d0e0e7f76411.png",
 "source": "Lafayette Travel",
 "id": "1a635b494a"
+},
+{
+"title": "Lundi Gras With OG Richie",
+"start": "2027-02-08T17:00",
+"end": "2027-02-09T02:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Vibez And Emotions",
+"address": "1000 Avenue, Lafayette",
+"price": "$25",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Calling All The Big Dawgs! The Big Dawg Og Richie is coming to perform the #1 hits in the country Big Dawg & Og Swag @ Vibez & Emotions",
+"url": "https://happeningnext.com/event/lundi-gras-with-og-richie-eid1ef0lbo6aeja",
+"image": "https://cdn.happeningnext.com/events8/banners/782116c94a5777ac40ca1e7769f45c73d81fea1869271e0950b0da5508771d9c-rimg-w1200-h1783-dc080808-gmir.jpg?v=1798646643",
+"source": "Happening Next (music)",
+"alsoOn": [
+"Happening Next (festivals)"
+],
+"id": "563e41192b"
 },
 {
 "title": "Queen Evangeline’s Parade",

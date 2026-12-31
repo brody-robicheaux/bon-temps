@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4477053b85@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270109T100000
+DTEND;TZID=America/Chicago:20270109T120000
+SUMMARY:Bright & Freestyle Watercolor for Beginners
+LOCATION:Lafayette\, 111 Camellia Blvd\, Lafayette
+DESCRIPTION:Kick off the new year with a relaxed\, beginner-friendly waterc
+ olour class. You'll create a bright\, freestyle painting of your own chose
+ n design while learning the basics: washes\, colour mixing\, brush control
+ \, and simple composition. Step-by-step guidance in a small group makes it
+  easy to follow along. Perfect for complete beginners or anyone wanting to
+  build confidence. Just bring your own watercolour supplies - the host wil
+ l share sample designs to inspire you.\n\nhttps://happeningnext.com/event/
+ bright-andamp-freestyle-watercolor-for-beginners-eid3a0ej1dd1x
+URL:https://happeningnext.com/event/bright-andamp-freestyle-watercolor-for-
+ beginners-eid3a0ej1dd1x
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bright & Freestyle Watercolor for Beginners
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

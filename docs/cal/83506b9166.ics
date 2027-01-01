@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bon Temps//Lafayette events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:83506b9166@bontemps
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:20270130T120000
+DTEND;TZID=America/Chicago:20270130T140000
+SUMMARY:Friends of Fantasy Day!
+LOCATION:Cavalier House Books\, 302 Jefferson St\, Lafayette
+DESCRIPTION:🤖📖🐉Friends of Fantasy Day is Back!🐉📖🤖\nJoin u
+ s at CHB Lafayette on Jan. 30 between 12 p.m. - 5 p.m. for the second annu
+ al Friends of Fantasy Day in celebration of Fantasy and Science Fiction ge
+ nres!\nDuring the afternoon\, we’ll have back-to-back one-shot DND sessi
+ ons run by Hayley (each an hour long)! Both sessions have limited spots fo
+ r 6 players and are beginner\, family-friendly games.\nAlso joining us at 
+ 2:30 p.m. are three Indie Authors we’ve been loving—Ella Dupuie\, Matt
+ hew R. Miller\, and Theresa Natalie Wiggins! They will be chatting with cu
+ stomers and signing books.\nThroughout the day\, we’ll have an in-store 
+ Fantasy & Sci-Fi scavenger hunt\, crafts\, and books on display from both 
+ genres for seasoned readers\, young readers\, and readers new to the genre
+ !\n🤖📖🐉See you in the bookshop!🐉📖🤖\n🤖📖🐉📖🤖
+ 📖🐉📖🤖📖🐉\n\nhttps://happeningnext.com/event/friends-of-fan
+ tasy-day-eid3a0ej1dc0c
+URL:https://happeningnext.com/event/friends-of-fantasy-day-eid3a0ej1dc0c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friends of Fantasy Day!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

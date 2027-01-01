@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:12:33Z",
+"updated": "2027-01-01T23:37:32Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -94,12 +94,12 @@
 {
 "name": "Happening Next (health wellness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 11
+"count": 12
 },
 {
 "name": "Happening Next (festivals)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 4
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -251,25 +251,6 @@
 "source": "Acadiana Center for the Arts",
 "hot": true,
 "id": "d5773c2e0f"
-},
-{
-"title": "Kate Gordon: Tender Terrain",
-"start": "2027-01-01T09:00",
-"end": "2027-01-01T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e44c3a8616"
 },
 {
 "title": "Valcour Records | 20 Years",
@@ -411,6 +392,25 @@
 "image": "https://static.wixstatic.com/media/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg/v1/fill/w_480,h_640,al_c,q_80/62d2c2_9af69d489525450587f61416748f3f06~mv2.jpeg",
 "source": "Cité des Arts",
 "id": "339a8b4ae4"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2027-01-02T09:00",
+"end": "2027-01-02T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "0b45114760"
 },
 {
 "title": "IYKYK Healthy Hygiene & Body Positivity Workshop for Girls (Ages 8-11) w/ The Confidence Campaign",
@@ -2226,6 +2226,26 @@
 "image": "https://cdn.happeningnext.com/events2/banners/42860f3509beddfee1dc36834907150854ffdebaecd7525b8fdadbdfa4f47d03-rimg-w960-h540-dc484848-gmir?v=1797890934",
 "source": "Happening Next (health wellness)",
 "id": "b3ab29520b"
+},
+{
+"title": "Krewe of Olympus Mardi Gras Ball",
+"start": "2027-01-16T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Olympus Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/kreweolympus2027",
+"image": "",
+"source": "Cajundome",
+"id": "e787781e2c"
 },
 {
 "title": "We Will Rock You (Streva Productions)",

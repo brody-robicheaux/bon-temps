@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e44c3a8616@bontemps
+UID:0b45114760@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270101T090000
-DTEND;TZID=America/Chicago:20270101T170000
+DTSTART;TZID=America/Chicago:20270102T090000
+DTEND;TZID=America/Chicago:20270102T170000
 SUMMARY:Kate Gordon: Tender Terrain
 LOCATION:Acadiana Center for the Arts
 DESCRIPTION:https://acadianacenterforthearts.org/kate-gordon/?occurrence=20
- 27-01-01
-URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01
+ 27-01-02
+URL:https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-02
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kate Gordon: Tender Terrain

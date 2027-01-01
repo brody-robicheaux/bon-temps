@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T09:45:06Z",
+"updated": "2027-01-01T18:12:33Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -1458,6 +1458,26 @@
 "id": "295be47ece"
 },
 {
+"title": "Krewe of Rio Mardi Gras Ball",
+"start": "2027-01-09T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewerio2027",
+"image": "",
+"source": "Cajundome",
+"id": "ad1e503f43"
+},
+{
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
 "start": "2027-01-09T20:00",
 "end": null,
@@ -2208,26 +2228,6 @@
 "id": "b3ab29520b"
 },
 {
-"title": "Krewe of Olympus Mardi Gras Ball",
-"start": "2027-01-16T19:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Krewe of Olympus Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
-"url": "https://www.cajundome.com/events/detail/kreweolympus2027",
-"image": "",
-"source": "Cajundome",
-"id": "e787781e2c"
-},
-{
 "title": "We Will Rock You (Streva Productions)",
 "start": "2027-01-16T19:00",
 "end": "2027-01-16T21:45",
@@ -2677,6 +2677,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "0f66dfb07c"
 },
 {
@@ -2730,6 +2731,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "7e2a6c7da8"
 },
 {

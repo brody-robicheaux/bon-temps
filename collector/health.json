@@ -3,13 +3,13 @@
   "usual": 4
  },
  "Acadiana Center for the Arts": {
-  "usual": 9
+  "usual": 12
  },
  "Acadiana Center for the Arts (all events)": {
   "usual": 7
  },
  "Moncus Park": {
-  "usual": 1
+  "usual": 9
  },
  "Lafayette Travel": {
   "usual": 25
@@ -24,7 +24,7 @@
   "usual": 9
  },
  "Happening Next (Lafayette live music)": {
-  "usual": 39
+  "usual": 40
  },
  "Happening Next (theatre)": {
   "usual": 13
@@ -79,10 +79,10 @@
   "why": "found no events (it usually has some)"
  },
  "Cajundome": {
-  "usual": 4
+  "usual": 5
  },
  "Rock'n'Bowl de Lafayette": {
-  "usual": 1
+  "usual": 2
  },
  "Lafayette Public Library": {
   "usual": 4

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:52:20Z",
+"updated": "2027-01-01T01:27:49Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -9,7 +9,7 @@
 {
 "name": "Acadiana Center for the Arts",
 "ok": true,
-"count": 9
+"count": 12
 },
 {
 "name": "Acadiana Center for the Arts (all events)",
@@ -19,7 +19,7 @@
 {
 "name": "Moncus Park",
 "ok": true,
-"count": 1
+"count": 9
 },
 {
 "name": "Lafayette Travel",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Happening Next (theatre)",
@@ -140,12 +140,12 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 4
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -233,25 +233,6 @@
 "id": "d5773c2e0f"
 },
 {
-"title": "Kate Gordon: Tender Terrain",
-"start": "2026-12-31T09:00",
-"end": "2026-12-31T17:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-31",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "cf2d0cbf1c"
-},
-{
 "title": "Valcour Records | 20 Years",
 "start": "2026-12-31T09:00",
 "end": "2027-02-27T17:00",
@@ -292,8 +273,7 @@
 "alsoOn": [
 "Happening Next (art)",
 "Happening Next (food & drinks)",
-"Happening Next (health wellness)",
-"Happening Next (performances)"
+"Happening Next (health wellness)"
 ],
 "hot": true,
 "id": "4cbe456574"
@@ -423,6 +403,25 @@
 "image": "https://cdn.happeningnext.com/events8/banners/cbf3def2dde7b70903c6c1fd057dbf70c6bbe3c77a1137caf883f54cb072ec2b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107482",
 "source": "Happening Next (fitness)",
 "id": "f8b9b659eb"
+},
+{
+"title": "Kate Gordon: Tender Terrain",
+"start": "2027-01-01T09:00",
+"end": "2027-01-01T17:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e44c3a8616"
 },
 {
 "title": "NEW YEARS DAY FIRST FRIDAY LIVE",
@@ -1228,6 +1227,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1292,6 +1294,25 @@
 "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ZWM1ZWY3NTYxMjRjZTMyY2Q3Y2VjZWU5N2I3MWM1ZTQ3OWJmOWE1YWNmNGI1YjAwN2EwMzJmYjY1ODYzNDcwLXJpbWctdzEwODAtaDExODQtZGNmOGU4ZTgtZ21pci5qcGc_dj0xNzkzNzgzMDU1.avif",
 "source": "Happening Next (art)",
 "id": "ea35ba250c"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2027-01-09T08:00",
+"end": "2027-01-09T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "eccce4b202"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -1851,8 +1872,9 @@
 "desc": "Presented by Performing Arts Society of Acadiana (PASA) Supported by Lafayette Project Grants and LCG's External Agencies Grants, administered by AcA Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and heartwarming production following the chronicles of Dog Man, who, with the head of a dog and the body of a policeman, loves to fight crime and chew on the furniture. But while trying his best to be a good boy, can he save the city from Flippy the cyborg fish and his army of Beasty Buildings? Can he catch Petey, the world’s most evil cat, who has cloned himself to exact revenge on the doggy do-gooder? And will George and Harold finish their show before lunchtime?? Find out in this epic musical adventure featuring the hilarity and heart of beloved characters from Dav Pilkey, the creator of Captain Underpants and Cat Kid Comic Club. Featuring an exciting book and lyrics by Kevin Del Aguila, music by Brad Alexander, and original direction and choreography by Jen Wineman. Recommended for ages 6+. Running time is 90 minutes including a 15-minute intermission",
 "url": "https://acadianacenterforthearts.org/events/dog-man-the-musical/?occurrence=2027-01-12",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/12/dog-man.jpeg",
-"source": "Acadiana Center for the Arts (all events)",
+"source": "Acadiana Center for the Arts",
 "alsoOn": [
+"Acadiana Center for the Arts (all events)",
 "Happening Next (Lafayette live music)",
 "Happening Next (comedy)",
 "Happening Next (music)",
@@ -2111,6 +2133,25 @@
 "id": "72848b80e3"
 },
 {
+"title": "We Will Rock You (Streva Productions)",
+"start": "2027-01-15T19:00",
+"end": "2027-01-16T21:45",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"music"
+],
+"desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances! This multi- million dollar show dazzles all the senses in breathtaking style. Guaranteed to blow your mind, this global theatrical masterpiece is not to be missed! We Will Rock You is a high-energy jukebox musical featuring the iconic songs of Queen, set in a dystopian future where a powerful corporation has outlawed individuality and live music. When a group of rebellious outsiders known as the Bohemians rise up against the conformist regime of the Killer Queen, two young misfits—Galileo and Scaramouche—embark on a quest to rediscover real rock music and the freedom it represents. Packed with humor, heart, and legendary anthems like “Bohemian Rhapsody,” “We Will Rock You,” “Under Pressure,” “Another One Bites the Dust,” “We Are the Champions,” and many other Queen classics, the show celebrates self-expression, community, and the enduring power of rock ’n’ roll. Dates & Times: Thursday, 1/14/2027 7:00–9:45pm Friday, 1/15/2027 7:00–9:45pm Saturday, 1/16/2027 1:00–3:45pm 7:00–9:45pm AcA Rental Event Disclosure As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-15",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/04/WWRY-with-Words-1-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "c8bd5c8eab"
+},
+{
 "title": "Bon Amis- Tacky Prom",
 "start": "2027-01-15T19:30",
 "end": "2027-01-15T23:30",
@@ -2216,8 +2257,26 @@
 "url": "https://happeningnext.com/event/the-black-out-starring-c-loc-eid1ef0lbmv5l2r",
 "image": "https://cdn.happeningnext.com/events1/banners/2357e34eed968d3e4581d956fb1eea075455ab5196a6a214ce057d6e386075e0-rimg-w1080-h1440-dc080808-gmir.jpg?v=1798543986",
 "source": "Happening Next (performances)",
-"hot": true,
 "id": "768ac96ea3"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2027-01-16T08:00",
+"end": "2027-01-16T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "34ad9718d0"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -2299,6 +2358,45 @@
 "image": "https://cdn.happeningnext.com/events2/banners/42860f3509beddfee1dc36834907150854ffdebaecd7525b8fdadbdfa4f47d03-rimg-w960-h540-dc484848-gmir?v=1797890934",
 "source": "Happening Next (health wellness)",
 "id": "b3ab29520b"
+},
+{
+"title": "Krewe of Olympus Mardi Gras Ball",
+"start": "2027-01-16T19:00",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Olympus Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/kreweolympus2027",
+"image": "",
+"source": "Cajundome",
+"id": "e787781e2c"
+},
+{
+"title": "We Will Rock You (Streva Productions)",
+"start": "2027-01-16T19:00",
+"end": "2027-01-16T21:45",
+"allDay": false,
+"ongoing": false,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"music"
+],
+"desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances! This multi- million dollar show dazzles all the senses in breathtaking style. Guaranteed to blow your mind, this global theatrical masterpiece is not to be missed! We Will Rock You is a high-energy jukebox musical featuring the iconic songs of Queen, set in a dystopian future where a powerful corporation has outlawed individuality and live music. When a group of rebellious outsiders known as the Bohemians rise up against the conformist regime of the Killer Queen, two young misfits—Galileo and Scaramouche—embark on a quest to rediscover real rock music and the freedom it represents. Packed with humor, heart, and legendary anthems like “Bohemian Rhapsody,” “We Will Rock You,” “Under Pressure,” “Another One Bites the Dust,” “We Are the Champions,” and many other Queen classics, the show celebrates self-expression, community, and the enduring power of rock ’n’ roll. Dates & Times: Thursday, 1/14/2027 7:00–9:45pm Friday, 1/15/2027 7:00–9:45pm Saturday, 1/16/2027 1:00–3:45pm 7:00–9:45pm AcA Rental Event Disclosure As part of our commitment to serving the full community, the AcA rents its spaces to a variety of individuals and organizations. While we strive to accommodate a broad range of uses, the views expressed during privately hosted events do not reflect those of the AcA, nor does facility use imply endorsement or partnership.",
+"url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-16",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/04/WWRY-with-Words-1-1.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e998bd7384"
 },
 {
 "title": "Cameron Dupuy & the Cajun Troubadours",
@@ -2663,6 +2761,7 @@
 "Happening Next (music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "e8af0eb07e"
 },
 {
@@ -2805,6 +2904,25 @@
 "Happening Next (performances)"
 ],
 "id": "bc7ab12f9b"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2027-01-23T08:00",
+"end": "2027-01-23T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "f9324c9f58"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -3348,6 +3466,25 @@
 "Happening Next (concerts)"
 ],
 "id": "49fdd0af36"
+},
+{
+"title": "Lafayette Farmers & Artisans Market",
+"start": "2027-01-30T08:00",
+"end": "2027-01-30T12:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Moncus Park",
+"address": "2913 Johnston Street, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"community"
+],
+"desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana. Every week, the Lafayette Farmers and Artisans Market transforms the heart of Moncus Park into a lively gathering place, where local farmers, artisans, and craftspeople come together to share the best of our region. Wander the rows and you will find tables overflowing with just-picked produce, local honey, fresh flowers, baked goods, handmade crafts, and one-of-a-kind finds from the makers who pour their hearts into them. Whether you come for the produce, the people, or simply the joy of a morning outdoors, the market is where Lafayette starts its weekend. Come hungry, shop local, and make a morning of it! Parking & Getting There We guide thousands of visitors in and out every Saturday morning, so parking may take a few extra minutes during peak times, but our team keeps things moving all morning! Our parking lot is $2 per hour, or free for Moncus Park members. All proceeds support Moncus Park, a nonprofit park conservancy. Please only park at Moncus Park, towing is strictly enforced by a third party in neighboring lots. Prefer to skip the parking altogether? Walking or biking in is always a breeze! Weekly Vendor Lineup Curious who's setting up shop this Saturday? Check the Lafayette Farmers & Artisans Market Facebook page the Friday before market day for the full vendor list. Become a Vendor Interested in joining us as a farmer, artisan, or maker? The Lafayette Farmers & Artisans Market is a producer-only market, meaning all products sold must be grown, raised, baked, crafted, or otherwise produced by the vendor. Reselling products made by someone else is not permitted. Vendor applications are accepted twice each year during the following application periods: January 1 - February 15 July 1 - August 15 The market currently hosts more than 150 vendors, and many categories are at capacity. At this time, we are not accepting applications from most non-farm-based vendors until the next application period. However, we are always interested in hearing from local producers of fresh produce, meat, dairy, and other farm-based products. Before applying, please review our vendor categories and eligibility requirements in the Market Rules & Regulations. Questions can be directed to market@moncuspark.org. If you'd like to learn more, visit the market website: Market at Moncus Park Questions? Reach the market team anytime at market@moncuspark.org. To learn more, visit the market's website: marketatmoncuspark.com",
+"url": "https://moncuspark.org/calendar-events/farmersmarket/",
+"image": "https://moncuspark.org/wp-content/uploads/2020/03/Springfest-2024-069.jpg",
+"source": "Moncus Park",
+"id": "36365a0251"
 },
 {
 "title": "The Essentials of Tai Chi",
@@ -3917,6 +4054,28 @@
 "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/lafayette/March-4-2-_3747075B-CF22-1947-FF9A009D0CE3FCB1_37484a06-d3c6-a19c-e575104b894a90ee.jpg",
 "source": "Lafayette Travel",
 "id": "f0a6476fd1"
+},
+{
+"title": "Grown & Sexy Lundi Gras Party",
+"start": "2027-02-08T21:00",
+"end": "2027-02-09T02:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Grant Street Dance Hall",
+"address": "113 w grant st, Lafayette",
+"price": "$43",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "MYIA B MUSIC, ROI CHIP ANTHONY, JJ CAILLIER, DAVID SYLVESTER LIVE IN CONCERT! FEATURING DJ PUGG & DJ BIG SAM! DOORS OPEN AT 9!",
+"url": "https://happeningnext.com/event/grown-andamp-sexy-lundi-gras-party-eid1ef0lbp9s2ha",
+"image": "https://cdn.happeningnext.com/events2/banners/d90aa1e163b1e7b24a38bcfde413b2d3249ecbf19083910e2dcf665cdc63f035-rimg-w1024-h1024-dc080808-gmir.jpg?v=1798668065",
+"source": "Happening Next (Lafayette live music)",
+"alsoOn": [
+"Happening Next (performances)"
+],
+"id": "8e4f658d23"
 },
 {
 "title": "Le Festival de Mardi Gras à Lafayette",

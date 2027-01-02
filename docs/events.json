@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:37:32Z",
+"updated": "2027-01-02T06:02:26Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
 {
 "name": "Happening Next (Lafayette live music)",
 "ok": true,
-"count": 40
+"count": 39
 },
 {
 "name": "Happening Next (theatre)",
@@ -140,12 +140,12 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 5
+"count": 3
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
 "ok": true,
-"count": 1
+"count": 2
 },
 {
 "name": "Lafayette Public Library",
@@ -189,7 +189,6 @@
 "alsoOn": [
 "Happening Next (food & drinks)"
 ],
-"hot": true,
 "id": "7e71608d60"
 },
 {
@@ -210,7 +209,6 @@
 "url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
 "image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
 "source": "Happening Next (music)",
-"hot": true,
 "id": "43a1592abb"
 },
 {
@@ -334,26 +332,6 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/DJ%20Saint%201-1_NX7l.png",
 "source": "Blue Moon Saloon",
 "id": "e50c1d513b"
-},
-{
-"title": "Bag of Donuts | Rock'n'Bowl® de Lafayette",
-"start": "2027-01-01T21:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Rock'n'Bowl de Lafayette",
-"address": "905 Jefferson St, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Start 2027 with a party! Bag of Donuts, the party band, takes over Rock'n'Bowl® de Lafayette on New Year's Day, Friday, January 1 at 9:00 PM. Come dance into the new year with us!",
-"url": "https://happeningnext.com/event/bag-of-donuts-rocknbowl-de-lafayette-eid3a0ebmmmqj",
-"image": "https://cdn.happeningnext.com/events9/banners/8ff7f46ab682639708aa626afcd1b5820c698a64133c233d4a73f76162dad2cf-rimg-w1200-h628-dc482858-gmir?v=1795016754",
-"source": "Happening Next (Lafayette live music)",
-"hot": true,
-"id": "d3a988c432"
 },
 {
 "title": "Lafayette Farmers & Artisans Market",
@@ -1098,6 +1076,9 @@
 "url": "https://happeningnext.com/event/julian-primeaux-rocknbowl-de-lafayette-eid3a0egtl072",
 "image": "https://cdn.happeningnext.com/events2/banners/406afdc2f481d4fda03d72bb550a4c02e694881c36bf14ecfc19c1a85413902f-rimg-w960-h503-dc482818-gmir?v=1798111993",
 "source": "Happening Next (music)",
+"alsoOn": [
+"Rock'n'Bowl de Lafayette"
+],
 "id": "82e7cd49ed"
 },
 {
@@ -1458,26 +1439,6 @@
 "id": "295be47ece"
 },
 {
-"title": "Krewe of Rio Mardi Gras Ball",
-"start": "2027-01-09T19:30",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Cajundome",
-"address": "444 Cajundome Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
-"url": "https://www.cajundome.com/events/detail/krewerio2027",
-"image": "",
-"source": "Cajundome",
-"id": "ad1e503f43"
-},
-{
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
 "start": "2027-01-09T20:00",
 "end": null,
@@ -1594,9 +1555,6 @@
 "url": "https://happeningnext.com/event/uda-louisiana-dance-challenge-eid3fk8kowde7",
 "image": "https://cdn.happeningnext.com/events1/banners/7f942ba4162039742dbb833d47b9f183cb0002a7648d345629353399a0948fd4-rimg-w1024-h576-dcf89878-gmir.jpg?v=1798545365",
 "source": "Happening Next (dance)",
-"alsoOn": [
-"Cajundome"
-],
 "hot": true,
 "id": "04650feb8f"
 },
@@ -1857,6 +1815,7 @@
 "Happening Next (music)",
 "Happening Next (theatre)"
 ],
+"hot": true,
 "id": "4e17ff0663"
 },
 {
@@ -2017,6 +1976,7 @@
 "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-15",
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/04/WWRY-with-Words-1-1.jpg",
 "source": "Acadiana Center for the Arts",
+"hot": true,
 "id": "c8bd5c8eab"
 },
 {
@@ -2125,6 +2085,7 @@
 "url": "https://happeningnext.com/event/the-black-out-starring-c-loc-eid1ef0lbmv5l2r",
 "image": "https://cdn.happeningnext.com/events1/banners/2357e34eed968d3e4581d956fb1eea075455ab5196a6a214ce057d6e386075e0-rimg-w1080-h1440-dc080808-gmir.jpg?v=1798543986",
 "source": "Happening Next (performances)",
+"hot": true,
 "id": "768ac96ea3"
 },
 {

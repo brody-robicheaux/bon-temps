@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T06:02:26Z",
+"updated": "2027-01-02T13:36:44Z",
 "sources": [
 {
 "name": "Hilliard Art Museum",
@@ -39,7 +39,7 @@
 {
 "name": "Hideaway on Lee",
 "ok": true,
-"count": 8
+"count": 7
 },
 {
 "name": "Happening Next (Lafayette live music)",
@@ -54,7 +54,7 @@
 {
 "name": "Happening Next (performances)",
 "ok": true,
-"count": 41
+"count": 42
 },
 {
 "name": "Happening Next (comedy)",
@@ -64,7 +64,7 @@
 {
 "name": "Happening Next (dance)",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Happening Next (concerts)",
@@ -89,7 +89,7 @@
 {
 "name": "Happening Next (food & drinks)",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Happening Next (health wellness)",
@@ -99,7 +99,7 @@
 {
 "name": "Happening Next (fitness)",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Happening Next (festivals)",
@@ -124,7 +124,7 @@
 {
 "name": "Ragin' Cajuns home games",
 "ok": true,
-"count": 29
+"count": 30
 },
 {
 "name": "Ticketmaster (Cajundome & touring shows)",
@@ -140,7 +140,7 @@
 {
 "name": "Cajundome",
 "ok": true,
-"count": 3
+"count": 5
 },
 {
 "name": "Rock'n'Bowl de Lafayette",
@@ -155,7 +155,7 @@
 {
 "name": "Blue Moon Saloon",
 "ok": true,
-"count": 16
+"count": 15
 },
 {
 "name": "Wonderland Performing Arts",
@@ -169,106 +169,6 @@
 }
 ],
 "events": [
-{
-"title": "Topgolf Lafayette - New Year’s Eve 2027",
-"start": "2026-12-31T00:00",
-"end": "2027-01-01T00:00",
-"allDay": true,
-"ongoing": false,
-"venue": "Topgolf Lafayette",
-"address": "301 Meadow Farm Drive, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://happeningnext.com/event/topgolf-lafayette-new-year’s-eve-2027-eid1ef0l9vq41ua",
-"image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9kNThlMWNiYjljMDFkMDljMjgwNmM5MTkyMDdmYmExZjc1NjU1YTg1ZmVlODY0OGMwYTVmYzM3OGY0NTRlMGUwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTYyNjU5NjY.avif",
-"source": "Happening Next (dance)",
-"alsoOn": [
-"Happening Next (food & drinks)"
-],
-"id": "7e71608d60"
-},
-{
-"title": "New Year's Eve Party with Geno Delafose & French Rockin' Boogie",
-"start": "2026-12-31T20:00",
-"end": "2027-01-01T00:30",
-"allDay": false,
-"ongoing": false,
-"venue": "Vermilionville",
-"address": "300 Fisher Rd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music",
-"food"
-],
-"desc": "Geno's back again for 2027! Ring in the New Year with Geno Delafose and the French Rockin’ Boogie. Don’t miss the biggest party of the year at Vermilionville with delicious food, drinks, and dancing with Geno Delafose, New Year’s Eve at Vermilionville.\nLobby opens at 8 p.m. Doors open at 8:30 p.m. with music from 9:30 PM – 12:30 AM. Food and beverage are available for purchase. Tickets are $45 each, available here:\nhttps://square.link/u/qgHeW2VD\nAll funds from this annual event will go towards programs that promote and preserve local cultures in Acadiana.\nNOTE: No outside food or beverages are allowed in the Performance Center. This includes water bottles, so be aware. Also, no large bags or backpacks, unless subjected to search by security. No smoking within 25 feet of the Performance Center. Smoking is allowed in designated areas, with clearly marked receptacles for cigarette butts.",
-"url": "https://happeningnext.com/event/new-years-eve-party-with-geno-delafose-andamp-french-rockin-boogie-eid3a0eedet28",
-"image": "https://cdn.happeningnext.com/events3/banners/1f0800e8353086674107aac23cdceaa5ea8a3b1b173862868c2ead6f62890f1c-rimg-w1200-h1200-dc080808-gmir?v=1796290834",
-"source": "Happening Next (music)",
-"id": "43a1592abb"
-},
-{
-"title": "🎾 Cardio Tennis 🎾",
-"start": "2027-01-01T08:30",
-"end": "2027-01-01T09:30",
-"allDay": false,
-"ongoing": false,
-"venue": "City Club at River Ranch",
-"address": "1100 Camellia Blvd, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"sports"
-],
-"desc": "*Member Only Event*\nJoin us every Friday from 8:30–9:30 AM for Cardio Tennis, a complimentary group tennis clinic open to Members of City Club at River Ranch designed for all skill levels! Set to upbeat music, this high-energy class combines repetition drills, match play, and cardio for a fun workout on the courts.\nWhether you’re looking to improve your game, break a sweat, or just have fun with friends, Cardio Tennis is a great way to start your Friday morning.\n✨ All levels welcome\n🎶 Upbeat music & energetic atmosphere\n💪 Cardio + tennis drills + match play\n📍 Meet at the City Club tennis courts\n✅ No sign up necessary\nJust show up ready to play! 🎾",
-"url": "https://happeningnext.com/event/cardio-tennis-eid3a0ee0e1i6",
-"image": "https://cdn.happeningnext.com/events8/banners/cbf3def2dde7b70903c6c1fd057dbf70c6bbe3c77a1137caf883f54cb072ec2b-rimg-w960-h540-dcd8c8b8-gmir?v=1796107482",
-"source": "Happening Next (fitness)",
-"id": "f8b9b659eb"
-},
-{
-"title": "Artists’ Alliance",
-"start": "2027-01-01T09:00",
-"end": "2027-01-09T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts - Main Gallery",
-"address": "101 W Vermilion St, Lafayette",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2027-01-01",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
-"source": "Acadiana Center for the Arts",
-"hot": true,
-"id": "d5773c2e0f"
-},
-{
-"title": "Valcour Records | 20 Years",
-"start": "2027-01-01T09:00",
-"end": "2027-02-27T17:00",
-"allDay": false,
-"ongoing": true,
-"venue": "Acadiana Center for the Arts",
-"address": "",
-"price": "Free",
-"free": true,
-"cats": [
-"arts"
-],
-"desc": "",
-"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2027-01-01",
-"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
-"source": "Acadiana Center for the Arts",
-"id": "e607e2d6a3"
-},
 {
 "title": "NEW YEARS DAY FIRST FRIDAY LIVE",
 "start": "2027-01-01T18:00",
@@ -290,48 +190,6 @@
 "Happening Next (music)"
 ],
 "id": "b3780efa2f"
-},
-{
-"title": "Cedric Watson & Bijou Creole",
-"start": "2027-01-01T20:00",
-"end": "2027-01-01T22:00",
-"allDay": false,
-"ongoing": false,
-"venue": "Hideaway on Lee",
-"address": "407 Lee Ave, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "Cedric Watson & Bijou Creole",
-"url": "https://happeningnext.com/event/cedric-watson-andamp-bijou-creole-eid3a0efla0bn",
-"image": "https://cdn.happeningnext.com/events1/banners/dfa0c574ea0436c17e00a114069726fbfc163df6b7502ee3b6d09c3717a02c3f-rimg-w1200-h675-dcf8f8f8-gmir?v=1796837309",
-"source": "Happening Next (music)",
-"alsoOn": [
-"Hideaway on Lee"
-],
-"hot": true,
-"id": "21fdb3f71e"
-},
-{
-"title": "New Years Day Celebration with DJ Saint",
-"start": "2027-01-01T20:00",
-"end": null,
-"allDay": false,
-"ongoing": false,
-"venue": "Blue Moon Saloon and Guest House",
-"address": "215 East Convent Street, Lafayette",
-"price": "",
-"free": false,
-"cats": [
-"music"
-],
-"desc": "🎉 New Year, Good Vibes & a FREE Show at the Moon! 🌙\n\nThe party doesn’t stop at midnight on New Year’s Eve! Keep the celebration going and kick off 2027 with us at the Blue Moon Saloon on Friday, January 1st!\n\nDJ Saint will be spinning all your favorite tracks, bringing the energy and keeping the dance floor moving all night long. Grab your crew, hit the dance floor, and make your first Friday of the year one to remember!\n\n🎧 DJ Saint | 9–11 PM\n📅 Friday, January 1st\n🎟️ FREE ENTRY\n📍 Blue Moon Saloon | Lafayette, LA\n\nNo cover, just good music, good people, and good vibes!\n\nLet's start 2027 under the Blue Moon! 💙",
-"url": "https://events.timely.fun/kw4jncf1/event/78550656/20270101200000",
-"image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/DJ%20Saint%201-1_NX7l.png",
-"source": "Blue Moon Saloon",
-"id": "e50c1d513b"
 },
 {
 "title": "Lafayette Farmers & Artisans Market",
@@ -372,6 +230,26 @@
 "id": "339a8b4ae4"
 },
 {
+"title": "Artists’ Alliance",
+"start": "2027-01-02T09:00",
+"end": "2027-01-09T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts - Main Gallery",
+"address": "101 W Vermilion St, Lafayette",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2027-01-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/08/Spring-Summer-Fall-and-Winter-Light-2026-oil-on-canvas-24_-x-36_.jpeg",
+"source": "Acadiana Center for the Arts",
+"hot": true,
+"id": "d5773c2e0f"
+},
+{
 "title": "Kate Gordon: Tender Terrain",
 "start": "2027-01-02T09:00",
 "end": "2027-01-02T17:00",
@@ -389,6 +267,25 @@
 "image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/King_Kate-Gordon-1.jpg",
 "source": "Acadiana Center for the Arts",
 "id": "0b45114760"
+},
+{
+"title": "Valcour Records | 20 Years",
+"start": "2027-01-02T09:00",
+"end": "2027-02-27T17:00",
+"allDay": false,
+"ongoing": true,
+"venue": "Acadiana Center for the Arts",
+"address": "",
+"price": "Free",
+"free": true,
+"cats": [
+"arts"
+],
+"desc": "",
+"url": "https://acadianacenterforthearts.org/valcour-records?occurrence=2027-01-02",
+"image": "https://acadianacenterforthearts.org/wp-content/uploads/2026/11/ValcourHeader.jpg",
+"source": "Acadiana Center for the Arts",
+"id": "e607e2d6a3"
 },
 {
 "title": "IYKYK Healthy Hygiene & Body Positivity Workshop for Girls (Ages 8-11) w/ The Confidence Campaign",
@@ -515,6 +412,7 @@
 "Happening Next (Lafayette live music)",
 "Happening Next (performances)"
 ],
+"hot": true,
 "id": "20e2c8a3c9"
 },
 {
@@ -673,6 +571,26 @@
 "Hideaway on Lee"
 ],
 "id": "1ff99a5210"
+},
+{
+"title": "TRiViA MONDAY Funday at Legends Bertrand",
+"start": "2027-01-04T19:00",
+"end": "2027-01-04T20:15",
+"allDay": false,
+"ongoing": false,
+"venue": "Legends of Lafayette",
+"address": "215 Bertrand Dr, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food"
+],
+"desc": "Join us at Legends on Bertrand for Monday TRiViA .\nIt's players' favorite....name game! All the answers will share the same first or last name.\nTeams can have 1 to 8 players. Everyone seated at your table is considered a player.\nFree to play!\n$40 gift card for 1st place\n$20 gift for 2nd place\nRandom host's choice for 3rd\nBeers, burgers, and trivia...it's how to spend your Monday!",
+"url": "https://happeningnext.com/event/trivia-monday-funday-at-legends-bertrand-eid3a0ej7hg2h",
+"image": "https://cdn.happeningnext.com/events3/banners/989eadec0b3b875b386c1b1535903aada2f9660d98df59da69a05f93c0289b19-rimg-w960-h540-dcc8e8f8-gmir?v=1798795772",
+"source": "Happening Next (food & drinks)",
+"hot": true,
+"id": "68a7606198"
 },
 {
 "title": "Acadiana Talent Open Mic Night Hosted by Jason Harrington",
@@ -1439,6 +1357,26 @@
 "id": "295be47ece"
 },
 {
+"title": "Krewe of Rio Mardi Gras Ball",
+"start": "2027-01-09T19:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Cajundome",
+"address": "444 Cajundome Blvd, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music",
+"food"
+],
+"desc": "Krewe of Rio Mardi Gras Ball\nTicket Information\nTickets Required, see Krewe for ticketing information.\nBag Policy\nAll bags and guests are subject to search. Guests are encouraged to use small handbags or clear bags to speed up the security check-in and limit cross-contamination during bag search. Any outside food or beverage will be confiscated at entry and guests may be denied entry or removed from the premises if found in violation of the CAJUNDOME's outside food & beverage policy or prohibited item policy.\nGEAUX CASHLESS\nCASHLESS PAYMENT SYSTEM\nStarting January 1, 2025, The CAJUNDOME & Convention Center will transition to a cashless payment system for Concerts & Events. This change applies to all CAJUNDOME point of sale locations at the CAJUNDOME & Convention Center.",
+"url": "https://www.cajundome.com/events/detail/krewerio2027",
+"image": "",
+"source": "Cajundome",
+"id": "ad1e503f43"
+},
+{
 "title": "Al the Wizard | Bercy | Steven Boulet | Sky Ellis",
 "start": "2027-01-09T20:00",
 "end": null,
@@ -1539,6 +1477,25 @@
 "id": "b926a818fd"
 },
 {
+"title": "Somethin Fa Da Trenches",
+"start": "2027-01-10T00:00",
+"end": "2027-01-10T04:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Labamba",
+"address": "4416 Johnston st, Lafayette",
+"price": "$25",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Somethin Fa Da Trenches : TG Kommas Live",
+"url": "https://happeningnext.com/event/somethin-fa-da-trenches-eid1ef0lbrtuh2r",
+"image": "https://cdn.happeningnext.com/events5/banners/a022876b00d0a724c871e12b010057d437c1c3546fcd2c953039983270970ecd-rimg-w1100-h1400-dce8e8e8-gmir.jpg?v=1798848964",
+"source": "Happening Next (music)",
+"id": "c64c835f22"
+},
+{
 "title": "UDA - Louisiana Dance Challenge",
 "start": "2027-01-10T00:00",
 "end": "2027-01-10T09:00",
@@ -1555,6 +1512,9 @@
 "url": "https://happeningnext.com/event/uda-louisiana-dance-challenge-eid3fk8kowde7",
 "image": "https://cdn.happeningnext.com/events1/banners/7f942ba4162039742dbb833d47b9f183cb0002a7648d345629353399a0948fd4-rimg-w1024-h576-dcf89878-gmir.jpg?v=1798545365",
 "source": "Happening Next (dance)",
+"alsoOn": [
+"Cajundome"
+],
 "hot": true,
 "id": "04650feb8f"
 },
@@ -1661,6 +1621,26 @@
 "image": "https://cdn.happeningnext.com/events7/banners/8ca6adc41bf692aae4f2b0119231944b3c12df187c2cb75d1e525f0e2088734f-rimg-w1200-h675-dcc8d8c8-gmir?v=1794227345",
 "source": "Happening Next (food & drinks)",
 "id": "92f54edc7d"
+},
+{
+"title": "Dine to Donate",
+"start": "2027-01-12T15:00",
+"end": "2027-01-12T22:00",
+"allDay": false,
+"ongoing": false,
+"venue": "Texas Roadhouse (Lafayette, LA - 5620 Johnston Street)",
+"address": "5620 Johnston Street, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"food",
+"family"
+],
+"desc": "� Mark your calendars!\nJoin the Keon Coleman Family Foundation for Dine to Donate at Texas Roadhouse on Tuesday, January 12, from 3:00–10:00pm.\n� Texas Roadhouse — 5620 Johnston Street, Lafayette, LA\nHere's how it works: dine in, order takeout, or order online — just mention KCFF (or show this post/flyer) so your ticket is saved, and 10% of your total will be donated back to support KCFF youth programs.\nGood food. Great cause. See you there!\n#KCFF #DineToDonate #Acadiana #LafayetteLA #KeonColemanFamilyFoundation",
+"url": "https://happeningnext.com/event/dine-to-donate-eid3a0ej7hfrj",
+"image": "https://cdn.happeningnext.com/events5/banners/c2471d5df58a9ed4a90aa35eaaba15075aa2b32fc909671410a8fd3136e30a88-rimg-w1200-h1553-dcf8f8f8-gmir?v=1798795769",
+"source": "Happening Next (food & drinks)",
+"id": "187be717e0"
 },
 {
 "title": "Remake the Music",
@@ -2267,6 +2247,25 @@
 "image": "https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54756026/everstatic%201-16_jHoN.jpg",
 "source": "Blue Moon Saloon",
 "id": "faf1c6cca6"
+},
+{
+"title": "The Chee Weez | Rock'n'Bowl® de Lafayeette",
+"start": "2027-01-16T21:30",
+"end": null,
+"allDay": false,
+"ongoing": false,
+"venue": "Rock'n'Bowl de Lafayette",
+"address": "905 Jefferson St, Lafayette",
+"price": "",
+"free": false,
+"cats": [
+"music"
+],
+"desc": "Who wants to rock with one of Acadiana's favorite bands - The Chee Weez!",
+"url": "https://happeningnext.com/event/the-chee-weez-rocknbowl-de-lafayeette-eid3a0egu271s",
+"image": "https://cdn.happeningnext.com/events8/banners/271098f67755c90421f08cd8ee33ef0735936b3f47a733c530bc5109954fb9ef-rimg-w960-h503-dc080808-gmir?v=1798730759",
+"source": "Happening Next (music)",
+"id": "c177b7219f"
 },
 {
 "title": "Family Harmony Sound Experience - CeCe & Cami",
@@ -3295,7 +3294,8 @@
 "image": "https://cdn.happeningnext.com/events10/banners/440c003cc4d5e0d3ee4b1a41800c34ff12898d565f5dbe727aa14fc9f6642f3b-rimg-w960-h640-dc080818-gmir?v=1798174672",
 "source": "Happening Next (Lafayette live music)",
 "alsoOn": [
-"Happening Next (concerts)"
+"Happening Next (concerts)",
+"Happening Next (performances)"
 ],
 "id": "49fdd0af36"
 },
@@ -5023,6 +5023,25 @@
 "Happening Next (performances)"
 ],
 "id": "1e5d766aa9"
+},
+{
+"title": "Ragin' Cajuns Baseball vs Kansas State",
+"start": "2027-03-02T18:00",
+"end": "2027-03-02T21:00",
+"allDay": false,
+"ongoing": false,
+"venue": "M.L. \"Tigue\" Moore Field at Tony Robichaux Park",
+"address": "",
+"price": "",
+"free": false,
+"cats": [
+"sports"
+],
+"desc": "",
+"url": "https://ragincajuns.com/calendar.aspx?game_id=15595&sport_id=1",
+"image": "",
+"source": "Ragin' Cajuns home games",
+"id": "50ab600124"
 }
 ]
 }

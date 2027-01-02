@@ -21,15 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7e71608d60@bontemps
+UID:50ab600124@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:Topgolf Lafayette - New Year’s Eve 2027
-LOCATION:Topgolf Lafayette\, 301 Meadow Farm Drive\, Lafayette
-DESCRIPTION:https://happeningnext.com/event/topgolf-lafayette-new-year’s-
- eve-2027-eid1ef0l9vq41ua
-URL:https://happeningnext.com/event/topgolf-lafayette-new-year’s-eve-2027
- -eid1ef0l9vq41ua
+DTSTART;TZID=America/Chicago:20270302T180000
+DTEND;TZID=America/Chicago:20270302T210000
+SUMMARY:Ragin' Cajuns Baseball vs Kansas State
+LOCATION:M.L. "Tigue" Moore Field at Tony Robichaux Park
+DESCRIPTION:https://ragincajuns.com/calendar.aspx?game_id=15595&sport_id=1
+URL:https://ragincajuns.com/calendar.aspx?game_id=15595&sport_id=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ragin' Cajuns Baseball vs Kansas State
+TRIGGER:-PT1H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

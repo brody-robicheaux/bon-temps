@@ -21,19 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:21fdb3f71e@bontemps
+UID:c177b7219f@bontemps
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Chicago:20270101T200000
-DTEND;TZID=America/Chicago:20270101T220000
-SUMMARY:Cedric Watson & Bijou Creole
-LOCATION:Hideaway on Lee\, 407 Lee Ave\, Lafayette
-DESCRIPTION:Cedric Watson & Bijou Creole\n\nhttps://happeningnext.com/event
- /cedric-watson-andamp-bijou-creole-eid3a0efla0bn
-URL:https://happeningnext.com/event/cedric-watson-andamp-bijou-creole-eid3a
- 0efla0bn
+DTSTART;TZID=America/Chicago:20270116T213000
+DTEND;TZID=America/Chicago:20270116T233000
+SUMMARY:The Chee Weez | Rock'n'Bowl® de Lafayeette
+LOCATION:Rock'n'Bowl de Lafayette\, 905 Jefferson St\, Lafayette
+DESCRIPTION:Who wants to rock with one of Acadiana's favorite bands - The C
+ hee Weez!\n\nhttps://happeningnext.com/event/the-chee-weez-rocknbowl-de-la
+ fayeette-eid3a0egu271s
+URL:https://happeningnext.com/event/the-chee-weez-rocknbowl-de-lafayeette-e
+ id3a0egu271s
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Cedric Watson & Bijou Creole
+DESCRIPTION:The Chee Weez | Rock'n'Bowl® de Lafayeette
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
